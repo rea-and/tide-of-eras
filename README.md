@@ -1,4 +1,8 @@
+<p align="center"><img src="docs/images/icon.png" width="128" alt="Tide of Eras icon"></p>
+
 # Tide of Eras
+
+![Tide of Eras: Five Bells. Five Ages. One Tide.](docs/images/banner.jpg)
 
 An original 16-bit-style time-travel JRPG, written in Rust on the [macroquad](https://macroquad.rs) engine.
 All art, music, sound, maps and story are generated or authored in this repository — there are no external asset files.
@@ -10,6 +14,11 @@ All art, music, sound, maps and story are generated or authored in this reposito
 | Development (any desktop) | `cargo run --release` | |
 
 Android setup and details: [`platforms/android/README.md`](platforms/android/README.md). Publishing on Google Play: [`platforms/android/PUBLISHING.md`](platforms/android/PUBLISHING.md).
+
+<p align="center">
+  <img src="docs/images/battle.jpg" width="49%" alt="Active-time battle in the kelp forest">
+  <img src="docs/images/frozen-city.jpg" width="49%" alt="The frozen city of Rimehaven">
+</p>
 
 ## The story (four chapters)
 | Chapter | Era | Environment | Optional content |

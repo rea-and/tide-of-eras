@@ -397,48 +397,134 @@ fn wav_mode(dir: &str) {
 /// Render the 1024x1024 app icon (pixel art at 64x64, scaled 16x).
 fn icon_mode(path: &str) {
     let mut c = Canvas::new(64, 64);
-    // rounded tile with dusk sea
+    let (cx, cy) = (32.0f32, 29.0f32);
+    let horizon = 39;
+    let tile = |x: i32, y: i32| -> bool {
+        let (dx, dy) = ((x as f32 - 31.5).abs() - 24.0, (y as f32 - 31.5).abs() - 24.0);
+        dx.max(0.0).hypot(dy.max(0.0)) <= 7.5
+    };
+    // sky: banded dusk gradient (indigo -> magenta -> amber at the horizon), ordered-dither between bands
+    let sky = [hex("#150f3c"), hex("#2a1a64"), hex("#47227a"), hex("#7a2f86"), hex("#b0408a"), hex("#dc5c86"), hex("#f48a78"), hex("#ffb878")];
+    let bayer = [[0.0, 0.5], [0.75, 0.25]];
     for y in 0..64 {
         for x in 0..64 {
-            let (dx, dy) = ((x as f32 - 31.5).abs() - 24.0, (y as f32 - 31.5).abs() - 24.0);
-            let outside = dx.max(0.0).hypot(dy.max(0.0)) > 7.5;
-            if outside {
+            if !tile(x, y) {
                 continue;
             }
-            let k = y as f32 / 64.0;
-            let col = if k < 0.56 { mix(hex("#241a5a"), hex("#e0708a"), (k / 0.56).powf(1.5)) } else { mix(hex("#2a5aa8"), hex("#0c1a44"), (k - 0.56) / 0.44) };
+            if y < horizon {
+                let k = (y as f32 / horizon as f32).powf(1.15) * (sky.len() - 1) as f32;
+                let i = k.floor() as usize;
+                let f = k - i as f32;
+                let pick = if f > bayer[(y & 1) as usize][(x & 1) as usize] * 0.9 + 0.05 { i + 1 } else { i };
+                c.set(x, y, sky[pick.min(sky.len() - 1)]);
+            } else {
+                let k = (y - horizon) as f32 / (64 - horizon) as f32;
+                c.set(x, y, mix(hex("#1f6a9a"), hex("#0a1240"), k.powf(0.8)));
+            }
+        }
+    }
+    // stars
+    for &(sx, sy, br) in &[(14, 11, 1.0), (22, 9, 0.6), (45, 10, 0.8), (51, 16, 1.0), (11, 19, 0.6), (54, 24, 0.5), (18, 14, 0.5), (40, 8, 0.6)] {
+        c.set(sx, sy, Color::new(1.0, 0.97, 0.85, br));
+    }
+    // radiant halo behind the bell: stepped glow rings + rays
+    for y in 0..horizon {
+        for x in 0..64 {
+            if !tile(x, y) {
+                continue;
+            }
+            let (dx, dy) = (x as f32 + 0.5 - cx, y as f32 + 0.5 - cy);
+            let d = dx.hypot(dy);
+            let ang = dy.atan2(dx);
+            let ring = if d < 17.0 { 0.38 } else if d < 21.0 { 0.24 } else if d < 27.0 { 0.12 } else { 0.0 };
+            let ray = if d >= 15.0 && ((ang * 6.0 / std::f32::consts::PI * 1.0).floor() as i32).rem_euclid(2) == 0 && d < 30.0 { 0.08 } else { 0.0 };
+            if ring + ray > 0.0 {
+                c.set(x, y, Color::new(1.0, 0.86, 0.5, ring + ray));
+            }
+        }
+    }
+    // sun-glint on the water
+    for i in 0..9 {
+        let y = horizon + 1 + i * 2;
+        let w = 14 - i;
+        let a = 0.5 - i as f32 * 0.045;
+        c.rect(32 - w + (i * 5) % 4 - 1, y, w * 2 - (i * 3) % 5, 1, Color::new(1.0, 0.85, 0.55, a.max(0.1)));
+    }
+    c.rect(4, horizon, 56, 1, Color::new(1.0, 0.82, 0.55, 0.85));
+    // lighthouse silhouette (left horizon) with its own tiny beam
+    for y in 26..horizon + 1 {
+        let w = 1 + (y - 26) / 7;
+        for x in 9 - w..=9 + w {
+            c.set(x, y, if (y / 3) % 2 == 0 { hex("#2a1840") } else { hex("#3a2050") });
+        }
+    }
+    c.rect(7, 23, 5, 3, hex("#ffe070"));
+    c.rect(6, 21, 7, 2, hex("#2a1840"));
+    c.rect(6, 26, 7, 1, hex("#1a0e2c"));
+    c.ellipse(9.0, 41.0, 8.0, 3.0, hex("#120a24"));
+    for i in 0..10 {
+        for k in -(i / 4)..=(i / 4) {
+            c.set(12 + i, 24 + k, Color::new(1.0, 0.95, 0.6, 0.22));
+        }
+    }
+    // the Bell: golden, rising out of the sea
+    let widths = [6, 8, 9, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 13, 14, 15, 16, 17, 17, 17];
+    let top = 13;
+    for (r, &hw) in widths.iter().enumerate() {
+        let y = top + r as i32;
+        if y >= horizon + 9 {
+            break;
+        }
+        for x in 32 - hw..32 + hw {
+            let t = (x as f32 + 0.5 - 32.0) / hw as f32;
+            let col = if t < -0.62 { hex("#fff4b0") } else if t < -0.25 { hex("#ffd24a") } else if t < 0.35 { hex("#e8a02a") } else if t < 0.7 { hex("#b8661c") } else { hex("#7a3a18") };
             c.set(x, y, col);
         }
     }
-    c.circle(44.0, 36.0, 7.0, hex("#ffd890"));
-    for i in 0..10 {
-        let y = 38 + i * 2;
-        c.rect(8 + (i * 7) % 20, y, 10 + i % 4 * 3, 1, Color::new(1.0, 0.9, 0.8, 0.3));
+    // engraved wave band + rim
+    for x in 32 - 11..32 + 11 {
+        let y = top + 9 + ((x / 2) % 2);
+        c.set(x, y, hex("#7a3a18"));
     }
-    // lighthouse
-    for y in 14..44 {
-        let w = 3 + (y - 14) / 10;
-        for x in 18 - w..=18 + w {
-            let band = ((y - 14) / 4) % 2 == 0;
-            c.set(x, y, if band { hex("#f2ede0") } else { hex("#c83c3c") });
+    c.rect(32 - 18, top + 20, 36, 2, hex("#ffe070"));
+    c.rect(32 - 18, top + 22, 36, 2, hex("#c07a20"));
+    c.rect(32 - 18, top + 24, 36, 1, hex("#7a3a18"));
+    // crown loop
+    c.rect(29, top - 4, 7, 1, hex("#ffe070"));
+    c.rect(28, top - 3, 1, 4, hex("#e8a02a"));
+    c.rect(36, top - 3, 1, 4, hex("#b8661c"));
+    c.rect(29, top - 3, 7, 1, hex("#ffd24a"));
+    c.rect(30, top - 2, 5, 2, hex("#150f3c"));
+    // sparkle on the bell
+    c.set(26, top + 5, Color::new(1.0, 1.0, 1.0, 1.0));
+    c.set(25, top + 5, Color::new(1.0, 1.0, 0.9, 0.6));
+    c.set(27, top + 5, Color::new(1.0, 1.0, 0.9, 0.6));
+    c.set(26, top + 4, Color::new(1.0, 1.0, 0.9, 0.6));
+    c.set(26, top + 6, Color::new(1.0, 1.0, 0.9, 0.6));
+    // water over the bell's foot: ripples
+    let wl = horizon;
+    for (i, &(rx, ry, a)) in [(21.0f32, 3.5f32, 0.6f32), (17.0, 2.5, 0.45)].iter().enumerate() {
+        for y in 0..64 {
+            for x in 0..64 {
+                let (dx, dy) = ((x as f32 + 0.5 - 32.0) / rx, (y as f32 + 0.5 - (wl as f32 + 1.0 + i as f32 * 3.0)) / ry);
+                let d = dx * dx + dy * dy;
+                if d < 1.0 && d > 0.62 && tile(x, y) {
+                    c.set(x, y, Color::new(0.9, 0.97, 1.0, a));
+                }
+            }
         }
     }
-    c.rect(14, 10, 9, 4, hex("#ffe070"));
-    c.rect(13, 8, 11, 2, hex("#b83a3a"));
-    c.rect(12, 14, 13, 1, hex("#2a2a3a"));
-    c.ellipse(18.0, 48.0, 14.0, 5.0, hex("#140c28"));
-    // light beam
-    for i in 0..30 {
-        let w = i / 4;
-        for k in -w..=w {
-            c.set(23 + i, 12 + k, Color::new(1.0, 0.95, 0.6, 0.25));
-        }
+    // reflection of the bell (dim, wavy)
+    for r in 0..8 {
+        let y = wl + 7 + r;
+        let hw = 12 - r;
+        let off = if r % 2 == 0 { 1 } else { -1 };
+        c.rect(32 - hw + off, y, hw * 2, 1, Color::new(0.95, 0.65, 0.2, 0.28 - r as f32 * 0.025));
     }
-    // bell under the waves
-    c.ellipse(44.0, 52.0, 8.0, 7.0, hex("#4f9a8a"));
-    c.rect(36, 52, 17, 5, hex("#3a7a70"));
-    c.rect(42, 43, 4, 3, hex("#2a5a5a"));
-    c.rect(37, 53, 15, 1, hex("#d8b850"));
+    // foam sparkles
+    for &(fx, fy) in &[(12, 46), (50, 44), (20, 52), (44, 50), (28, 55), (38, 56)] {
+        c.rect(fx, fy, 3, 1, Color::new(0.85, 0.95, 1.0, 0.35));
+    }
     c.outline(hex("#0a0820"));
     // upscale 16x
     let mut big = vec![0u8; 1024 * 1024 * 4];
