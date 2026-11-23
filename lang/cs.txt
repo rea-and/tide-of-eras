@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Říká se, že čas je řeka.
+@c0d5a4de V Saltmere to vědí líp.
+@c5e31bf1 Čas je příliv. Přichází. Odchází.
+@97cf0006 A občas něco vytáhne zpátky z hlubin.
+@263a0589 Rok 1206
+@a1e17479 Věk luceren
+@ed9ce6aa Odile
+@dbb76984 Wrene! Vstávej, vstávej! Celé město je od svítání dole v přístavu.
+@13e9e467 Dneska ze zátoky vytáhnou ten starý zvon. Šest set let tam dole spal.
+@d8399ebe A jestli chceš vědět, co si myslím, vůbec se mu nechtělo budit.
+@f1fd9d5f Wren
+@c88371eb Ty nepůjdeš, babi?
+@0be7d43f Někdo musí hlídat lampu. Večer přijde mlha. Cítím ji v kolenou.
+@2934ee73 Vezmi si bidlo s hákem. Rackové na Útesové cestě jsou letos zlí jako výběrčí daní.
+@ab0dd12e A Wrene...
+@043a4016 Jestli ten zvon zazvoní, přijdeš rovnou domů. Slib mi to.
+@859ec4c1 ...Proč by měl zvonit zvon na dně moře?
+@e25e86d5 Pověra starých strážců majáku. Udělej babičce radost. A teď běž, než ho Izzy Marrowová vytáhne bez tebe.
+@3dd92165 Izzy je zpátky?
+@537aff29 Zpátky z hlavního města, s hlavou plnou ozubených kol a strojem velkým jako velryba. Jdi se podívat sám.
+@8567fdca Maják Saltmere
+@36eb58d8 Rok 1206 - Věk luceren
+@3a9477a5 Tip: Chodíš pomocí {MOVE}. {RUN}
+@3a3c76b4 Tip: Postav se čelem k osobě, truhle nebo ceduli a stiskni {OK} – mluvíš, otevíráš, prohlížíš. {B} vrací zpět.
+@844b18f1 Tip: {MENU} otevře nabídku: předměty, techniky, výbavu a ukládání. Deník v ní vždy ukáže, kam dál.
+@0176ee49 Pozor na racky. A jestli ten zvon zazvoní, přijdeš domů, slyšíš?
+@1cdf2580 Vidíš ten modrý plamínek u dveří? To je lucerna uložení. Staré umění Mistrů přílivu.
+@4b4485ef Dotkni se jí a příliv si tě zapamatuje. Moje matka na ně nedala dopustit. A člověka taky posilní.
+@63748724 Tip: Postav se k lucerně uložení a stiskni {A} – odpočineš si a zaznamenáš svou cestu. Ukládej často!
+@755d20f2 Deníky strážců majáku, celá desetiletí. Jeden je otevřený:
+@23e84de0 \"Rok 1180. Podivná světla nad zátokou. Pod vodou bylo slyšet vyzvánět Zvon. Už potřetí v tomto desetiletí.\"
+@5c9cecc4 \"Staří lidé říkají, že zvoní, když se čas ztenčí.\"
+@f01b780b Schody do místnosti s lampou. Babička tam nikoho nechce, když zastřihuje knot.
+@26b29c8a Tvoje postel. Ještě teplá. Láká.
+@7cf8e96b Bedna lampového oleje a náhradních knotů.
+@94ccbe3d Dešťová voda. Babička tvrdí, že se z ní dělá lepší čaj.
+@a0fdff90 MAJÁK SALTMERE. Udržuj lampu, udržíš lodě. -- Strážci Hallowayovi, od roku 1101
+@f6a38631 Útesová cesta
+@6a9a58ca Příšery se potulují na očích. Dotkni se jedné a boj začne přímo tam, kde stojíš.
+@e2b1aec5 Můžeš se jim vyhýbat, ale trocha zkušeností strážci majáku ještě nikdy neuškodila.
+@f3cc27f6 Tip: Zraněn? Použij Tonikum z nabídky ({MENU}) nebo si odpočiň u lucerny uložení či v hostinci.
+@4113cc22 Saltmere
+@5251b4f2 Slavnost vyzdvižení
+@1bb5b73b Izzy
+@8ae820ea Jdi starostovi říct, že jsme připravení. Od svítání si zkouší proslov. Uletěli i rackové.
+@845c8c62 A jestli chceš, nakup si na trhu. Nemůžu zaručit, že to nebouchne.
+@6cccab35 Wren Halloway! Babička Odile tě konečně pustila z té skály?
+@1531ed4c Izzy! Takže ten zvon vytahuješ ty?
+@65f4fe0a Vytahuju, katalogizuju, a když starosta mrkne, kousek si nechám. Záchranářské právo, Wrene. To je skoro poezie.
+@adbc1350 Dva roky na Inženýrské koleji a pořád mě nenechali sáhnout na velké jeřáby. Tak jsem si postavila vlastní.
+@770c6ead Jé! Podívej. Naši potápěči to našli zaklíněné v koruně zvonu.
+@cf3e8db1 Izzy zvedne mosazný kompas s vyrytými vlnami. Ručička se zachvěje a pomalu se otočí.
+@75b112ef Neukazuje na sever. Neukazuje nikam, kam bych to dokázala změřit. Točí se pokaždé, když se obrátí příliv.
+@4b66be02 Babička říká, že zvon zvoní, když se „čas ztenčí“.
+@6fb545f7 Tvoje babička taky říká, že rackové jsou výběrčí daní. ...V tom má vlastně pravdu.
+@4411c6fa No nic! Řekni starostovi, že jsme připravení, kdykoli bude on. Nejlepší výhled je tady u zábradlí.
+@a1be38e2 Starosta Pell
+@d275bba5 Mladý Hallowayi! Je slečna Marrowová připravená? Můžeme začít s vyzdvižením?
+@f3b32ab5 Jen klid, jen klid. Dějiny počkají. Asi.
+@f087b726 Á, vnuk strážkyně majáku! Začneme, jakmile slečna Marrowová řekne, že je její vynález připravený. Zeptal by ses jí, prosím?
+@3705c85d Dunmore
+@bf12694b Šéfe? Izzy je u navijáku. Nesahej na nic, co syčí. Nebo tiká. Nebo svítí.
+@695b61f5 Obchodník
+@e3caf00b Tonika na slavnost! Na spálení od slunce není nic lepšího než pořádné tonikum.
+@fdad8130 Kovář
+@c1047da6 Čepele, kabáty, amulety. Hák strážce majáku tam venku všechno nezastaví.
+@68da0e9d Tobin
+@a8e5d9be Wrene! Je pravda, že v tom zvonu straší? Když ho uslyšíš zvonit, pošle tě na dno moře!
+@c173d986 Mira
+@92f496f9 Tobin lže. Když uslyšíš zvon, pošle tě na ZAČÁTEK moře. To je mnohem horší.
+@b1be3784 Marta
+@45970adf Nádherný den! I když rackové se chovají divně. Dnes ráno do jednoho odletěli do vnitrozemí.
+@f83326df Starý Fen
+@5becb963 Můj děda říkával, že Mistři přílivu ten zvon udělali, aby zadrželi moře.
+@cc2b99f8 Zadržet moře! Cha. Moře nikdo nezadrží, chlapče. Jen se naučíš, kde stát.
+@d18e660e Strážný
+@b2b85fc8 Slavnost je na molu. Pozor na lana. Stroj té záchranářky je napnutý víc než struna na housle.
+@3081c4e9 Námořník
+@68b759b3 Ten zvon mi celý týden zvoní ve snech. Bim. Bam. Žena říká, že teď mluvím ze spaní.
+@8e14d220 Rybář
+@751c1730 Šest set let pod vodou a ani jeden svijonožec. Nepřirozené, povídám. A ryby taky neberou.
+@dd157d6e Měšťan
+@1d06fe62 Na tohle jsem čekal celý život! No. Od úterka. To jsem se o tom doslechl.
+@fb51e124 Měšťanka
+@d6e302cd Prý Mistři přílivu dokázali ohýbat samotný příliv. Mně by stačilo ohnout nájem.
+@eba1b973 Zamčeno. Všichni jsou dole v docích.
+@17080147 MARROW, ZÁCHRANA VRAKŮ -- \"Co se potopilo, najdeme.\" Dveře jsou zastrčené.
+@7244f573 Městská studna. Někdo do ní pro štěstí hodil slavnostní minci.
+@717ab9fa Hostinský
+@64f8f46b Vítej U Racka a kotvy! Postel stojí 10 marek. Odpočineš si?
+@11032977 Přijď zase, zlato.
+@f1286b0c Lodmistr Kell
+@bcc9f48d Ta Marrowovic holka vybavila naviják parními písty. Párou! Za mých časů jsme tahali zády a stěžovali si jako gentlemani.
+@ae98e661 Host
+@e8ffc930 Jestli je ten zvon prokletý, zůstanu tady, dokud to neskončí. Čistě z opatrnosti. Ještě jeden mošt, prosím.
+@84c68478 ...au. Izzy...?
+@9b6c83b9 Ozvěna se otevřela... a příliv vydal chlapce.
+@b0be874b Proroctví mluvilo o „světle z hlubin“. Ty jsi... hlavně mokrý.
+@55e72df9 Kde to jsem? Kde je přístav? Kde je Izzy?
+@e1897cde Sela
+@cba5e3bc Opatrně. Jsem Sela, strážkyně této svatyně, kněžka Řádu přílivu.
+@dfd5c455 Vypadl jsi z Ozvěny Zvonu, z vodního světla, které se otevírá, když velký Zvon zpívá.
+@b7ede430 Ten zvon... Zazvonil. Izzy to vtáhlo dovnitř a já skočil za ní.
+@ddfa81f9 Zvon hodin? Mistři přílivu ho dnes v noci zavěšují ve Svatyni na Skále Chřtánu.
+@6dfe8945 Jeho hlas má držet Příliv prázdnoty v mezích. Na celý věk, jak se říká.
+@abfb5796 Zavěšují? Ale ten zvon leží na dně zátoky šest set let.
+@9309ca75 ...Šest set let. Mluvíš o Zvonu jako o něčem, co už je ztracené.
+@77b4df06 Pak nejsi odjinud. Jsi odjindy.
+@7d551a5c Rok 606
+@4d47a075 Věk přílivů
+@d0393aad Izzy měla kompas. Rozzářil se těsně předtím, než zvon zazvonil.
+@79539c98 Jestli propadla Ozvěnou s tebou, mohl ji příliv vyvrhnout kdekoli na tomhle pobřeží.
+@db171a41 Rybáři ze Starého Mere vidí všechno, co moře vyplaví. Pojď. Zavedu tě tam.
+@22540e41 Tip: Sela ovládá magii přílivu. Když mají dva hrdinové plný ukazatel, mohou spolu použít Dvojitou techniku.
+@a2063f8e Chaluhový les. Nikdo tam nechodí bez dobrého důvodu. Nejdřív se zeptejme ve Starém Mere.
+@102dd10d Příliv zakrývá vchod do jeskyně. Možná vede jiná cesta přes Chaluhový les.
+@061fb7b1 Staré Mere
+@8a8b0722 Rybářská vesnice
+@98fd6e5d Kněžko Selo! Díky přílivu, že jste tady!
+@63765cc4 Za úsvitu vyplavilo na útes divnou holku. Divné kalhoty, skleněné oči na čele, křičela něco o „záchranářském právu“.
+@cc18382a Izzy! Kde je?
+@5affcbfb Odvlekli ji Utonulí. Lidé v róbách s maskami z kostí. Táhli ji na východ, přes Chaluhový les ke Korálovým jeskyním.
+@05389a8c Utonulí... Kult bratra Haska. Uctívají Příliv prázdnoty, hlad pod časem.
+@18cffa8d Jestli ji odvlekli, chtějí něco, co nese u sebe.
+@dc4e62e6 Ten kompas.
+@e51c4024 Stařešina Thessaly možná ví víc. Její je ten velký dům na západě.
+@2cb49422 A na trhu se můžeme vybavit. Do Chaluhového lesa se ve slavnostních šatech nechodí.
+@ca1998bf Na východ přes Chaluhový les, pak Korálové jeskyně. Utonulí tam hnízdí od té doby, co měsíc zrudl.
+@dcdcfae3 Vesničan
+@419498d5 Mistři přílivu dnes v noci plují ke Skále Chřtánu zavěsit Zvon. Celá moje rodina se půjde dívat z útesů.
+@41385add Tkadlena
+@796aae8c Divné časy. Ráno přišel příliv dvakrát. Dvakrát! A zřejmě přinesl TEBE.
+@ba477146 Pip
+@a1161e82 Jsi z nebe? Mamka říká, že takové boty mají jen lidi z nebe.
+@2e275c03 Akolyta Nev
+@43b19184 Sestro Selo! Přivedla jste hosta. A je... promočený. Dotčený Ozvěnou?
+@e44accb9 Buďte v Chaluhovém lese opatrní. Bludičky tam lákají poutníky z cesty svými světýlky.
+@eb32d35f Starý Corrin
+@3d4ad169 Gorrak? Ále. Pohádka, aby děti nelezly na Skálu Chřtánu. Zvíře velké jako kopec, co žije pod mořem? Nesmysl.
+@49c2e7d1 Kupec
+@9357e1a2 Chaluhové placky, masti, měsíční voda. Čerstvé z přílivových tůní!
+@77fb91f8 Korálový kovář
+@7ccfc2cf Korálové čepele, vypěstované v teplých mělčinách. Lehčí než železo, dvakrát zlejší.
+@895c62a2 Dveře z pleteného rákosí. Uvnitř někdo zpívá miminku.
+@d0d1b656 Kamenná studna s vytesanými vlnami. Bude tu stát ještě za staletí. Čerpal jsi z ní vodu.
+@c90cd49f Svitky s mapami přílivu, hvězdnými mapami a něčím s nápisem \"Zvony: Pět věků, pět hlasů.\"
+@e957afda Thessaly
+@9c85898a Tak. Chlapec ze zítřka stojí v mém domě a kape mi na podlahu. Sedni si, sedni.
+@ffb747de Jsem Thessaly Marrowová, stařešina Starého Mere. Sela mi řekla, co jsi zač. Věřím jí. Viděla jsem podivnější přílivy.
+@55b244e9 ...Marrowová? Moje kamarádka se jmenuje Izzy Marrowová.
+@d5bcd617 Vážně! Pak ať je chytrá a tvrdohlavá, jinak to žádná moje Marrowová není.
+@ed8dbae7 Dobře poslouchej. Pod vším leží Příliv prázdnoty, hlad, který požírá chvíle mezi chvílemi.
+@a34cdcc7 Mistři přílivu ukuli Zvon hodin, aby ho zazpíval zpátky. Každé zvonění zatlačí Prázdnotu dolů na celou generaci.
+@b034dfc9 Utonulí by ji raději krmili. A slouží zvířeti jménem Gorrak, Chřtán, které spí pod Skálou Chřtánu.
+@40ccff33 Jestli mají kompas tvé přítelkyně, obávám se, že je to klíč Mistrů přílivu. Klíče něco otevírají. Některé věci mají zůstat zavřené.
+@7c4398b2 Vezmi si tohle. A odpočiň si tu, kdykoli budeš potřebovat. Pro příbuzné příbuzných zdarma.
+@427f6e8f Odpočineš si chvíli?
+@1b273cf8 Tak jdi rychle. Příliv nečeká na nikoho.
+@4758e7ec Chaluhový les
+@20a7e65a V mechu leží napůl zahrabaný mosazný klíč. Na rukojeti je vyryto: I.M.
+@93e90382 Je Izzyin. Svoje nářadí by nikdy nenechala ležet. Ne dobrovolně.
+@d9cc7719 Ušlapaná stezka pokračuje na východ. Mnoho nohou, všechny ve spěchu. Jsme blízko.
+@8edcb665 Korálové jeskyně
+@678e3a4a Mmf! Mmmf mmf! (Překlad: dostaňte mě ODSUD!)
+@4bf35238 Hask
+@ea86cc7f ...a když se Ozvěna otevřela, poslal nám Prázdný dar. Klíč z utonulé budoucnosti.
+@37c1b963 Je to KOMPAS. A je MŮJ. Záchranářské právo!
+@e5f97c35 Tvoje práva utonula s tvým stoletím, dítě.
+@b90f3dee Izzy!
+@03b5961d Wrene?! Ty jsi propadl taky? ...A kdo je ta zářící paní?
+@af59fe10 Bratře Hasku. Řád tě vyhnal, protože jsi předhodil člověka svatyňské tůni.
+@2aefce51 Nakrmil jsem Příliv, kněžko. Jako bude nakrmeno všechno, nakonec.
+@7d224a17 Dnes v noci Mistři přílivu zavěsí svůj drahocenný Zvon. Myslí si, že jeho hlas navždy zadrží Příliv prázdnoty.
+@7c5432d4 Hlupáci. Zeď jen učí hlad trpělivosti.
+@99145dce Gorrak se pod Skálou Chřtánu probouzí a tenhle malý klíč ho probudí úplně. Ale nejdřív...
+@df532ccc Ušli jste tak dlouhou cestu, jen abyste se utopili.
+@e120e573 Hhh... Silní. Silnější, než si Řád zaslouží...
+@1fab3209 Na tom nesejde. Klíč je můj. A Chřtán je HLADOVÝ!
+@06b9d671 Hask a jeho akolyté se vrhnou do černé vody a zmizí.
+@a68761df Někde na východě zaskřípe kámen o kámen. Otevřel se průchod.
+@ac58a81c Wrene! Tys pro mě fakt přišel. Dírou v ČASE.
+@855593b8 Babička po mně chtěla slib, že přijdu domů, když zvon zazvoní. Bez tebe jsem se domů vrátit nemohl.
+@4b89ecdc To je milé. Hloupé, ale milé.
+@8fbe3bdf Vzal mi kompas. Jen kvůli té věci nás to sem vtáhlo. Je to naše jízdenka domů. Vsadila bych na to svůj naviják.
+@57d445f5 Hask prchá ke Skále Chřtánu, do Svatyně zvonu. Tyhle jeskyně k ní vedou pod mořem.
+@e29d2341 Počkej. Jestli Gorrak rozbije zvon dřív, než ho zavěsí...
+@aa55574e ...tak se potopí. A bude šest set let ležet na dně zátoky, dokud ho nevytáhne jedna velmi talentovaná inženýrka.
+@0777ead4 Aha. Aha, to není dobré.
+@26256c20 Pak ho zastavíme. Jsem Sela, z Řádu přílivu.
+@af495237 Izzy Marrowová. Inženýrka, záchranářka, donedávna rukojmí. Těší mě.
+@aa1a888b Tip: Hák ze shora, Příliv majáku a Parní výbuch jsou Dvojité techniky. Nauč se správné jednotlivé techniky a objeví se v nabídce Technik.
+@ccd1f89f Svatyně zvonu
+@08e51bbd Skála Chřtánu
+@072dafff Mistr Orin
+@697f9faf Dovolte, ať vás ještě jednou ošetřím. Víc tyhle staré ruce nezvládnou.
+@fa78ae4d Družině se obnovilo HP a MP.
+@cc81ffdb Poutníci... opatrně. Utonulí přišli mořskými tunely.
+@efb22b37 Zvon visí, ale ještě není vysvěcen. Nepožehnaný má dutý hlas. Dá se... zneužít.
+@3f63aa94 Moji bratři utekli, když se voda začala vařit. Jsem Orin, poslední Mistr přílivu ve Svatyni.
+@bdda4cb9 Vy jste ten zvon UDĚLAL? Odlitek, slitina, rezonanční komory... Mám tolik otázek.
+@8e6814f3 Ptej se, až přežijeme. Pojď, ošetřím vám rány.
+@f185d6b2 Slyš mě, Prázdný! Zvon hodin visí nepožehnaný. Jeho hlas je prázdný jako ty!
+@a8c40de0 Hasku! Přestaň!
+@cadbbfff Pozdě, chlapče s lucernou. Poslouchej...
+@c2cfb28c POVSTAŇ, Chřtáne z hlubin! Povstaň a HODUJ!
+@c3363817 Ano... ANO! Vezmi si Zvon! Vezmi si-- počkej-- ne, ne MĚ--
+@5de59318 On ho... sežral?
+@21318b0e Gorrak pohltí všechno. Dál si vezme Zvon, pokud ho tady nezastavíme!
+@a19912b5 Gorrak se zmítá ve smrtelné křeči a narazí do rámu zvonu...
+@35ff150f Ne... Zvon!
+@6c500b0f Potápí se...
+@727d2840 Do zátoky. Přesně tam, kde jsme ho našli.
+@bebb95fa Takže jsme nic nezměnili. Jen jsme se dívali, jak se to stalo.
+@b6763a05 Poslouchejte. Slyšíte? Jeho hlas... pořád zvoní, pod vodou.
+@816e7c3f Na mokrých kamenech, kde stál Hask, se něco zaleskne.
+@139bfa65 Můj kompas! Točí se jako šílený!
+@bbae0c0f Ozvěna se otevírá. Poslední hlas Zvonu. Odnese vás domů.
+@9b1349d9 Pojď s námi, Selo. Utonulí jsou pořád venku a viděla jsi, co--
+@69c2b291 Mé místo je tady, s Řádem, s...
+@b019a960 ...Táhne to i mě!
+@658e3d6c Příliv odchází...
+@e356fd82 Rok 1206?
+@742cbf75 Jsme zpátky. To je přístav. To molo bych poznala kdekoli.
+@f7b8f4ee Tak kde je zbytek? Kde je město?
+@4151ebc9 Voda zaplavila všechno...
+@5ca277cf Ten zvon. Nad Saltmere nikdy nezazvonil, ani jednou. Šest set let bez něj a příliv prostě... přišel.
+@c6b80243 Maják. Babiččina lampa... nesvítí.
+@d684a8b7 Babi...
+@7676695e Wrene. Zvon hodin nebyl jediný.
+@a9cc6ab4 Mistři přílivu ukuli pět Zvonů, pro pět věků. Když jeden umlkl, ostatní možná pořád zvoní. Někde. Někdy.
+@c06a7c4a Ručička kompasu se hýbe. Ukazuje... dolů? Ne...
+@3d068484 Zpátky.
+@a76d1792 Tak tam půjdeme.
+@3dc2f4a5 KAPITOLA 1
+@361cb82c Utonulý zvon  -  dokončeno
+@eecd6fae Než tě příliv ponese dál, můžeš zaznamenat svou cestu.
+@42f3ffe6 Kapitola 2 na tebe počká. Pokud jsi cestu zaznamenal, vyber na titulní obrazovce Pokračovat a příběh naváže právě tady.
+@3ac2efec KAPITOLA 2
+@73d08070 Zvon žáru
+@2cad52b7 Kompas ukazuje zpátky. Dál do minulosti, než si kdokoli z nich dokázal představit.
+@8e65571d Skvělé! Všichni na místa!
+@ac8b3de0 Občané Saltmere! Před šesti stoletími se Utonulý zvon potopil právě pod těmito vodami.
+@0b49bc94 Dnes se díky firmě Marrow, záchrana vraků, vrací domů!
+@5766a2a7 Dobře, dobře, naviják je rozpálený! Všichni od lan!
+@77f0220c Óóóóóóh!
+@de4f9c7a Cha! Podívejte se na něj! Ani smítko rzi. Dunmore, zajisti brzdu a--
+@19e24a11 ...Hm. Ten kompas. Svítí.
+@7014dea0 To... to zazvonil? Sám od sebe?
+@65ef0ef3 Izzy! Pryč od okraje!
+@71051e5f Nemůžu! Táhne to kompas! Táhne to MĚ!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Au. Au. Mám písek na místech, kde písek nemá co dělat. Černý písek. Proč je ten písek černý?
+@914f9266 A teplý. Země je teplá, Izzy.
+@05f82346 Podívejte na nebe. To nejsou mraky. To je kouř.
+@6151ffe1 Kompas se přestal točit. Ukazuje... na horu. A bzučí. Může kompas bzučet?
+@1db03a34 Rok 88
+@ff1f3ed0 Věk žáru
+@a522a643 Osmdesát osm. Nejstarší svitky Řádu přílivu sahají sotva sem. Tehdy vznikly první Zvony.
+@1801d3ca Takže někde na tomhle ostrově někdo jeden vyrábí.
+@b5a4e8ea Pět Zvonů. Pět věků. Pět zdí proti přílivu...
+@002c28fc Nikdy vás nenapadlo, co drží venku? Nebo co drží uvnitř?
+@a02d4e4c Kdo je tam?
+@4de67434 Vesper
+@6be554f4 Jen posluchačka. Neseš v sobě Ozvěnu, malý strážce. Slyším ji v tobě zvonit až sem.
+@51ef8d7b Jdi domů. Ať si myslíš, že tu můžeš spravit cokoli, nikdy ti to nepříslušelo spravovat.
+@41e67f10 ...Dobře, takže zase děsiví cizinci. Bezva. Přesně to jsme potřebovali.
+@71549840 Její lucerna nevydala žádný zvuk, když zazvonila. Cítila jsem to v zubech.
+@099adbc1 Na východě stoupá kouř z vesnice. Pojďme najít lidi, kteří nemizí.
+@e70f55d9 Emberhold
+@e3d9e1f4 Rok 88 - Věk žáru
+@01fb2015 Tip: Žhaví tvorové oheň snesou, ale příliv nenávidí. Selina magie přílivu tu bude k nezaplacení.
+@a0e74f61 Cinderfall
+@c9d02449 Vesnice kovářského lidu
+@65f1119a Podívejte na ty komíny. Každý dům je tu výheň. Myslím, že jsem se zamilovala.
+@a3d1696f Všichni se dívají na velkou síň na konci ulice.
+@f251f575 Strážce výhně
+@8714ea2e Cesta do Popelavých pustin je uzavřená. Od té doby, co přišla šedá žena, tamní psi zešíleli.
+@66cb1bfb Jestli máte něco s horou, promluvte nejdřív s Matkou výhně.
+@de1e4049 Poslala vás Matka výhně? Tak jděte a oheň vás chraň. Pozor na psy.
+@9fd480d0 Bez slova Matky výhně nikdo na sever nepůjde.
+@731c8808 Brann
+@3e775980 Jste z moře? Mamka říká, že z moře nepřijde nic dobrého. Kromě ryb. A možná vás.
+@a3d6390a Starý Krb
+@15dafdcf Osmdesát zim udržuju ohně téhle vesnice. Nikdy jsem neviděl horu tak rozzlobenou.
+@22ad6cef Matka výhně chce odlít Velký zvon v Tavírně. Někteří říkají, že se hora nechce vzdát svého srdce.
+@813ddd3f Kovářka Dagny
+@32164e6c Náš první zvon jsme odlili loni na jaře. Praskl. Matka výhně říká, že tenhle bude zpívat tisíc let.
+@fd75a0ec Kovářka Ulla
+@53fe057d Zvon, který zazpívá tmu zpátky? Já chci jen, aby byl hotový a já se vyspala. Dvanáct dní krmíme tu pec.
+@d558a5a3 Dveře jsou na dotek teplé. Uvnitř někdo do rytmu buší kladivem.
+@0daea41e Žádná voda: studna je plná pomalých, žhnoucích uhlíků. Zapalují se od nich ohně celé vesnice.
+@ab73eecf Ullina sestra
+@9f6e137d Masti na popáleniny a nápoje proti horku. Kupujete, nebo se jen potíte?
+@8f7ba624 Kovář Torvi
+@f1adf760 Obsidiánová ostří, ohnivzdorná tkanina. Návrhy samotné Matky výhně.
+@3f782193 Strážce krbu
+@21c966a6 Odpočinek u krbu? Dvacet marek a celou noc vám budu přikládat.
+@42e8b461 Jak chcete.
+@20a1b00b Síň výhně
+@cae07c2a Kovář Halm
+@9b849208 Velká forma je dole v Tavírně, pod horou. Bez srdečního ohně nemůžeme lít.
+@c25a9489 Velká kovadlina, zjizvená tisíci údery kladiva. Ještě teplá.
+@ac9735b0 Kael
+@113dd3a4 Tavírna leží pod horou, za Popelavými pustinami a Hlubinami výhně. Přineste srdeční oheň.
+@7940db2e A než půjdete, odpočiňte si tu. Unavená paže tluče křivě.
+@7672f6b6 Tak jděte. Hora čekat nebude.
+@ebdce637 Cizinci. V mé síni. A na sobě mají... to je kabát se sedmi kapsami?
+@08628c5f S devíti. Dvě jsou tajné.
+@aab3156d Cha! Ta se mi líbí. Jsem Kael, Matka výhně v Cinderfallu. Mluvte rychle. Mám plné ruce zachraňování světa.
+@8d53181a Ten Zvon. Odléváte Zvon, který má zadržet Příliv prázdnoty.
+@3f317819 ...To jméno zná málokdo. A nahlas ho vysloví ještě méně lidí. Kdo vás poslal?
+@24df5069 Nikdo, Matko výhně. Přicházíme z věků, které váš Zvon bude chránit. Jeden z těch Zvonů už padl.
+@75f88634 ...Vy jste z potom.
+@59faaeb4 Ze Saltmere. Za dvanáct set let. Jeden Zvon se potopil a moře všechno pohltilo.
+@2ec368ec Hm. A já myslela, že mám špatný týden.
+@6c60395c Poslouchejte. Zvon je bronz, cín a mořská sůl, to ano. Ale jeho hlas pochází ze srdečního ohně: živého plamene z hluboké výhně, z Tavírny.
+@378393f9 Před třemi dny sešla z hory šedá žena. Od té doby Tavírna vře a psi z pustin loví každého na cestě.
+@47266f81 Šedý kabát, stříbrné vlasy, smutné oči, lucerna, co zvoní bez zvuku?
+@8652ceb7 ...Takže jste potkali Vesper.
+@e1315455 Přišla do mé síně. Velmi zdvořile mě požádala, ať Zvon nedokončím. Prý je Prázdnota „jen odpočinek“. Vyhodila jsem ji. A pak se hora probudila.
+@d3f8cd74 Moji lidé nemůžou bojovat s tím, co je tam dole. Jestli jste přišli takovou dálku zachránit Zvon... zachraňte tenhle.
+@35f7f760 Přineseme vám srdeční oheň.
+@b69c5df4 Dobře. Severní cesta je vám otevřená. A tady, z mé vlastní výhně.
+@27215bdd Získáno: 3 Silná tonika a Žárový amulet.
+@dae6045b Popelavé pustiny
+@1a90ac09 To není pes. To je psí noční můra.
+@de2479c3 Oči jako žhavé uhlíky... něčím ho nakrmili. Něčím prázdným.
+@54e651a5 V kouři visí slabé, neslyšné zazvonění. Hlava zvířete se otočí k němu, pak k vám.
+@e3264ccd Mění se... v popel. Jako by nikdy nebyl živý.
+@abed9131 Vytvořila ho z hněvu hory. Vesper se jen nedívá. Bojuje proti nám.
+@7a76a1ba Hlubiny výhně jsou na východě. Pojďme, než udělá většího.
+@be6a5ef2 Hlubiny výhně
+@3bcd8ee1 Řeky lávy. Mosty ze skály. Nula zábradlí. Velmi autentické.
+@3bc2f17f KAPITOLA 3
+@91ab0017 Zvon mrazu
+@94e44783 Poslouchejte, jak zpívá! Tisíc let, řekla jsem. A dodrží to.
+@1efab43b Stejně jste přišli. Samozřejmě. Strážci vždycky přijdou.
+@fb09df1e Ustup od formy, Vesper.
+@3f459f84 Víš, co Zvon dělá, Wrene Hallowayi? Drží vlnu ve vzduchu. Navždy. Nikdy ji nenechá spadnout.
+@e4308cbd Každý věk, který zachráníš, je zadržený dech. Viděla jsem, kde ten dech dojde. Je tam zima, je to dlouhé a je to velmi osamělé.
+@ae588644 Tak proč nenechat lidi těch věků, ať si vyberou sami?
+@990910f7 Protože si vždycky vyberou ještě jeden den. A ještě jeden. A pak zmrznou ve tmě, a pořád si vybírají.
+@72875ce0 Je mi to líto. Opravdu. Ale hora si své srdce nechá.
+@3834e1d9 Něco leze z lávy! Něco VELKÉHO!
+@e4b18849 Pyraxis, drak hory. Staré písně říkají, že spí pod každou výhní na světě.
+@4c161631 Tak ho zase uspěme!
+@c60804c3 Pyraxis se s dlouhým, chvějivým povzdechem ponoří zpět do lávy. Kde padl, jezero září bělozlatě.
+@54e8c176 Srdeční oheň... drak ho držel.
+@01ca916b Získal jsi Srdeční oheň. Přede jako kočka z východu slunce.
+@a5ec815d Cítili jsme až ve vesnici, jak se hora utišila. Dokázali jste to, vy šílení, báječní cizinci!
+@71bf73f0 A teď. Všichni k formě! Srdeční oheň dovnitř! Měchy! MĚCHY!
+@9999d542 Zvon žáru. První z pěti. Slyšíte ji? Ona nezvoní. Ona ŘVE.
+@c6f77565 Wrene! Kompas! Točí se dokola a teď... ukazuje dopředu. Hodně dopředu.
+@dd867072 Za tvůj věk? Za rok 1206?
+@ac83b82d Hodně za. Ať je tam cokoli, volá hlasitěji než cokoli jiného.
+@40feeee0 Tak jděte. Zvony spolu mluví, říkávala moje babička. Možná ten náš pomůže tomu vašemu.
+@a66c3a83 A jestli zase uvidíte tu šedou ženu...
+@6e306a3b Vyřiďte jí, že kovářský lid z Cinderfallu neodpočívá. Dáváme si pauzy.
+@cf1247da Kael vtiskla Wrenovi do ruky 1500 marek. „Na cestu. Ať vede kamkoli.“
+@341972a8 Hlas Zvonu otevírá Ozvěnu. To je naše cesta dál.
+@de8fdcd2 Děkuji, Matko výhně.
+@8525f341 To JÁ děkuji, strážce. A teď jděte, než vás všechny zapřáhnu do práce.
+@18e0ba0c Zvon žáru  -  dokončeno
+
+# src/content/story/ch3.rs
+@bb324d54 Z-z-zima! Dobře! Ze sopky na ledovec! O ledovci mi nikdo nic neřekl!
+@d480d6b5 Stojíme na moři. Je zamrzlé, kam až dohlédnu.
+@f08f9c6e ...Izzy. Podívej se na led. Pod nohama.
+@cf0527fb To je střecha. To jsou střechy. To je korouhvička z hostince U Racka a kotvy.
+@a4e71ea5 A tamhle je maják. Babiččin maják. Zamrzlý v zátoce.
+@fef560be Rok 1650
+@a4d59e52 Věk mrazu
+@ed421645 Saltmere. Čtyři sta let po potopě. Moře přišlo... a pak zamrzlo.
+@6d056bb4 Tohle se stane, když selžeme. Že jo. Sem vede časová linie.
+@3427a5a6 Tak neselžeme.
+@2c8447e6 Za zátokou na východě stoupá kouř. Někdo tu pořád žije.
+@6f58add1 Kompas ukazuje taky tam. A třese se. Jako by se bál.
+@0c299abb Zamrzlá zátoka
+@7f8f2a00 Rok 1650 - Věk mrazu
+@ddf014fd Tip: Mraziví tvorové se bojí ohně. Izzyin Termit a Oslnivá bomba prorazí cestu.
+@f172d7ed Maják Saltmere, zalitý ledem až po ochoz. Velká lampa nahoře nesvítí.
+@6ea3b22b Babička vždycky říkala, že lampa je starší než věž. Starší než cokoli.
+@336bf314 Pod ledem okno. Za ním kuchyňský stůl, pořád prostřený k večeři, už čtyři sta let.
+@1b19d7ee Rimehaven
+@b41a875b Poslední město Zamrzlého moře
+@5bf15317 Parní potrubí! Kotle! Tady někdo rozumí přetlakovým ventilům. Asi se rozbrečím.
+@9da1b9e6 Ta věž uprostřed... nahoře je Zvon. Cítím ho. Zní unaveně.
+@b8198c4f Strážce brány
+@a95662ba Ledovcový průsmyk je uzavřen na příkaz profesorky. V průsmyku loví automati Sboru. Žádné výjimky.
+@dadb705f Strážce věže
+@f630e41c Zvonice je jen pro zvonaře. A skutečného zvonaře jsme neměli dvacet let.
+@0a2c6c99 Profesorka se za vás zaručila. Ledovcový průsmyk je na východě. Venku nezastavujte; když zastavíte, zima se dostane dovnitř.
+@1587dc43 Východní brána je zavřená. Jestli máte venku nějakou práci, promluvte s profesorkou Marrowovou v dílně.
+@a16c4425 Slyšíte to sténání? To je Zvon mrazu. Prasklý napříč. Každou zimu zpívá o kousek tišeji.
+@d7479eed Pim
+@5703d30a Nikdy jsem neviděl slunce jinak než šedé. Děda říká, že bývalo žluté. Myslím, že si vymýšlí.
+@d0ee6afe Uhlíř Ivo
+@a3a0a562 Zvon brání hlubokému mrazu, aby se dostal do města. Až přestane... no. Podívejte se na zátoku.
+@b7168723 Švadlena Rue
+@e0bab1f4 Jinovatkový sbor. Stroje, co vycházejí ze sněhu a zpívají hymny. Kradou zvonové uhlí. Kdo posílá stroje krást uhlí?
+@816c3593 Stará Gerta
+@b859d438 Babička mi vyprávěla o ženě, která dokázala rozezpívat Zvon jako léto. Zvonařka. Jmenovala se Vesper.
+@273424ff Jedné zimy odešla do sněhu a už se nevrátila. Od té doby Zvon umírá.
+@744dd082 Těžké dveře, olemované plstí proti průvanu. Uvnitř zpívá rodina, aby se zahřála.
+@b225b457 Zásobovač
+@852410e2 Horká tonika, přílivová voda, slavnostní koláče. Slavnosti už nemáme, ale recept přežil.
+@06997622 Zbrojíř
+@1044fb14 Kožichy a obloukové pušky Marrow. Návrhy profesorky. Drahé, ale zmrznout je dražší.
+@4936febe Hostinec U kotlů: postel u trubek, 40 marek. Nejteplejší pokoj ve městě.
+@5f877734 Ať tam venku nezmrznete.
+@cfab53f4 Bzučící stroj z mosazi a mrazového skla. Cedulka hlásá: NESAHAT (TO PLATÍ HLAVNĚ PRO TEBE, PIME).
+@659c3fb3 Zvonařské spisy, ručně opsané. Na jednom hřbetu stojí: „Stroje Mistrů přílivu a jejich srdce, I. Marrowová, podle V.“
+@cca098fc Ilse
+@f5a607cd Srdce zvonu je na místě. Nahoru do Zvonice! Chci ji slyšet zpívat, než tomu uvěřím.
+@3119dd6a Hodinová klenba leží za Ledovcovým průsmykem. Srdce zvonu je ve starém stroji v jejím středu.
+@2b1cc5fd Odpočinete si, než půjdete? Trubky mám teplé a gauč kouše jen trochu.
+@81b54008 Tak jděte! A pozor na Sbor.
+@5e3963fc Zavřete dveře! Teplo! Drahocenné, drahocenné teplo! ...Kdo jste vy tři? Jste oblečení na jaro.
+@86f3daf3 Ehm. Ahoj. Já jsem Izzy. To je Wren, to je Sela. Jsme... cestovatelé.
+@e562d90f Profesorka Ilse Marrowová. Inženýrka Rimehavenu, strážkyně kotlů a důvod, proč tohle město ještě nezamrzlo na kost.
+@9d1d2a33 Marrowová?! Jako Marrow, záchrana vraků? Jako v Saltmere?
+@abd0a2b7 Jako že moje rodina postavila polovinu potrubí v tomhle městě. Naše zakladatelka prý vytáhla něco ze staré zátoky, aspoň podle rodinných historek.
+@4e3f6418 ...To jsem byla já. To bylo doslova minulý týden. Pro mě.
+@5dbc80ef ...Hm. Vysvětli to.
+@29acebbf Izzy vysvětluje. Ilse poslouchá, nepřerušuje a mosaznými prsty bubnuje do stolu.
+@4d723cc5 Cestování časem. Chození Ozvěnou. Pět Zvonů. Dobře. Viděla jsem Sbor vyjít z vánice. Uvěřím čemukoli dvakrát.
+@cc794aa1 Tady je můj problém. Zvon mrazu je prasklý. Jeho Srdce zvonu, jádro, které ho udržuje zpívat, je vyhořelé.
+@a41b2dca Další je ve starém stroji Mistrů přílivu pod ledovcem. V Hodinové klenbě. Nikdo, kdo pro něj šel, se nevrátil. Hlídá ho Sbor.
+@ab109b76 Tak ho přineseme.
+@fc553924 Jen tak?
+@3e8b4423 Pro jeden Zvon jsme už prošli ohněm, paní profesorko. Projdeme i sněhem.
+@db5f3f20 ...Cha. Moje stará učitelka mluvila stejně. Než to vzdala.
+@66d110cf Řeknu strážci brány, ať vás pustí. Ledovcový průsmyk je na východ od města.
+@57ae99a4 Získáno: 2 Mega tonika a Mrazivý prsten.
+@568e143e Jo, a Izzy? Tvoje kuše drží pohromadě rybářským vlascem. Vezmi si tohle, než omdlím.
+@23bc892a Získáno: Oblouková puška!
+@2f3a1707 Ledovcový průsmyk
+@b1938a13 Ten balvan se právě postavil.
+@be6e7800 Starý strážce průsmyku, vytesaný ze samotného ledovce. Něco ho znovu natáhlo.
+@c53d64e2 Odkudsi zevnitř ledu zní pomalý hymnus, který nikdo nezpívá.
+@c53e49e4 Klenba je kousek před námi. Nezastavujte. Když se zastavíte, zima se dostane dovnitř.
+@0f53600c Hodinová klenba
+@e7885702 Stroj Mistrů přílivu. Ozubená kola velká jako domy, a všechno se pořád točí, po kdoví jak dlouhé době.
+@3615efe4 A zpívá. Poslouchejte trubky. Je to stejný hymnus, jaký jsme slyšeli v průsmyku.
+@815f91c4 Vesperin deník leží otevřený, jak jsi ho nechal.
+@0bf527d4 V zamrzlém ozubeném kole vězí kožený deník. Jméno uvnitř: „Vesper, zvonařka z Rimehavenu.“
+@ccd4b1e8 \"Zima roku 1628. Zvon na jednu noc zakolísal. Jednu noc. Zima prošla zdmi.\"
+@5413fe08 \"Lysa spala. Vždycky jí byla zima, mé holčičce. Ráno byla tak tichá.\"
+@f6357048 \"Zima roku 1629. Naučila jsem se chodit Ozvěnou. Každý věk, který navštívím, je stejný: stavějí Zvony, zadržují dech, čekají.\"
+@00eebe1a \"Nikdo se nikdy nezeptá, co se stane, až dech dojde. Já to viděla. Je to tohle město. Je to moje dcera.\"
+@1cacda93 \"Lepší, ať příliv odejde jemně, všude, naráz. Nikdo nezůstane pozadu v zimě. Už nikdy.\"
+@c65dc571 ...Ztratila dítě kvůli zimě. A rozhodla se, že nikdo by už neměl muset vydržet.
+@06adaf9a Nemýlí se v tom, že to bolí. Mýlí se v tom, co s tím dělat.
+@37e68989 Ukážeme to Ilse. Zaslouží si vědět, co se stalo s její učitelkou.
+@a734a967 V srdci stroje, v mosazné kolébce, se pomalu otáčí koule světla: Srdce zvonu.
+@70f59277 Vzal jsi Srdce zvonu.
+@8efa3414 A celý stroj se zastavil. Ou. Ou, to je ošklivý zvuk.
+@82d78400 Nad námi se něco hýbe. Něco obrovského. Míří to k městu.
+@a9469bea Sbor ví, že ho máme. Zpátky do Rimehavenu, hned!
+@2ae2497b Dokázali jste to! Vy jste fakt... to je to pravé? Dejte to sem, dejte to SEM!
+@577f3df0 Ilse. Ještě předtím. Měla by sis tohle přečíst.
+@c5cf4303 Ilse čte Vesperin deník. Dlouho nic neříká.
+@d4ecff1d ...Lysa. Nikdy mi to neřekla. Dvacet let, a nikdy mi neřekla, proč odešla.
+@08ea955f Naučila mě všechno. Jak ladit Zvon. Jak udržet město v teple. A pak odešla do sněhu.
+@4c6423bb No. Naučila mě dost dobře na to, abych tu práci dokončila bez ní.
+@c9d8e237 Jinovatkový strážný
+@55eef019 Paní profesorko! Něco leze na Zvonici! Něco z ledu a železa!
+@d7999e7f Jinovatkový kolos. Její starý projekt. Přísahala, že ho rozebrala.
+@8e330f0e Já nasadím Srdce zvonu. Vy tři držte tu věc od mého Zvonu. Věž je vám otevřená!
+@38c2ecc6 KAPITOLA 4
+@4b707771 Příliv prázdnoty
+@7db3ab4a Ilse dole nasazuje Srdce zvonu. Musíme jen udržet tuhle plošinu!
+@eee22d8d Přes cimbuří se přehoupne zamrzlý obr: válečný stroj ze železa a jinovatky, který kotlem zpívá hymnus Sboru.
+@08276130 Jde po Zvonu!
+@614f46d4 Ne dokud tu stojíme my!
+@a630e417 Kolos se převalí zpátky přes cimbuří a roztříští se o led hluboko dole.
+@096103df Srdce zvonu je na místě! Ustupte. Dlouho spala.
+@7a405b4b Zvon mrazu zazvoní. Prasklina na jeho boku se rozzáří a zacelí.
+@d961a6ab Poslouchejte ji... Jako léto. Přesně jako v příbězích.
+@4d00bff7 Jako léto. Ano. Kdysi jsem ji takhle rozezpívala.
+@7e1b6196 Mistryně Vesper...
+@cb776ea3 Ahoj, Ilse. Vyrostla jsi. Opravila jsi můj Zvon. Věděla jsem, že to dokážeš. Vždycky jsi byla moc tvrdohlavá, abys nechala věci skončit.
+@a733a160 Četla jsem tvůj deník. O Lyse.
+@7a3b0819 Pak to chápeš.
+@d780f506 Ne. Nechápu. Nechala jsi zmrznout celé město, aby nikdo nezmrzl. To není milosrdenství. To je žal s plánem.
+@46a8382b Vesper. Za každý Zvon, který jsme zachránili, lidé bojovali. Kael. Ilse. Babička. Nemůžeš rozhodnout za všechny.
+@9baa0458 Někdo musí. Příliv prázdnoty je trpělivý, strážce. Za každým Zvonem, který spravíš, čeká. Nakonec všechno, co miluješ, skončí v zimě.
+@5888b2ba Půjdu tam, kde příliv začíná, a nechám ho odejít. Naráz. Jemně. A už nikdy nikdo nezůstane pozadu.
+@5186cbc6 Nechoďte za mnou. Prosím.
+@9e15f6e3 Ten kompas... neukazuje nikam. Ukazuje DOVNITŘ tohohle.
+@6163d06b Do Prázdnoty. Mimo čas. Odešla ke zdroji.
+@236ab05d Tak jděte za ní. Zvon mrazu sám cestu neotevře. Zvony spolu mluví. Potřebujete další hlas.
+@a1505256 ...Babiččina lampa. Maják v zátoce. Zvon lucerny.
+@04cf9fda Čtyři sta let zamrzlý. Ale Zvon si pamatuje. Rozezvoňte ten můj a uvidíte, kdo odpoví.
+@4982512b Na druhé straně zamrzlé zátoky, na vrcholu majáku pohřbeného v ledu, zabliká světlo. Jednou. Dvakrát. A vydrží.
+@43671fd9 Odpovídá.
+@3976b410 Tak jděte. Přiveďte mou učitelku domů, jestli to půjde. A jestli ne... zastavte ji.
+@9e0bd52d Zvon mrazu  -  dokončeno
+
+# src/content/story/ch4.rs
+@84b306c7 ...Není tu nebe. Není tu moře. Jen... tohle.
+@61d80d11 Kompas se netočí. Neukazuje. Je prostě... nehybný. Jako zastavené hodiny.
+@e67a56d6 Podívejte tamhle. To je střecha ze Starého Mere. A schodiště z majáku. Kousky odevšad.
+@a2433c28 Chvíle, které Prázdnota pozřela. Připlují sem, když už je nic nedrží.
+@2ffb14e2 Prázdnota  -  mimo čas
+@e00cfc3a Zdá se mi to, nebo jsou to... lidé? Bledí. Chodí, jako by si vzpomínali jak.
+@218642e2 Ozvěny. To, co z člověka zbude, když jsou jeho chvíle pryč.
+@3e8ac6fb Tak najděme Vesper, než z kohokoli nic nezbude.
+@ea52d42f Břeh prázdnoty
+@8f04682d Mimo čas
+@683aadec Tip: Tvorové prázdnoty jsou ze stínu. Světlo jim ubližuje: Wrenův Úder lampy, Izzyina Šoková síť, techniky Jiskry.
+@3b7d6ba4 Ozvěna
+@c8caf85e ...bylo to úterý? Chtěl jsem něco říct. Něco důležitého. Mám to na jazyku...
+@df316c50 Měl jsem loďku. Modrou. Nebo zelenou. Poznal bych ji, kdybych ji viděl. Neviděli jste loďku?
+@85533e42 Ozvěna kupce
+@7eb88bff Pamatuju si, že jsem prodával. Budu v tom pokračovat, dokud si nevzpomenu proč.
+@8fff9ed9 Ozvěna kováře
+@dcde845d Zbroj ze všech věků. Tady už ji nikdo nepotřebuje.
+@7277bf3f Tak běž, chlapče s lampou. Pozor na racky. ...Tady žádní rackové nejsou, viď.
+@dacba1e7 Babi?!
+@a03b63f6 Wrene? To jsi ty? Zvláštní. Zrovna jsem zastřihovala knot, a pak... všechno ztichlo.
+@8a83dc3b Lampa zhasla, Wrene. Šest set let bez Zvonu, příliv vzal město, a pak vzal i světlo.
+@4ea80cdd Já vím. Viděl jsem to. Spravím to, babi.
+@fa81e8c3 Samozřejmě, že ano. Dal jsi mi slib, pamatuješ? Když zvon zazvoní, přijdeš rovnou domů.
+@efe03592 ...Snažím se. Jen to trvá.
+@9bb4cb8f Cha! Tvůj děda se jednou vracel z rybaření jedenáct let. Vedeš si dobře.
+@471a8835 Poslouchej. Ta lampa nikdy nebyla jen lampa. Řekla mi to matka. Svým způsobem zpívá. Jako zvon ze světla.
+@79f8dc1b Až dojdeš, kam máš namířeno, poslouchej. Budu ji udržovat, dokud to půjde.
+@ea9966fe Wrene... mizí.
+@2cb583cc Jdi domů, Wrene. A přiveď s sebou všechny.
+@482db53b Získáno: 2 Rosy úsvitu. Voní jako babiččin čaj.
+@2119a1cc Síně ozvěn
+@0a69395b Cesta nahoru je zavřená. Žádné schody, jen... ticho.
+@63a2196f Ta velká síň uprostřed. Odtamtud něco volá.
+@4153c28b Z ticha zazní čtyři hlasy, slabé a vzdálené.
+@3fe96d6d ...Zvony spolu mluví. Moje babička to říkávala.
+@c26d2e76 ...Nepožehnaný má dutý hlas. Požehnaný se nese napříč všemi věky.
+@019639bb ...Rozezvoňte ten můj a uvidíte, kdo odpoví.
+@23f9f44f ...zvon ze světla.
+@1ac12f2b Každý Zvon, kterého jsme se dotkli. Všechny volají, všechny naráz.
+@62d33ca3 Wrene, kompas! Svítí. Všichni tři... bzučíme?
+@6ac34bbe Žár. Příliv. Lucerna. Mráz. A my, ze tří různých věků, na jednom místě.
+@d7739c39 Tak jim odpovězme. Společně.
+@6829ba34 Wren, Izzy a Sela se naučili Trojitou techniku \"Příliv věků\"!
+@ebe23c06 Tip: když mají všichni tři hrdinové plný ukazatel, vyber v nabídce Technik Příliv věků.
+@7d8024ca Někde na severu se do tmy rozvine schodiště ze světla.
+@076c4161 Věž prázdnoty
+@a97bf134 Šli jste za mnou. Dokonce i sem.
+@3423f97f Žádala jsi nás, ať nechodíme. Na poslouchání moc nejsme.
+@ee11eea8 Podívejte se na něj. Zvon úsvitu. Nikdy neodlitý, nikdy nerozezvučený. Visí tu na počátku všech věcí a čeká, až všechny věky zazpívají naráz.
+@1d540ba7 Když nikdy nezazvoní, Příliv prázdnoty odejde. Všude. Žádná zima, žádné čekání, žádné ztráty.
+@62bdece4 Žádné nic! To není mír, Vesper, to je prostě... nic!
+@c0ed1661 Nic nebolí.
+@47c48315 Kámen taky ne. Ale své srdce bych za něj nevyměnila.
+@dc401d9c ...To říkávala Lysa. Že by byla radši studená a tady než v teple a pryč.
+@3ab9e35e Promiňte. Teď už se vrátit nemůžu. Zašla jsem příliš daleko.
+@ec588320 Jestli chcete, aby Zvon zazvonil... vezměte mi ho.
+@1e64c97f Hh... Bojujete jako lidé, kteří mají kam jít.
+@fc159e5f Máme. A ty taky. Ilse čeká. Čeká celé město.
+@5295a409 Vesperina lucerna praskne. Její tiché zvonění ustane a tma kolem plošiny se dá do pohybu.
+@b82b7d01 Ne... lucerna ho zadržovala. Já ho zadržovala. Ten Příliv, on...
+@6683bf6f ...TOLIK CHVIL...  TOLIK ZVONŮ...  VŠECHNY... MOJE...
+@649bb109 Příliv prázdnoty. Vůbec to není příliv. Je to živé. Je to hladové.
+@70c200e7 Odpočinek chtěl stejně málo jako oheň. Krmila jsem ho. Dvacet let. Promiňte. Tolik mě to mrzí.
+@486954a3 Tady. Poslední světlo z mé lucerny. Vezměte si ho.
+@9bc2d349 Družinu zalije měkké fialové světlo. HP a MP plně obnoveny.
+@9544d44c Tak nám pomoz ho vyhladovět. Izzy! Selo! Všechno, co máme!
+@abb76330 Všechny kapsy! I ty tajné!
+@6df37734 Příliv prázdnoty se roztříští o plošinu a s vytím ustoupí do tmy pod vším.
+@ccc7711f Ustupuje. Ale pryč nezůstane. Nikdy nezůstane. Ledaže...
+@e904cf6b Ledaže tu někdo zůstane a bude zvonit Zvonem úsvitu. Každé ráno, v každém věku. Navždy.
+@ea9c7b2a Vesper...
+@f6d46ff5 Dvacet let jsem se snažila ukončit čas. Nechte mě strávit zbytek tím, že mu budu odbíjet.
+@92b75ad9 Vyřiďte Ilse... vyřiďte jí, že jsem na ni pyšná. A že to zní jako léto.
+@827e7c98 A teď poslouchejte. Všichni. Poslouchejte Zvony.
+@9c5274d9 Zvoňte, vy tam! HLASITĚJI!
+@57d715da Zvon hodin... konečně požehnaný.
+@e6e1d912 Rozsviť lampu, Wrene.
+@17e9d2e3 Jako léto...
+@34b5b8b7 A poprvé od doby před prvním věkem zazvoní Zvon úsvitu.
+@b0f68da2 Příliv přichází.
+@325874e0 Příliv odchází.
+@6de74dbd A tentokrát odnese všechny domů.
+@fd33fb3c Rok 1206 - den slavnosti
+@53b00aa0 ...Rackové. Skuteční, příšerní, ječící rackové. Nikdy jsem nebyla tak ráda, že slyším racky.
+@4f01ffe8 Město je tady. Celé. A přístav plný lodí.
+@b2b05909 Wrene? Tady jsi! Celé město je od svítání v přístavu. Kde ses proboha toulal?
+@0210533e Babi!
+@a46b3f1e Uf! Co to má znamenat? Byl jsi pryč jen dopoledne!
+@27a130b0 ...Připadalo mi to delší.
+@03d4ccc0 Hm. Vypadáš starší. Vyšší. Smutnější kolem očí a šťastnější všude jinde.
+@9833428c Ten zvon zazvonil, viď? Tam venku v zátoce. Slyšela jsem ho až sem nahoru. A lampa mu odpověděla zpěvem. To ještě nikdy neudělala.
+@53a7493a Přišel jsem rovnou domů, babi. Jak jsem slíbil. Jen... oklikou.
+@7518ca99 No. Jsi tady. Slib je splněn.
+@633ed8e3 Wrene.
+@087aace8 Na vodě se otevírá měkké modré světlo: Ozvěna, která čeká.
+@5888233f Zvony mě volají zpět. Můj věk potřebuje svou kněžku. Řád, Staré Mere, Thessaly... jsou tam všichni dál díky nám.
+@be2de8d1 Mohla bys zůstat! Máme koláč! Máme TOLIK koláčů, Selo.
+@1f9b72c8 Pak jeden snězte za mě. Každý den slavnosti.
+@1974dbc2 Uvidíme tě ještě někdy?
+@ebff44e1 Šest set let je dlouhá doba. Ale příliv si pamatuje. A já také.
+@ded2e05f Děkuji vám oběma. Za to, že jste spadli z nebe do mé svatyně. Hlavně mokří.
+@e973c2e2 ...Nevzala si ani kousek koláče.
+@918fb8e0 Pojď. Starosta si nejspíš pořád zkouší proslov.
+@e0397deb Ó, to zkouší. Běžte, oba dva. Já udržím lampu.
+@48b6652f O několik týdnů později, v troskách staré Svatyně přílivu...
+@16b61ebe ...Wren najde slova vytesaná do kamene, obroušená šesti sty lety:
+@ffe7e5ff \"Příliv si pamatuje. A já také.\"
+@e45ceefd - S.
+@331f8524 Tak běž, chlapče s lampou. Slavnost nepočká.
+
+# src/content/story/side.rs
+@7f1fa3ec Ostrov kovářského lidu
+@c8f278a8 Zamrzlé pobřeží
+@72428c6d Všechno, čím jsme v Saltmere prošli... pohřbené pod sněhem.
+@acc8b62c Moře prázdnoty
+@5b835fb8 Potulný kupec
+@8da5c8aa Ztratili jste se v Chaluhovém lese? Já taky! Už jedenáct let. Obchody jdou skvěle. Nikdo jiný tu neprodává.
+@1897600e Vchod do jeskyně, třpytivý černým sklem. Uvnitř něco cvaká jako tisíc drobných kladívek.
+@14d7467c Není důvod tam strkat nos. ...Zatím.
+@9b6e3fb5 Hilde
+@ccb8fba4 Už zase mluví o tom, že se vrátí pro další sklo. Přivážu ji ke kovadlině.
+@d5b25df5 Přivedli jste ji domů. Vy jste mi opravdu přivedli mou holku domů.
+@938a950d Jsem kovářka, ne básnířka. Tak tady: to nejlepší, co mám, a každá marka z mého měšce.
+@7b87f3fa Získáno: 2 Uhlíky života a 1200 marek.
+@606db185 Skleněná jeskyně je na jihovýchodě, na pobřeží za lávovou řekou. Prosím, pospěšte si.
+@55d47dd3 Vy jste ti cizinci, co mluvili s Matkou výhně. Prosím, potřebuju pomoc a nikdo tady nepůjde.
+@4b773185 Moje dcera Sigrun šla před dvěma dny do Skleněné jeskyně nasbírat obsidián na svou první čepel.
+@83c609e7 Nevrátila se. Kováři říkají, že v jeskyni žije Matriarcha. Něco velkého. Něco, co si nechá, co chytí.
+@1d5e03da Podíváte se po ní?
+@de386cf4 Najdeme ji.
+@abadb16b Jeskyně je na jihovýchod od vesnice, na pobřeží. Oheň vás chraň.
+@d8380fd4 ...Chápu. Každý má své vlastní ohně, o které se musí starat.
+@e287bd43 Sigrun
+@ec9dc0a3 Matriarcha mě zapředla do skleněných vláken. Vlastně to bylo hezké. Když nepočítám to ječení. Moje.
+@a1cdae29 Nechala jsem si střep z jejího hřbetu. Až budu opravdová kovářka, udělám z něj něco, co si ho zaslouží.
+@c2099516 Skleněná jeskyně
+@458fe712 Každá stěna je zrcadlo. V každém zrcadle jsem já. Moc Izzy.
+@434bac84 Haló?! Je tam někdo? Nesahejte na vlákna, zvoní, když se jich dotknete, a pak přijde ONA...
+@9ce31305 Pozdě. Za ní!
+@fdc4e753 Ze tmy se rozkládají skleněné nohy, jedna za druhou za druhou.
+@2c128550 Vy... vy jste ji rozbili. Je z ní už jen sklo.
+@f9b120a8 Poslala nás tvoje máma. Pojď, vezmeme tě domů.
+@73afd4f5 Máma vás poslala? Jéje, to budu mít průšvih.
+@b1fa9490 Jo. Ale ten dobrý druh průšvihu. Ten, kdy se o tebe lidi báli.
+@9c93ca62 Sigrun běžela napřed do Cinderfallu.
+@a0219864 Měchař Arne
+@dde2f405 Zabili jste popelavého psa? Pak je cesta volná! Konečně můžu zase vozit uhlí z pustin.
+@8d6a765e Dvanáct dní pumpuju tyhle měchy. Sním v syčení. Fššš. Fššš.
+@257762d1 Popelavá básnířka Edda
+@172e5c85 „Hora sní v ohni, moře sní v soli a my sníme ve zvonech.“ ...Moc? Ještě to ladím.
+@6030bddb Malá Tova
+@a03fab6d Sigrun je zpátky! Říká, že jste bojovali se SKLENĚNÝM PAVOUKEM. Já chci taky bojovat se skleněným pavoukem.
+@ae153f44 Sigrun mi slíbila, že mi z jeskyně přinese lesklý kamínek. Je pryč celou věčnost.
+@4915c079 Hlídka Ragna
+@7436224e Odsud je vidět celá ohnivá řeka. Děda říkal, že láva dřív tekla modře. Myslím, že byl opilý.
+@78a61a36 Dole u staré hlídky je truhla. Roky ji nikdo neotevřel. Nikdo nemá odvahu jít tak blízko k lávě.
+@a3345da2 Dveře majáku zatarasil led tlustý jako dlaň. Odkudsi vysoko nahoře zní slabé, pomalé ťukání.
+@7d3e3026 Babiččiny dveře. Otevřel jsem je tisíckrát. Teď je otevřít nedokážu.
+@8eca301b Možná někdo v Rimehavenu ví, jak se dostat dovnitř.
+@6fbaf15e Včera v noci jsem to viděla. Stará lampa v zátoce, svítila! Poprvé v mém životě.
+@b510be5d Moje prapraprababička by plakala. Já taky, trošku.
+@bb05fea5 Klíč pasuje do dveří majáku, jestli je pod ledem najdete. Je v zátoce, na západ od města.
+@d63844fa A její babička byla dcerou strážce majáku. Ze starého Saltmere, než přišlo moře.
+@3c155319 Říkala, že lampa byla svým způsobem Zvon. Zvon ze světla. A že strážce ji nikdy neopustil, ani když přišel led.
+@e9207db4 ...Rodina strážce. Pamatujete si to jméno?
+@a1302b28 Halloway. Jako v té staré písni. Proč se tak tváříš, chlapče?
+@af1d7593 To je moje jméno.
+@9c9ceb96 ...Pak je tohle tvoje. Předává se čtyři sta let a čeká na nějakého Hallowaye.
+@0d80c04c Stará Gerta dala Wrenovi železný klíč, tak studený, že pálí.
+@f44b6ed0 Maják je venku na zamrzlé zátoce. Jdi se podívat, co pořád udržuje lampu.
+@c345e11d Schody, po kterých babička chodila každý večer. Zamrzlé na kost. Ťuk... ťuk... Něco tam nahoře pořád je.
+@cac5504c ...Jsi to ty? Vrací se příliv domů? Udržoval jsem lampu... udržoval, dokud jsem mohl...
+@c6748f92 Wrene. Wrene, to je duch. Duch s lucernou. Budu ječet, ale slušně.
+@545852b6 Je to strážce majáku. Podívej na ten kabát. Je to stejná nepromokavá kazajka, jakou nosí babička.
+@80a2ba79 Ne. Ne... vy nejste příliv. Jste další zloději tmy. Chcete mi zhasnout lampu taky.
+@6c5a5685 Počkejte! Nechceme vám ublížit!
+@d964ba1e Poslední strážce
+@b26e94af NIKDO NESÁHNE NA LAMPU!
+@75803cac ...Á. Bojuješ jako Halloway. Tvrdohlavě. Samý loket.
+@2c5e2ce2 Jsem Wren Halloway. Odilin vnuk.
+@6cb9b45a Odilin... Tak přece jen měla vnuka. Dobře. Dobře.
+@563b101e Jsem tak unavený, chlapče. Čtyři sta let zastřihuju knot, který nechce chytit. Zapálíš ho? Jen jednou?
+@c4425052 Wren škrtne. Velká lampa chytne, zaprská... a vzplane.
+@f9015746 Tak. Jako kdysi. Zvon ze světla.
+@d27e9b45 Vezmi si mou lucernu. Udržuj lampu, strážce. V každém věku.
+@5bc596e1 Poslední strážce se rozplyne ve světle. Na ojíněných kamenech zůstane jen lucerna.
+@609ee153 Jsem v pořádku. Už není sám. Nic víc si strážce majáku nikdy nepřeje.
+@4f55174e Topič Mak
+@304893d8 Trubky zpívají! Slyšíte? Zvon je zpátky a celé město je tak teplé, že si stěžuje, že je moc teplo.
+@031cb96b Všechny trubky ve městě vedou do Zvonice. Když Zvon slábne, trubky chladnou. Cítíte? Zima.
+@730ea1ba Hlídač Oda
+@c5c26f2d Viděli jste včera v noci zátoku? Starý maják svítil! Lidi říkají, že je to znamení.
+@64631972 Čtyřicet let hlídám zamrzlou zátoku. Nic se tam nehýbe kromě Sboru. A sněhu. A časem i mě.
+@9bc7d6fa Učitel Lin
+@45badd3c Učím děti o starém světě. O moři, které se hýbalo. O racích. O létě.
+@3d8d9309 Myslí si, že si vymýšlím. Někdy si to myslím taky.
+@7c4e1559 Nilo
+@5e90b03d Duch z majáku je pryč! Brácha říká, že jste ho VYMÍTALI. Nevím, co to znamená, ale zní to dobře.
+@8620a521 Ve starém majáku straší duch. V noci ťuká na sklo. Ťuk. Ťuk. Brácha říká, že na někoho čeká.
+@0006d8b0 Rybář Bram
+@a8d37407 Vysekáváme díry do ledu a lovíme všechno, co pod starým Saltmere ještě plave. Hlavně boty.
+@d3898858 Jednou jsem vytáhl korouhvičku. Racka. Mám ho nad dveřmi pro štěstí.
+@f5f20d8f Zahrada vzpomínek
+@cc5f1fd2 Květiny. V Prázdnotě. ...To jsou chvíle. Malé, šťastné chvíle, které Prázdnota ještě nedojedla.
+@ef1eb0e5 Ozvěnám na břehu chyběly kousky sebe samých. Možná jsou tady.
+@b55bd94a ...bylo to úterý? Chtěl jsem něco říct. Něco důležitého. Jméno. Mám ho na jazyku...
+@0802a03a Úterka. ÚTERKA. Tak se jmenovala moje dcera! Úterka Marshová. Jak jsem mohl zapomenout... děkuju. Děkuju.
+@0c3af3e6 Modrá! Byla modrá s bílým pruhem a říkal jsem jí Racčí pošetilost. Už si vzpomínám. Vzpomínám si na moře.
+@da7a4c36 Byla jedna píseň, kterou zpívala moje matka. Tři tóny. Slyším to prázdné místo, kde bývala.
+@5ba2cc5a ...La, la, láá. To je ona. To je ona. Ach, teď už můžu jít. Konečně můžu domů.
+@e45067f5 Ne. Ne ne ne. My jsme tě zabili. Před šesti sty lety. Minulý měsíc. Kdykoli!
+@53b9386d Ozvěna. Prázdnota si svůj hlad pamatuje líp než cokoli jiného.
+@94c41b5b Tak ať ho zapomene.
+@2fda6e39 Ozvěna Gorraka se rozplete v plující světlo. Zůstane v něm něco těžkého a starého.
+@861a0174 Erb Mistrů přílivu. Nosili je první tvůrci Zvonů. Je teplý.
+@2845f084 Wren podá ztracenou chvíli. Odpluje mu z dlaní jako teplý dech.
+@48a26f8c Ozvěna se usměje a zmizí. Někde se jemně zavře chvíle, jako dveře.
+
+# src/content/data.rs
+@d7c1ee80 Fyzický
+@e3f63371 Příliv
+@cb9dde0a Jiskra
+@d2c95de4 Žár
+@534f5a2a Stín
+@9a8c1bbd Úder hákem
+@96277343 Hákový úder, který se zakousne.
+@3611fb4f Záře lucerny
+@0024b22c Světlo majáku sežehne všechny nepřátele.
+@1b3b7248 Vířivý švih
+@f84106d5 Široký točivý švih kolem nepřítele.
+@c8e92071 Druhý dech
+@2a8c82d8 Vrátí elán a zvýší sílu.
+@ff2005ba Nýtová střela
+@78de1264 Nýt, který nikdy nemine.
+@4ff9d62d Opravářská sada
+@13a833bd Rychlá polní oprava pro spojence.
+@161e3e83 Oslnivá bomba
+@14db62b0 Oslepující výbuch, může omráčit.
+@46542a81 Řetězová harpuna
+@81a3eda9 Probodne všechny nepřátele v řadě.
+@f1c5efbd Hojení
+@e8caa168 Konejšivá voda vyléčí spojence.
+@49f80431 Zpětný proud
+@ded9ffd1 Stáhne nepřítele do drtivé vody.
+@67d0142d Vodní závoj
+@3940dc0f Závoj vody chrání družinu.
+@44f0cba1 Potopa
+@c65b2b64 Tříštivá vlna zasáhne všechny.
+@e7cf8e29 Probuzení
+@bd7c6195 Probudí padlého spojence.
+@d857ec6b Úder lampy
+@0292ecc0 Úder ve světle lucerny. Stíny ho nesnáší.
+@1e20dc61 Lamač vln
+@fa4a897d Výpad skrz řadu nepřátel.
+@5ab7f6ed Strážcův pokřik
+@9a1e1d37 Zvýší sílu celé družiny.
+@96fd88c4 Paprsek majáku
+@77e9c65e Zasáhne všechny oslepujícím světlem.
+@0b8c754f Termit
+@6d3b6eaa Rozžhavená nálož. Taví mráz.
+@243d9d0b Přetaktování
+@356718e9 Okamžitě naplní ukazatel spojence.
+@549f12e6 Šoková síť
+@75897010 Praskající síť, může omráčit všechny.
+@c235017f Tlustá Berta
+@db94e42f Jeden obří, velmi nelegální granát.
+@a9b6dd30 Vír
+@88f34f99 Vířící proud kolem nepřítele.
+@a7c56cd7 Obnova přílivu
+@5a67e4b0 Jemné vody vyléčí celou družinu.
+@36a75d3e Milost undiny
+@25420691 Plně obnoví padlého spojence.
+@ef18b8e9 Mořský vír
+@0264fdc7 Samo moře povstane proti nepřátelům.
+@5ed333c9 Hák ze shora
+@4961211c Izzy harpunuje, Wren skočí shora.
+@053437f7 Příliv majáku
+@a6b7675f Světlo majáku na zářivé vlně.
+@442ddd0d Parní výbuch
+@3b031e69 Bomba a příliv: vařící pára!
+@4fa25780 Kopí lampy
+@6e6837d5 Izzyin oblouk běží po Wrenově háku.
+@1afb0c5f Polární příliv
+@dc2e8095 Vlna světla jako polární záře.
+@4fd96cef Gejzírové dělo
+@e56c2f5c Moře pod tlakem, zblízka.
+@f4acbe4d Příliv věků
+@8a97404a Tři věky, jeden příliv. Zvony odpoví.
+@388aba02 Tonikum
+@409184be Obnoví 60 HP.
+@ec2d65f2 Silné tonikum
+@11bef150 Obnoví 220 HP.
+@9374d02f Měsíční voda
+@6168aef5 Obnoví 15 MP.
+@f62da50a Křísicí sůl
+@f3abf0f0 Oživí padlého spojence.
+@8d11380d Čistá voda
+@1d63156b Léčí otravu.
+@ff1726ad Mořský koláček
+@ab6aa5ee Obnoví 100 HP celé družině.
+@3d36f8d6 Mega tonikum
+@b88a5876 Obnoví 600 HP.
+@1cf34dfc Přílivová voda
+@2f186cb4 Obnoví 45 MP.
+@715cc8ac Uhlík života
+@7ff1b40d Oživí spojence s plným HP.
+@a412215b Sváteční koláč
+@d4242a1c Obnoví 450 HP celé družině.
+@d09b3a8f Rosa úsvitu
+@22575b0a Plně obnoví HP a MP spojence.
+@6b5f3444 Bidlo s hákem
+@cdc742dd Wrenův věrný hák z majáku.
+@b84ecd81 Železný hák
+@3803607d Železný hák zachránce vraků.
+@19c21321 Korálové kopí
+@950aad79 Lehké, ostré, vypěstované, ne kované.
+@8a69a5c6 Kopí z přílivoskla
+@692f12e1 Prastaré skleněné kopí Mistrů přílivu.
+@c87b561b Nýtomet
+@ebb374d3 Izzyina podomácku dělaná kuše.
+@2b694d32 Harpunomet
+@e9d98c83 Na pružinu a pořádně hlasitý.
+@47e8cd4b Bouřkomet
+@0b0e3cf0 Střílí šipky nabité bouří.
+@de534a67 Hůl z naplaveniny
+@9ff23789 Z naplaveného dřeva u svatyně.
+@f456e907 Korálová hůlka
+@0b5c743e Bzučí s tahem přílivu.
+@f81dbb05 Perlové žezlo
+@0c936760 Relikvie Řádu přílivu.
+@c32260cf Obsidiánový hák
+@88e7bad4 Sopečné sklo, ostré jako slib.
+@8c2fcae0 Žárový opakovač
+@f5d40aab Laděný ve výhni, tři šipky za dech.
+@6e0e2971 Žárová hůlka
+@f70ef834 Teplá na dotek. Vždycky.
+@fc08849d Skleněný hák
+@d54cdc61 Vybroušený z krystalu Matriarchy.
+@124cb535 Mrazivý hák
+@e7a29ecc Ocel z Rimehavenu, kalená v tání.
+@84c9f92d Oblouková puška
+@7db55fca Návrh rodu Marrow. Zlověstně bzučí.
+@3822f94f Hůl polární záře
+@2137d6a4 Ukrývá střípek polární záře.
+@c82bf844 Kopí úsvitu
+@4a5068a9 Ukuté z ozvěn všech pěti Zvonů.
+@9f05ee43 Lamač přílivu
+@2c294112 Izzyino mistrovské dílo. Skoro bezpečné.
+@1ecae012 Hůlka jitřenky
+@32a992cb První světlo po nejdelší noci.
+@c7861fb2 Plachtová vesta
+@c2d57807 Pevné plátno ztuhlé solí.
+@64c98551 Kožený kabát
+@f693ec26 Naolejovaná kůže, teplá a odolná.
+@9106d82e Žraločí zbroj
+@4c4fe6af Drsné šupiny odrážejí čepele.
+@8b86570a Róba Mistrů přílivu
+@de67fb88 Tkaná ochrannými nitěmi.
+@31878dee Struskový pancíř
+@d38e9d56 Kované pláty na kůži.
+@7e5b0b64 Žárová róba
+@12537079 Ohnivzdorná. Většinou.
+@62df0f51 Kožich
+@47b63a66 Kroužky podšité kožešinou lednice.
+@d6e1ce0d Inový kabát
+@dc2aea8d Zvonařův kabát, prošitý runami.
+@505e0138 Pancíř ozvěn
+@cdc27e37 Zbroj zapamatovaná z každého věku.
+@988394c3 Úsvitná tkanina
+@7f2edd72 Lehká jako ráno, pevná jako příliv.
+@256c035d Šťastná mušle
+@12fd74cf Rychlost +1. Vlny ti přejí.
+@a76d0129 Pásek síly
+@636187e9 Síla +4.
+@782a5126 Přívěsek z mořského skla
+@1977350e Max. HP +25, M.Obr +6.
+@74ec4adf Žárový amulet
+@78d6b450 Magie +7.
+@c96a3b8a Prsten výhně
+@e3443c55 Síla +8.
+@fb5040f9 Mrazivý prsten
+@12bff84b Obrana +7, M.Obr +7.
+@986521b3 Rychlé kolečko
+@cba00559 Rychlost +2. Tik ťak.
+@828e1e74 Hrdinův erb
+@2998033a Síla +10, Magie +10, HP +80.
+@c1cba94e Sluneční kámen
+@7448a118 Síla +6, Magie +6, Rychlost +1.
+@239b8865 Strážcova lucerna
+@601a5cbe Lucerna Hallowayů. Vše se zvýší.
+@768835fb Erb Mistrů přílivu
+@458ca6a0 Znak prvních tvůrců Zvonů.
+@c1dc21d1 Ztracená chvíle: jméno
+@41a340d5 Teplá chvíle, kterou někdo zapomněl. Šeptá „úterý“.
+@4f0f5898 Ztracená chvíle: loďka
+@cf8dcf45 Malá modrá loďka houpající se ve vzpomínce.
+@ae27de23 Ztracená chvíle: píseň
+@ea003f04 Ukolébavka, dlouhá tři tóny.
+@a946500f Srdeční oheň
+@e555f532 Živý plamen z Tavírny. Přede.
+@22bb89d4 Srdce zvonu
+@d5dde25b Rezonanční jádro starého stroje Mistrů přílivu.
+@284f0e5d Vesperin deník
+@089b1b02 Deník zvonařky. Poslední stránky přimrzly.
+@0498c189 Přílivový kompas
+@d797b587 Izzyina vylovená relikvie. Ručička ukazuje... kdy?
+@e9fbcc80 Střep zvonu
+@1cc5fffe Úlomek Utonulého zvonu. Bzučí.
+@9b910a08 Rackojestřáb
+@9f278d47 Medúza
+@bf89762e Krunýřák
+@d0cb87fc Mechohřbet
+@8a255656 Trnáček
+@f10c881d Utonulý akolyta
+@5988bac6 Bludička
+@128d362f Korálový krab
+@648aea02 Ostnatý úhoř
+@4d10c23e Korálový golem
+@101a4502 Bratr Hask
+@1886656f Gorrak
+@e6bc6718 Gorrakův spár
+@769abebc Škvarek
+@b55a1a85 Popelavý pes
+@6a649f45 Magmový slimák
+@e769eebc Obsidiánový golem
+@b1347716 Skřet výhně
+@81e6836e Žhavokřídlec
+@655151f3 Žárová bludička
+@1122fb7f Akolyta prázdnoty
+@3ed06ac6 Škvárochřtán
+@12dd9d11 Pyraxis
+@8a99c539 Magmový průduch
+@30104287 Mrazotesák
+@a75d0fdd Inová bludička
+@286dec93 Ledový brouk
+@9eca5baf Hodinová hlídka
+@0bd27fe9 Sněžný přízrak
+@63f19dde Ledovcový golem
+@c9bd6808 Inový krab
+@d75da678 Inový skřet
+@281f6365 Akolyta Sboru
+@c5ccc669 Starý strážce mrazu
+@9cd1f22f Jinovatkový kolos
+@ec625c4a Pístová paže
+@a3679d93 Stín prázdnoty
+@04001c21 Rytíř ozvěn
+@9602cdc1 Rejnok prázdna
+@7a029e69 Požírač času
+@b3068b23 Zvonový přízrak
+@67013b04 Ozvěna útesu
+@762ef321 Ozvěna výhně
+@f83b057d Ozvěna ledu
+@c1d7ce3d Ozvěna Utonulých
+@3234554e Pes ozvěn
+@df903028 Skleněná matriarcha
+@c177961d Ozvěna Gorraka
+@a1ae3103 Spár ozvěn
+@019c4a3f Ruka prázdnoty
+
+# src/content/world.rs
+@0b644217 Hostinec U Racka a kotvy
+@727bfa7d Svatyně přílivu
+@cd2fd0dd Pobřeží Mere
+@bd728145 Dům stařešiny
+@0cedc2ef Kaple Utonulých
+@8f2a51a7 Saltmere?
+@cbc9c998 Břeh Emberholdu
+@aaec0081 Tavírna
+@858beee2 Dílna Marrowových
+@3623b3ad Zvonice mrazu
+@7eb4e97f Zvon úsvitu
+@63c5f5db Maják Saltmere (v ledu)
+
+# src/game/mod.rs
+@75a17ae6 Nalezeno marek: {}!
+@367a47d4 Nalezeno: {} x{}!
+@ef93d5a4 Nalezeno: {}!
+@bda5b52f Je to prázdné.
+@e71b69ed Modrý plamen hřejivě mihotá. Družina je plně obnovena.
+@1ff2061c Zaznamenat cestu?
+@8ef7d9c9 Plamen bzučí Ozvěnou. Vydat se s ní do jiného věku?
+@43202680 Získáno: {} x{}.
+@ce483430 Získáno: {}.
+@91b94274 {} se přidává k družině!
+@8943df54 Nemáš dost marek.
+@5a7e9e94 Všichni jsou odpočatí a plní sil!
+@b3a43630 Ano
+@61e6be1a Ne
+
+# src/game/menus.rs
+@3a21ea8d PŘÍLIV VĚKŮ
+@cbf62675 Pět Zvonů. Pět věků. Jeden příliv.
+@9aad9c31 Nová hra
+@ab43d664 Pokračovat
+@353e0d45 Možnosti
+@c7b3d356 Konec
+@d09c1b1b Z/Enter: výběr   F2: 4:3 / 16:9   F11: celá obrazovka
+@38bbf938 {A}: výběr   {B}: zpět   Ovládání v Možnostech
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Obraz
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Hudba
+@976b38a2 Zvuky
+@3d2aca78 Celá obrazovka
+@60e47df0 Zap.
+@0dc6b4aa Vyp.
+@00d2e9d7 Tlačítka
+@f6f22637 Ovládání
+@c2954bc2 Zpět
+@27d1a714 Klávesnice
+@7f2c2a34 Pohyb
+@467cdbfa Šipky / WASD
+@8d57e66a Běh
+@a61ee79c Držet Shift
+@cc82be94 Mluvit / OK
+@53325ef8 Z, Enter nebo Space
+@8a841f9e Zpět / Přeskočit
+@b69df0f6 X, Esc nebo Backspace
+@00c6075a Nabídka
+@faaa0968 C nebo Tab
+@0f44fb78 Dotyk
+@c32d12d5 Táhni po padu
+@91b16aeb Táhni pad k okraji
+@54d5ad8f B nebo gesto Zpět
+@1ba8a031 Tlačítko vpravo nahoře
+@fac98c66 Čtverec
+@9a8b3048 Gamepad
+@da917b75 D-pad nebo levá páčka
+@e3c791c6 Drž {}, {} nebo bok
+@91bef62a {} nebo Start
+@bbea3c38 Ovládání - {title}
+@ddf49c5b Špatné názvy tlačítek? Možnosti > Tlačítka
+@bab788e4 Funguje klávesnice i gamepad.
+@e036382f Předměty
+@c8b99ac6 Techniky
+@e5847a33 Výbava
+@2edb7f18 Deník
+@4d2d5d68 Uložit
+@fe423d45 {} je vyřazen.
+@4d616a92 HP je už plné.
+@7d5cb835 MP je už plné.
+@9fcf6ee0 {} to nepotřebuje.
+@431d2aab Nikdo tu není otráven.
+@699564df Teď to nelze použít.
+@b864133e Použito: {}.
+@a1b6e20c Ukládat lze jen u lucerny uložení.
+@919906a5 Úr. {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Další
+@f87462d6 {} M
+@1fec9c8f Zatím žádné techniky. Bojuj dál!
+@b7c10361 Zbraň
+@84b84174 Zbroj
+@07df43f0 Amulet
+@c749a5e6 Síla
+@fcbb60f3 Obrana
+@b960112c Magie
+@7306d169 M.Obr
+@0a6b8020 Rychlost
+@d216efbb Max. HP
+@8d2225c7 Zpět na titul?
+@15a8e24c Koupeno: {}.
+@7ca686c2 Málo marek.
+@9a63c460 Prodáno: {} za {}.
+@cada780b Koupit
+@de897825 Prodat
+@34ce44a5 Odejít
+@76c4853b {} marek
+@29e04692 Tvá cesta byla zaznamenána.
+@08547d14 Uložení se nezdařilo!
+@03cac5a0 Uložit dohranou hru?
+@735c2d64 Zaznamenat cestu
+@ff7c8a40 Pokračovat v cestě
+@bd850b2f Pozice {}
+@a0a17e72 - prázdné -
+@e3fce5b6 PŘÍLIV SI TĚ BERE
+@fd7c5241 Stiskni {A} a vrať se k poslednímu uložení
+@b85e6210 Utonulý zvon
+@1beb3be5 Kapitola 1
+@18eb372c Kapitola 2
+@19eb38bf Kapitola 3
+@16eb3406 Kapitola 4
+@43214967 HRAJÍ
+@471d2166 Wren Halloway
+@f40ba3f3 strážce Majáku Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 inženýrka, zachránkyně vraků, rukojmí (krátce)
+@3ccd0dbd kněžka Řádu přílivu
+@ceb390e9 DÁLE
+@6e1a9e69 Odile Halloway
+@9df304f5 která nedala lampě zhasnout
+@6a23a342 Thessaly Marrow
+@b35ae384 stařešina Starého Mere
+@d21d9023 poslední Mistr přílivu ze Svatyně
+@364d29a4 Matka výhně Kael
+@7adb6e68 která odlila první Zvon
+@ea6926e1 Profesorka Ilse Marrow
+@18eb2479 která opravila ten poslední
+@d00bd375 zvonařka z Rimehavenu, strážkyně Úsvitu
+@91666dc6 A TAKÉ
+@56bdc6af Utonulí
+@3b485e1b Chřtán
+@a5f709c1 srdce hory
+@1fdbbeb0 Jinovatkový kolos
+@cb6522f1 hlad pod časem
+@83d54d75 Příběh, grafika, hudba a kód
+@7f2e48ea vytvořeno s Claude
+@db61155b Engine
+@a5eff141 Rust + macroquad
+@196b8611 Děkujeme, že jste hráli.
+@d7ba3549 KONEC
+@dce19e8c Věk přílivů - rok 606
+@bf8c516f Věk žáru - rok 88
+@11a0efd1 Věk mrazu - rok 1650
+@32a41f5d Vydat se Ozvěnou
+@0e712989 (jsi tady)
+@26b0c3e5 Vedlejší úkoly
+@1bd58dec Zatím nic. Mluv s lidmi!
+@c56efe78 {} (splněno)
+
+# src/game/battle.rs
+@1fd1efbd Když se hrdinovi naplní ukazatel, vyber příkaz!
+@b0ad77f7 Střemhlav
+@72c4167e Žihadlo
+@e8c97040 Krunýř
+@f55863c3 Šlehnutí jazykem
+@d27e14be Trnitý výbuch
+@a6ca940c Solná kletba
+@e82b40fc Vábivá záře
+@51116174 Drcení
+@3753b764 Jedový kus
+@67bc8da6 Korálové hojení
+@9f79f94f Korálový úder
+@07e3b813 Temný příliv
+@074f7b7f Prázdné zvonění
+@e596d455 Utopení
+@8ba9331d Útok
+@51e3eadb Drtivý chřtán
+@713dc5cb Dorůstání
+@a6964abe Rozevření
+@35001c2d Přívalová vlna
+@e9f55d56 Řev hlubin
+@4dea6e5c Sevření
+@1114dd66 Klepeta
+@36347c9f Krystalové hojení
+@2647c7a7 Déšť střepů
+@94e6b6db Skleněný kus
+@e59cf402 Bezsvětlo
+@97c5eb67 Studená lucerna
+@441f2636 Strážcův žal
+@a0704100 Mihotavý žár
+@28357253 Vytí
+@c7898c27 Popelavý tesák
+@6c3b7a34 Plivnutí magmatu
+@7b5c6bef Zatvrzení
+@4f7bcffc Obsidiánový úder
+@1b6bd184 Hod ohněm
+@76d2b373 Štípnutí
+@a8f72480 Žhavý střemhlav
+@3cd347a2 Kletba popela
+@749cb68d Rozdmýchání
+@2534fcfe Žárový dech
+@0f5bd243 Škvárový palcát
+@f69f41b5 Erupce
+@cf07a290 Oživení průduchu
+@52d7bda8 Sběr žáru
+@353c53e8 Lávová vlna
+@98eba605 Roztavené sevření
+@d1b88e5c Ohnivý gejzír
+@33375bf5 Mrazivé kousnutí
+@86cb074a Chladná záře
+@b9dc5be8 Náraz rohem
+@aa5ab36f Salva koleček
+@861c502a Pístový úder
+@f9dd05aa Bílá tma
+@b1f0a1eb Nové zmrazení
+@2975726f Ledovcový úder
+@168f2e67 Hod ledem
+@b90dc920 Mrazivá kletba
+@fba87e2a Lavina
+@c1a51162 Výfuk páry
+@8678ec25 Přehřátí
+@f98241fa Mrazivé dělo
+@678728cf Pístové drcení
+@ce5b01fa Mrazivý paprsek
+@30430168 Pístová rána
+@7415cc33 Vyblednutí
+@2f8fdf28 Stínový spár
+@e279b156 Obranný postoj
+@5e704178 Sek ozvěny
+@25ab87b4 Pád hvězd
+@c95ec81a Pozření chvíle
+@53dd3424 Žalozpěv
+@dfd7cd97 Sbor zvonů
+@fbd1e545 Tiché zvonění
+@eaef8188 Rozplétání
+@3735643a Prázdná lucerna
+@0e3c6075 Vymazání
+@f2b8c218 Dosah
+@0b647182 Sběr temnoty
+@345a51db Příliv ničeho
+@552b1964 Stisk
+@ea87109e Tah
+@bb6fb86f Gorrak dokořán rozevírá chřtán...!
+@7b7d7cd9 Pyraxis do sebe vtahuje žár sopky...!
+@247f4b5e Kotel Kolosu ječí...!
+@4f8ef4a5 Příliv prázdnoty se stahuje jako vlna...!
+@5d992b41 Omráčení
+@d3e4a64f Síla+
+@dd2f6010 Spěch
+@a53718f2 {} MP
+@14c88e9c Vyléčeno
+@7fa5ff5c Plné
+@bc3e60d1 Jed
+@7dddc1e5 Gorrakovi dorůstá spár!
+@9ac114a3 Zmrazen
+@c12c6bda Ztracený čas
+@b8da3ab8 Popálení
+@af54d17d Rozpleten
+@f8518708 Požehnání družiny se rozplétají!
+@b139a37b Z přílivu se natahuje temná ruka!
+@f885486c Magmový průduch znovu ožívá!
+@ffd2cf7b Krvácení
+@c0d3a123 Studené světlo lucerny pohltí každé požehnání!
+@7ce7fed4 Vesper rozezvučí lucernu... Sbor odpovídá!
+@cf71b0f9 Vedle
+@ccf948d8 Slabina!
+@047eccb7 Odolnost
+@b9ca97a2 Vítězství!  {} ZK   {} marek
+@844a7ebc Počkej, až se hrdinovi naplní ukazatel ČAS...
+@a968a4a0 Útok: zasáhni jednoho nepřítele
+@8288b2a3 Technika: dovednost za MP
+@f6e4a312 Předmět: léčení či pomoc
+@c9d290ce Uteč z tohoto boje
+@a5978cb8 Další hrdina
+@385e46de Zasáhni tento cíl
+@ba1c5c94 Použít
+@ae1cc414 Zatím žádné techniky.
+@9b35c6bc Nic nemáš.
+@df014c78 Útěk!
+@a6d53f1f  HP
+@22befb24 ČAS
+@24254d91 Technika
+@1f648006 Předmět
+@600e3021 Útěk
+@eb64c2d0 B:další
+@18923d26 X:další
+@76084774 Všichni nepřátelé
+@df7dcd9a Celá družina
+@33d1948e {} z {}
+@793c83b5 VÍTĚZSTVÍ
+@5ae235e7 Úr.
+@204a9d0d Vítězství!  420 ZK   380 marek
+@ef8dbc4d Nalezeno: Mega tonikum!
+@6dd5b625 Wren dosáhl Úr. 21!
+@435125df Sela umí Milost undiny!
+
+# src/game/party.rs
+@674fe636 {} dosahuje úrovně {}!
+@d0d3a155 {} umí: {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Promluv si s babičkou Odile v majáku.
+@f5c93355 Sejdi Útesovou cestou do Saltmere a najdi Izzy na slavnosti.
+@6ac99112 Řekni starostovi Pellovi, že Izzy je připravená vytáhnout Zvon.
+@77d3eed4 Následuj Selu do rybářské vesnice Staré Mere.
+@a9623f9d Navštiv stařešinu Thessaly ve velkém domě na západě Starého Mere.
+@efa8a887 Prohledej Chaluhový les východně od Starého Mere a hledej stopy po Izzy.
+@34b57d74 Jdi po ušlapané stezce na východ do Korálových jeskyní a zachraň Izzy.
+@a51e5fdd Projdi Korálovými jeskyněmi až do Svatyně zvonu.
+@ff459fa4 Zastav Utonulé ve velké síni Svatyně, než Zvon zneužijí.
+@816c84ae Následuj hlas Zvonu.
+@b74c8ebe Kapitola 1: Utonulý zvon
+@7a8d6ed9 Najdi vesnici na východě, odkud stoupá kouř.
+@63fa2f53 Promluv s Matkou výhně Kael v Síni výhně v Cinderfallu.
+@02844698 Vydej se severní cestou z Cinderfallu do Popelavých pustin.
+@cee78f0f Sestup Hlubinami výhně, východně od pustin, do Tavírny a získej Srdeční oheň.
+@cb079a59 Promluv s Kael v Tavírně.
+@3ee4df5b Kapitola 2: Zvon žáru
+@6e211e2f Jdi za kouřem na východ přes zamrzlou zátoku.
+@4cb7cc0f Najdi toho, kdo udržuje kotle Rimehavenu v chodu. Zkus laboratoř.
+@c08480df Projdi Ledovcovým průsmykem, na východ podél Zamrzlého pobřeží.
+@20d88a92 Prohledej Hodinovou klenbu za Ledovcovým průsmykem a najdi Srdce zvonu.
+@d02bd77d Vystup na Zvonici v Rimehavenu a nepusť Jinovatkový kolos ke Zvonu.
+@00a5a373 Sleduj zamrzlou zátoku.
+@d1ffb97f Kapitola 3: Zvon mrazu
+@3fec3683 Přepluj Moře prázdnoty a najdi cestu dál.
+@cfce3bf4 Odpověz na volání z velké síně v srdci Síní ozvěn.
+@56067ff4 Vystup na Věž prázdnoty, severně od Síní ozvěn, ke Zvonu úsvitu. Najdi Vesper.
+@f337d5ea Příliv je klidný. Tvůj příběh je u konce.
+@80c2024e Kapitola 4: Příliv prázdnoty
+@0bd0c4c5 Hildina dcera Sigrun odešla do Skleněné jeskyně jihovýchodně od Cinderfallu. Najdi ji.
+@45dcf23a Sigrun je v bezpečí. Řekni to Hilde v Cinderfallu.
+@ecbf8f84 Sigrun je doma s matkou.
+@94335cd3 Kovářova dcera
+@727d4990 Odnes železný klíč Staré Gerty k majáku na zamrzlé zátoce a zjisti, kdo udržuje lampu.
+@560c79cc Stará lampa znovu svítí nad zamrzlou zátokou.
+@e14f41f2 Strážcova lampa
+@c4f86e1c Všechny ozvěny z Břehu prázdnoty se vrátily domů.
+@8fab1611 Ozvěnám na Břehu prázdnoty chybí kousky sebe. Zahrada vzpomínek skrývá ztracené chvíle. (vráceno {}/3)
+@72031537 Ozvěnám na Břehu prázdnoty chybí kousky sebe. Možná ty chvíle odpluly někam poblíž. (vráceno {}/3)
+@96625cfe Ztracené chvíle
+@31fd5d61 Na druhém konci Zahrady vzpomínek se hýbe něco starého a hladového.
+@91096c34 Vzpomínka Prázdnoty na Chřtán zmizela.
+@415ef4d5 Ozvěna Chřtánu
+
+# src/game/hints.rs
+@96d3996f Mluvit
+@538b10e9 Otevřít
+@6ae989b7 Odpočinout
+@b1d12b48 Prohlédnout
+@f9bd04e7 Shift
+@1ec4e792 Drž při chůzi pro běh
+@be5aff4a Pad
+@267e0f90 Táhni dál pro běh
+@f62956df Nabídka - Deník: tvůj další cíl
+
+# src/game/unlock.rs
+@213e90fa Znovu
+@2c3d6fce Teď ne
+@9c799975 Odemknout
+@a3235014 Obnovit nákup
+@c6364c4f Tvůj nákup stále čeká na platbu.
+@921afd3e Kontroluji nákupy...
+@fd18b61b Děkujeme!
+@99db4274 Kapitoly 2, 3 a 4 jsou odemčené.
+@782592f1 Příliv tě nese dál...
+@e8798d2e DOBRODRUŽSTVÍ POKRAČUJE
+@f32a4d46 Kapitola 1 byla zdarma. Jeden nákup odemkne zbytek příběhu:
+@b912d1d6 Jednorázový nákup. Bez reklam, bez předplatného.
+@6a231aeb Tvá uložení zůstanou.
+@9ec41963 Odemknout celou hru  {}
+@41dabba7 Odemknout celou hru
+@a089e184 Google Play není k dispozici. Nainstaluj hru z Google Play, abys ji mohl odemknout.
+@f2b752ab Nákup čeká: kapitoly se odemknou, jakmile proběhne platba.
+@ca358793 Připojuji se ke Google Play...
+
+# src/engine/input.rs
+@b663d53b Křížek
+@812746a9 Kolečko
+@e58886a5 Trojúhelník
+@3537541c šipek (nebo WASD)
+@cb59251a padu vlevo
+@c2ee967a D-padu nebo levé páčky
+@cd57e528 Při chůzi drž Shift a poběžíš.
+@8f94bd53 Táhni pad dál a poběžíš.
+@990e2608 Při chůzi drž {} a poběžíš.
+@6b12ec1f C (nebo Tab)
+@9b7d8c35 tlačítko nabídky (vpravo nahoře)
+@e866661b {} (nebo Start)
+@f05a5f01 Z (nebo Enter)
+
+# src/app.rs
+@a41f39fd Ladím zvony...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Nákup zrušen.
+@5ee009fa Google Play teď není k dispozici.
+@2cfbf7aa Obchod ještě není připraven. Zkus to prosím za chvíli.
+@9a73db9b Jazyk

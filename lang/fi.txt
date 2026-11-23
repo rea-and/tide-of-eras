@@ -1,0 +1,1368 @@
+# src/content/story/ch1.rs
+@222891c6 Jotkut sanovat, että aika on joki.
+@c0d5a4de Saltmeressa tiedetään paremmin.
+@c5e31bf1 Aika on vuorovesi. Se nousee. Se laskee.
+@97cf0006 Ja silloin tällöin se tuo jotakin takaisin syvyydestä.
+@263a0589 Vuosi 1206
+@a1e17479 Lyhtyjen aikakausi
+@ed9ce6aa Odile
+@dbb76984 Wren! Ylös, ylös! Koko kaupunki on ollut satamassa auringonnoususta asti.
+@13e9e467 Tänään vanha kello nostetaan lahden pohjasta. Kuusisataa vuotta se on nukkunut siellä.
+@d8399ebe Ja jos minulta kysytään, sillä ei ollut mikään kiire herätä.
+@f1fd9d5f Wren
+@c88371eb Etkö sinä tule, mummo?
+@0be7d43f Jonkun on vahdittava lamppua. Sumu tulee illaksi. Tunnen sen polvissani.
+@2934ee73 Ota venekeksisi mukaan. Kalliotien lokit ovat olleet tänä kesänä ilkeitä kuin veronkantajat.
+@ab0dd12e Ja Wren...
+@043a4016 Jos se kello soi, tulet suoraan kotiin. Lupaa se.
+@859ec4c1 ...Miksi meren pohjassa makaava kello soisi?
+@e25e86d5 Vanhan majakanvartijan taikauskoa. Ilahduta mummoasi. Mene nyt, ennen kuin Izzy Marrow nostaa sen ilman sinua.
+@3dd92165 Onko Izzy palannut?
+@537aff29 Palasi pääkaupungista pää täynnä hammasrattaita ja mukanaan valaan kokoinen kone. Mene katsomaan itse.
+@8567fdca Saltmeren majakka
+@36eb58d8 Vuosi 1206 - Lyhtyjen aikakausi
+@3a9477a5 Vinkki: Liiku: {MOVE}. {RUN}
+@3a3c76b4 Vinkki: Käänny ihmistä, arkkua tai kylttiä kohti ja paina {OK} puhuaksesi, avataksesi tai katsoaksesi. {B} palaa.
+@844b18f1 Vinkki: {MENU} avaa valikon: tavarat, taidot, varusteet ja tallennus. Sen päiväkirja kertoo aina, minne mennä seuraavaksi.
+@0176ee49 Varo lokkeja. Ja tule kotiin, jos se kello soi, kuuletko?
+@1cdf2580 Näetkö pienen sinisen liekin oven vieressä? Se on tallennuslyhty. Vanhaa vuoroseppien taitoa.
+@4b4485ef Kosketa sitä, niin vuorovesi muistaa sinut. Äitini vannoi niiden nimeen. Ne virkistävät ruumiinkin.
+@63748724 Vinkki: Käänny tallennuslyhtyä kohti ja paina {A} levätäksesi ja tallentaaksesi matkasi. Tallenna usein!
+@755d20f2 Majakanvartijoiden lokikirjoja, vuosikymmenten ajalta. Yksi on jätetty auki:
+@23e84de0 ”Vuosi 1180. Outoja valoja lahden yllä. Kellon kuultiin lyövän veden alla. Kolmas kerta tällä vuosikymmenellä.”
+@5c9cecc4 ”Vanhat sanovat sen soivan, kun aika käy ohueksi.”
+@f01b780b Portaat lamppuhuoneeseen. Mummo ei pidä siitä, että siellä käydään, kun hän leikkaa sydäntä.
+@26b29c8a Sänkysi. Vielä lämmin. Houkutteleva.
+@7cf8e96b Laatikollinen lamppuöljyä ja varasydämiä.
+@94ccbe3d Sadevettä. Mummon mukaan siitä tulee parempaa teetä.
+@a0fdff90 SALTMEREN MAJAKKA. Pidä lamppu palamassa, pidä laivat ehjinä. -- Vartijat Halloway, vuodesta 1101
+@f6a38631 Kalliotie
+@6a9a58ca Hirviöt kulkevat näkyvillä. Kosketa yhtä, niin taistelu alkaa siinä, missä seisot.
+@e2b1aec5 Voit väistellä niitä, mutta vähän kokemusta ei ole koskaan haitannut majakanvartijaa.
+@f3cc27f6 Vinkki: Sattuuko? Käytä rohtoa valikosta ({MENU}) tai lepää tallennuslyhdyllä tai majatalossa.
+@4113cc22 Saltmere
+@5251b4f2 Nostojuhla
+@1bb5b73b Izzy
+@8ae820ea Mene kertomaan pormestarille, että olemme valmiita. Hän on harjoitellut puhettaan aamusta asti. Lokitkin lähtivät.
+@845c8c62 Ja käy torilla täydentämässä varastoja, jos haluat. En voi taata, ettei tämä räjähdä.
+@6cccab35 Wren Halloway! Päästikö Odile-mummo sinut vihdoin pois kalliolta?
+@1531ed4c Izzy! Sinäkö se kellon nostat?
+@65f4fe0a Nostan, luetteloin ja, jos pormestari räpäyttää silmiään, pidän pienen palan. Pelastusoikeudet, Wren. Sehän on melkein runoutta.
+@adbc1350 Kaksi vuotta insinööriopistossa, eivätkä he silti antaneet minun koskea isoihin nostureihin. Joten rakensin omani.
+@770c6ead Ai! Katso tätä. Sukeltajamme löysivät sen kiilautuneena kellon kruunuun.
+@cf3e8db1 Izzy nostaa esiin messinkisen kompassin, johon on kaiverrettu aaltoja. Sen neula värisee ja kääntyy hitaasti.
+@75b112ef Se ei osoita pohjoiseen. Se ei osoita mihinkään, mitä pystyn mittaamaan. Se pyörähtää aina, kun vuorovesi kääntyy.
+@4b66be02 Mummo sanoo, että kello soi, kun ”aika käy ohueksi”.
+@6fb545f7 Mummosi sanoo myös, että lokit ovat veronkantajia. ...Eikä hän itse asiassa ole siinä väärässä.
+@4411c6fa Mutta! Kerro pormestarille, että olemme valmiita, kun hänkin on. Paras näköala on tässä kaiteella.
+@a1be38e2 Pormestari Pell
+@d275bba5 Nuori Halloway! Onko neiti Marrow valmis? Aloitetaanko nosto?
+@f3b32ab5 Ei kiirettä, ei kiirettä. Historia odottaa. Luultavasti.
+@f087b726 Ah, vartijan pojanpoika! Aloitamme heti, kun neiti Marrow sanoo vempeleensä olevan valmis. Kävisitkö kysymässä häneltä?
+@3705c85d Dunmore
+@bf12694b Pomo? Izzy on vinssillä. Älä koske mihinkään, mikä sihisee. Tai tikittää. Tai hehkuu.
+@695b61f5 Kauppias
+@e3caf00b Rohtoja juhliin! Mikään ei paranna auringonpolttamaa kuin hyvä rohto.
+@fdad8130 Seppä
+@c1047da6 Teriä, takkeja, amuletteja. Vartijan keksi ei pysäytä kaikkea, mitä tuolla liikkuu.
+@68da0e9d Tobin
+@a8e5d9be Wren! Onko totta, että kellossa kummittelee? Jos kuulet sen soivan, joudut meren pohjaan!
+@c173d986 Mira
+@92f496f9 Tobin valehtelee. Jos kuulet kellon soivan, joudut meren ALKUUN. Se on paljon pahempi.
+@b1be3784 Marta
+@45970adf Ihana päivä tälle! Tosin lokit käyttäytyvät oudosti. Joka ikinen lensi tänä aamuna sisämaahan.
+@f83326df Vanha Fen
+@5becb963 Isoisäni sanoi, että vuorosepät tekivät sen kellon pidättelemään merta.
+@cc2b99f8 Pidättelemään merta! Hah. Kukaan ei pidättele merta, poika. Oppii vain, mihin seistä.
+@d18e660e Vartija
+@b2b85fc8 Juhlat ovat laiturilla. Varo kaapeleita. Sen pelastustytön kone on viritetty kireämmälle kuin viulunkieli.
+@3081c4e9 Merimies
+@68b759b3 Se kello on soinut unissani koko viikon. Bong. Bong. Vaimon mukaan puhun nyt unissani.
+@8e14d220 Kalastaja
+@751c1730 Kuusisataa vuotta veden alla eikä yhtään merirokkoa. Luonnotonta, sanon minä. Eikä kala syö.
+@dd157d6e Kaupunkilainen
+@1d06fe62 Olen odottanut tätä koko ikäni! No. Tiistaista asti. Silloin kuulin siitä.
+@fb51e124 Kaupunkilaisnainen
+@d6e302cd Sanotaan, että vuorosepät pystyivät taivuttamaan itse vuoroveden. Minulle riittäisi, jos vuokra taipuisi.
+@eba1b973 Lukossa. Kaikki ovat satamassa.
+@17080147 MARROW'N PELASTUSYHTIÖ -- ”Jos se upposi, me löydämme sen.” Ovi on teljetty.
+@7244f573 Kaupungin kaivo. Joku on heittänyt sinne juhlakolikon onneksi.
+@717ab9fa Majatalon isäntä
+@64f8f46b Tervetuloa Lokkiin & Ankkuriin! Vuode maksaa 10 markkaa. Levätäänkö hetki?
+@11032977 Tule takaisin milloin vain, kultaseni.
+@f1286b0c Puosu Kell
+@bcc9f48d Marrow'n tyttö takiloi sen vinssin höyrymännillä. Höyryllä! Minun aikanani vedettiin selkävoimin ja valitettiin kuin herrasmiehet.
+@ae98e661 Kanta-asiakas
+@e8ffc930 Jos kello on kirottu, pysyn tässä, kunnes se on ohi. Puhtaasti varotoimena. Toinen siideri, kiitos.
+@84c68478 ...ugh. Izzy...?
+@9b6c83b9 Kaiku aukesi... ja vuorovesi luovutti pojan.
+@b0be874b Ennustus puhui ”valosta syvyydestä”. Sinä olet... lähinnä märkä.
+@55e72df9 Missä olen? Missä satama on? Missä Izzy on?
+@e1897cde Sela
+@cba5e3bc Rauhassa. Olen Sela, tämän pyhäkön vartija, Vuoroveden sääntökunnan papitar.
+@dfd5c455 Putosit Kellon kaiusta, vesivalosta, joka aukeaa, kun suuri kello laulaa.
+@b7ede430 Kello... Se soi. Izzy imaistiin sisään, ja minä hyppäsin perään.
+@ddfa81f9 Hetkien kello? Vuorosepät ripustavat sen tänä yönä Kitakallion pyhäkköön.
+@6dfe8945 Sen äänen on määrä pitää Ontto vuorovesi loitolla. Aikakauden ajan, sanotaan.
+@abfb5796 Ripustavat? Mutta se kello on ollut lahden pohjassa kuusisataa vuotta.
+@9309ca75 ...Kuusisataa vuotta. Puhut kellosta kuin jostakin jo menetetystä.
+@77b4df06 Silloin et ole tullut jostakin paikasta. Olet tullut jostakin ajasta.
+@7d551a5c Vuosi 606
+@4d47a075 Vuorovesien aikakausi
+@d0393aad Izzyllä oli kompassi. Se hehkui juuri ennen kuin kello soi.
+@79539c98 Jos hän putosi Kaiun läpi kanssasi, vuorovesi on voinut laskea hänet mihin tahansa tällä rannikolla.
+@db171a41 Vanhan Meren kalastajat näkevät kaiken, mitä rantaan ajautuu. Tule. Vien sinut sinne.
+@22540e41 Vinkki: Sela osaa vuorovesitaikaa. Kun kahden sankarin mittarit ovat täynnä, he voivat käyttää yhdessä paritaidon.
+@a2063f8e Levämetsä. Sinne ei mennä ilman hyvää syytä. Kysytään ensin Vanhassa Meressä.
+@102dd10d Vuorovesi peittää luolan suun. Ehkä Levämetsän kautta pääsee sisään.
+@061fb7b1 Vanha Mere
+@8a8b0722 Kalastajakylä
+@98fd6e5d Papitar Sela! Kiitos vuorovesien, että tulit!
+@63765cc4 Outo tyttö ajautui riutalle aamunkoitteessa. Kummat housut, lasisilmät otsassa, ja huusi jotain ”pelastusoikeuksista”.
+@cc18382a Izzy! Missä hän on?
+@5affcbfb Hukkuneet veivät hänet. Kaapuväkeä luunaamioissa. Raahasivat hänet itään, Levämetsän läpi kohti Riuttaluolia.
+@05389a8c Hukkuneet... Veli Haskin kultti. He palvovat Onttoa vuorovettä, nälkää ajan alla.
+@18cffa8d Jos he veivät hänet, he haluavat jotakin, mitä hänellä on.
+@dc4e62e6 Kompassin.
+@e51c4024 Vanhin Thessaly voi tietää enemmän. Hänen talonsa on se iso lännessä.
+@2cb49422 Ja torilta saamme varusteet. Levämetsä ei ole juhlavaatteiden paikka.
+@ca1998bf Itään Levämetsän läpi, sitten Riuttaluolat. Hukkuneet ovat pesineet siellä siitä asti, kun kuu muuttui punaiseksi.
+@dcdcfae3 Kyläläinen
+@419498d5 Vuorosepät purjehtivat tänä yönä Kitakalliolle ripustamaan kellon. Koko perheeni menee katsomaan jyrkänteiltä.
+@41385add Kutoja
+@796aae8c Outoja aikoja. Vuorovesi nousi tänä aamuna kahdesti. Kahdesti! Ja se toi ilmeisesti SINUT.
+@ba477146 Pip
+@a1161e82 Oletko sinä taivaasta? Äiti sanoo, että vain taivasihmisillä on tuollaiset kengät.
+@2e275c03 Akoluutti Nev
+@43b19184 Sisar Sela! Toit vieraan. Ja hän on... läpimärkä. Kaiun koskettama?
+@e44accb9 Ole varovainen Levämetsässä. Virvatulet houkuttelevat matkalaisia pois polulta pienillä valoillaan.
+@eb32d35f Vanha Corrin
+@3d4ad169 Gorrak? Pah. Satu, jolla lapset pidetään poissa Kitakalliolta. Kukkulan kokoinen peto meren alla? Hölynpölyä.
+@49c2e7d1 Kauppias
+@9357e1a2 Leväkakkuja, voiteita, kuuvettä. Suoraan vuorovesialtaista!
+@77fb91f8 Korallaseppä
+@7ccfc2cf Korallaterät kasvavat lämpimillä matalikoilla. Rautaa kevyempiä, kaksi kertaa ilkeämpiä.
+@895c62a2 Kaislasta punottu ovi. Sisällä joku laulaa vauvalle.
+@d0d1b656 Aaltokuvioin veistetty kivikaivo. Vuosisatojen päästä se on yhä täällä. Olet ammentanut siitä vettä.
+@c90cd49f Vuorovesikarttojen ja tähtikarttojen kääröjä, ja jotakin, jonka nimi on ”Kellot: viisi aikakautta, viisi ääntä”.
+@e957afda Thessaly
+@9c85898a Kas niin. Poika huomisesta seisoo talossani ja tippuu lattialleni. Istu, istu.
+@ffb747de Olen Thessaly Marrow, Vanhan Meren vanhin. Sela kertoi, mikä olet. Uskon häntä. Olen nähnyt oudompiakin vuorovesiä.
+@55b244e9 ...Marrow? Ystäväni nimi on Izzy Marrow.
+@d5bcd617 Vai niin! Sitten hänen on parasta olla nokkela ja jääräpäinen, tai hän ei ole minun sukuani.
+@ed8dbae7 Kuuntele tarkkaan. Kaiken alla on Ontto vuorovesi, nälkä, joka syö hetkien väliset hetket.
+@a34cdcc7 Vuorosepät takoivat Hetkien kellon laulamaan sen takaisin. Jokainen lyönti painaa Onttoa alas sukupolven ajaksi.
+@b034dfc9 Hukkuneet haluavat mieluummin ruokkia sitä. Ja he palvelevat Gorrak-nimistä petoa, Kitaa, joka nukkuu Kitakallion alla.
+@40ccff33 Jos heillä on ystäväsi kompassi, pelkään, että se on vuoroseppien avain. Avaimet avaavat asioita. Joidenkin pitäisi pysyä kiinni.
+@7c4398b2 Ota nämä. Ja lepää täällä aina, kun tarvitset. Sukulaisen sukulaiselta en ota maksua.
+@427f6e8f Levätkö hetken?
+@1b273cf8 Mene sitten nopeasti. Vuorovesi ei odota ketään.
+@4758e7ec Levämetsä
+@20a7e65a Messinkinen jakoavain lojuu puoliksi sammaleen peitossa. Kahvaan on kaiverrettu: I.M.
+@93e90382 Se on Izzyn. Hän ei ikinä jättäisi työkalujaan. Ei vapaaehtoisesti.
+@d9cc7719 Tallattu polku jatkuu itään. Monta jalkaa, kaikilla kiire. Olemme lähellä.
+@8edcb665 Riuttaluolat
+@678e3a4a Mmf! Mmmf mmf! (Käännös: päästäkää minut POIS täältä!)
+@4bf35238 Hask
+@ea86cc7f ...ja kun Kaiku aukesi, Ontto lähetti meille lahjan. Avaimen hukkuneesta tulevaisuudesta.
+@37c1b963 Se on KOMPASSI. Ja se on MINUN. Pelastusoikeudet!
+@e5f97c35 Oikeutesi hukkuivat vuosisatasi mukana, lapsi.
+@b90f3dee Izzy!
+@03b5961d Wren?! Sinäkin putosit? ...Ja kuka on tuo hehkuva nainen?
+@af59fe10 Veli Hask. Sääntökunta karkotti sinut, koska syötit miehen pyhäkön altaalle.
+@2aefce51 Minä ruokin vuorovettä, papitar. Niin kuin kaikki lopulta ruokitaan.
+@7d224a17 Tänä yönä vuorosepät ripustavat kallisarvoisen kellonsa. He luulevat sen äänen pidättelevän Onttoa vuorovettä ikuisesti.
+@7c5432d4 Hölmöt. Muuri vain opettaa nälälle kärsivällisyyttä.
+@99145dce Gorrak liikehtii Kitakallion alla, ja tämä pieni avain herättää sen kokonaan. Mutta ensin...
+@df532ccc Olet kulkenut näin pitkän matkan vain hukkuaksesi.
+@e120e573 Hhh... Vahvoja. Vahvempia kuin sääntökunta ansaitsee...
+@1fab3209 Yhdentekevää. Avain on minun. Ja Kita on NÄLKÄINEN!
+@06b9d671 Hask ja hänen akoluuttinsa syöksyvät mustaan veteen ja katoavat.
+@a68761df Jossain idässä kivi hankaa kiveä vasten. Käytävä on auennut.
+@ac58a81c Wren! Sinä oikeasti tulit perääni. Reiästä AJASSA.
+@855593b8 Mummo pani minut lupaamaan, että tulen kotiin, jos kello soi. En oikein voinut mennä kotiin ilman sinua.
+@4b89ecdc Suloista. Tyhmää, mutta suloista.
+@8fbe3bdf Hän vei kompassini. Sen takia meidät imaistiin tänne. Se on lippumme kotiin. Lyön vinssini vetoa siitä.
+@57d445f5 Hask pakenee Kitakalliolle, Kellopyhäkköön. Nämä luolat kulkevat meren alitse sinne.
+@e29d2341 Hetkinen. Jos Gorrak rikkoo kellon ennen kuin se on ripustettu...
+@aa55574e ...niin se uppoaa. Ja makaa lahden pohjassa kuusisataa vuotta, kunnes eräs hyvin lahjakas insinööri nostaa sen.
+@0777ead4 Voi. Voi, tämä ei ole hyvä.
+@26256c20 Sitten pysäytämme hänet. Olen Sela, Vuoroveden sääntökunnasta.
+@af495237 Izzy Marrow. Insinööri, pelastaja, äskettäin panttivanki. Hauska tavata.
+@aa1a888b Vinkki: Koukkupudotus, Loistoaalto ja Höyrypurkaus ovat paritaitoja. Opettele oikeat yksittäiset taidot, niin ne ilmestyvät Taidot-valikkoon.
+@ccd1f89f Kellopyhäkkö
+@08e51bbd Kitakallio
+@072dafff Mestari Orin
+@697f9faf Anna minun hoitaa teitä vielä kerran. Sen nämä vanhat kädet vielä osaavat.
+@fa78ae4d Ryhmän HP ja MP palautuivat.
+@cc81ffdb Matkalaiset... varokaa. Hukkuneet tulivat ylös meritunneleita pitkin.
+@efb22b37 Kello riippuu, mutta sitä ei ole vielä vihitty. Siunaamattomana sen ääni on ontto. Sitä voidaan... käyttää.
+@3f63aa94 Veljeni pakenivat, kun vesi alkoi kiehua. Olen Orin, pyhäkön viimeinen vuoroseppä.
+@bdda4cb9 Sinäkö TEIT kellon? Valu, seos, resonanssikammiot... Minulla on niin paljon kysyttävää.
+@8e6814f3 Kysy, kun olemme selvinneet. Kas, anna kun hoidan haavasi.
+@f185d6b2 Kuule minua, Ontto! Hetkien kello riippuu siunaamattomana. Sen ääni on yhtä tyhjä kuin sinä!
+@a8c40de0 Hask! Seis!
+@cadbbfff Liian myöhäistä, lyhtypoika. Kuuntele...
+@c2cfb28c NOUSE, syvyyden Kita! Nouse ja AHMI!
+@c3363817 Kyllä... KYLLÄ! Ota kello! Ota-- hetkinen-- ei, ei MINUA--
+@5de59318 Söikö se juuri... hänet?
+@21318b0e Gorrak ahmii kaiken. Seuraavaksi se vie kellon, ellemme pysäytä sitä tähän!
+@a19912b5 Gorrak riuhtoo kuolinkouristuksissaan ja rysähtää kellon kehikkoa vasten...
+@35ff150f Ei... kello!
+@6c500b0f Se uppoaa...
+@727d2840 Lahteen. Juuri sinne, mistä sen löysimme.
+@bebb95fa Emme siis muuttaneet mitään. Katsoimme vain, kun se tapahtui.
+@b6763a05 Kuunnelkaa. Kuuletteko? Sen ääni... soi yhä veden alla.
+@816e7c3f Jokin kiiltää märillä kivillä siinä, missä Hask seisoi.
+@139bfa65 Kompassini! Se pyörii kuin hullu!
+@bbae0c0f Kaiku aukeaa. Kellon viimeinen ääni. Se kantaa teidät kotiin.
+@9b1349d9 Tule mukaan, Sela. Hukkuneet ovat yhä tuolla, ja olet nähnyt, mitä--
+@69c2b291 Paikkani on täällä, sääntökunnan luona, ja...
+@b019a960 ...Se vetää minuakin!
+@658e3d6c Vuorovesi laskee...
+@e356fd82 Vuosi 1206?
+@742cbf75 Olemme takaisin. Tuo on satama. Tunnistaisin tuon laiturin missä vain.
+@f7b8f4ee Missä sitten on kaikki muu? Missä kaupunki on?
+@4151ebc9 Vesi on noussut kaiken ylle...
+@5ca277cf Kello. Se ei soinut Saltmeren yllä kertaakaan. Kuusisataa vuotta ilman sitä, ja vuorovesi vain... nousi.
+@c6b80243 Majakka. Mummon lamppu... se on pimeä.
+@d684a8b7 Mummo...
+@7676695e Wren. Hetkien kello ei ollut ainoa.
+@a9cc6ab4 Vuorosepät takoivat viisi kelloa viidelle aikakaudelle. Jos yksi vaikeni, muut saattavat yhä soida. Jossakin. Joskus.
+@c06a7c4a Kompassin neula liikkuu. Se osoittaa... alas? Ei...
+@3d068484 Taaksepäin.
+@a76d1792 Sinne me sitten menemme.
+@3dc2f4a5 LUKU 1
+@361cb82c Hukkunut kello  -  päättyi
+@eecd6fae Voit tallentaa matkasi ennen kuin vuorovesi kantaa sinut eteenpäin.
+@42f3ffe6 Luku 2 odottaa. Jos tallensit matkasi, valitse alkuruudulla Jatka, niin tarina jatkuu juuri tästä.
+@3ac2efec LUKU 2
+@73d08070 Hiilloskello
+@2cad52b7 Kompassi osoittaa taaksepäin. Kauemmas kuin kukaan heistä on koskaan kuvitellut.
+@8e65571d Mainiota! Paikoillenne, kaikki!
+@ac8b3de0 Saltmeren kansalaiset! Kuusi vuosisataa sitten Hukkunut kello upposi juuri näihin vesiin.
+@0b49bc94 Tänään se palaa kotiin Marrow'n pelastusyhtiön ansiosta!
+@5766a2a7 Okei, okei, vinssi on kuuma! Kaikki kauemmas kaapeleista!
+@77f0220c Uuuuuuuh!
+@de4f9c7a Hah! Katsokaa sitä! Ei hiukkaakaan ruostetta. Dunmore, lukitse jarru ja--
+@19e24a11 ...Hups. Kompassi. Se hehkuu.
+@7014dea0 Soiko... soiko se juuri? Itsestään?
+@65ef0ef3 Izzy! Pois reunalta!
+@71051e5f En pysty! Se vetää kompassia! Se vetää MINUA!
+@1b1ea10e IZZY!
+# src/content/story/ch2.rs
+@cc370902 Au. Au. Minulla on hiekkaa paikoissa, joissa hiekkaa ei kuuluisi olla. Mustaa hiekkaa. Miksi hiekka on mustaa?
+@914f9266 Ja lämmintä. Maa on lämmin, Izzy.
+@05f82346 Katsokaa taivasta. Tuo ei ole pilveä. Se on savua.
+@6151ffe1 Kompassi lakkasi pyörimästä. Se osoittaa... vuorta. Ja hyrisee. Voiko kompassi hyristä?
+@1db03a34 Vuosi 88
+@ff1f3ed0 Hiillosten aikakausi
+@a522a643 Kahdeksankymmentäkahdeksan. Sääntökunnan vanhimmat kääröt tuskin ulottuvat näin kauas. Silloin ensimmäiset kellot tehtiin.
+@1801d3ca Sitten joku tällä saarella tekee sellaista juuri nyt.
+@b5a4e8ea Viisi kelloa. Viisi aikakautta. Viisi muuria vuorovettä vastaan...
+@002c28fc Etkö koskaan mieti, mitä ne pitävät ulkona? Tai mitä ne pitävät sisällä?
+@a02d4e4c Kuka siellä?
+@4de67434 Vesper
+@6be554f4 Vain kuuntelija. Kannat Kaikua, pieni vartija. Kuulen sen soivan sinussa tänne asti.
+@51ef8d7b Mene kotiin. Mitä ikinä luuletkin voivasi täällä korjata, se ei koskaan ollut sinun korjattavanasi.
+@41e67f10 ...Okei, eli taas pahaenteisiä muukalaisia. Mahtavaa. Ihanaa meille.
+@71549840 Hänen lyhtynsä ei pitänyt ääntä soidessaan. Tunsin sen hampaissani.
+@099adbc1 Idässä nousee savua kylästä. Etsitään ihmisiä, jotka eivät katoa.
+@e70f55d9 Emberhold
+@e3d9e1f4 Vuosi 88 - Hiillosten aikakausi
+@01fb2015 Vinkki: Hiillosolennot eivät välitä tulesta, mutta vihaavat vuorovettä. Selan vuorovesitaika auttaa täällä.
+@a0e74f61 Cinderfall
+@c9d02449 Ahjokansan kylä
+@65f1119a Katsokaa noita savupiippuja. Jokainen talo täällä on paja. Taidan olla rakastunut.
+@a3d1696f Kaikki tuijottavat isoa salia kadun päässä.
+@f251f575 Ahjovartija
+@8714ea2e Tie Tuhkaerämaahan on suljettu. Siitä asti kun harmaa nainen tuli, koirat siellä ovat sekaisin.
+@66cb1bfb Jos sinulla on asiaa vuorelle, puhu ensin Ahjoäidille.
+@de1e4049 Ahjoäitikö lähetti teidät? Menkää sitten, ja tuli suojelkoon teitä. Varokaa koiria.
+@9fd480d0 Kukaan ei mene pohjoiseen ilman Ahjoäidin lupaa.
+@731c8808 Brann
+@3e775980 Tuletteko te merestä? Äiti sanoo, ettei merestä tule mitään hyvää. Paitsi kalaa. Ja ehkä te.
+@a3d6390a Vanha Liesi
+@15dafdcf Kahdeksankymmentä talvea olen pitänyt tämän kylän tulia. En ole koskaan nähnyt vuorta näin vihaisena.
+@22ad6cef Ahjoäiti aikoo valaa Suuren kellon Upokkaassa. Jotkut sanovat, ettei vuori halua luopua sydämestään.
+@813ddd3f Valaja Dagny
+@32164e6c Valoimme ensimmäisen kellomme viime keväänä. Se halkesi. Ahjoäidin mukaan tämä laulaa tuhat vuotta.
+@fd75a0ec Valaja Ulla
+@53fe057d Kello, joka laulaa pimeyden takaisin? Haluan vain, että se valmistuu, jotta pääsen nukkumaan. Kaksitoista päivää olemme syöttäneet sitä uunia.
+@d558a5a3 Ovi tuntuu lämpimältä. Sisällä joku takoo tahdissa.
+@0daea41e Ei vettä: kaivo on täynnä hitaita, hehkuvia hiillosta. Kylän tulet sytytetään siitä.
+@ab73eecf Ullan sisko
+@9f6e137d Voiteita palovammoihin ja juomia kuumuuteen. Ostatko vai hikoiletko vain?
+@8f7ba624 Seppä Torvi
+@f1adf760 Obsidiaaniteriä, tulenkestävää kudosta. Ahjoäidin omia malleja.
+@3f782193 Liedenvartija
+@21c966a6 Lepäätkö liedellä? Kaksikymmentä markkaa, niin pidän hiillokset hehkumassa koko yön.
+@42e8b461 Kuten haluat.
+@20a1b00b Ahjosali
+@cae07c2a Valaja Halm
+@9b849208 Suuri muotti on Upokkaassa, vuoren alla. Emme voi valaa ilman sydäntulta.
+@c25a9489 Suuri alasin, tuhannen vasaraniskun arpeuttama. Vielä lämmin.
+@ac9735b0 Kael
+@113dd3a4 Upokas on vuoren alla, Tuhkaerämaan ja Ahjon syvyyksien takana. Tuokaa sydäntuli takaisin.
+@7940db2e Ja levätkää täällä ennen lähtöä. Väsynyt käsi lyö vinon iskun.
+@7672f6b6 Menkää sitten. Vuori ei odota.
+@ebdce637 Muukalaisia. Salissani. Yllään... onko tuo takki, jossa on seitsemän taskua?
+@08628c5f Yhdeksän. Kaksi on salaisia.
+@aab3156d Hah! Pidän hänestä. Olen Kael, Cinderfallin Ahjoäiti. Puhukaa nopeasti. Pelastan juuri maailmaa.
+@8d53181a Kello. Valatte kelloa pidättelemään Onttoa vuorovettä.
+@3f317819 ...Harva tuntee tuon nimen. Harvempi sanoo sen ääneen. Kuka teidät lähetti?
+@24df5069 Ei kukaan, Ahjoäiti. Tulemme aikakausilta, joita kellonne suojelee. Yksi niistä kelloista on jo langennut.
+@75f88634 ...Te olette tulevaisuudesta.
+@59faaeb4 Saltmeresta. Kahdentoistasadan vuoden päästä. Kello upposi, ja meri nieli kaiken.
+@2ec368ec Hm. Ja minä kun luulin, että minulla on huono viikko.
+@6c60395c Kuunnelkaa. Kello on pronssia, tinaa ja merisuolaa, totta. Mutta sen ääni tulee sydäntulesta: elävästä liekistä syvästä ahjosta, Upokkaasta.
+@378393f9 Kolme päivää sitten harmaa nainen tuli alas vuorelta. Siitä lähtien Upokas on kiehunut, ja erämaan koirat jahtaavat jokaista tiellä kulkijaa.
+@47266f81 Harmaa takki, hopeiset hiukset, surulliset silmät, lyhty, joka soi äänettä?
+@8652ceb7 ...Olette siis tavanneet Vesperin.
+@e1315455 Hän tuli saliini. Pyysi hyvin kohteliaasti, etten saattaisi kelloa valmiiksi. Sanoi, että Ontto on ”vain lepoa”. Heitin hänet ulos. Sitten vuori heräsi.
+@d3f8cd74 Kansani ei voi taistella sitä vastaan, mitä tuolla alhaalla on. Jos tulitte koko tämän matkan pelastamaan kellon... pelastakaa tämä.
+@35f7f760 Tuomme teille sydäntulen.
+@b69c5df4 Hyvä. Pohjoinen tie on teille auki. Ja tässä, omasta ahjostani.
+@27215bdd Saatu: 3 Superrohtoa ja Hehkuamuletti.
+@dae6045b Tuhkaerämaa
+@1a90ac09 Tuo ei ole koira. Tuo on koiran painajainen.
+@de2479c3 Hiillokset silminä... sille on syötetty jotakin. Jotakin onttoa.
+@54e651a5 Heikko, äänetön kilahdus leijuu savussa. Pedon pää kääntyy sitä kohti, sitten sinua kohti.
+@e3264ccd Se... muuttuu tuhkaksi. Kuin se ei olisi koskaan ollut elossakaan.
+@abed9131 Hän muovasi sen vuoren vihasta. Vesper ei vain katsele. Hän taistelee meitä vastaan.
+@7a76a1ba Ahjon syvyydet ovat idässä. Mennään, ennen kuin hän tekee isomman.
+@be6a5ef2 Ahjon syvyydet
+@3bcd8ee1 Laavajokia. Kivisiltoja. Nolla kaidetta. Hyvin autenttista.
+@3bc2f17f LUKU 3
+@91ab0017 Huurrekello
+@94e44783 Kuunnelkaa, miten se laulaa! Tuhat vuotta, sanoin. Pidän sen siitä kiinni.
+@1efab43b Tulitte kuitenkin. Tietysti tulitte. Vartijat tulevat aina.
+@fb09df1e Astu pois muotin luota, Vesper.
+@3f459f84 Tiedätkö, mitä kello tekee, Wren Halloway? Se pitää aallon ilmassa. Ikuisesti. Se ei koskaan anna sen laskea.
+@e4308cbd Jokainen pelastamasi aikakausi on pidätetty henkäys. Olen nähnyt, missä henkäys loppuu. Siellä on kylmää, ja pitkää, ja hyvin yksinäistä.
+@ae588644 Miksi sitten et anna noiden aikakausien ihmisten valita?
+@990910f7 Koska he valitsevat aina yhden päivän lisää. Ja vielä yhden. Ja sitten he jäätyvät pimeässä, yhä valiten.
+@72875ce0 Olen pahoillani. Todella olen. Mutta vuori pitää sydämensä.
+@3834e1d9 Laavasta nousee jotain! Jotain ISOA!
+@e4b18849 Pyraxis, vuoren lohikäärme. Vanhojen laulujen mukaan se nukkuu jokaisen maailman ahjon alla.
+@4c161631 Laitetaan se sitten takaisin nukkumaan!
+@c60804c3 Pyraxis vajoaa takaisin laavaan pitkän, väräjävän huokauksen saattelemana. Siinä, mihin se kaatui, järvi hehkuu valkokultaisena.
+@54e8c176 Sydäntuli... lohikäärme piti sitä hallussaan.
+@01ca916b Keräsit sydäntulen. Se kehrää kuin auringonnoususta tehty kissa.
+@a5ec815d Tunsimme kylässä, kun vuori hiljeni. Te teitte sen, te hullut, ihanat muukalaiset!
+@71bf73f0 Nyt. Kaikki muotille! Sydäntuli sisään! Palkeet! PALKEET!
+@9999d542 Hiilloskello. Ensimmäinen viidestä. Kuuletteko? Se ei soi. Se KARJUU.
+@c6f77565 Wren! Kompassi! Se heiluu ympäri ja ympäri, ja nyt... se osoittaa eteenpäin. Kauas eteenpäin.
+@dd867072 Teidän aikanne ohi? Vuoden 1206 ohi?
+@ac83b82d Paljon ohi. Mitä siellä onkaan, se kutsuu kovemmin kuin mikään.
+@40feeee0 Menkää sitten. Kellot puhuvat toisilleen, isoäitini tapasi sanoa. Ehkä meidän kellomme voi auttaa teidän kelloanne.
+@a66c3a83 Ja jos näette sen harmaan naisen vielä...
+@6e306a3b Kertokaa hänelle, ettei Cinderfallin ahjokansa lepää. Me pidämme taukoja.
+@cf1247da Kael painoi Wrenin käteen 1500 markkaa. ”Matkaa varten. Minne ikinä se viekin.”
+@341972a8 Kellon ääni avaa Kaiun. Se on tiemme eteenpäin.
+@de8fdcd2 Kiitos, Ahjoäiti.
+@8525f341 Kiitos SINULLE, vartija. Menkää nyt, ennen kuin panen teidät kaikki töihin.
+@18e0ba0c Hiilloskello  -  päättyi
+# src/content/story/ch3.rs
+@bb324d54 K-k-kylmä! Okei! Tulivuoresta jäätikölle! Kukaan ei varoittanut jäätiköstä!
+@d480d6b5 Seisomme meren päällä. Se on jäätynyt umpeen niin kauas kuin näen.
+@f08f9c6e ...Izzy. Katso jäätä. Jalkojesi alla.
+@cf0527fb Tuo on katto. Nuo ovat kattoja. Tuo on Lokin & Ankkurin tuuliviiri.
+@a4e71ea5 Ja tuo on majakka. Mummon majakka. Jäätyneenä lahteen.
+@fef560be Vuosi 1650
+@a4d59e52 Huurteen aikakausi
+@ed421645 Saltmere. Neljäsataa vuotta tulvan jälkeen. Meri nousi... ja sitten se jäätyi.
+@6d056bb4 Näin käy, jos epäonnistumme. Eikö? Tänne aikajana johtaa.
+@3427a5a6 Sitten emme epäonnistu.
+@2c8447e6 Lahden takaa idästä nousee savua. Joku asuu täällä yhä.
+@6f58add1 Kompassikin osoittaa sinne. Ja se tärisee. Kuin se pelkäisi.
+@0c299abb Jäätynyt lahti
+@7f8f2a00 Vuosi 1650 - Huurteen aikakausi
+@ddf014fd Vinkki: Huurreolennot pelkäävät tulta. Izzyn Termiitti ja Välähdyspommi sulattavat tien.
+@f172d7ed Saltmeren majakka, jäässä parveen asti. Suuri lamppu huipulla on pimeä.
+@6ea3b22b Mummo sanoi aina, että lamppu on tornia vanhempi. Vanhempi kuin mikään.
+@336bf314 Jään alla ikkuna. Sen takana keittiön pöytä yhä katettuna illalliselle, neljänsadan vuoden takaa.
+@1b19d7ee Rimehaven
+@b41a875b Jäätyneen meren viimeinen kaupunki
+@5bf15317 Höyryputkia! Kattiloita! Joku täällä ymmärtää paineventtiileitä. Saatan itkeä.
+@9da1b9e6 Torni keskellä... siellä ylhäällä on kello. Tunnen sen. Se kuulostaa väsyneeltä.
+@b8198c4f Portinvartija
+@a95662ba Jäätikkösola on suljettu professorin käskystä. Kuoron automaatit vaanivat solassa. Ei poikkeuksia.
+@dadb705f Tornin vartija
+@f630e41c Tapuli on vain kelloseppiä varten. Eikä meillä ole ollut oikeaa kelloseppää kahteenkymmeneen vuoteen.
+@0a2c6c99 Professori takasi teidät. Jäätikkösola on idässä. Älkää pysähtykö siellä; kylmä pääsee sisään, kun pysähtyy.
+@1587dc43 Itäportti on suljettu. Puhukaa professori Marrow'lle pajalla, jos teillä on asiaa ulos.
+@a16c4425 Kuuletko tuon voihkinan? Se on Huurrekello. Haljennut keskeltä. Joka talvi se laulaa vähän hiljempaa.
+@d7479eed Pim
+@5703d30a En ole koskaan nähnyt aurinkoa muuna kuin harmaana. Ukki sanoo, että se oli ennen keltainen. Luulen, että hän keksii.
+@d0ee6afe Hiilimies Ivo
+@a3a0a562 Kello estää syvän kylmän pääsemästä kaupunkiin. Kun se lakkaa... no. Katso lahtea.
+@b7168723 Ompelija Rue
+@e0bab1f4 Huurrekuoro. Koneita, jotka kävelevät lumesta virsiä laulaen. Ne varastavat kellohiiltä. Kuka lähettää koneita varastamaan hiiltä?
+@816c3593 Vanha Gerta
+@b859d438 Isoäitini kertoi naisesta, joka sai kellon laulamaan kuin kesä. Kelloseppä. Vesper oli hänen nimensä.
+@273424ff Hän käveli eräänä talvena lumeen eikä koskaan palannut. Kello on kuollut siitä asti.
+@744dd082 Raskas ovi, reunat huovutettu vetoa vastaan. Sisällä perhe laulaa pysyäkseen lämpimänä.
+@b225b457 Muonittaja
+@852410e2 Kuumia rohtoja, vuorovettä, juhlakakkuja. Juhlia meillä ei enää ole, mutta resepti säilyi.
+@06997622 Asemestari
+@1044fb14 Turkkipanssareita ja Marrow'n kaarikiväärejä. Professorin malleja. Kalliita, mutta niin on jäätyminenkin.
+@4936febe Kattilakulman majatalo: vuode putkien vieressä, 40 markkaa. Kaupungin lämpimin huone.
+@5f877734 Älkää jäätykö siellä.
+@cfab53f4 Hyrisevä kone messingistä ja huurrelasista. Lapussa lukee: ÄLÄ KOSKE (TÄMÄ TARKOITTAA SINUA, PIM).
+@659c3fb3 Kelloseppien tekstejä käsin kopioituina. Yhden selässä lukee: ”Vuoroseppien koneet ja niiden sydämet, kirj. I. Marrow, V:n mukaan.”
+@cca098fc Ilse
+@f5a607cd Kellosydän on paikallaan. Ylös tapuliin! Haluan kuulla sen laulavan, ennen kuin uskon.
+@3119dd6a Koneistoholvi on Jäätikkösolan takana. Kellosydän on vanhassa koneessa sen keskellä.
+@2b1cc5fd Levättekö ennen lähtöä? Putkeni ovat lämpimiä ja sohvani puree vain vähän.
+@81b54008 Menkää sitten! Ja varokaa Kuoroa.
+@5e3963fc Ovi kiinni! Lämpö! Kallis, kallis lämpö! ...Keitä te kolme olette? Olette pukeutuneet kevääseen.
+@86f3daf3 Öh. Hei. Olen Izzy. Tuo on Wren, tuo on Sela. Olemme... matkalaisia.
+@e562d90f Professori Ilse Marrow. Rimehavenin insinööri, kattiloiden vartija ja syy siihen, ettei tämä kaupunki ole jäätynyt umpeen.
+@9d1d2a33 Marrow?! Niin kuin Marrow'n pelastusyhtiö? Niin kuin Saltmere?
+@abd0a2b7 Niin kuin suku, joka rakensi puolet tämän kaupungin putkista. Perustajamme nosti jotakin vanhasta lahdesta, niin suvun tarinat kertovat.
+@4e3f6418 ...Se olin minä. Se oli kirjaimellisesti viime viikolla. Minulle.
+@5dbc80ef ...Hm. Selitä.
+@29acebbf Izzy selittää. Ilse kuuntelee keskeyttämättä ja naputtaa messinkisormillaan pöytää.
+@4d723cc5 Aikamatkustusta. Kaikukulkua. Viisi kelloa. Hyvä on. Olen nähnyt Kuoron kävelevän ulos lumimyrskystä. Uskon mitä tahansa kahdesti.
+@cc794aa1 Ongelmani on tämä. Huurrekello on haljennut. Sen kellosydän, ydin joka pitää sen laulamassa, on palanut loppuun.
+@a41b2dca Toinen on vanhassa vuoroseppien koneessa jäätikön alla. Koneistoholvissa. Kukaan sitä hakemaan lähtenyt ei ole palannut. Kuoro vartioi sitä.
+@ab109b76 Sitten haemme sen.
+@fc553924 Noin vain?
+@3e8b4423 Olemme jo kulkeneet tulen läpi kellon vuoksi, professori. Kyllä me lumenkin läpi kuljemme.
+@db5f3f20 ...Hah. Vanha opettajani puhui noin. Ennen kuin hän luovutti.
+@66d110cf Käsken portinvartijan päästää teidät läpi. Jäätikkösola on kaupungin itäpuolella.
+@57ae99a4 Saatu: 2 Megarohtoa ja Huurresormus.
+@568e143e Ai niin, Izzy? Jousipyssysi on koottu kalastussiimalla. Ota tämä, ennen kuin pyörryn.
+@23bc892a Saatu: Kaarikivääri!
+@2f3a1707 Jäätikkösola
+@b1938a13 Tuo lohkare nousi juuri seisomaan.
+@be6e7800 Solan vanha vartija, veistetty itse jäätiköstä. Joku on vetänyt sen taas käyntiin.
+@c53d64e2 Jostakin jään sisältä kuuluu hidas virsi, jota kukaan ei laula.
+@c53e49e4 Holvi on aivan edessä. Jatketaan. Kylmä pääsee sisään, kun pysähtyy.
+@0f53600c Koneistoholvi
+@e7885702 Vuoroseppien kone. Talon kokoisia rattaita, ja kaikki pyörii yhä kuka ties kuinka kauan.
+@3615efe4 Ja laulaa. Kuunnelkaa putkia. Se on sama virsi, jonka kuulimme solassa.
+@815f91c4 Vesperin päiväkirja on auki siellä, mihin jätit sen.
+@0bf527d4 Jäätyneeseen rattaaseen kiilautunut nahkakantinen päiväkirja. Sisällä nimi: ”Vesper, Rimehavenin kelloseppä”.
+@ccd4b1e8 ”Talvi 1628. Kello horjui yhden yön. Yhden yön. Kylmä tuli seinien läpi.”
+@5413fe08 ”Lysa nukkui. Hänellä oli aina kylmä, tytölläni. Aamulla hän oli niin hiljainen.”
+@f6357048 ”Talvi 1629. Olen oppinut kulkemaan Kaikua. Jokainen aikakausi on samanlainen: he rakentavat kelloja, pidättävät henkeään, odottavat.”
+@00eebe1a ”Kukaan ei koskaan kysy, mitä tapahtuu, kun henkäys loppuu. Minä olen nähnyt sen. Se on tämä kaupunki. Se on tyttäreni.”
+@1cacda93 ”Parempi, että vuorovesi laskee hellästi, kaikkialla, kerralla. Ketään ei jätetä kylmään. Ei enää koskaan.”
+@c65dc571 ...Hän menetti lapsensa kylmälle. Ja päätti, ettei kenenkään pitäisi joutua pitämään kiinni.
+@06adaf9a Hän on oikeassa siinä, että se sattuu. Hän on väärässä siinä, mitä sille pitäisi tehdä.
+@37e68989 Näytetään tämä Ilselle. Hän ansaitsee tietää, mitä opettajalle tapahtui.
+@a734a967 Koneen sydämessä, messingin sylissä, hitaasti pyörivä valopallo: kellosydän.
+@70f59277 Otit kellosydämen.
+@8efa3414 Ja koko kone pysähtyi. Voi. Voi, tuo on huono ääni.
+@82d78400 Jokin liikkuu yllämme. Jokin valtava. Matkalla kaupunkiin.
+@a9469bea Kuoro tietää, että se on meillä. Takaisin Rimehaveniin, heti!
+@2ae2497b Te teitte sen! Te oikeasti... onko tuo aito? Antakaa tänne, antakaa TÄNNE!
+@577f3df0 Ilse. Ennen sitä. Sinun pitäisi lukea tämä.
+@c5cf4303 Ilse lukee Vesperin päiväkirjan. Pitkään aikaan hän ei sano mitään.
+@d4ecff1d ...Lysa. Hän ei koskaan kertonut. Kaksikymmentä vuotta, eikä hän koskaan kertonut, miksi lähti.
+@08ea955f Hän opetti minulle kaiken. Miten kello viritetään. Miten kaupunki pidetään lämpimänä. Ja sitten hän käveli lumeen.
+@4c6423bb No. Hän opetti minut tarpeeksi hyvin, että saan työn valmiiksi ilman häntä.
+@c9d8e237 Huurrevartija
+@55eef019 Professori! Jokin kiipeää tapuliin! Jokin jäästä ja raudasta tehty!
+@d7999e7f Huurrekolossi. Hänen vanha projektinsa. Hän vannoi romuttaneensa sen.
+@8e330f0e Minä asennan kellosydämen. Te kolme, pitäkää tuo otus loitolla kellostani. Torni on teille auki!
+@38c2ecc6 LUKU 4
+@4b707771 Ontto vuorovesi
+@7db3ab4a Ilse asentaa kellosydäntä alhaalla. Meidän pitää vain pitää tämä taso!
+@eee22d8d Jäätynyt jättiläinen vetää itsensä rintavarustuksen yli: raudasta ja huurteesta tehty sotakone, joka laulaa Kuoron virttä kattilansa läpi.
+@08276130 Se menee kelloa kohti!
+@614f46d4 Ei niin kauan kuin me seisomme tässä!
+@a630e417 Kolossi kaatuu takaisin rintavarustuksen yli ja särkyy jäälle kaukana alhaalla.
+@096103df Kellosydän on paikallaan! Kauemmas. Se on nukkunut pitkään.
+@7a405b4b Huurrekello soi. Halkeama sen kyljessä hehkuu ja sulkeutuu.
+@d961a6ab Kuunnelkaa sitä... Kuin kesä. Aivan kuin tarinoissa.
+@4d00bff7 Kuin kesä. Niin. Minä sain sen ennen laulamaan noin.
+@7e1b6196 Mestari Vesper...
+@cb776ea3 Hei, Ilse. Sinä kasvoit. Korjasit kelloni. Tiesin, että korjaisit. Olit aina liian itsepäinen antamaan asioiden loppua.
+@a733a160 Luin päiväkirjasi. Lysasta.
+@7a3b0819 Silloin ymmärrät.
+@d780f506 En. En ymmärrä. Jätit kokonaisen kaupungin jäätymään, jotta kukaan ei jäätyisi. Se ei ole armoa. Se on surua, jolla on suunnitelma.
+@46a8382b Vesper. Jokaisen pelastamamme kellon puolesta ihmiset taistelivat. Kael. Ilse. Mummo. Et voi päättää kaikkien heidän puolestaan.
+@9baa0458 Jonkun on pakko. Ontto vuorovesi on kärsivällinen, vartija. Jokaisen korjaamasi kellon takana se odottaa. Lopulta kaikki, mitä rakastat, päättyy kylmään.
+@5888b2ba Menen sinne, mistä vuorovesi alkaa, ja annan sen laskea. Kerralla. Hellästi. Eikä ketään jätetä jälkeen, ei enää koskaan.
+@5186cbc6 Älkää seuratko minua. Pyydän.
+@9e15f6e3 Kompassi... se ei osoita mihinkään. Se osoittaa TUOHON.
+@6163d06b Onttoon. Ajan ulkopuolelle. Hän on mennyt lähteelle.
+@236ab05d Menkää sitten hänen peräänsä. Huurrekello yksin ei avaa tietä. Kellot puhuvat toisilleen. Tarvitsette toisen äänen.
+@a1505256 ...Mummon lamppu. Majakka lahdella. Lyhtykello.
+@04cf9fda Jäässä neljäsataa vuotta. Mutta kello muistaa. Soittakaa minun kelloani ja katsokaa, kuka vastaa.
+@4982512b Jäätyneen lahden toisella puolella, jäähän haudatun majakan huipulla, valo lepattaa. Kerran. Kahdesti. Ja pysyy.
+@43671fd9 Se vastaa.
+@3976b410 Menkää sitten. Tuokaa opettajani kotiin, jos voitte. Ja jos ette voi... pysäyttäkää hänet.
+@9e0bd52d Huurrekello  -  päättyi
+# src/content/story/ch4.rs
+@84b306c7 ...Ei ole taivasta. Ei merta. Vain... tämä.
+@61d80d11 Kompassi ei pyöri. Se ei osoita. Se on vain... paikallaan. Kuin pysähtynyt kello.
+@e67a56d6 Katsokaa tuonne. Tuo on katto Vanhasta Meresta. Ja majakan porras. Palasia kaikkialta.
+@a2433c28 Hetkiä, jotka Ontto on syönyt. Ne ajelehtivat tänne, kun mikään ei enää pidä niitä.
+@2ffb14e2 Ontto  -  ajan ulkopuolella
+@e00cfc3a Onko se vain minä, vai ovatko nuo... ihmisiä? Kalpeita. Kävelevät kuin muistelisivat, miten se tehdään.
+@218642e2 Kaikuja. Se, mitä jostakusta jää jäljelle, kun hänen hetkensä ovat poissa.
+@3e8ac6fb Etsitään sitten Vesper, ennen kuin kenestäkään ei ole mitään jäljellä.
+@ea52d42f Onton ranta
+@8f04682d Ajan ulkopuolella
+@683aadec Vinkki: Onton olennot ovat varjoa. Valo satuttaa niitä: Wrenin Lamppuisku, Izzyn Sähköverkko, kipinätaidot.
+@3b7d6ba4 Kaiku
+@c8caf85e ...oliko se tiistai? Aioin sanoa jotain. Jotain tärkeää. Se on ihan kielen...
+@df316c50 Minulla oli vene. Sininen. Tai vihreä. Tunnistaisin sen, jos näkisin. Oletko nähnyt venettä?
+@85533e42 Kauppiaan kaiku
+@7eb88bff Muistan myyneeni tavaraa. Jatkan sitä, kunnes muistan miksi.
+@8fff9ed9 Sepän kaiku
+@dcde845d Haarniskoja joka aikakaudelta. Kukaan täällä ei enää tarvitse niitä.
+@7277bf3f Mene vain, lamppupoika. Varo lokkeja. ...Täällä ei ole lokkeja, onhan?
+@dacba1e7 Mummo?!
+@a03b63f6 Wren? Sinäkö siellä? Hassua. Leikkasin juuri sydäntä, ja sitten... kaikki hiljeni.
+@8a83dc3b Lamppu sammui, Wren. Kuusisataa vuotta ilman kelloa, ja vuorovesi vei kaupungin, ja sitten se vei valon.
+@4ea80cdd Tiedän. Näin sen. Minä korjaan sen, mummo.
+@fa81e8c3 Tietysti korjaat. Lupasit minulle, muistatko? Jos kello soi, tulisit suoraan kotiin.
+@efe03592 ...Yritän. Siinä vain kestää.
+@9bb4cb8f Hah! Isoisältäsi kesti yksitoista vuotta tulla kotiin yhdeltä kalareissulta. Hyvin sinä pärjäät.
+@471a8835 Kuuntele. Lamppu ei ollut koskaan pelkkä lamppu. Äitini kertoi. Se laulaa, omalla tavallaan. Kuin valosta tehty kello.
+@79f8dc1b Kun pääset perille, kuuntele sitä. Pidän sen palamassa niin kauan kuin jaksan.
+@ea9966fe Wren... hän haalistuu.
+@2cb583cc Mene kotiin, Wren. Tuo kaikki mukanasi.
+@482db53b Saatu: 2 Aamukastetta. Ne tuoksuvat mummon teeltä.
+@2119a1cc Kaikusalit
+@0a69395b Tie ylös on suljettu. Ei ole portaita, vain... hiljaisuutta.
+@63a2196f Suuri sali keskellä. Jokin kutsuu sieltä.
+@4153c28b Neljä ääntä soi hiljaisuudesta, heikkoina ja kaukaisina.
+@3fe96d6d ...Kellot puhuvat toisilleen. Isoäitini tapasi sanoa niin.
+@c26d2e76 ...Siunaamattomana sen ääni on ontto. Siunattuna se kantaa jokaisen aikakauden halki.
+@019639bb ...Soittakaa minun kelloani ja katsokaa, kuka vastaa.
+@23f9f44f ...valosta tehty kello.
+@1ac12f2b Jokainen kello, jota olemme koskettaneet. Ne kaikki kutsuvat, kaikki yhtä aikaa.
+@62d33ca3 Wren, kompassi! Se hehkuu. Me kaikki kolme... hyrisemme?
+@6ac34bbe Hiillos. Vuorovesi. Lyhty. Huurre. Ja me, kolmelta eri aikakaudelta, samassa paikassa.
+@d7739c39 Vastataan niille sitten. Yhdessä.
+@6829ba34 Wren, Izzy ja Sela oppivat kolmoistaidon ”Aikojen vuorovesi”!
+@ebe23c06 Vinkki: kun kaikkien kolmen sankarin mittarit ovat täynnä, valitse Aikojen vuorovesi Taidot-valikosta.
+@7d8024ca Jossain pohjoisessa valoportaat avautuvat pimeyteen.
+@076c4161 Onton torni
+@a97bf134 Seurasitte minua. Jopa tänne.
+@3423f97f Pyysit, ettemme seuraisi. Emme ole kovin hyviä tottelemaan.
+@ee11eea8 Katsokaa sitä. Aamunkello. Koskaan valamaton, koskaan soimaton. Se riippuu täällä kaiken alussa ja odottaa, että jokainen aikakausi laulaa yhtä aikaa.
+@1d540ba7 Jos se ei koskaan soi, Ontto vuorovesi laskee. Kaikkialla. Ei enää kylmää, ei enää odottamista, ei enää menettämistä.
+@62bdece4 Ei enää mitään! Se ei ole rauhaa, Vesper, se on vain... ei mitään!
+@c0ed1661 Ei mikään ei satu.
+@47c48315 Ei kivikään. Mutta en vaihtaisi sydäntäni kiveen.
+@dc401d9c ...Lysa sanoi ennen niin. Että hän olisi mieluummin kylmissään ja täällä kuin lämmin ja poissa.
+@3ab9e35e Olen pahoillani. En voi enää kääntyä takaisin. Olen tullut liian pitkälle.
+@ec588320 Jos haluatte kellon soivan... ottakaa se minulta.
+@1e64c97f Hh... Taistelette kuin ihmiset, joilla on jonnekin kiire.
+@fc159e5f Niin onkin. Ja niin on sinullakin. Ilse odottaa. Kokonainen kaupunki odottaa.
+@5295a409 Vesperin lyhty halkeaa. Sen äänetön lyönti lakkaa, ja pimeys tason ympärillä alkaa liikkua.
+@b82b7d01 Ei... lyhty pidätteli sitä. Minä pidättelin sitä. Vuorovesi, se...
+@6683bf6f ...NIIN MONTA HETKEÄ...  NIIN MONTA KELLOA...  KAIKKI NE... MINUN...
+@649bb109 Ontto vuorovesi. Ei lainkaan vuorovesi. Se on elossa. Se on nälkäinen.
+@70c200e7 Se ei halunnut lepoa sen enempää kuin tuli haluaa lepoa. Minä ruokin sitä. Kaksikymmentä vuotta. Olen pahoillani. Niin pahoillani.
+@486954a3 Tässä. Lyhtyni viimeinen valo. Ottakaa se.
+@9bc2d349 Pehmeä violetti valo huuhtoo ryhmän ylitse. HP ja MP palautuivat täysin.
+@9544d44c Auta sitten meitä näännyttämään se. Izzy! Sela! Kaikki mitä meillä on!
+@abb76330 Joka tasku! Salaisetkin!
+@6df37734 Ontto vuorovesi murtuu tasoa vasten ja vetäytyy ulvoen pimeyteen kaiken alle.
+@ccc7711f Se perääntyy. Se ei pysy poissa. Ei koskaan pysy. Ellei...
+@e904cf6b Ellei joku jää soittamaan Aamunkelloa. Joka aamu, joka aikakaudella. Ikuisesti.
+@ea9c7b2a Vesper...
+@f6d46ff5 Yritin kaksikymmentä vuotta lopettaa ajan. Anna minun käyttää loppuaika sen vartioimiseen.
+@92b75ad9 Kertokaa Ilselle... kertokaa, että olen hänestä ylpeä. Ja että se kuulostaa kesältä.
+@827e7c98 Kuunnelkaa nyt. Kaikki. Kuunnelkaa kelloja.
+@9c5274d9 Soittakaa sitä, väki! KOVEMPAA!
+@57d715da Hetkien kello... vihdoin siunattu.
+@e6e1d912 Sytytä lamppu, Wren.
+@17e9d2e3 Kuin kesä...
+@34b5b8b7 Ja ensimmäistä kertaa ennen ensimmäistä aikakautta Aamunkello soi.
+@b0f68da2 Vuorovesi nousee.
+@325874e0 Vuorovesi laskee.
+@6de74dbd Ja tällä kertaa se kantaa kaikki kotiin.
+@fd33fb3c Vuosi 1206 - juhlapäivä
+@53b00aa0 ...Lokkeja. Oikeita, kamalia, kirkuvia lokkeja. En ole ikinä ollut näin iloinen kuullessani lokkeja.
+@4f01ffe8 Kaupunki on siellä. Koko kaupunki. Ja satama täynnä veneitä.
+@b2b05909 Wren? Siinä sinä olet! Koko kaupunki on ollut satamassa auringonnoususta asti. Minne ihmeeseen sinä jouduit?
+@0210533e Mummo!
+@a46b3f1e Uh! Mitä tämä on? Olit poissa vain aamupäivän!
+@27a130b0 ...Se tuntui pidemmältä.
+@03d4ccc0 Hm. Näytät vanhemmalta. Pidemmältä. Surullisemmalta silmistä ja onnellisemmalta kaikkialta muualta.
+@9833428c Kello soi, eikö soinutkin? Tuolla lahdella. Kuulin sen tänne asti. Ja lamppu lauloi vastaan. Se ei ole ikinä tehnyt niin.
+@53a7493a Tulin suoraan kotiin, mummo. Niin kuin lupasin. Valitsin vain... pitkän reitin.
+@7518ca99 No. Olet tässä. Lupaus on pidetty.
+@633ed8e3 Wren.
+@087aace8 Vesillä avautuu pehmeä sininen valo: Kaiku, odottamassa.
+@5888233f Kellot kutsuvat minua takaisin. Aikakauteni tarvitsee papittarensa. Sääntökunta, Vanha Mere, Thessaly... he ovat kaikki yhä siellä meidän ansiostamme.
+@be2de8d1 Voisit jäädä! Meillä on piirakkaa! Meillä on NIIN paljon piirakoita, Sela.
+@1f9b72c8 Syö sitten yksi minun puolestani. Joka juhlapäivä.
+@1974dbc2 Näemmekö sinua enää koskaan?
+@ebff44e1 Kuusisataa vuotta on pitkä aika. Mutta vuorovesi muistaa. Ja niin muistan minäkin.
+@ded2e05f Kiitos, teille molemmille. Siitä, että putositte taivaalta pyhäkkööni. Lähinnä märkinä.
+@e973c2e2 ...Hän ei ottanut yhtään piirakkaa.
+@918fb8e0 Tule. Pormestari harjoittelee varmaan yhä puhettaan.
+@e0397deb Voi, harjoittelee. Menkää vain, molemmat. Minä pidän lampun palamassa.
+@48b6652f Muutamaa viikkoa myöhemmin, vanhan Vuorovesipyhäkön raunioilla...
+@16b61ebe ...Wren löytää kiveen kaiverrettuja sanoja, kuudensadan vuoden pehmeiksi kuluttamia:
+@ffe7e5ff ”Vuorovesi muistaa. Niin muistan minäkin.”
+@e45ceefd - S.
+@331f8524 Mene vain, lamppupoika. Juhlat eivät odota.
+
+# src/content/story/side.rs
+@7f1fa3ec Ahjokansan saari
+@c8f278a8 Jäätynyt rannikko
+@72428c6d Kaikki, minkä yli kävelimme Saltmeressa... lumen alle haudattuna.
+@acc8b62c Ontto meri
+@5b835fb8 Kiertävä kauppias
+@8da5c8aa Eksyksissä Levämetsässä? Niin minäkin! Yksitoista vuotta. Kauppa käy loistavasti. Kukaan muu ei myy täällä mitään.
+@1897600e Luolan suu kimaltelee mustaa lasia. Sisällä jokin naksuu kuin tuhat pikkuruista vasaraa.
+@14d7467c Ei mitään syytä mennä tonkimaan sinne. ...Vielä.
+@9b6e3fb5 Hilde
+@ccb8fba4 Hän puhuu jo palaamisesta hakemaan lisää lasia. Sidon hänet alasimeen kiinni.
+@d5b25df5 Toitte hänet kotiin. Te todella toitte tyttöni kotiin.
+@938a950d Olen seppä, en runoilija. Joten tässä: parasta mitä minulla on, ja jokainen markka kukkarostani.
+@7b87f3fa Saatu: 2 Elämänhiillosta ja 1200 markkaa.
+@606db185 Lasiluola on kaakossa, rannikolla laavajoen takana. Olkaa kilttejä, pitäkää kiirettä.
+@55d47dd3 Te olette ne vieraat, jotka puhuivat Ahjoäidin kanssa. Pyydän, tarvitsen apua, eikä kukaan täältä suostu lähtemään.
+@4b773185 Tyttäreni Sigrun lähti kaksi päivää sitten Lasiluolaan keräämään obsidiaania ensimmäiseen teräänsä.
+@83c609e7 Hän ei palannut. Sepät sanovat, että luolassa asuu Matriarkka. Jotain suurta. Jotain, joka pitää sen, minkä nappaa.
+@1d5e03da Etsittekö hänet?
+@de386cf4 Me löydämme hänet.
+@abadb16b Luola on kylän kaakkoispuolella, rannikolla. Tuli teitä varjelkoon.
+@d8380fd4 ...Ymmärrän. Kaikilla on omat tulensa hoidettavana.
+@e287bd43 Sigrun
+@ec9dc0a3 Matriarkka kehräsi minut lasilankoihin. Aika kaunista, oikeastaan. Jos ei välitä kirkumisesta. Minun.
+@a1cdae29 Otin talteen sirpaleen sen selästä. Kun minusta tulee oikea seppä, teen siitä jotain sen arvoista.
+@c2099516 Lasiluola
+@458fe712 Jokainen seinä on peili. Jokaisessa peilissä olen minä. Liikaa Izzyjä.
+@434bac84 Haloo?! Onko siellä joku? Älkää koskeko lankoihin, ne helisevät kun niihin koskee, ja sitten SE tulee...
+@9ce31305 Liian myöhäistä. Hänen takanaan!
+@fdc4e753 Lasijalkoja avautuu pimeästä, yksi toisensa ja kolmannen perään.
+@2c128550 Te... te rikoitte sen. Se on nyt pelkkää lasia.
+@f9b120a8 Äitisi lähetti meidät. Viedään sinut kotiin.
+@73afd4f5 Äitikö lähetti teidät? Voi, olen niin pulassa.
+@b1fa9490 Joo. Mutta se on sitä hyvää pulaa. Sitä, jossa ihmiset olivat huolissaan sinusta.
+@9c93ca62 Sigrun juoksi edeltä Cinderfalliin.
+@a0219864 Palkeenpolkija Arne
+@dde2f405 Tapoitteko tuhkakoiran? Sitten tie on auki! Vihdoin saan taas hiiltä erämaasta.
+@8d6a765e Kaksitoista päivää olen pumpannut näitä palkeita. Näen unta sihinästä. Huuuh. Huuuh.
+@257762d1 Tuhkarunoilija Edda
+@172e5c85 ”Vuori uneksii tulta, meri uneksii suolaa, ja me uneksimme kelloja.” ...Liikaa? Hion sitä vielä.
+@6030bddb Pikku Tova
+@a03fab6d Sigrun on takaisin! Hän sanoo, että te taistelitte LASIHÄMÄHÄKKIÄ vastaan. Minäkin haluan taistella lasihämähäkkiä vastaan.
+@ae153f44 Sigrun lupasi tuoda minulle kiiltävän kiven luolasta. Hän on ollut poissa ikuisuuden.
+@4915c079 Tähystäjä Ragna
+@7436224e Täältä näkee koko tulijoen. Isoisä sanoi, että laava virtasi ennen sinisenä. Luulen, että hän oli humalassa.
+@78a61a36 Vanhan tähystyspaikan luona on arkku. Kukaan ei ole avannut sitä vuosiin. Kenelläkään ei ole rohkeutta mennä niin lähelle laavaa.
+@a3345da2 Majakan ovi on sinetöity jalan paksuisella jäällä. Jostain korkealta kuuluu heikkoa, hidasta koputusta.
+@7d3e3026 Mummon ovi. Olen avannut sen tuhat kertaa. Nyt en saa sitä auki.
+@8eca301b Ehkä joku Rimehavenissa tietää tien sisään.
+@6fbaf15e Näin sen eilen illalla. Vanha lamppu lahdella palamassa! Ensimmäistä kertaa elämässäni.
+@b510be5d Isoisoisoäitini olisi itkenyt. Niin minäkin, vähän.
+@bb05fea5 Avain sopii majakan oveen, jos löydät sen jään alta. Majakka on lahdella, kaupungin länsipuolella.
+@d63844fa Ja hänen isoäitinsä ennen häntä oli majakanvartijan tyttö. Vanhasta Saltmeresta, ennen kuin meri nousi.
+@3c155319 Hän sanoi, että lamppu oli eräänlainen kello. Valosta tehty kello. Ja ettei vartija koskaan jättänyt sitä, ei edes jään tullessa.
+@e9207db4 ...Vartijan suku. Muistatko nimen?
+@a1302b28 Halloway. Kuten vanhassa laulussa. Miksi näytät tuolta, poika?
+@af1d7593 Se on minun nimeni.
+@9c9ceb96 ...Sitten tämä on sinun. Sitä on annettu sukupolvelta toiselle neljäsataa vuotta, Hallowayta odottaen.
+@0d80c04c Vanha Gerta antoi Wrenille rautaisen avaimen, niin kylmän että se polttaa.
+@f44b6ed0 Majakka on jäätyneellä lahdella. Mene katsomaan, mikä lamppua yhä vartioi.
+@c345e11d Portaat, jotka mummo nousi joka ilta. Jäässä. Kop... kop... Jokin on yhä tuolla ylhäällä.
+@cac5504c ...Oletko se sinä? Palaako vuorovesi kotiin? Pidin lampun... pidin sen niin kauan kuin pystyin...
+@c6748f92 Wren. Wren, se on aave. Aave, jolla on lyhty. Aion kirkua, kohteliaasti.
+@545852b6 Se on vartija. Katso takkia. Se on samaa öljykangasta kuin mummon takki.
+@80a2ba79 Ei. Ei... te ette ole vuorovesi. Te olette lisää pimeyden varkaita. Tekin haluatte sammuttaa lamppuni.
+@6c5a5685 Odota! Emme halua satuttaa sinua!
+@d964ba1e Viimeinen vartija
+@b26e94af KUKAAN EI KOSKE LAMPPUUN!
+@75803cac ...Ah. Taistelet kuin Halloway. Itsepäinen. Pelkkiä kyynärpäitä.
+@2c5e2ce2 Olen Wren Halloway. Odilen pojanpoika.
+@6cb9b45a Odilen... Hän sai siis sittenkin pojanpojan. Hyvä. Hyvä.
+@563b101e Olen niin väsynyt, poika. Neljäsataa vuotta sydämen leikkaamista, joka ei syty. Sytytätkö sen? Edes kerran?
+@c4425052 Wren iskee tulen. Suuri lamppu syttyy, rätisee... ja leimahtaa.
+@f9015746 Kas niin. Niin kuin ennen. Valosta tehty kello.
+@d27e9b45 Ota lyhtyni. Vartioi lamppua, vartija. Joka aikakaudella.
+@5bc596e1 Viimeinen vartija haalistuu valoon. Huurteisille kiville jää vain lyhty.
+@609ee153 Olen kunnossa. Hän ei ole enää yksin. Muuta vartija ei koskaan toivo.
+@4f55174e Kattilanhoitaja Mak
+@304893d8 Putket laulavat! Kuuletko? Kello on palannut, ja koko kaupunki on niin lämmin, että voi valittaa liiasta lämmöstä.
+@031cb96b Jokainen kaupungin putki kulkee Tapuliin. Kun kello heikkenee, putket kylmenevät. Tunnetko? Kylmä.
+@730ea1ba Vartiomies Oda
+@c5c26f2d Näitkö lahden eilen illalla? Vanha majakka palamassa! Väki sanoo sitä enteeksi.
+@64631972 Neljäkymmentä vuotta olen vahtinut jäätynyttä lahtea. Siellä ei liiku mikään paitsi Kuoro. Ja lumi. Ja lopulta minä.
+@9bc7d6fa Opettaja Lin
+@45badd3c Opetan lapsille vanhasta maailmasta. Merestä, joka liikkui. Lokeista. Kesästä.
+@3d8d9309 He luulevat, että keksin kaiken. Joinain päivinä minäkin luulen niin.
+@7c4e1559 Nilo
+@5e90b03d Majakan aave on poissa! Isoveli sanoo, että te MANASITTE sen. En tiedä mitä se tarkoittaa, mutta se kuulostaa siistiltä.
+@8620a521 Vanhassa majakassa on aave. Se koputtaa lasiin öisin. Kop. Kop. Veli sanoo, että se odottaa jotakuta.
+@0006d8b0 Pilkkijä Bram
+@a8d37407 Hakkaamme jäähän reikiä ja kalastamme sitä, mikä vielä uiskentelee vanhan Saltmeren alla. Enimmäkseen saappaita.
+@d3898858 Sain kerran ylös tuuliviirin. Lokin. Pidän sitä oveni päällä onnentuojana.
+@f5f20d8f Muistojen puutarha
+@cc5f1fd2 Kukkia. Ontossa. ...Nämä ovat hetkiä. Pieniä, onnellisia hetkiä, joita Ontto ei ole vielä ehtinyt syödä.
+@ef1eb0e5 Rannan kaiuilta puuttui palasia itsestään. Ehkä ne ovat täällä.
+@b55bd94a ...oliko se tiistai? Aioin sanoa jotain. Jotain tärkeää. Nimen. Se on ihan kielen...
+@0802a03a Tiistai. TIISTAI. Se oli tyttäreni nimi! Tiistai Marsh. Miten saatoin unohtaa... kiitos. Kiitos.
+@0c3af3e6 Sininen! Se oli sininen, valkoisella raidalla, ja nimesin sen Lokin hullutukseksi. Nyt muistan. Muistan meren.
+@da7a4c36 Äitini lauloi erästä laulua. Kolme säveltä. Kuulen tyhjän kohdan, jossa se oli.
+@5ba2cc5a ...La, la, laa. Siinä se. Se on hän. Voi, nyt voin lähteä. Vihdoin voin mennä kotiin.
+@e45067f5 Ei. Ei ei ei. Me tapoimme sinut. Kuusisataa vuotta sitten. Viime kuussa. Milloin ikinä!
+@53b9386d Kaiku. Ontto muistaa nälkänsä paremmin kuin mitään muuta.
+@94c41b5b Saadaan se sitten unohtamaan.
+@2fda6e39 Gorrakin kaiku purkautuu ajelehtivaksi valoksi. Jotain raskasta ja vanhaa jää jäljelle.
+@861a0174 Vuoroseppien merkki. Ensimmäiset kellontekijät kantoivat näitä. Se on lämmin.
+@2845f084 Wren ojentaa kadonneen hetken. Se leijuu hänen käsistään kuin lämmin henkäys.
+@48a26f8c Kaiku hymyilee ja on poissa. Jossain hetki sulkeutuu hiljaa kuin ovi.
+
+# src/content/data.rs
+@d7c1ee80 Fyysinen
+@e3f63371 Vuorovesi
+@cb9dde0a Kipinä
+@d2c95de4 Hiillos
+@534f5a2a Varjo
+@9a8c1bbd Koukkuisku
+@96277343 Koukkaava isku, joka puree syvälle.
+@3611fb4f Lyhtyleimaus
+@0024b22c Majakan valo kärventää kaikki.
+@1b3b7248 Virtapyyhkäisy
+@f84106d5 Laaja pyörivä isku vihollisen ympäri.
+@c8e92071 Uusi puhti
+@2a8c82d8 Palauttaa tarmoa ja nostaa voimaa.
+@ff2005ba Niittilaukaus
+@78de1264 Niittipultti, joka ei koskaan ohita.
+@4ff9d62d Paikkaussarja
+@13a833bd Pikakorjaus yhdelle toverille.
+@161e3e83 Välähdyspommi
+@14db62b0 Sokaiseva pamaus, voi tainnuttaa.
+@46542a81 Ketjuharppuuna
+@81a3eda9 Lävistää kaikki rivissä olevat.
+@f1c5efbd Paranna
+@e8caa168 Lempeä vesi parantaa toverin.
+@49f80431 Pohjavirta
+@ded9ffd1 Vetää vihollisen murskaavaan veteen.
+@67d0142d Vesiverho
+@3940dc0f Vesiverho suojaa ryhmää.
+@44f0cba1 Tulva
+@c65b2b64 Iskevä aalto osuu kaikkiin.
+@e7cf8e29 Herätä
+@bd7c6195 Herättää kaatuneen toverin.
+@d857ec6b Lamppuisku
+@0292ecc0 Lyhdyn valaisema isku. Varjot vihaavat.
+@1e20dc61 Aallonmurtaja
+@fa4a897d Ryntäys vihollisrivin läpi.
+@5ab7f6ed Vartijan huuto
+@9a1e1d37 Nostaa koko ryhmän voimaa.
+@96fd88c4 Majakansäde
+@77e9c65e Sokaiseva valo pyyhkii kaikki.
+@0b8c754f Termiitti
+@6d3b6eaa Valkohehkuinen panos. Sulattaa jään.
+@243d9d0b Ylikellotus
+@356718e9 Täyttää toverin mittarin heti.
+@549f12e6 Sähköverkko
+@75897010 Rätisevä verkko, voi tainnuttaa.
+@c235017f Iso Bertta
+@db94e42f Yksi valtava, hyvin laiton ammus.
+@a9b6dd30 Pyörrevirta
+@88f34f99 Kuohuva virta vihollisen ympärillä.
+@a7c56cd7 Vesivirkistys
+@5a67e4b0 Lempeä vesi parantaa koko ryhmän.
+@36a75d3e Undinen armo
+@25420691 Herättää toverin täysin voimin.
+@ef18b8e9 Kurimus
+@0264fdc7 Meri itse nousee kaikkia vastaan.
+@5ed333c9 Koukkupudotus
+@4961211c Izzy keksaa, Wren hyppää ylhäältä.
+@053437f7 Loistoaalto
+@a6b7675f Lampun valo ratsastaa aallolla.
+@442ddd0d Höyrypurkaus
+@3b031e69 Pommi ja vesi: polttava höyry!
+@4fa25780 Lamppukeihäs
+@6e6837d5 Izzyn kaarisäde Wrenin keksissä.
+@1afb0c5f Revontuliaalto
+@dc2e8095 Valoaalto kuin pohjoinen taivas.
+@4fd96cef Geysirtykki
+@e56c2f5c Paineistettu meri, suoraan päin.
+@f4acbe4d Aikojen vuorovesi
+@8a97404a Kolme aikaa, yksi vuoksi. Kellot vastaavat.
+@388aba02 Rohto
+@409184be Palauttaa 60 HP.
+@ec2d65f2 Superrohto
+@11bef150 Palauttaa 220 HP.
+@9374d02f Kuuvesi
+@6168aef5 Palauttaa 15 MP.
+@f62da50a Herätesuola
+@f3abf0f0 Herättää kaatuneen toverin.
+@8d11380d Kirkasvesi
+@1d63156b Poistaa myrkyn.
+@ff1726ad Vuorokakku
+@ab6aa5ee Palauttaa koko ryhmälle 100 HP.
+@3d36f8d6 Megarohto
+@b88a5876 Palauttaa 600 HP.
+@1cf34dfc Vuoksivesi
+@2f186cb4 Palauttaa 45 MP.
+@715cc8ac Elämänhiillos
+@7ff1b40d Herättää toverin täysin HP:in.
+@a412215b Juhlakakku
+@d4242a1c Palauttaa koko ryhmälle 450 HP.
+@d09b3a8f Aamukaste
+@22575b0a Täydet HP ja MP yhdelle.
+@6b5f3444 Venekeksi
+@cdc742dd Wrenin luotettu majakkakeksi.
+@b84ecd81 Rautakeksi
+@3803607d Pelastajan rautainen keksi.
+@19c21321 Korallipiikki
+@950aad79 Kevyt, terävä, kasvatettu.
+@8a69a5c6 Vuorolasikeihäs
+@692f12e1 Ikivanha vuoroseppien lasikeihäs.
+@c87b561b Niittijousi
+@ebb374d3 Izzyn kotitekoinen varsijousi.
+@2b694d32 Harppuunase
+@e9d98c83 Jousiviritteinen ja kovaääninen.
+@47e8cd4b Myrskyheitin
+@0b0e3cf0 Ampuu myrskyn lataamia pultteja.
+@de534a67 Ajopuusauva
+@9ff23789 Veistetty pyhäkön ajopuusta.
+@f456e907 Korallisauva
+@0b5c743e Hyrisee vuoroveden vedossa.
+@f81dbb05 Helmivaltikka
+@0c936760 Vuoroveden sääntökunnan pyhäinjäänne.
+@c32260cf Obsidiaanikeksi
+@88e7bad4 Vulkaanista lasia, terävä kuin lupaus.
+@8c2fcae0 Hiilloslaukoja
+@f5d40aab Ahjoviritetty, kolme pulttia henkäyksessä.
+@6e0e2971 Hiillossauva
+@f70ef834 Lämmin kosketukselle. Aina.
+@fc08849d Lasiteräkeksi
+@d54cdc61 Leikattu Matriarkan kristallista.
+@124cb535 Huurrekeksi
+@e7a29ecc Rimehavenin terästä, lumivedessä karkaistu.
+@84c9f92d Kaarikivääri
+@7db55fca Marrow'n suvun malli. Hyrisee pahaenteisesti.
+@3822f94f Revontulisauva
+@2137d6a4 Sisältää sirun revontulia.
+@c82bf844 Aamukeihäs
+@4a5068a9 Taottu viiden kellon kaiuista.
+@9f05ee43 Aallonmurskain
+@2c294112 Izzyn mestariteos. Enimmäkseen turvallinen.
+@1ecae012 Kointähtisauva
+@32a992cb Ensimmäinen valo pisimmän yön jälkeen.
+@c7861fb2 Purjeliivi
+@c2d57807 Tukevaa, suolan jäykistämää kangasta.
+@64c98551 Nahkatakki
+@f693ec26 Öljyttyä nahkaa, lämmin ja sitkeä.
+@9106d82e Haipanssari
+@4c4fe6af Karheat suomut torjuvat terät.
+@8b86570a Vuoroseppäkaapu
+@de67fb88 Kudottu suojalangoin.
+@31878dee Kuonalevy
+@d38e9d56 Ahjossa taottuja levyjä nahan päällä.
+@7e5b0b64 Hehkukaapu
+@12537079 Tulenkestävä, enimmäkseen.
+@62df0f51 Turkkipanssari
+@47b63a66 Jääkarhun turkilla vuorattu.
+@d6e1ce0d Huurretakki
+@dc2aea8d Kelloseppien takki, riimuin ommeltu.
+@505e0138 Kaikuhaarniska
+@cdc27e37 Joka aikakaudelta muistettu panssari.
+@988394c3 Aamukudos
+@7f2edd72 Kevyt kuin aamu, sitkeä kuin vuoksi.
+@256c035d Onnensimpukka
+@12fd74cf Nopeus +1. Aallot suosivat sinua.
+@a76d0129 Voimanauha
+@636187e9 Voima +4.
+@782a5126 Merilasiriipus
+@1977350e Maks. HP +25, T.puol +6.
+@74ec4adf Hehkuamuletti
+@78d6b450 Taika +7.
+@c96a3b8a Ahjosormus
+@e3443c55 Voima +8.
+@fb5040f9 Huurresormus
+@12bff84b Puolustus +7, T.puol +7.
+@986521b3 Nopeusratas
+@cba00559 Nopeus +2. Tik tak.
+@828e1e74 Sankarimerkki
+@2998033a Voima +10, Taika +10, HP +80.
+@c1cba94e Aurinkokivi
+@7448a118 Voima +6, Taika +6, Nopeus +1.
+@239b8865 Vartijan lyhty
+@601a5cbe Hallowayn lyhty. Kaikki arvot ylös.
+@768835fb Vuoroseppämerkki
+@458ca6a0 Ensimmäisten kellontekijöiden merkki.
+@c1dc21d1 Kadonnut hetki: nimi
+@41a340d5 Lämmin, unohtunut hetki. Se kuiskaa: tiistai.
+@4f0f5898 Kadonnut hetki: vene
+@cf8dcf45 Pieni sininen vene keinumassa muistossa.
+@ae27de23 Kadonnut hetki: laulu
+@ea003f04 Kolmen sävelen kehtolaulu.
+@a946500f Sydäntuli
+@e555f532 Elävä liekki Upokkaasta. Se kehrää.
+@22bb89d4 Kellosydän
+@d5dde25b Vanhan vuoroseppäkoneen resonanssiydin.
+@284f0e5d Vesperin päiväkirja
+@089b1b02 Kellosepän päiväkirja. Viimeiset sivut jäässä.
+@0498c189 Vuorokompassi
+@d797b587 Izzyn pelastama esine. Neula osoittaa... milloin?
+@e9fbcc80 Kellonsiru
+@1cc5fffe Siru Hukkuneesta kellosta. Se hyrisee.
+@9b910a08 Lokkihaukka
+@9f278d47 Vuorohyytelö
+@bf89762e Kuorselkä
+@d0cb87fc Sammalselkä
+@8a255656 Piikkinen
+@f10c881d Hukkunut akoluutti
+@5988bac6 Lyhtyvirvatuli
+@128d362f Riuttarapu
+@648aea02 Piikkiankerias
+@4d10c23e Koralligolem
+@101a4502 Veli Hask
+@1886656f Gorrak
+@e6bc6718 Gorrakin kynsi
+@769abebc Kekäle
+@b55a1a85 Tuhkakoira
+@6a649f45 Magmaetana
+@e769eebc Obsidiaanigolem
+@b1347716 Ahjopiru
+@81e6836e Kärvensiipi
+@655151f3 Hiillosvirvatuli
+@1122fb7f Ontto akoluutti
+@3ed06ac6 Tuhkaleuka
+@12dd9d11 Pyraxis
+@8a99c539 Magma-aukko
+@30104287 Huurrehammas
+@a75d0fdd Huurrevirvatuli
+@286dec93 Jääkuoriainen
+@9eca5baf Koneistovahti
+@0bd27fe9 Lumihaamu
+@63f19dde Jäätikkögolem
+@c9bd6808 Huurrerapu
+@d75da678 Huurrepiru
+@281f6365 Kuoron akoluutti
+@c5ccc669 Vanha huurrevartija
+@9cd1f22f Huurrekolossi
+@ec625c4a Mäntäkäsi
+@a3679d93 Ontto varjo
+@04001c21 Kaikuritari
+@9602cdc1 Tyhjyysrausku
+@7a029e69 Ajansyöjä
+@b3068b23 Kellohaamu
+@67013b04 Riutan kaiku
+@762ef321 Ahjon kaiku
+@f83b057d Jään kaiku
+@c1d7ce3d Hukkuneiden kaiku
+@3234554e Kaikukoira
+@df903028 Lasimatriarkka
+@c177961d Gorrakin kaiku
+@a1ae3103 Kaikukynsi
+@019c4a3f Ontto käsi
+
+# src/content/world.rs
+@0b644217 Majatalo Lokki & Ankkuri
+@727bfa7d Vuorokutsujan pyhäkkö
+@cd2fd0dd Meren rannikko
+@bd728145 Vanhimman talo
+@0cedc2ef Hukkuneiden kappeli
+@8f2a51a7 Saltmere?
+@cbc9c998 Emberholdin ranta
+@aaec0081 Upokas
+@858beee2 Marrow'n paja
+@3623b3ad Huurretapuli
+@7eb4e97f Aamunkello
+@63c5f5db Saltmeren majakka (jäässä)
+
+# src/game/mod.rs
+@75a17ae6 Löytyi {} markkaa!
+@367a47d4 Löytyi: {} x{}!
+@ef93d5a4 Löytyi: {}!
+@bda5b52f Se on tyhjä.
+@e71b69ed Sininen liekki lepattaa lämpimästi. Ryhmä on täysin palautunut.
+@1ff2061c Tallennetaanko matkasi?
+@8ef7d9c9 Liekki hyrisee Kaiun voimasta. Matkataanko toiseen aikakauteen?
+@43202680 Saatu: {} x{}.
+@ce483430 Saatu: {}.
+@91b94274 {} liittyi joukkoon!
+@8943df54 Sinulla ei ole tarpeeksi markkoja.
+@5a7e9e94 Kaikki tuntevat olonsa levänneiksi ja virkeiksi!
+@b3a43630 Kyllä
+@61e6be1a Ei
+
+# src/game/menus.rs
+@3a21ea8d AIKOJEN VUOROVESI
+@cbf62675 Viisi kelloa. Viisi aikakautta. Yksi vuorovesi.
+@9aad9c31 Uusi peli
+@ab43d664 Jatka
+@353e0d45 Asetukset
+@c7b3d356 Lopeta
+@d09c1b1b Z/Enter: valitse   F2: 4:3 / 16:9   F11: koko näyttö
+@38bbf938 {A}: valitse   {B}: takaisin   Ohjaimet asetuksissa
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Näyttö
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Musiikki
+@976b38a2 Äänitehosteet
+@3d2aca78 Koko näyttö
+@60e47df0 Päällä
+@0dc6b4aa Pois
+@00d2e9d7 Ohjainnapit
+@f6f22637 Ohjaimet
+@c2954bc2 Takaisin
+@27d1a714 Näppäimistö
+@7f2c2a34 Liiku
+@467cdbfa Nuolinäppäimet / WASD
+@8d57e66a Juokse
+@a61ee79c Pidä Shift
+@cc82be94 Puhu / OK
+@53325ef8 Z, Enter tai Space
+@8a841f9e Takaisin / Ohita
+@b69df0f6 X, Esc tai Backspace
+@00c6075a Valikko
+@faaa0968 C tai Tab
+@0f44fb78 Kosketus
+@c32d12d5 Liu'uta alustalla
+@91b16aeb Työnnä alustan reunaan
+@54d5ad8f B tai takaisin-ele
+@1ba8a031 Oikea yläkulman nappi
+@fac98c66 Neliö
+@9a8b3048 Peliohjain
+@da917b75 D-pad tai vasen tikku
+@e3c791c6 Pidä {}, {} tai olkanappi
+@91bef62a {} tai Start
+@bbea3c38 Ohjaimet - {title}
+@ddf49c5b Väärät napit? Asetukset > Ohjainnapit
+@bab788e4 Sekä näppäimistö että peliohjain toimivat.
+@e036382f Tavarat
+@c8b99ac6 Taidot
+@e5847a33 Varusteet
+@2edb7f18 Päiväkirja
+@4d2d5d68 Tallenna
+@fe423d45 {} on kaatunut.
+@4d616a92 HP on jo täynnä.
+@7d5cb835 MP on jo täynnä.
+@9fcf6ee0 {} ei tarvitse sitä.
+@431d2aab Kukaan ei ole myrkytetty.
+@699564df Sitä ei voi käyttää nyt.
+@b864133e Käytetty: {}.
+@a1b6e20c Voit tallentaa vain tallennuslyhdyllä.
+@919906a5 Lv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Seur.
+@f87462d6 {} M
+@1fec9c8f Ei vielä taitoja. Taistele lisää!
+@b7c10361 Ase
+@84b84174 Panssari
+@07df43f0 Amuletti
+@c749a5e6 Voima
+@fcbb60f3 Puolustus
+@b960112c Taika
+@7306d169 T.puol
+@0a6b8020 Nopeus
+@d216efbb Maks. HP
+@8d2225c7 Palaa alkuun?
+@15a8e24c Ostettu: {}.
+@7ca686c2 Ei tarpeeksi markkoja.
+@9a63c460 Myyty: {}, hinta {}.
+@cada780b Osta
+@de897825 Myy
+@34ce44a5 Poistu
+@76c4853b {} markkaa
+@29e04692 Matkasi on tallennettu.
+@08547d14 Tallennustiedostoa ei voitu kirjoittaa!
+@03cac5a0 Tallennetaanko läpäisty peli?
+@735c2d64 Tallenna matka
+@ff7c8a40 Jatka matkaa
+@bd850b2f Paikka {}
+@a0a17e72 - tyhjä -
+@e3fce5b6 VUOROVESI VIE SINUT
+@fd7c5241 Palaa viimeiseen tallennukseen: {A}
+@b85e6210 Hukkunut kello
+@1beb3be5 Luku 1
+@18eb372c Luku 2
+@19eb38bf Luku 3
+@16eb3406 Luku 4
+@43214967 PÄÄOSISSA
+@471d2166 Wren Halloway
+@f40ba3f3 Saltmeren majakan vartija
+@fd620a45 Izzy Marrow
+@71e422c0 insinööri, pelastaja, panttivanki (hetken)
+@3ccd0dbd Vuoroveden sääntökunnan papitar
+@ceb390e9 SEKÄ
+@6e1a9e69 Odile Halloway
+@9df304f5 joka piti lampun palamassa
+@6a23a342 Thessaly Marrow
+@b35ae384 Vanhan Meren vanhin
+@d21d9023 pyhäkön viimeinen vuoroseppä
+@364d29a4 Ahjoäiti Kael
+@7adb6e68 joka valoi ensimmäisen kellon
+@ea6926e1 Professori Ilse Marrow
+@18eb2479 joka korjasi viimeisen
+@d00bd375 Rimehavenin kelloseppä, aamun vartija
+@91666dc6 JA
+@56bdc6af Hukkuneet
+@3b485e1b Kita
+@a5f709c1 vuoren sydän
+@1fdbbeb0 Huurrekolossi
+@cb6522f1 nälkä ajan alla
+@83d54d75 Tarina, grafiikka, musiikki ja koodi
+@7f2e48ea tehty Clauden kanssa
+@db61155b Pelimoottori
+@a5eff141 Rust + macroquad
+@196b8611 Kiitos, että pelasit.
+@d7ba3549 LOPPU
+@dce19e8c Vuorovesien aikakausi - vuosi 606
+@bf8c516f Hiillosten aikakausi - vuosi 88
+@11a0efd1 Huurteen aikakausi - vuosi 1650
+@32a41f5d Matkaa Kaiulla
+@0e712989 (olet tässä)
+@26b0c3e5 Sivutehtävät
+@1bd58dec Ei vielä. Puhu ihmisille!
+@c56efe78 {} (valmis)
+
+# src/game/battle.rs
+@1fd1efbd Kun sankarin mittari täyttyy, valitse komento!
+@b0ad77f7 Syöksy
+@72c4167e Pisto
+@e8c97040 Kuorisuoja
+@f55863c3 Kielenisku
+@d27e14be Okapurkaus
+@a6ca940c Suolakirous
+@e82b40fc Houkutusvalo
+@51116174 Murskaa
+@3753b764 Myrkkypurema
+@67bc8da6 Korallihoito
+@9f79f94f Koralli-isku
+@07e3b813 Musta vuoksi
+@074f7b7f Ontto lyönti
+@e596d455 Hukuta
+@8ba9331d Hyökkää
+@51e3eadb Kidan murska
+@713dc5cb Uudistu
+@a6964abe Ammotus
+@35001c2d Vuoksiaalto
+@e9f55d56 Syvyyden karjunta
+@4dea6e5c Puristus
+@1114dd66 Sakset
+@36347c9f Kristallihoito
+@2647c7a7 Sirpalesade
+@94e6b6db Lasipurema
+@e59cf402 Valoton
+@97c5eb67 Kylmä lyhty
+@441f2636 Vartijan suru
+@a0704100 Lepattava polte
+@28357253 Ulvonta
+@c7898c27 Tuhkahammas
+@6c3b7a34 Magmasylky
+@7b5c6bef Kovetu
+@4f7bcffc Obsidiaanirysäys
+@1b6bd184 Tuliheitto
+@76d2b373 Pihtinipistys
+@a8f72480 Kärventävä syöksy
+@3cd347a2 Tuhkakirous
+@749cb68d Uusi liekki
+@2534fcfe Hiillosten henkäys
+@0f5bd243 Kekälenuija
+@f69f41b5 Purkaus
+@cf07a290 Aukon sytytys
+@52d7bda8 Kerää kuumuutta
+@353c53e8 Laava-aalto
+@98eba605 Sula kiemura
+@d1b88e5c Tulisuihku
+@33375bf5 Pakkaspurema
+@86cb074a Kylmähehku
+@b9dc5be8 Sarvipuskaus
+@aa5ab36f Ratasryöppy
+@861c502a Mäntäisku
+@f9dd05aa Lumipyry
+@b1f0a1eb Uusjäätyminen
+@2975726f Jäätikköisku
+@168f2e67 Jääheitto
+@b90dc920 Huurrekirous
+@fba87e2a Lumivyöry
+@c1a51162 Höyryaukko
+@8678ec25 Ylikuumuus
+@f98241fa Huurretykki
+@678728cf Mäntämurska
+@ce5b01fa Jäädytyssäde
+@30430168 Mäntälyönti
+@7415cc33 Haalistu
+@2f8fdf28 Varjokynsi
+@e279b156 Puolustusasento
+@5e704178 Kaikuviilto
+@25ab87b4 Tähtisade
+@c95ec81a Hetkensyönti
+@53dd3424 Valitusvirsi
+@dfd7cd97 Kellojen kuoro
+@fbd1e545 Hiljainen lyönti
+@eaef8188 Purkaudu
+@3735643a Ontto lyhty
+@0e3c6075 Pyyhi pois
+@f2b8c218 Kurotus
+@0b647182 Kerää pimeyttä
+@345a51db Tyhjyyden vuoksi
+@552b1964 Ote
+@ea87109e Veto
+@bb6fb86f Gorrak avaa kitansa ammolleen...!
+@7b7d7cd9 Pyraxis imee tulivuoren kuumuuden itseensä...!
+@247f4b5e Kolossin kattila kirkuu...!
+@4f8ef4a5 Ontto vuorovesi vetäytyy kuin aalto...!
+@5d992b41 Tainnutus
+@d3e4a64f Voima ylös
+@dd2f6010 Kiihdytys
+@a53718f2 {} MP
+@14c88e9c Parannettu
+@7fa5ff5c Täysi
+@bc3e60d1 Myrkky
+@7dddc1e5 Gorrakille kasvaa uusi kynsi!
+@9ac114a3 Jäässä
+@c12c6bda Aikaa menetetty
+@b8da3ab8 Palo
+@af54d17d Purettu
+@f8518708 Ryhmän siunaukset purkautuvat!
+@b139a37b Musta käsi kurottaa vuorovedestä!
+@f885486c Magma-aukko leimahtaa henkiin!
+@ffd2cf7b Verenvuoto
+@c0d3a123 Lyhdyn kylmä valo nielee kaikki siunaukset!
+@7ce7fed4 Vesper soittaa lyhtyään... Kuoro vastaa!
+@cf71b0f9 Ohi
+@ccf948d8 Heikko!
+@047eccb7 Kestää
+@b9ca97a2 Voitto!  {} XP   {} markkaa
+@844a7ebc Odota, että sankarin AIKA-mittari täyttyy...
+@a968a4a0 Hyökkäys: lyö yhtä vihollista
+@8288b2a3 Taito: kyky, joka maksaa MP:tä
+@f6e4a312 Tavara: paranna tai auta
+@c9d290ce Pakene tästä taistelusta
+@a5978cb8 Seur. sankari
+@385e46de Iske tähän kohteeseen
+@ba1c5c94 Käytä
+@ae1cc414 Ei vielä opittuja taitoja.
+@9b35c6bc Ei tavaroita.
+@df014c78 Pääsit pakoon!
+@a6d53f1f  HP
+@22befb24 AIKA
+@24254d91 Taito
+@1f648006 Tavara
+@600e3021 Pakene
+@eb64c2d0 B:seur.
+@18923d26 X:seur.
+@76084774 Kaikki viholliset
+@df7dcd9a Kaikki toverit
+@33d1948e {} / {}
+@793c83b5 VOITTO
+@5ae235e7 Lv
+@204a9d0d Voitto!  420 XP   380 markkaa
+@ef8dbc4d Löytyi: Megarohto!
+@6dd5b625 Wren saavutti Lv 21!
+@435125df Sela oppi: Undinen armo!
+
+# src/game/party.rs
+@674fe636 {} nousi tasolle {}!
+@d0d3a155 {} oppi: {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Puhu Odile-mummolle majakassa.
+@f5c93355 Kulje Kalliotietä alas Saltmereen ja etsi Izzy juhlista.
+@6ac99112 Kerro pormestari Pellille, että Izzy on valmis nostamaan kellon.
+@77d3eed4 Seuraa Selaa Vanhan Meren kalastajakylään.
+@a9623f9d Käy vanhin Thessalyn luona isossa talossa Vanhan Meren länsilaidalla.
+@efa8a887 Etsi Levämetsästä, Vanhan Meren itäpuolelta, merkkejä Izzystä.
+@34b57d74 Seuraa tallattua polkua itään Riuttaluoliin ja pelasta Izzy.
+@a51e5fdd Jatka Riuttaluolien läpi Kellopyhäkköön.
+@ff459fa4 Pysäytä Hukkuneet pyhäkön suuressa salissa, ennen kuin he käyttävät kelloa.
+@816c84ae Seuraa kellon ääntä.
+@b74c8ebe Luku 1: Hukkunut kello
+@7a8d6ed9 Etsi kylä idästä, sieltä missä savu nousee.
+@63fa2f53 Puhu Ahjoäiti Kaelin kanssa Cinderfallin ahjosalissa.
+@02844698 Kulje pohjoistietä Cinderfallista Tuhkaerämaahan.
+@cee78f0f Laskeudu erämaan itäpuolella olevien Ahjon syvyyksien läpi Upokkaaseen ja hanki sydäntuli.
+@cb079a59 Puhu Kaelin kanssa Upokkaassa.
+@3ee4df5b Luku 2: Hiilloskello
+@6e211e2f Seuraa savua itään jäätyneen lahden yli.
+@4cb7cc0f Etsi se, joka pitää Rimehavenin kattilat käynnissä. Kokeile laboratoriota.
+@c08480df Ylitä Jäätikkösola, itään Jäätynyttä rannikkoa pitkin.
+@20d88a92 Etsi kellosydäntä Jäätikkösolan takaisesta Koneistoholvista.
+@d02bd77d Kiipeä Rimehavenin Tapuliin ja pidä Huurrekolossi poissa kellon luota.
+@00a5a373 Tarkkaile jäätynyttä lahtea.
+@d1ffb97f Luku 3: Huurrekello
+@3fec3683 Ylitä Ontto meri ja etsi tie eteenpäin.
+@cfce3bf4 Vastaa kutsuun Kaikusalien keskellä olevasta suuresta salista.
+@56067ff4 Kiipeä Kaikusalien pohjoispuolella olevaan Onton torniin, Aamunkellon luo. Etsi Vesper.
+@f337d5ea Vuorovesi on tyyni. Tarinasi on päättynyt.
+@80c2024e Luku 4: Ontto vuorovesi
+@0bd0c4c5 Hilden tytär Sigrun meni Lasiluolaan Cinderfallin kaakkoispuolella. Etsi hänet.
+@45dcf23a Sigrun on turvassa. Kerro Hildelle Cinderfallissa.
+@ecbf8f84 Sigrun on kotona äitinsä luona.
+@94335cd3 Sepän tytär
+@727d4990 Vie Vanhan Gertan rauta-avain jäätyneen lahden majakalle ja katso, mikä lamppua vartioi.
+@560c79cc Vanha lamppu palaa taas jäätyneen lahden yllä.
+@e14f41f2 Vartijan lamppu
+@c4f86e1c Jokainen Onton rannan kaiku on päässyt kotiin.
+@8fab1611 Onton rannan kaiuilta puuttuu palasia itsestään. Muistojen puutarhassa on kadonneita hetkiä. ({}/3 palautettu)
+@72031537 Onton rannan kaiuilta puuttuu palasia itsestään. Ehkä hetket ajelehtivat jonnekin lähelle. ({}/3 palautettu)
+@96625cfe Kadonneet hetket
+@31fd5d61 Jokin vanha ja nälkäinen liikahtaa Muistojen puutarhan perällä.
+@91096c34 Onton muisto Kidasta on poissa.
+@415ef4d5 Kidan kaiku
+
+# src/game/hints.rs
+@96d3996f Puhu
+@538b10e9 Avaa
+@6ae989b7 Lepää
+@b1d12b48 Tutki
+@f9bd04e7 Shift
+@1ec4e792 Pidä pohjassa kävellessä juostaksesi
+@be5aff4a Alusta
+@267e0f90 Työnnä kauemmas juostaksesi
+@f62956df Valikko - Päiväkirja: seuraava tavoite
+
+# src/game/unlock.rs
+@213e90fa Yritä uudelleen
+@2c3d6fce Ei nyt
+@9c799975 Avaa
+@a3235014 Palauta osto
+@c6364c4f Ostoksesi odottaa yhä maksua.
+@921afd3e Tarkistetaan ostoksia...
+@fd18b61b Kiitos!
+@99db4274 Luvut 2, 3 ja 4 on avattu.
+@782592f1 Vuorovesi kantaa sinua eteenpäin...
+@e8798d2e SEIKKAILU JATKUU
+@f32a4d46 Luku 1 oli ilmainen. Yksi osto avaa loput tarinasta:
+@b912d1d6 Kertaosto. Ei mainoksia, ei tilauksia.
+@6a231aeb Tallennuksesi säilyvät.
+@9ec41963 Avaa koko peli  {}
+@41dabba7 Avaa koko peli
+@a089e184 Google Play ei ole käytettävissä. Asenna peli Google Playsta avataksesi sen.
+@f2b752ab Osto odottaa: luvut avautuvat heti, kun maksu on valmis.
+@ca358793 Yhdistetään Google Playhin...
+
+# src/engine/input.rs
+@b663d53b Risti
+@812746a9 Ympyrä
+@e58886a5 Kolmio
+@3537541c nuolinäppäimet (tai WASD)
+@cb59251a vasen alusta
+@c2ee967a D-pad tai vasen tikku
+@cd57e528 Juokse pitämällä Shiftiä pohjassa kävellessä.
+@8f94bd53 Juokse työntämällä alustaa kauemmas.
+@990e2608 Juokse pitämällä pohjassa: {}.
+@6b12ec1f C (tai Tab)
+@9b7d8c35 valikkonappi (oikea yläkulma)
+@e866661b {} (tai Start)
+@f05a5f01 Z (tai Enter)
+
+# src/app.rs
+@a41f39fd Viritetään kelloja...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Osto peruttu.
+@5ee009fa Google Play ei ole juuri nyt käytettävissä.
+@2cfbf7aa Kauppa ei ole vielä valmis. Yritä hetken päästä uudelleen.
+@9a73db9b Kieli

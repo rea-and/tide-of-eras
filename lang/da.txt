@@ -1,0 +1,1372 @@
+# src/content/story/ch1.rs
+@222891c6 Nogle siger, at tiden er en flod.
+@c0d5a4de I Saltmere ved de bedre.
+@c5e31bf1 Tiden er et tidevand. Den kommer ind. Den går ud.
+@97cf0006 Og nu og da trækker den noget op fra dybet.
+@263a0589 År 1206
+@a1e17479 Lygternes Tidsalder
+@ed9ce6aa Odile
+@dbb76984 Wren! Op, op! Hele byen har været nede ved havnen siden solopgang.
+@13e9e467 I dag hiver de den gamle klokke op af bugten. Seks hundrede år har den sovet dernede.
+@d8399ebe Og spørger du mig, havde den ingen travlhed med at vågne.
+@f1fd9d5f Wren
+@c88371eb Kommer du ikke med, mormor?
+@0be7d43f Nogen skal passe lampen. Tågen kommer ind ved skumring. Jeg kan mærke det i knæene.
+@2934ee73 Tag din bådshage. Mågerne på Klippevejen har været lige så ondskabsfulde som skatteopkrævere i år.
+@ab0dd12e Og Wren...
+@043a4016 Hvis den klokke ringer, kommer du lige hjem. Lov mig det.
+@859ec4c1 ...Hvorfor skulle en klokke på havets bund ringe?
+@e25e86d5 Gammel fyrpasser-overtro. Gør din mormor den glæde. Af sted nu, før Izzy Marrow hiver den op uden dig.
+@3dd92165 Er Izzy hjemme igen?
+@537aff29 Hjemme fra hovedstaden med hovedet fuld af tandhjul og en maskine på størrelse med en hval. Gå selv ud og se.
+@8567fdca Saltmere Fyr
+@36eb58d8 År 1206 - Lygternes Tidsalder
+@3a9477a5 Tip: Gå med {MOVE}. {RUN}
+@3a3c76b4 Tip: Vend dig mod en person, kiste eller et skilt og tryk {OK} for at tale, åbne eller kigge. {B} går tilbage.
+@844b18f1 Tip: {MENU} åbner menuen: genstande, teknikker, udstyr og gem. Dens Dagbog viser altid, hvor du skal hen.
+@0176ee49 Pas på mågerne. Og kom hjem, hvis den klokke ringer, hører du?
+@1cdf2580 Kan du se den lille blå flamme ved døren? Det er en gemmelygte. Gammelt tidesmedehåndværk.
+@4b4485ef Rør ved den, så husker tidevandet dig. Min mor svor til dem. Den giver også kræfterne tilbage.
+@63748724 Tip: Stil dig foran en gemmelygte og tryk {A} for at hvile og gemme din rejse. Gem tit!
+@755d20f2 Fyrpassernes logbøger, årtiers af dem. Én ligger åben:
+@23e84de0 »År 1180. Mærkelige lys over bugten. Klokken hørt kime under vandet. Tredje gang i dette årti.«
+@5c9cecc4 »De gamle siger, den ringer, når tiden bliver tynd.«
+@f01b780b Trappen til lamperummet. Mormor kan ikke lide, at nogen er deroppe, mens hun klipper vægen.
+@26b29c8a Din seng. Stadig varm. Fristende.
+@7cf8e96b En kasse lampeolie og ekstra væger.
+@94ccbe3d Regnvand. Mormor insisterer på, at det giver bedre te.
+@a0fdff90 SALTMERE FYR. Hold lampen tændt, hold skibene hele. -- Fyrpasserne Halloway, siden 1101
+@f6a38631 Klippevejen
+@6a9a58ca Monstre strejfer åbenlyst omkring. Rør ved et, og kampen begynder lige der, hvor du står.
+@e2b1aec5 Undgå dem, hvis du vil, men lidt erfaring har aldrig skadet en fyrpasser.
+@f3cc27f6 Tip: Såret? Brug en Tonik fra menuen ({MENU}), eller hvil ved en gemmelygte eller en kro.
+@4113cc22 Saltmere
+@5251b4f2 Hævningsfesten
+@1bb5b73b Izzy
+@8ae820ea Gå og sig til borgmesteren, at vi er klar. Han har øvet sin tale siden daggry. Selv mågerne er flyttet.
+@845c8c62 Og køb ind på markedet, hvis du vil. Jeg kan ikke garantere, at det her ikke eksploderer.
+@6cccab35 Wren Halloway! Har mormor Odile endelig ladet dig gå fra klippen?
+@1531ed4c Izzy! Så det er dig, der hæver klokken?
+@65f4fe0a Hæver den, katalogiserer den, og hvis borgmesteren blinker, beholder jeg en lille bid. Bjærgeret, Wren. Det er nærmest poesi.
+@adbc1350 To år på Ingeniørskolen, og de ville stadig ikke lade mig røre de store kraner. Så jeg byggede min egen.
+@770c6ead Åh! Se her. Vores dykkere fandt den kilet fast i klokkens krone.
+@cf3e8db1 Izzy holder et messingkompas op med indgraverede bølger. Nålen dirrer og drejer så langsomt.
+@75b112ef Det peger ikke mod nord. Det peger ikke mod noget, jeg kan måle. Det snurrer, hver gang tidevandet vender.
+@4b66be02 Mormor siger, at klokken ringer, når »tiden bliver tynd«.
+@6fb545f7 Din mormor siger også, at mågerne er skatteopkrævere. ...Det har hun nu faktisk ret i.
+@4411c6fa Nå! Sig til borgmesteren, at vi er klar, når han er. Den bedste udsigt er lige her ved rælingen.
+@a1be38e2 Borgmester Pell
+@d275bba5 Unge Halloway! Er frøken Marrow klar? Skal vi begynde Hævningen?
+@f3b32ab5 Tag dig god tid, tag dig god tid. Historien kan vente. Sandsynligvis.
+@f087b726 Ah, fyrpasserens barnebarn! Vi begynder, så snart frøken Marrow siger, at hendes indretning er klar. Vil du ikke gå hen og spørge hende?
+@3705c85d Dunmore
+@bf12694b Chef? Izzy står ved spillet. Rør ikke noget, der hvæser. Eller tikker. Eller gløder.
+@695b61f5 Købmand
+@e3caf00b Tonikker til festen! Intet kurerer en solskoldning som en god tonik.
+@fdad8130 Smed
+@c1047da6 Klinger, frakker, amuletter. En fyrpasserhage stopper ikke alt derude.
+@68da0e9d Tobin
+@a8e5d9be Wren! Er det sandt, at klokken er hjemsøgt? Hvis man hører den ringe, bliver man sendt til havets bund!
+@c173d986 Mira
+@92f496f9 Tobin lyver. Hvis man hører klokken ringe, bliver man sendt til havets BEGYNDELSE. Det er meget værre.
+@b1be3784 Marta
+@45970adf Dejlig dag til det! Selvom mågerne opfører sig mærkeligt. Hver eneste fløj ind over land i morges.
+@f83326df Gamle Fen
+@5becb963 Min bedstefar sagde altid, at tidesmedene lavede den klokke for at holde havet tilbage.
+@cc2b99f8 Holde havet tilbage! Ha. Ingen holder havet tilbage, knægt. Man lærer bare, hvor man skal stå.
+@d18e660e Vagt
+@b2b85fc8 Festen er på molen. Pas på kablerne. Bjærgerpigens maskine er spændt hårdere end en violinstreng.
+@3081c4e9 Sømand
+@68b759b3 Den klokke har ringet i mine drømme hele ugen. Bong. Bong. Konen siger, jeg taler i søvne nu.
+@8e14d220 Fisker
+@751c1730 Seks hundrede år under vand og ikke én rur på hende. Unaturligt, siger jeg. Fiskene bider heller ikke.
+@dd157d6e Byboer
+@1d06fe62 Jeg har ventet på det her hele mit liv! Altså. Siden tirsdag. Det var der, jeg hørte om det.
+@fb51e124 Bykvinde
+@d6e302cd De siger, at tidesmedene kunne bøje selve tidevandet. Jeg ville nøjes med at bøje min husleje.
+@eba1b973 Der er låst. Alle er nede ved kajen.
+@17080147 MARROW BJÆRGNING A/S -- »Er det sunket, finder vi det.« Døren er boltet.
+@7244f573 Byens brønd. Nogen har kastet en festmønt i for at få held.
+@717ab9fa Krovært
+@64f8f46b Velkommen til Mågen & Ankeret! En seng koster 10 mark. Vil du hvile lidt?
+@11032977 Kom igen når som helst, min ven.
+@f1286b0c Bådsmand Kell
+@bcc9f48d Marrow-pigen riggede det spil med dampstempler. Damp! I mine dage halede vi med ryggen og brokkede os som gentlemen.
+@ae98e661 Stamgæst
+@e8ffc930 Hvis klokken er forbandet, bliver jeg lige her, til det er overstået. Rent af forsigtighed. En cider til, tak.
+@84c68478 ...av. Izzy...?
+@9b6c83b9 Ekkoet åbnede sig... og tidevandet gav en dreng fra sig.
+@b0be874b Spådommen talte om »et lys fra dybet«. Du er... mest bare våd.
+@55e72df9 Hvor er jeg? Hvor er havnen? Hvor er Izzy?
+@e1897cde Sela
+@cba5e3bc Rolig nu. Jeg er Sela, vogter af denne helligdom, præstinde i Tideordenen.
+@dfd5c455 Du faldt ud af Klokkens Ekko, det vandlys, der åbner sig, når den store Klokke synger.
+@b7ede430 Klokken... Den ringede. Izzy blev trukket ind, og jeg sprang efter hende.
+@ddfa81f9 Timeklokken? Tidesmedene hænger den op i Helligdommen på Gabeklippen i aften.
+@6dfe8945 Dens røst skal holde Det Hule Tidevand på afstand. I en hel tidsalder, siges det.
+@abfb5796 Hænger den op? Men den klokke har ligget på bunden af bugten i seks hundrede år.
+@9309ca75 ...Seks hundrede år. Du taler om Klokken som noget, der allerede er tabt.
+@77b4df06 Så er du ikke fra et »hvor«. Du er fra et »hvornår«.
+@7d551a5c År 606
+@4d47a075 Tidevandets Tidsalder
+@d0393aad Izzy havde et kompas. Det glødede, lige før klokken ringede.
+@79539c98 Hvis hun faldt gennem Ekkoet med dig, kan tidevandet have sat hende af hvor som helst på denne kyst.
+@db171a41 Fiskerne i Gamle Mere ser alt, der skyller i land. Kom. Jeg følger dig derhen.
+@22540e41 Tip: Sela kan tidevandsmagi. Når to helte har fuld måler, kan de udløse en Dobbeltteknik sammen.
+@a2063f8e Tangskoven. Ingen går derind uden god grund. Lad os spørge i Gamle Mere først.
+@102dd10d Tidevandet dækker hulens munding. Måske er der en anden vej ind gennem Tangskoven.
+@061fb7b1 Gamle Mere
+@8a8b0722 En fiskerlandsby
+@98fd6e5d Præstinde Sela! Tidevandet være lovet, at du er her!
+@63765cc4 En mærkelig pige skyllede op på revet ved daggry. Sære bukser, glasøjne i panden, og hun råbte om »bjærgeret«.
+@cc18382a Izzy! Hvor er hun?
+@5affcbfb De Druknede tog hende. Kutteklædte folk med masker af knogle. De slæbte hende østpå, gennem Tangskoven mod Revhulerne.
+@05389a8c De Druknede... broder Hasks kult. De tilbeder Det Hule Tidevand, sulten under tiden.
+@18cffa8d Hvis de tog hende, vil de have noget, hun bærer på.
+@dc4e62e6 Kompasset.
+@e51c4024 Den ældste, Thessaly, ved måske mere. Hendes er det store hus mod vest.
+@2cb49422 Og markedet kan udruste os. Tangskoven er ikke et sted for festtøj.
+@ca1998bf Østpå gennem Tangskoven, så Revhulerne. De Druknede har redet sig til der, siden månen blev rød.
+@dcdcfae3 Landsbyboer
+@419498d5 Tidesmedene sejler ud til Gabeklippen i aften for at hænge Klokken op. Hele min familie skal se det fra klipperne.
+@41385add Væver
+@796aae8c Mærkelige tider. Tidevandet kom ind to gange i morges. To gange! Og det bragte åbenbart DIG.
+@ba477146 Pip
+@a1161e82 Er du fra himlen? Mor siger, kun himmelfolk har sko som dem.
+@2e275c03 Akolyt Nev
+@43b19184 Søster Sela! Du har en gæst med. Og han er... gennemblødt. Ekko-rørt?
+@e44accb9 Pas på i Tangskoven. Lygtemændene der lokker rejsende væk fra stien med deres små lys.
+@eb32d35f Gamle Corrin
+@3d4ad169 Gorrak? Pjat. En historie, der skal holde børn væk fra Gabeklippen. Et udyr så stort som en bakke, der bor under havet? Vrøvl.
+@49c2e7d1 Handelsmand
+@9357e1a2 Tangkager, salver, månevand. Friskt fra tidevandshullerne!
+@77fb91f8 Koralsmed
+@7ccfc2cf Koralklinger dyrket i det varme lavvande. Lettere end jern, dobbelt så ondskabsfulde.
+@895c62a2 En dør af flettet siv. Indenfor synger nogen for et spædbarn.
+@d0d1b656 En stenbrønd med udhuggede bølger. Om århundreder står den her stadig. Du har selv hentet vand fra den.
+@c90cd49f Ruller med tidevandskort, stjernekort og noget mærket »Klokker: Fem tidsaldre, fem røster«.
+@e957afda Thessaly
+@9c85898a Nå. En dreng fra i morgen, der står i mit hus og drypper på mit gulv. Sid ned, sid ned.
+@ffb747de Jeg er Thessaly Marrow, ældste i Gamle Mere. Sela har fortalt mig, hvad du er. Jeg tror hende. Jeg har set mærkeligere tidevand.
+@55b244e9 ...Marrow? Min veninde hedder Izzy Marrow.
+@d5bcd617 Gør hun! Så må hun hellere være klog og stædig, ellers er hun ingen Marrow af min slags.
+@ed8dbae7 Lyt godt efter. Under alting ligger Det Hule Tidevand, en sult, der æder øjeblikkene mellem øjeblikkene.
+@a34cdcc7 Tidesmedene smedede Timeklokken for at synge det tilbage. Hvert slag presser Det Hule ned i en generation.
+@b034dfc9 De Druknede vil hellere fodre det. Og de tjener et udyr ved navn Gorrak, Gabet, som sover under Gabeklippen.
+@40ccff33 Hvis de har din venindes kompas, frygter jeg, det er en tidesmede-nøgle. Nøgler åbner ting. Nogle bør forblive lukkede.
+@7c4398b2 Tag disse. Og hvil her, når du har brug for det. Det koster intet for slægt af slægt.
+@427f6e8f Vil du hvile lidt?
+@1b273cf8 Så skynd dig. Tidevandet venter ikke på nogen.
+@4758e7ec Tangskoven
+@20a7e65a En messingskruenøgle ligger halvt begravet i mosset. Skaftet er indgraveret: I.M.
+@93e90382 Den er Izzys. Hun ville aldrig efterlade sit værktøj. Ikke frivilligt.
+@d9cc7719 Den nedtrampede sti fortsætter østpå. Mange fødder, alle med travlt. Vi er tæt på.
+@8edcb665 Revhulerne
+@678e3a4a Mmf! Mmmf mmf! (Oversat: få mig UD herfra!)
+@4bf35238 Hask
+@ea86cc7f ...og da Ekkoet åbnede sig, sendte Den Hule os en gave. En nøgle fra den druknede fremtid.
+@37c1b963 Det er et KOMPAS. Og det er MIT. Bjærgeret!
+@e5f97c35 Dine rettigheder druknede med dit århundrede, barn.
+@b90f3dee Izzy!
+@03b5961d Wren?! Faldt du også igennem? ...Og hvem er den lysende dame?
+@af59fe10 Broder Hask. Ordenen udstødte dig, fordi du fodrede helligdomsbassinet med en mand.
+@2aefce51 Jeg fodrede Tidevandet, præstinde. Som alt skal fodres til sidst.
+@7d224a17 I aften hænger tidesmedene deres dyrebare Klokke op. De tror, dens røst vil holde Det Hule Tidevand tilbage for evigt.
+@7c5432d4 Tåber. En mur lærer kun sulten tålmodighed.
+@99145dce Gorrak rører på sig under Gabeklippen, og denne lille nøgle vil vække ham helt. Men først...
+@df532ccc I har gået så langt for at drukne.
+@e120e573 Hhh... Stærke. Stærkere end Ordenen fortjener...
+@1fab3209 Ligegyldigt. Nøglen er min. Og Gabet er SULTENT!
+@06b9d671 Hask og hans akolytter kaster sig i det sorte vand og er væk.
+@a68761df Et sted mod øst skurer sten mod sten. En gang har åbnet sig.
+@ac58a81c Wren! Du kom faktisk efter mig. Gennem et hul i TIDEN.
+@855593b8 Mormor fik mig til at love at komme hjem, hvis klokken ringede. Jeg kunne jo ikke komme hjem uden dig.
+@4b89ecdc Det er sødt. Dumt, men sødt.
+@8fbe3bdf Han tog mit kompas. Det er den eneste grund til, at vi blev trukket herhen. Det er vores billet hjem. Det vil jeg vædde mit spil på.
+@57d445f5 Hask flygter til Gabeklippen, til Klokkehelligdommen. Disse huler løber under havet derhen.
+@e29d2341 Vent. Hvis Gorrak ødelægger klokken, før den er hængt op...
+@aa55574e ...så synker den. Og ligger på bunden af bugten i seks hundrede år, til en meget talentfuld ingeniør hiver den op.
+@0777ead4 Åh. Åh, det er ikke godt.
+@26256c20 Så stopper vi ham. Jeg er Sela, af Tideordenen.
+@af495237 Izzy Marrow. Ingeniør, bjærger, for nylig gidsel. Fornøjelse.
+@aa1a888b Tip: Krogfald, Fyrtide og Dampstød er Dobbeltteknikker. Lær de rette enkeltteknikker, så dukker de op i Teknik-menuen.
+@ccd1f89f Klokkehelligdommen
+@08e51bbd Gabeklippen
+@072dafff Mester Orin
+@697f9faf Lad mig pleje jer én gang til. Det er alt, disse gamle hænder stadig kan.
+@fa78ae4d Gruppens HP og MP blev genoprettet.
+@cc81ffdb Rejsende... pas på. De Druknede kom op gennem havtunnelerne.
+@efb22b37 Klokken hænger, men den er endnu ikke indviet. Uvelsignet er dens røst hul. Den kan blive... misbrugt.
+@3f63aa94 Mine brødre flygtede, da vandet begyndte at koge. Jeg er Orin, den sidste tidesmed i Helligdommen.
+@bdda4cb9 Har DU lavet klokken? Støbningen, legeringen, resonanskamrene... Jeg har så mange spørgsmål.
+@8e6814f3 Stil dem, når vi har overlevet. Kom, lad mig pleje jeres sår.
+@f185d6b2 Hør mig, Hule! Timeklokken hænger uvelsignet. Dens røst er lige så tom som du!
+@a8c40de0 Hask! Stop!
+@cadbbfff For sent, lygtedreng. Lyt...
+@c2cfb28c REJS DIG, dybets Gab! Rejs dig og ÆD!
+@c3363817 Ja... JA! Tag Klokken! Tag-- vent-- nej, ikke MIG--
+@5de59318 Åd den lige... ham?
+@21318b0e Gorrak fortærer alt. Derefter tager den Klokken, medmindre vi stopper den her!
+@a19912b5 Gorrak vrider sig i dødskramper og braser ind i klokkestativet...
+@35ff150f Nej... Klokken!
+@6c500b0f Den synker...
+@727d2840 Ned i bugten. Lige der, hvor vi fandt den.
+@bebb95fa Så vi ændrede ikke noget. Vi så det bare ske.
+@b6763a05 Lyt. Hører I det? Dens røst... den ringer stadig, under vandet.
+@816e7c3f Noget glimter på de våde sten, hvor Hask stod.
+@139bfa65 Mit kompas! Det snurrer som en gal!
+@bbae0c0f Ekkoet åbner sig. Klokkens sidste røst. Den vil bære jer hjem.
+@9b1349d9 Kom med os, Sela. De Druknede er der stadig, og du har set, hvad--
+@69c2b291 Min plads er her, hos Ordenen, hos...
+@b019a960 ...Det trækker også i mig!
+@658e3d6c Tidevandet går ud...
+@e356fd82 År 1206?
+@742cbf75 Vi er tilbage. Det er havnen. Den mole ville jeg kende overalt.
+@f7b8f4ee Hvor er resten så? Hvor er byen?
+@4151ebc9 Vandet er steget over alting...
+@5ca277cf Klokken. Den ringede aldrig over Saltmere, ikke én gang. Seks hundrede år uden den, og tidevandet bare... kom ind.
+@c6b80243 Fyret. Mormors lampe... den er slukket.
+@d684a8b7 Mormor...
+@7676695e Wren. Timeklokken var ikke den eneste.
+@a9cc6ab4 Tidesmedene smedede fem Klokker, til fem tidsaldre. Hvis én blev tavs, ringer de andre måske stadig. Et sted. En tid.
+@c06a7c4a Kompasnålen bevæger sig. Den peger... nedad? Nej...
+@3d068484 Tilbage.
+@a76d1792 Så er det der, vi skal hen.
+@3dc2f4a5 KAPITEL 1
+@361cb82c Den Druknede Klokke  -  fuldført
+@eecd6fae Din rejse kan gemmes, før tidevandet bærer dig videre.
+@42f3ffe6 Kapitel 2 venter. Hvis du gemte din rejse, så vælg Fortsæt på titelskærmen for at fortsætte historien lige herfra.
+@3ac2efec KAPITEL 2
+@73d08070 Glødeklokken
+@2cad52b7 Kompasset peger tilbage. Længere tilbage, end nogen af dem nogensinde har forestillet sig.
+@8e65571d Storartet! Alle på plads!
+@ac8b3de0 Borgere af Saltmere! For seks århundreder siden sank Den Druknede Klokke under netop disse vande.
+@0b49bc94 I dag, takket være Marrow Bjærgning A/S, kommer hun hjem!
+@5766a2a7 Okay, okay, spillet er varmt! Alle træder væk fra kablerne!
+@77f0220c Uuuuuh!
+@de4f9c7a Ha! Se hende! Ikke et gran rust. Dunmore, lås bremsen og--
+@19e24a11 ...Hm. Kompasset. Det gløder.
+@7014dea0 Ringede... ringede den lige? Af sig selv?
+@65ef0ef3 Izzy! Væk fra kanten!
+@71051e5f Jeg kan ikke! Den trækker i kompasset! Den trækker i MIG!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Av. Av. Jeg har sand steder, hvor sand ikke bør være. Sort sand. Hvorfor er sandet sort?
+@914f9266 Og varmt. Jorden er varm, Izzy.
+@05f82346 Se himlen. Det er ikke skyer. Det er røg.
+@6151ffe1 Kompasset er holdt op med at snurre. Det peger... mod bjerget. Og summer. Kan et kompas summe?
+@1db03a34 År 88
+@ff1f3ed0 Gløders Tidsalder
+@a522a643 Otteogfirs. Tideordenens ældste skriftruller rækker knap så langt tilbage. Det var nu, de første Klokker blev lavet.
+@1801d3ca Så er der nogen et sted på denne ø, der laver en.
+@b5a4e8ea Fem Klokker. Fem tidsaldre. Fem mure mod tidevandet...
+@002c28fc Undrer I jer aldrig over, hvad de holder ude? Eller hvad de holder inde?
+@a02d4e4c Hvem er der?
+@4de67434 Vesper
+@6be554f4 Bare en, der lytter. Du bærer et Ekko, lille fyrpasser. Jeg kan høre det ringe i dig herfra.
+@51ef8d7b Tag hjem. Hvad end du tror, du kan reparere her, var det aldrig dit at reparere.
+@41e67f10 ...Okay, så vi har ildevarslende fremmede igen. Skønt. Elsker det for os.
+@71549840 Hendes lygte gav ingen lyd, da den ringede. Jeg mærkede det i tænderne.
+@099adbc1 Der stiger røg fra en landsby mod øst. Lad os finde nogle folk, der ikke forsvinder.
+@e70f55d9 Emberhold
+@e3d9e1f4 År 88 - Gløders Tidsalder
+@01fb2015 Tip: Glødevæsner er ligeglade med ild, men hader tidevandet. Selas tidevandsmagi vil bære jer her.
+@a0e74f61 Cinderfall
+@c9d02449 Smedefolkets landsby
+@65f1119a Se de skorstene. Hvert hus her er en smedje. Jeg tror, jeg er forelsket.
+@a3d1696f De kigger alle sammen på den store hal for enden af gaden.
+@f251f575 Smedevagt
+@8714ea2e Vejen til Askeørkenen er lukket. Siden den grå kvinde kom, er hundene derude gået amok.
+@66cb1bfb Har du ærinde ved bjerget, så tal med Smedemoderen først.
+@de1e4049 Har Smedemoderen sendt jer? Så gå, og ilden vogte jer. Pas på hundene.
+@9fd480d0 Ingen går nordpå uden Smedemoderens ord.
+@731c8808 Brann
+@3e775980 Er du fra havet? Mor siger, der kommer intet godt fra havet. Undtagen fisk. Og måske dig.
+@a3d6390a Gamle Arnested
+@15dafdcf Firs vintre har jeg passet landsbyens ild. Aldrig har jeg set bjerget så vredt.
+@22ad6cef Smedemoderen vil støbe Den Store Klokke ved Smeltediglen. Nogle siger, bjerget ikke vil give slip på sit hjerte.
+@813ddd3f Smeden Dagny
+@32164e6c Vi støbte vores første klokke sidste forår. Den revnede. Smedemoderen siger, at denne vil synge i tusind år.
+@fd75a0ec Smeden Ulla
+@53fe057d En klokke, der synger mørket tilbage? Jeg vil bare have den færdig, så jeg kan sove. Tolv dage har vi fodret den ovn.
+@d558a5a3 Døren er varm at røre ved. Derinde hamrer nogen i takt.
+@0daea41e Ikke vand: brønden er fuld af langsomme, glødende gløder. Landsbyens ild tændes herfra.
+@ab73eecf Ullas søster
+@9f6e137d Salver mod forbrændinger og drikke mod varmen. Køber du, eller sveder du bare?
+@8f7ba624 Smed Torvi
+@f1adf760 Obsidianægge, ildfast væv. Smedemoderens egne tegninger.
+@3f782193 Arnevogter
+@21c966a6 Hvile ved arnen? Tyve mark, så holder jeg gløderne i gang hele natten.
+@42e8b461 Som du vil.
+@20a1b00b Smedehallen
+@cae07c2a Smeden Halm
+@9b849208 Den store form står nede ved Smeltediglen, under bjerget. Vi kan ikke støbe uden hjerteild.
+@c25a9489 En stor ambolt, arret af tusind hammerslag. Stadig varm.
+@ac9735b0 Kael
+@113dd3a4 Smeltediglen ligger under bjerget, forbi Askeørkenen og Smedjedybet. Bring hjerteilden tilbage.
+@7940db2e Og hvil her, før I går. En træt arm svinger en skæv hammer.
+@7672f6b6 Så gå. Bjerget venter ikke.
+@ebdce637 Fremmede. I min hal. Iført... er det en frakke med syv lommer?
+@08628c5f Ni. To er hemmelige.
+@aab3156d Ha! Hende kan jeg lide. Jeg er Kael, Smedemoder af Cinderfall. Fat jer i korthed. Jeg har travlt med at redde verden.
+@8d53181a Klokken. Du støber en Klokke for at holde Det Hule Tidevand tilbage.
+@3f317819 ...Få kender det navn. Færre siger det højt. Hvem har sendt jer?
+@24df5069 Ingen, Smedemoder. Vi kommer fra de tidsaldre, som din Klokke skal beskytte. En af de Klokker er allerede faldet.
+@75f88634 ...I er fra bagefter.
+@59faaeb4 Saltmere. Tolv hundrede år fra nu. En Klokke sank, og havet slugte alt.
+@2ec368ec Hm. Og jeg troede, min uge gik dårligt.
+@6c60395c Hør her. En Klokke er bronze og tin og havsalt, ja. Men dens røst kommer fra hjerteild: levende flamme fra den dybe smedje, Smeltediglen.
+@378393f9 For tre dage siden kom en grå kvinde ned fra bjerget. Siden da har Smeltediglen kogt, og ørkenens hunde jager alle på vejen.
+@47266f81 Grå frakke, sølvhår, triste øjne, lygte der ringer uden lyd?
+@8652ceb7 ...Så I har mødt Vesper.
+@e1315455 Hun kom til min hal. Bad mig, meget høfligt, om ikke at gøre Klokken færdig. Sagde, at Det Hule »bare var hvile«. Jeg smed hende ud. Så vågnede bjerget.
+@d3f8cd74 Mit folk kan ikke bekæmpe det, der er dernede. Hvis I er kommet hele denne vej for at redde en Klokke... så red denne.
+@35f7f760 Vi bringer dig hjerteilden.
+@b69c5df4 Godt. Nordvejen står åben for jer. Og her, fra min egen smedje.
+@27215bdd Fik 3 Supertonikker og en Glødeamulet.
+@dae6045b Askeørkenen
+@1a90ac09 Det er ikke en hund. Det er en hunds mareridt.
+@de2479c3 Gløder som øjne... den er blevet fodret med noget. Noget hult.
+@54e651a5 Et svagt, lydløst klokkeslag hænger i røgen. Udyrets hoved drejer mod det, så mod jer.
+@e3264ccd Den... bliver til aske. Som om den aldrig var levende.
+@abed9131 Hun formede den af bjergets vrede. Vesper ser ikke bare på. Hun bekæmper os.
+@7a76a1ba Smedjedybet ligger mod øst. Lad os gå, før hun laver en større.
+@be6a5ef2 Smedjedybet
+@3bcd8ee1 Floder af lava. Broer af sten. Nul gelændere. Meget autentisk.
+@3bc2f17f KAPITEL 3
+@91ab0017 Frostklokken
+@94e44783 Hør hende synge! Tusind år, sagde jeg. Det holder jeg hende op på.
+@1efab43b I kom alligevel. Selvfølgelig gjorde I. Fyrpassere kommer altid.
+@fb09df1e Træd væk fra formen, Vesper.
+@3f459f84 Ved du, hvad en Klokke gør, Wren Halloway? Den holder en bølge i luften. For evigt. Den lader den aldrig falde.
+@e4308cbd Hver tidsalder, du redder, er et tilbageholdt åndedrag. Jeg har set, hvor åndedraget slipper op. Det er koldt, og det er langt, og det er meget ensomt.
+@ae588644 Hvorfor så ikke lade folket i de tidsaldre vælge?
+@990910f7 Fordi de altid vælger én dag mere. Og én til. Og så fryser de i mørket, stadig mens de vælger.
+@72875ce0 Jeg er ked af det. Det er jeg virkelig. Men bjerget beholder sit hjerte.
+@3834e1d9 Der kommer noget op af lavaen! Noget STORT!
+@e4b18849 Pyraxis, bjergets lindorm. De gamle sange siger, at den sover under hver smedje i verden.
+@4c161631 Så lad os få den til at sove igen!
+@c60804c3 Pyraxis synker tilbage i lavaen med et langt, rystende suk. Hvor den faldt, gløder søen hvidguld.
+@54e8c176 Hjerteild... lindormen holdt på den.
+@01ca916b Du samlede Hjerteilden. Den spinder som en kat lavet af solopgang.
+@a5ec815d Vi mærkede bjerget blive stille helt nede fra landsbyen. I gjorde det, I skøre, vidunderlige fremmede!
+@71bf73f0 Så. Alle til formen! Hjerteild i! Blæsebælge! BLÆSEBÆLGE!
+@9999d542 Glødeklokken. Den første af fem. Hører I hende? Hun ringer ikke. Hun BRØLER.
+@c6f77565 Wren! Kompasset! Det svinger rundt og rundt, og nu... peger det fremad. Langt fremad.
+@dd867072 Forbi din tid? Forbi 1206?
+@ac83b82d Langt forbi. Hvad der end er der, kalder det højere end noget andet.
+@40feeee0 Så gå. Klokker taler med hinanden, sagde min bedstemor altid. Måske kan vores hjælpe jeres.
+@a66c3a83 Og hvis I ser den grå kvinde igen...
+@6e306a3b Så sig til hende, at smedefolket i Cinderfall ikke tager hvile. Vi tager pauser.
+@cf1247da Kael trykkede 1500 mark i Wrens hånd. »Til vejen. Hvor den så fører hen.«
+@341972a8 Klokkens røst åbner Ekkoet. Det er vores vej videre.
+@de8fdcd2 Tak, Smedemoder.
+@8525f341 Tak til DIG, fyrpasser. Gå nu, før jeg sætter jer alle i arbejde.
+@18e0ba0c Glødeklokken  -  fuldført
+
+# src/content/story/ch3.rs
+@bb324d54 K-k-koldt! Okay! Fra vulkan til gletsjer! Ingen advarede mig om gletsjeren!
+@d480d6b5 Vi står på havet. Det er frosset fast, så langt øjet rækker.
+@f08f9c6e ...Izzy. Se på isen. Under dine fødder.
+@cf0527fb Det er et tag. Det er tage. Det er vejrhanen fra Mågen og Ankeret.
+@a4e71ea5 Og det er fyret. Mormors fyr. Frosset fast i bugten.
+@fef560be År 1650
+@a4d59e52 Frostens Tidsalder
+@ed421645 Saltmere. Fire hundrede år efter oversvømmelsen. Havet kom ind... og så frøs det.
+@6d056bb4 Det er det, der sker, hvis vi fejler. Ikke? Det er her, tidslinjen ender.
+@3427a5a6 Så fejler vi ikke.
+@2c8447e6 Der stiger røg op hinsides bugten, mod øst. Der bor stadig nogen her.
+@6f58add1 Kompasset peger også den vej. Og det ryster. Som om det er bange.
+@0c299abb Den Frosne Bugt
+@7f8f2a00 År 1650 - Frostens Tidsalder
+@ddf014fd Tip: Frostvæsner frygter ild. Izzys Termit og Blitzbombe smelter en vej.
+@f172d7ed Saltmere Fyr, indefrosset op til galleriet. Den store lampe i toppen er slukket.
+@6ea3b22b Mormor sagde altid, at lampen var ældre end tårnet. Ældre end noget andet.
+@336bf314 Under isen et vindue. Bag det et køkkenbord stadig dækket til aftensmad for fire hundrede år siden.
+@1b19d7ee Rimehaven
+@b41a875b Det Frosne Havs sidste by
+@5bf15317 Damprør! Kedler! Her er nogen, der forstår sig på trykventiler. Jeg kunne græde.
+@9da1b9e6 Tårnet i midten... der er en Klokke deroppe. Jeg kan mærke den. Den lyder træt.
+@b8198c4f Portvagt
+@a95662ba Gletsjerpasset er spærret efter Professorens ordre. Korets automater jager i passet. Ingen undtagelser.
+@dadb705f Tårnvagt
+@f630e41c Klokketårnet er kun for klokkesmede. Og vi har ikke haft en rigtig klokkesmed i tyve år.
+@0a2c6c99 Professoren har gået god for jer. Gletsjerpasset ligger mod øst. Stands ikke derude; kulden kryber ind, når man står stille.
+@1587dc43 Østporten er spærret. Tal med professor Marrow i værkstedet, hvis I har ærinde udenfor.
+@a16c4425 Hører I den stønnen? Det er Frostklokken. Revnet midt over. Hver vinter synger den lidt svagere.
+@d7479eed Pim
+@5703d30a Jeg har aldrig set solen andet end grå. Morfar siger, den plejede at være gul. Jeg tror, han finder på det.
+@d0ee6afe Kulmand Ivo
+@a3a0a562 Klokken holder den dybe kulde væk fra byen. Når den stopper... ja. Se på bugten.
+@b7168723 Syersken Rue
+@e0bab1f4 Rimkoret. Maskiner, der går ud af sneen og synger salmer. De stjæler klokkekul. Hvem sender maskiner ud for at stjæle kul?
+@816c3593 Gamle Gerta
+@b859d438 Min bedstemor fortalte om en kvinde, der kunne få Klokken til at synge som sommer. En klokkesmed. Vesper hed hun.
+@273424ff Hun gik ud i sneen en vinter og kom aldrig tilbage. Klokken har været døende lige siden.
+@744dd082 En tung dør, kantet med filt mod trækken. Indenfor synger en familie for at holde varmen.
+@b225b457 Proviantmand
+@852410e2 Varme tonikker, flodvand, festkager. Vi har ikke fester mere, men opskriften overlevede.
+@06997622 Våbensmed
+@1044fb14 Pelsbrynjer og Marrow-buegeværer. Professorens konstruktioner. Dyre, men det er det også at fryse ihjel.
+@4936febe Kedelkroen: seng ved rørene, 40 mark. Byens varmeste værelse.
+@5f877734 Frys nu ikke ihjel derude.
+@cfab53f4 En summende maskine af messing og frostglas. Et skilt siger: RØR IKKE (DET GÆLDER DIG, PIM).
+@659c3fb3 Klokkesmedetekster, afskrevet i hånden. Én ryg lyder: »Tidesmedemaskiner og deres hjerter, af I. Marrow, efter V.«
+@cca098fc Ilse
+@f5a607cd Klokkehjertet sidder i. Op i Klokketårnet! Jeg vil høre hende synge, før jeg tror på det.
+@3119dd6a Urværkshvælvingen ligger forbi Gletsjerpasset. Klokkehjertet sidder i den gamle maskine i midten.
+@2b1cc5fd Hvile, før I går? Mine rør er varme, og min sofa bider kun en lille smule.
+@81b54008 Så gå! Og pas på Koret.
+@5e3963fc Luk døren! Varme! Dyrebar, dyrebar varme! ...Hvem er I tre? I er klædt på til forår.
+@86f3daf3 Øh. Hej. Jeg er Izzy. Det er Wren, det er Sela. Vi er... rejsende.
+@e562d90f Professor Ilse Marrow. Ingeniør i Rimehaven, vogter af kedlerne og grunden til, at byen ikke er frosset til is.
+@9d1d2a33 Marrow?! Som i Marrow Bjærgning? Som i Saltmere?
+@abd0a2b7 Som i, min familie byggede halvdelen af rørene i denne by. Vores stamfar hævede noget fra den gamle bugt, siger familiens historier.
+@4e3f6418 ...Det var mig. Det var bogstaveligt talt i sidste uge. For mig.
+@5dbc80ef ...Hm. Forklar.
+@29acebbf Izzy forklarer. Ilse lytter uden at afbryde, mens hendes messingfingre trommer på bordet.
+@4d723cc5 Tidsrejser. Ekkovandring. Fem Klokker. Fint. Jeg har set Koret gå ud af en snestorm. Jeg tror på alt to gange.
+@cc794aa1 Her er mit problem. Frostklokken er revnet. Dens Klokkehjerte, kernen, der holder den syngende, er brændt ud.
+@a41b2dca Der er et andet i den gamle tidesmedemaskine under gletsjeren. Urværkshvælvingen. Ingen, der er gået efter det, er kommet tilbage. Koret vogter det.
+@ab109b76 Så henter vi det.
+@fc553924 Bare sådan?
+@3e8b4423 Vi har allerede gået gennem ild for en Klokke, professor. Vi kan også gå gennem sne.
+@db5f3f20 ...Ha. Min gamle læremester talte sådan. Før hun gav op.
+@66d110cf Jeg siger til portvagten, at han skal lukke jer igennem. Gletsjerpasset ligger øst for byen.
+@57ae99a4 Fik 2 Megatonikker og en Frostring.
+@568e143e Åh, og Izzy? Din armbrøst er holdt sammen med fiskeline. Tag den her, før jeg besvimer.
+@23bc892a Fik et Buegevær!
+@2f3a1707 Gletsjerpasset
+@b1938a13 Den kampesten rejste sig lige op.
+@be6e7800 En gammel vogter af passet, hugget ud af selve gletsjeren. Noget har trukket den op igen.
+@c53d64e2 Et sted inde i isen lyder en langsom salme, sunget af ingen.
+@c53e49e4 Hvælvingen er lige forude. Bliv ved med at gå. Kulden kryber ind, når man står stille.
+@0f53600c Urværkshvælvingen
+@e7885702 En tidesmedemaskine. Tandhjul så store som huse, og det hele drejer stadig efter hvem ved hvor længe.
+@3615efe4 Og synger. Lyt til rørene. Det er den samme salme, vi hørte i passet.
+@815f91c4 Vespers dagbog ligger åben, hvor du efterlod den.
+@0bf527d4 Kilet fast i et frosset tandhjul: en læderdagbog. Navnet indeni er »Vesper, klokkesmed i Rimehaven«.
+@ccd4b1e8 »Vinteren 1628. Klokken svigtede én nat. Én nat. Kulden kom gennem væggene.«
+@5413fe08 »Lysa sov. Hun frøs altid, min pige. Om morgenen var hun så stille.«
+@f6357048 »Vinteren 1629. Jeg har lært at gå i Ekkoet. Hver tidsalder, jeg besøger, er den samme: de bygger Klokker, de holder vejret, de venter.«
+@00eebe1a »Ingen spørger nogensinde, hvad der sker, når vejret slipper op. Jeg har set det. Det er denne by. Det er min datter.«
+@1cacda93 »Hellere at tidevandet går ud stille og roligt, overalt, på én gang. Ingen efterladt i kulden. Aldrig igen.«
+@c65dc571 ...Hun mistede sit barn til kulden. Og besluttede, at ingen skulle blive ved med at holde fast.
+@06adaf9a Hun har ret i, at det gør ondt. Hun tager fejl af, hvad man skal gøre ved det.
+@37e68989 Vi viser den til Ilse. Hun fortjener at vide, hvad der skete med hendes læremester.
+@a734a967 I maskinens hjerte, vugget i messing, drejer en kugle af lys langsomt rundt: Klokkehjertet.
+@70f59277 Du tog Klokkehjertet.
+@8efa3414 Og hele maskinen stoppede bare. Åh. Åh, det er en dårlig lyd.
+@82d78400 Noget bevæger sig over os. Noget kæmpestort. På vej mod byen.
+@a9469bea Koret ved, at vi har det. Tilbage til Rimehaven, nu!
+@2ae2497b I gjorde det! I har faktisk... er det det ægte? Giv det her, giv det HER!
+@577f3df0 Ilse. Før det. Du bør læse det her.
+@c5cf4303 Ilse læser Vespers dagbog. Længe siger hun ingenting.
+@d4ecff1d ...Lysa. Hun fortalte mig det aldrig. Tyve år, og hun fortalte mig aldrig, hvorfor hun gik.
+@08ea955f Hun lærte mig alt. Hvordan man stemmer en Klokke. Hvordan man holder en by varm. Og så gik hun ud i sneen.
+@4c6423bb Nå. Hun lærte mig godt nok til at gøre arbejdet færdigt uden hende.
+@c9d8e237 Rimvagt
+@55eef019 Professor! Noget klatrer op ad Klokketårnet! Noget lavet af is og jern!
+@d7999e7f Rimkolossen. Hendes gamle projekt. Hun svor, hun havde skrottet det.
+@8e330f0e Jeg sætter Klokkehjertet i. I tre holder den ting væk fra min Klokke. Tårnet står åbent for jer!
+@38c2ecc6 KAPITEL 4
+@4b707771 Det Hule Tidevand
+@7db3ab4a Ilse sætter Klokkehjertet i nedenunder. Vi skal bare holde platformen!
+@eee22d8d En frossen kæmpe hiver sig op over brystværnet: en krigsmaskine af jern og rim, der synger Korets salme gennem sin kedel.
+@08276130 Den går efter Klokken!
+@614f46d4 Ikke mens vi står her!
+@a630e417 Kolossen vælter baglæns ud over brystværnet og knuses på isen langt nede.
+@096103df Klokkehjertet sidder i! Træd tilbage. Hun har sovet længe.
+@7a405b4b Frostklokken ringer. Revnen langs dens side gløder og lukker sig.
+@d961a6ab Hør hende... Som sommer. Præcis som i historierne.
+@4d00bff7 Som sommer. Ja. Jeg plejede at få hende til at synge sådan.
+@7e1b6196 Mester Vesper...
+@cb776ea3 Hej, Ilse. Du er blevet voksen. Du reparerede min Klokke. Jeg vidste, du ville. Du var altid for stædig til at lade ting slutte.
+@a733a160 Jeg har læst din dagbog. Om Lysa.
+@7a3b0819 Så forstår du.
+@d780f506 Nej. Det gør jeg ikke. Du lod en hel by fryse, for at ingen skulle fryse. Det er ikke barmhjertighed. Det er sorg med en plan.
+@46a8382b Vesper. Hver Klokke, vi har reddet, har folk kæmpet for. Kael. Ilse. Mormor. Du kan ikke bestemme for dem alle.
+@9baa0458 Nogen må. Det Hule Tidevand er tålmodigt, fyrpasser. Bag hver Klokke, du reparerer, venter det. Til sidst ender alt, hvad du elsker, i kulden.
+@5888b2ba Jeg vil gå derhen, hvor tidevandet begynder, og lade det gå ud. På én gang. Stille. Og ingen vil blive efterladt, aldrig igen.
+@5186cbc6 Følg ikke efter mig. Vær sød.
+@9e15f6e3 Kompasset... det peger ikke nogen steder hen. Det peger IND i det der.
+@6163d06b Ind i Det Hule. Uden for tiden. Hun er gået til kilden.
+@236ab05d Så gå efter hende. Frostklokken alene kan ikke åbne vejen. Klokker taler med hinanden. I har brug for en anden røst.
+@a1505256 ...Mormors lampe. Fyret i bugten. Lygteklokken.
+@04cf9fda Frosset i fire hundrede år. Men en Klokke husker. Ring med min, og se, hvem der svarer.
+@4982512b Over den frosne bugt, i toppen af et fyr begravet i is, blafrer et lys. Én gang. To gange. Og bliver.
+@43671fd9 Hun svarer.
+@3976b410 Så gå. Bring min læremester hjem, hvis I kan. Og hvis I ikke kan... så stop hende.
+@9e0bd52d Frostklokken  -  fuldført
+
+# src/content/story/ch4.rs
+@84b306c7 ...Der er ingen himmel. Intet hav. Bare... det her.
+@61d80d11 Kompasset snurrer ikke. Det peger ikke. Det er bare... stille. Som et stoppet ur.
+@e67a56d6 Se derovre. Det er et tag fra Gamle Mere. Og en fyrtrappe. Stumper af alle steder.
+@a2433c28 Øjeblikke, som Det Hule har ædt. De driver herhen, når der ikke er noget tilbage at holde dem fast.
+@2ffb14e2 Det Hule  -  uden for tiden
+@e00cfc3a Er det mig, eller er det... mennesker? Blege nogle. De går, som om de prøver at huske, hvordan man gør.
+@218642e2 Ekkoer. Det, der er tilbage af nogen, når deres øjeblikke er væk.
+@3e8ac6fb Så lad os finde Vesper, før der ikke er noget tilbage af nogen.
+@ea52d42f Den Hule Kyst
+@8f04682d Uden for tiden
+@683aadec Tip: Hule væsner er lavet af skygge. Lys gør dem ondt: Wrens Lampeslag, Izzys Stødnet, Gnist-teknikker.
+@3b7d6ba4 Ekko
+@c8caf85e ...var det tirsdag? Jeg skulle sige noget. Noget vigtigt. Det ligger mig lige på...
+@df316c50 Jeg havde en båd. Blå. Eller grøn. Jeg ville kende den, hvis jeg så den. Har du set en båd?
+@85533e42 Ekko af en handelsmand
+@7eb88bff Jeg husker, at jeg solgte ting. Jeg bliver ved, til jeg husker hvorfor.
+@8fff9ed9 Ekko af en smed
+@dcde845d Rustning fra hver tidsalder. Ingen her har brug for den længere.
+@7277bf3f Af sted, lygtedreng. Pas på mågerne. ...Der er ingen måger her, vel?
+@dacba1e7 Mormor?!
+@a03b63f6 Wren? Er det dig? Sjovt. Jeg stod lige og klippede vægen, og så... blev alt stille.
+@8a83dc3b Lampen gik ud, Wren. Seks hundrede år uden Klokken, og tidevandet tog byen, og så tog det lyset.
+@4ea80cdd Jeg ved det. Jeg så det. Jeg skal nok ordne det, mormor.
+@fa81e8c3 Selvfølgelig skal du det. Du gav mig et løfte, kan du huske? Hvis klokken ringede, kom du lige hjem.
+@efe03592 ...Jeg prøver. Det tager lidt tid.
+@9bb4cb8f Ha! Din morfar brugte elleve år på at komme hjem fra én fisketur. Du klarer dig fint.
+@471a8835 Hør her. Lampen var aldrig bare en lampe. Min mor fortalte mig det. Den synger, på sin måde. Som en klokke lavet af lys.
+@79f8dc1b Når du kommer derhen, hvor du skal, så lyt efter den. Jeg holder den tændt, så længe jeg kan.
+@ea9966fe Wren... hun blegner.
+@2cb583cc Tag hjem, Wren. Tag alle med dig.
+@482db53b Fik 2 Daggrydug. De dufter af mormors te.
+@2119a1cc Ekkohallerne
+@0a69395b Vejen op er lukket. Der er ingen trappe, kun... stilhed.
+@63a2196f Den store hal i midten. Noget kalder derfra.
+@4153c28b Fire røster klinger ud af stilheden, svage og langt borte.
+@3fe96d6d ...Klokker taler med hinanden. Det sagde min bedstemor altid.
+@c26d2e76 ...Uvelsignet er dens røst hul. Velsignet bærer den over alle tidsaldre.
+@019639bb ...Ring med min, og se, hvem der svarer.
+@23f9f44f ...en klokke lavet af lys.
+@1ac12f2b Hver Klokke, vi har rørt ved. De kalder alle sammen, på én gang.
+@62d33ca3 Wren, kompasset! Det gløder. Vi summer... alle tre?
+@6ac34bbe Glød. Tidevand. Lygte. Frost. Og os, fra tre forskellige tidsaldre, samlet ét sted.
+@d7739c39 Så lad os svare dem. Sammen.
+@6829ba34 Wren, Izzy og Sela lærte Trippelteknikken »Tidsaldrenes Flod«!
+@ebe23c06 Tip: når alle tre helte har fuld måler, så vælg Tidsaldrenes Flod i Teknik-menuen.
+@7d8024ca Et sted mod nord folder en trappe af lys sig ud i mørket.
+@076c4161 Det Hule Spir
+@a97bf134 I fulgte efter mig. Selv hertil.
+@3423f97f Du bad os lade være. Vi er ikke så gode til at gøre, som vi får besked på.
+@ee11eea8 Se den. Daggryklokken. Aldrig støbt, aldrig ringet. Den hænger her ved alle tings begyndelse og venter på, at hver tidsalder synger på én gang.
+@1d540ba7 Hvis den aldrig ringer, går Det Hule Tidevand ud. Overalt. Ikke mere kulde, ikke mere venten, ikke mere tab.
+@62bdece4 Ikke mere noget! Det er ikke fred, Vesper, det er bare... ingenting!
+@c0ed1661 Ingenting gør ikke ondt.
+@47c48315 Det gør sten heller ikke. Men jeg ville ikke bytte mit hjerte for en.
+@dc401d9c ...Det sagde Lysa altid. At hun hellere ville være kold og her end varm og væk.
+@3ab9e35e Jeg er ked af det. Jeg kan ikke vende om nu. Jeg er kommet for langt.
+@ec588320 Hvis I vil have Klokken til at ringe... så tag den fra mig.
+@1e64c97f Hh... I kæmper som folk, der skal nå et sted hen.
+@fc159e5f Det skal vi. Og det skal du også. Ilse venter. En hel by venter.
+@5295a409 Vespers lygte revner. Dens tavse klang stopper, og mørket omkring platformen begynder at bevæge sig.
+@b82b7d01 Nej... lygten holdt det tilbage. Jeg holdt det. Tidevandet, det...
+@6683bf6f ...SÅ MANGE ØJEBLIKKE...  SÅ MANGE KLOKKER...  ALLE SAMMEN... MINE...
+@649bb109 Det Hule Tidevand. Slet ikke et tidevand. Det er levende. Det er sultent.
+@70c200e7 Det ville lige så lidt hvile, som en ild vil hvile. Jeg fodrede det. I tyve år. Jeg er ked af det. Jeg er så ked af det.
+@486954a3 Her. Det sidste lys i min lygte. Tag det.
+@9bc2d349 Et blødt violet lys skyller over gruppen. HP og MP helt genoprettet.
+@9544d44c Så hjælp os med at sulte det. Izzy! Sela! Alt, hvad vi har!
+@abb76330 Hver eneste lomme! Selv de hemmelige!
+@6df37734 Det Hule Tidevand brydes mod platformen og trækker sig hylende tilbage i mørket under alting.
+@ccc7711f Det trækker sig tilbage. Det bliver ikke væk. Det gør det aldrig. Medmindre...
+@e904cf6b Medmindre nogen bliver her og ringer med Daggryklokken. Hver morgen, i hver tidsalder. For evigt.
+@ea9c7b2a Vesper...
+@f6d46ff5 Jeg brugte tyve år på at prøve at gøre en ende på tiden. Lad mig bruge resten på at holde takten i stedet.
+@92b75ad9 Sig til Ilse... sig til hende, at jeg er stolt af hende. Og at den lyder som sommer.
+@827e7c98 Lyt nu. Allesammen. Lyt til Klokkerne.
+@9c5274d9 Ring med hende, I bande! HØJERE!
+@57d715da Timeklokken... endelig velsignet.
+@e6e1d912 Tænd lampen, Wren.
+@17e9d2e3 Som sommer...
+@34b5b8b7 Og for første gang siden før den første tidsalder ringer Daggryklokken.
+@b0f68da2 Tidevandet kommer ind.
+@325874e0 Tidevandet går ud.
+@6de74dbd Og denne gang bærer det alle hjem.
+@fd33fb3c År 1206 - festdag
+@53b00aa0 ...Måger. Ægte, forfærdelige, skrigende måger. Jeg har aldrig været så glad for at høre måger.
+@4f01ffe8 Byen er der. Det hele. Og havnen fuld af både.
+@b2b05909 Wren? Der er du! Hele byen har været ved havnen siden solopgang. Hvor i alverden blev du af?
+@0210533e Mormor!
+@a46b3f1e Uf! Hvad er nu det? Du har kun været væk i formiddag!
+@27a130b0 ...Det føltes længere.
+@03d4ccc0 Hm. Du ser ældre ud. Højere. Mere trist omkring øjnene og gladere alle andre steder.
+@9833428c Klokken ringede, ikke? Derude i bugten. Jeg hørte den helt herop. Og lampen sang tilbage. Det har den aldrig gjort før.
+@53a7493a Jeg kom lige hjem, mormor. Som jeg lovede. Jeg tog bare... den lange vej.
+@7518ca99 Nå. Du er her. Så er løftet holdt.
+@633ed8e3 Wren.
+@087aace8 Ude på vandet åbner et blødt blåt lys sig: Ekkoet, der venter.
+@5888233f Klokkerne kalder mig tilbage. Min tid har brug for sin præstinde. Ordenen, Gamle Mere, Thessaly... de er der alle stadig takket være os.
+@be2de8d1 Du kunne blive! Vi har tærte! Vi har SÅ mange tærter, Sela.
+@1f9b72c8 Så spis en for mig. Hver festdag.
+@1974dbc2 Ser vi dig nogensinde igen?
+@ebff44e1 Seks hundrede år er lang tid. Men tidevandet husker. Og det vil jeg også.
+@ded2e05f Tak, begge to. Fordi I faldt ned fra himlen og ind i min helligdom. Mest bare våde.
+@e973c2e2 ...Hun tog ikke noget tærte med.
+@918fb8e0 Kom. Borgmesteren øver sikkert stadig sin tale.
+@e0397deb Åh, det gør han. Gå bare, begge to. Jeg holder lampen tændt.
+@48b6652f Nogle uger senere, i ruinerne af den gamle Tidehelligdom...
+@16b61ebe ...finder Wren ord hugget i stenen, slidt bløde af seks hundrede år:
+@ffe7e5ff »Tidevandet husker. Det vil jeg også.«
+@e45ceefd - S.
+@331f8524 Af sted, lygtedreng. Festen venter ikke.
+
+# src/content/story/side.rs
+@7f1fa3ec Smedefolkets Ø
+@c8f278a8 Den Frosne Kyst
+@72428c6d Alt det, vi gik på i Saltmere... begravet under sne.
+@acc8b62c Det Hule Hav
+@5b835fb8 Omvandrende handelsmand
+@8da5c8aa Faret vild i Tangskoven? Også mig! I elleve år. Forretningen går strålende. Ingen andre sælger herude.
+@1897600e En hulemunding, der glitrer af sort glas. Noget indenfor klikker som tusind små hamre.
+@14d7467c Ingen grund til at gå og rode derinde. ...Endnu.
+@9b6e3fb5 Hilde
+@ccb8fba4 Hun taler allerede om at tage tilbage efter mere glas. Jeg binder hende fast til ambolten.
+@d5b25df5 I bragte hende hjem. I bragte faktisk min pige hjem.
+@938a950d Jeg er smed, ikke digter. Så værsgo: det bedste, jeg har, og hver mark i min pung.
+@7b87f3fa Fik 2 Livsgløder og 1200 mark.
+@606db185 Glasgrotten ligger mod sydøst, ved kysten forbi lavafloden. Skynd jer.
+@55d47dd3 I er de fremmede, der talte med Smedemoderen. Vær sød, jeg har brug for hjælp, og ingen her vil tage af sted.
+@4b773185 Min datter Sigrun tog til Glasgrotten for to dage siden for at samle obsidian til sin første klinge.
+@83c609e7 Hun kom ikke tilbage. Smedene siger, at Grotten har en Matriark. Noget stort. Noget, der beholder det, det fanger.
+@1d5e03da Vil I lede efter hende?
+@de386cf4 Vi finder hende.
+@abadb16b Grotten ligger sydøst for landsbyen, ved kysten. Ilden vogte jer.
+@d8380fd4 ...Jeg forstår. Alle har deres egen ild at passe.
+@e287bd43 Sigrun
+@ec9dc0a3 Matriarken spandt mig ind i tråde af glas. Faktisk smukt. Hvis man ser bort fra skrigene. Mine.
+@a1cdae29 Jeg beholdt et skår fra hendes ryg. Når jeg er en rigtig smed, laver jeg noget, der er det værdigt.
+@c2099516 Glasgrotten
+@458fe712 Hver væg er et spejl. Hvert spejl har mig i sig. For mange Izzy'er.
+@434bac84 Hallo?! Er der nogen? Rør ikke trådene, de ringer, når man rører dem, og så kommer HUN...
+@9ce31305 For sent. Bag hende!
+@fdc4e753 Glasben folder sig ud af mørket, det ene efter det andet efter det andet.
+@2c128550 I... I knuste hende. Hun er bare glas nu.
+@f9b120a8 Din mor sendte os. Lad os få dig hjem.
+@73afd4f5 Sendte mor jer? Åh, jeg er i så store problemer.
+@b1fa9490 Ja. Men det er den gode slags problemer. Den slags, hvor folk var bekymrede for en.
+@9c93ca62 Sigrun løb i forvejen til Cinderfall.
+@a0219864 Blæsebælg-Arne
+@dde2f405 Har I dræbt askehunden? Så er vejen åben! Endelig kan jeg hente kul fra ørkenen igen.
+@8d6a765e Tolv dage har jeg pumpet med de her blæsebælge. Jeg drømmer i hvæs. Vuuusj. Vuuusj.
+@257762d1 Askedigteren Edda
+@172e5c85 »Bjerget drømmer i ild, havet drømmer i salt, og vi drømmer i klokker.« ...For meget? Jeg arbejder stadig på det.
+@6030bddb Lille Tova
+@a03fab6d Sigrun er tilbage! Hun siger, I kæmpede mod en GLASEDDERKOP. Jeg vil kæmpe mod en glasedderkop.
+@ae153f44 Sigrun lovede at tage en skinnende sten med til mig fra Grotten. Hun har været væk i evigheder.
+@4915c079 Udkigs-Ragna
+@7436224e Herfra kan man se hele ildfloden. Min bedstefar sagde, at lavaen plejede at være blå. Jeg tror, han var fuld.
+@78a61a36 Der står en kiste nede ved den gamle udkigspost. Ingen har åbnet den i årevis. Ingen tør gå så tæt på lavaen.
+@a3345da2 Fyrets dør er forseglet af is, en fod tyk. Fra et sted højt oppe lyder en svag, langsom banken.
+@7d3e3026 Mormors dør. Jeg har åbnet den tusind gange. Jeg kan ikke åbne den nu.
+@8eca301b Måske kender nogen i Rimehaven en vej ind.
+@6fbaf15e Jeg så det i nat. Den gamle lampe på bugten, der brændte! For første gang i mit liv.
+@b510be5d Min tipoldemor ville have grædt. Det gjorde jeg også, en lille smule.
+@bb05fea5 Nøglen passer til fyrets dør, hvis I kan finde den under isen. Den er på bugten, vest for byen.
+@d63844fa Og hendes bedstemor før hende var en fyrpassers datter. Fra det gamle Saltmere, før havet kom ind.
+@3c155319 Hun sagde, at lampen var en slags Klokke. En Klokke lavet af lys. Og at fyrpasseren aldrig forlod den, heller ikke da isen kom.
+@e9207db4 ...Fyrpasserens familie. Husker du navnet?
+@a1302b28 Halloway. Som i den gamle sang. Hvorfor ser du sådan ud, knægt?
+@af1d7593 Det er mit navn.
+@9c9ceb96 ...Så er denne din. Den er gået i arv i fire hundrede år og har ventet på en Halloway.
+@0d80c04c Gamle Gerta gav Wren en jernnøgle, så kold, at den brændte.
+@f44b6ed0 Fyret ligger ude på den frosne bugt. Gå hen og se, hvad der stadig passer lampen.
+@c345e11d Trappen, mormor gik op hver aften. Frosset fast. Bank... bank... Der er stadig noget deroppe.
+@cac5504c ...Er det dig? Kommer tidevandet hjem? Jeg passede lampen... jeg passede den, så længe jeg kunne...
+@c6748f92 Wren. Wren, det er et spøgelse. Et spøgelse med en lygte. Jeg skriger nu, høfligt.
+@545852b6 Det er en fyrpasser. Se frakken. Det er den samme olieskindsfrakke, mormor går med.
+@80a2ba79 Nej. Nej... I er ikke tidevandet. I er flere tyve fra mørket. I vil også slukke min lampe.
+@6c5a5685 Vent! Vi vil ikke gøre dig noget!
+@d964ba1e Den Sidste Fyrpasser
+@b26e94af INGEN RØRER LAMPEN!
+@75803cac ...Ah. Du kæmper som en Halloway. Stædig. Lutter albuer.
+@2c5e2ce2 Jeg er Wren Halloway. Odiles barnebarn.
+@6cb9b45a Odiles... Så fik hun alligevel et barnebarn. Godt. Godt.
+@563b101e Jeg er så træt, knægt. Fire hundrede år med at klippe en væge, der ikke ville fænge. Vil du tænde den? Bare én gang?
+@c4425052 Wren slår ild. Den store lampe fænger, spruder... og blusser op.
+@f9015746 Sådan. Som det plejede at være. En klokke lavet af lys.
+@d27e9b45 Tag min lygte. Pas lampen, fyrpasser. I hver tidsalder.
+@5bc596e1 Den Sidste Fyrpasser blegner ind i lyset. Kun en lygte er tilbage på de rimfrosne sten.
+@609ee153 Jeg har det fint. Han er ikke alene længere. Det er alt, en fyrpasser nogensinde ønsker.
+@4f55174e Kedelpasser Mak
+@304893d8 Rørene synger! Hører I det? Klokken er tilbage, og hele byen er varm nok til at brokke sig over, at det er for varmt.
+@031cb96b Hvert rør i byen løber til Klokketårnet. Når Klokken svækkes, bliver rørene kolde. Mærk. Koldt.
+@730ea1ba Vægter Oda
+@c5c26f2d Så I bugten i nat? Det gamle fyr, der brændte! Folk kalder det et tegn.
+@64631972 Fyrre år har jeg holdt øje med den frosne bugt. Intet bevæger sig derude undtagen Koret. Og sneen. Og mig, med tiden.
+@9bc7d6fa Lærer Lin
+@45badd3c Jeg lærer børnene om den gamle verden. Havet, der bevægede sig. Måger. Sommer.
+@3d8d9309 De tror, jeg finder på det. Nogle dage tror jeg det også selv.
+@7c4e1559 Nilo
+@5e90b03d Fyrspøgelset er væk! Min storebror siger, at I UDDREV det. Jeg ved ikke, hvad det betyder, men det lyder sejt.
+@8620a521 Der er et spøgelse i det gamle fyr. Det banker på glasset om natten. Bank. Bank. Min bror siger, det venter på nogen.
+@0006d8b0 Isfisker Bram
+@a8d37407 Vi hugger huller i isen og fisker efter det, der stadig svømmer under det gamle Saltmere. Mest støvler.
+@d3898858 Fik engang en vejrhane op. En måge. Jeg har den over døren for at få held.
+@f5f20d8f Mindehaven
+@cc5f1fd2 Blomster. I Det Hule. ...Det er øjeblikke. Små, glade øjeblikke, som Det Hule ikke er færdig med at æde.
+@ef1eb0e5 Ekkoerne på kysten manglede stykker af sig selv. Måske er de her.
+@b55bd94a ...var det tirsdag? Jeg skulle sige noget. Noget vigtigt. Et navn. Det ligger mig lige på...
+@0802a03a Tirsdag. TIRSDAG. Det var min datters navn! Tirsdag Marsh. Hvordan kunne jeg glemme... tak. Tak.
+@0c3af3e6 Blå! Den var blå med en hvid stribe, og jeg kaldte hende Mågens Dårskab. Nu husker jeg. Jeg husker havet.
+@da7a4c36 Der var en sang, min mor sang. Tre toner. Jeg kan høre tomrummet, hvor den var.
+@5ba2cc5a ...La, la, laa. Der er den. Det er hende. Åh, nu kan jeg gå. Endelig kan jeg tage hjem.
+@e45067f5 Nej. Nej nej nej. Vi dræbte dig. For seks hundrede år siden. I sidste måned. Hvornår det nu var!
+@53b9386d Et ekko. Det Hule husker sin sult bedre end noget andet.
+@94c41b5b Så lad os få det til at glemme.
+@2fda6e39 Gorraks Ekko opløses i drivende lys. Noget tungt og gammelt bliver efterladt i det.
+@861a0174 Et tidesmedemærke. De første klokkemagere bar dem. Det er varmt.
+@2845f084 Wren rækker det tabte øjeblik frem. Det driver fra hans hænder som et varmt åndedrag.
+@48a26f8c Ekkoet smiler og er væk. Et sted lukker et øjeblik sig blidt, som en dør.
+
+# src/content/data.rs
+@d7c1ee80 Fysisk
+@e3f63371 Tidevand
+@cb9dde0a Gnist
+@d2c95de4 Glød
+@534f5a2a Skygge
+@9a8c1bbd Hageslag
+@96277343 Et krogslag, der bider dybt.
+@3611fb4f Lygteblus
+@0024b22c Fyrlampens lys svider alle fjender.
+@1b3b7248 Strømfej
+@f84106d5 Et bredt, roterende fej om en fjende.
+@c8e92071 Nyt pust
+@2a8c82d8 Giver kræfter og øger styrken.
+@ff2005ba Boltskud
+@78de1264 En nittebolt, der aldrig rammer forbi.
+@4ff9d62d Lappesæt
+@13a833bd Hurtig feltreparation af én allieret.
+@161e3e83 Blitzbombe
+@14db62b0 Blændende brag, der kan lamme.
+@46542a81 Kædeharpun
+@81a3eda9 Gennemborer hver fjende på en linje.
+@f1c5efbd Læg
+@e8caa168 Lindrende vand heler én allieret.
+@49f80431 Understrøm
+@ded9ffd1 Trækker en fjende ned i knusende vand.
+@67d0142d Tideslør
+@3940dc0f Et slør af vand beskytter gruppen.
+@44f0cba1 Syndflod
+@c65b2b64 En brydende bølge rammer alle fjender.
+@e7cf8e29 Væk
+@bd7c6195 Vækker en falden allieret.
+@d857ec6b Lampeslag
+@0292ecc0 Et lygtelyst slag. Skyggevæsner hader det.
+@1e20dc61 Tidebryder
+@fa4a897d Et stormende stød gennem en række fjender.
+@5ab7f6ed Vogterråb
+@9a1e1d37 Øger hele gruppens styrke.
+@96fd88c4 Fyrstråle
+@77e9c65e Fejer alle fjender med blændende lys.
+@0b8c754f Termit
+@6d3b6eaa En hvidglødende ladning. Smelter frost.
+@243d9d0b Turbo
+@356718e9 Fylder en allieret måler med det samme.
+@549f12e6 Stødnet
+@75897010 Et knitrende net, der kan lamme alle.
+@c235017f Tykke Bertha
+@db94e42f Én enorm, meget ulovlig granat.
+@a9b6dd30 Hvirvelstrøm
+@88f34f99 En kværnende strøm om en fjende.
+@a7c56cd7 Tidefornyelse
+@5a67e4b0 Blidt vand heler hele gruppen.
+@36a75d3e Undines nåde
+@25420691 Genopliver en falden helt fuldt.
+@ef18b8e9 Malstrøm
+@0264fdc7 Selve havet rejser sig mod alle.
+@5ed333c9 Krogfald
+@4961211c Izzy harpunerer, Wren falder ovenfra.
+@053437f7 Fyrtide
+@a6b7675f Lampelys rider på en skinnende bølge.
+@442ddd0d Dampstød
+@3b031e69 Bombe møder tidevand: skoldende damp!
+@4fa25780 Lampelanse
+@6e6837d5 Izzys buelinje rider på Wrens krog.
+@1afb0c5f Nordlystide
+@dc2e8095 En bølge af lys som nordhimlen.
+@4fd96cef Gejserkanon
+@e56c2f5c Havvand under tryk, skudt på nært hold.
+@f4acbe4d Tidsaldrenes Flod
+@8a97404a Tre tider, én flod. Hver Klokke svarer.
+@388aba02 Tonik
+@409184be Giver 60 HP.
+@ec2d65f2 Supertonik
+@11bef150 Giver 220 HP.
+@9374d02f Månevand
+@6168aef5 Giver 15 MP.
+@f62da50a Vækkesalt
+@f3abf0f0 Genopliver en falden allieret.
+@8d11380d Klarvand
+@1d63156b Kurerer gift.
+@ff1726ad Tidekage
+@ab6aa5ee Giver hele gruppen 100 HP.
+@3d36f8d6 Megatonik
+@b88a5876 Giver 600 HP.
+@1cf34dfc Flodvand
+@2f186cb4 Giver 45 MP.
+@715cc8ac Livsglød
+@7ff1b40d Genopliver en allieret med fuld HP.
+@a412215b Festkage
+@d4242a1c Giver hele gruppen 450 HP.
+@d09b3a8f Daggrydug
+@22575b0a Fuld HP og MP til én allieret.
+@6b5f3444 Bådshage
+@cdc742dd Wrens trofaste fyrhage.
+@b84ecd81 Jernhage
+@3803607d En bjærgers jernhage.
+@19c21321 Koralspyd
+@950aad79 Let, skarp, dyrket og ikke smedet.
+@8a69a5c6 Tideglasspyd
+@692f12e1 Ældgammelt glasspyd fra tidesmedene.
+@c87b561b Nittebue
+@ebb374d3 Izzys hjemmelavede armbrøst.
+@2b694d32 Harpungevær
+@e9d98c83 Fjederladt og meget højlydt.
+@47e8cd4b Stormkaster
+@0b0e3cf0 Skyder stormladede bolte.
+@de534a67 Drivtræsstav
+@9ff23789 Skåret af drivtræ fra helligdommen.
+@f456e907 Koralstok
+@0b5c743e Summer af tidevandets træk.
+@f81dbb05 Perlescepter
+@0c936760 Relikvie fra Tideordenen.
+@c32260cf Obsidianhage
+@88e7bad4 Vulkansk glas, skarp som et løfte.
+@8c2fcae0 Glødearmbrøst
+@f5d40aab Smedjestemt, tre bolte pr. åndedrag.
+@6e0e2971 Glødestok
+@f70ef834 Varm at røre ved. Altid.
+@fc08849d Glasægshage
+@d54cdc61 Skåret af Matriarkens egen krystal.
+@124cb535 Frostbrandhage
+@e7a29ecc Rimehaven-stål, hærdet i smeltevand.
+@84c9f92d Buegevær
+@7db55fca En Marrow-konstruktion. Summer ildevarslende.
+@3822f94f Nordlysstav
+@2137d6a4 Rummer en flig af nordlyset.
+@c82bf844 Daggrylanse
+@4a5068a9 Smedet af alle fem Klokkers ekko.
+@9f05ee43 Tidesprænger
+@2c294112 Izzys mesterværk. For det meste sikkert.
+@1ecae012 Morgenstjernestok
+@32a992cb Det første lys efter den længste nat.
+@c7861fb2 Sejldugsvest
+@c2d57807 Solidt, saltstift lærred.
+@64c98551 Læderfrakke
+@f693ec26 Olieret læder, varmt og slidstærkt.
+@9106d82e Hajskindsbrynje
+@4c4fe6af Ru skæl afbøjer klinger.
+@8b86570a Tidesmedekappe
+@de67fb88 Vævet med værnetråde.
+@31878dee Slaggeplade
+@d38e9d56 Smedede plader over læder.
+@7e5b0b64 Glødevævskappe
+@12537079 Ildfast, for det meste.
+@62df0f51 Pelsbrynje
+@47b63a66 Brynje foret med isbjørnepels.
+@d6e1ce0d Rimfrakke
+@dc2aea8d Klokkesmedens frakke, runesyet.
+@505e0138 Ekkoplade
+@cdc27e37 Rustning husket fra hver tidsalder.
+@988394c3 Daggryvæv
+@7f2edd72 Let som morgen, sej som tidevand.
+@256c035d Lykkemusling
+@12fd74cf Fart +1. Bølgerne er med dig.
+@a76d0129 Kraftbånd
+@636187e9 Kraft +4.
+@782a5126 Havglasvedhæng
+@1977350e Maks HP +25, M.Fors +6.
+@74ec4adf Glødeamulet
+@78d6b450 Magi +7.
+@c96a3b8a Smedjering
+@e3443c55 Kraft +8.
+@fb5040f9 Frostring
+@12bff84b Forsvar +7, M.Fors +7.
+@986521b3 Farthjul
+@cba00559 Fart +2. Tik tak.
+@828e1e74 Heltemærke
+@2998033a Kraft +10, Magi +10, HP +80.
+@c1cba94e Solsten
+@7448a118 Kraft +6, Magi +6, Fart +1.
+@239b8865 Fyrpasserlygte
+@601a5cbe En Halloway-lygte. Alle evner op.
+@768835fb Tidesmedemærke
+@458ca6a0 De første klokkemageres mærke.
+@c1dc21d1 Tabt øjeblik: et navn
+@41a340d5 Et varmt øjeblik, nogen glemte. Det hvisker »tirsdag«.
+@4f0f5898 Tabt øjeblik: en båd
+@cf8dcf45 En lille blå båd, der vugger i et minde.
+@ae27de23 Tabt øjeblik: en sang
+@ea003f04 En vuggevise, tre toner lang.
+@a946500f Hjerteild
+@e555f532 Levende flamme fra Smeltediglen. Den spinder.
+@22bb89d4 Klokkehjerte
+@d5dde25b Resonanskernen i en gammel tidesmedemaskine.
+@284f0e5d Vespers dagbog
+@089b1b02 En klokkesmeds dagbog. De sidste sider er frosset sammen.
+@0498c189 Tidekompas
+@d797b587 Izzys bjærgede relikvie. Nålen peger mod... hvornår?
+@e9fbcc80 Klokkeskår
+@1cc5fffe Et stykke af Den Druknede Klokke. Det summer.
+@9b910a08 Mågehøg
+@9f278d47 Tidegople
+@bf89762e Skalryg
+@d0cb87fc Mosryg
+@8a255656 Tornling
+@f10c881d Druknet akolyt
+@5988bac6 Lygtemand
+@128d362f Revkrabbe
+@648aea02 Pigål
+@4d10c23e Koralgolem
+@101a4502 Broder Hask
+@1886656f Gorrak
+@e6bc6718 Gorraks klo
+@769abebc Gnistling
+@b55a1a85 Askehund
+@6a649f45 Magmasnegl
+@e769eebc Obsidiangolem
+@b1347716 Smedjetrold
+@81e6836e Svidvinge
+@655151f3 Glødeånd
+@1122fb7f Hul akolyt
+@3ed06ac6 Askegab
+@12dd9d11 Pyraxis
+@8a99c539 Magmaspalte
+@30104287 Frosttand
+@a75d0fdd Rimånd
+@286dec93 Isbille
+@9eca5baf Urværksvagt
+@0bd27fe9 Snegenfærd
+@63f19dde Gletsjergolem
+@c9bd6808 Rimkrabbe
+@d75da678 Rimtrold
+@281f6365 Korakolyt
+@c5ccc669 Gamle Frostvogter
+@9cd1f22f Rimkolos
+@ec625c4a Stempelarm
+@a3679d93 Hul skygge
+@04001c21 Ekkoridder
+@9602cdc1 Tomrumsrokke
+@7a029e69 Tidsæder
+@b3068b23 Klokkegenfærd
+@67013b04 Revets Ekko
+@762ef321 Smedjens Ekko
+@f83b057d Isens Ekko
+@c1d7ce3d De Druknedes Ekko
+@3234554e Ekkohund
+@df903028 Glasmatriark
+@c177961d Gorraks Ekko
+@a1ae3103 Ekkoklo
+@019c4a3f Hul hånd
+
+
+# src/content/world.rs
+@0b644217 Kroen Mågen & Ankeret
+@727bfa7d Tidekalderens helligdom
+@cd2fd0dd Meres kyst
+@bd728145 Den ældstes hus
+@0cedc2ef Det druknede kapel
+@8f2a51a7 Saltmere?
+@cbc9c998 Emberholds kyst
+@aaec0081 Smeltediglen
+@858beee2 Marrows værksted
+@3623b3ad Frostklokketårnet
+@7eb4e97f Daggryklokken
+@63c5f5db Saltmere Fyr (frossen)
+
+# src/game/mod.rs
+@75a17ae6 Fandt {} mark!
+@367a47d4 Fandt {} x{}!
+@ef93d5a4 Fandt {}!
+@bda5b52f Den er tom.
+@e71b69ed Den blå flamme blafrer varmt. Gruppen er helt genoprettet.
+@1ff2061c Gem din rejse?
+@8ef7d9c9 Flammen summer af Ekkoet. Rid på det til en anden tidsalder?
+@43202680 Fik {} x{}.
+@ce483430 Fik {}.
+@91b94274 {} sluttede sig til gruppen!
+@8943df54 Du har ikke mark nok.
+@5a7e9e94 Alle føler sig udhvilede og genoprettede!
+@b3a43630 Ja
+@61e6be1a Nej
+
+# src/game/menus.rs
+@3a21ea8d TIDE OF ERAS
+@cbf62675 Fem Klokker. Fem tidsaldre. Ét tidevand.
+@9aad9c31 Nyt spil
+@ab43d664 Fortsæt
+@353e0d45 Indstillinger
+@c7b3d356 Afslut
+@d09c1b1b Z/Enter: vælg   F2: 4:3 / 16:9   F11: fuld skærm
+@38bbf938 {A}: vælg   {B}: tilbage   Styring under Indstillinger
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Skærm
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Musik
+@976b38a2 Lydeffekter
+@3d2aca78 Fuld skærm
+@60e47df0 Til
+@0dc6b4aa Fra
+@00d2e9d7 Knapnavne
+@f6f22637 Styring
+@c2954bc2 Tilbage
+@27d1a714 Tastatur
+@7f2c2a34 Gå
+@467cdbfa Piletaster / WASD
+@8d57e66a Løb
+@a61ee79c Hold Shift
+@cc82be94 Tal / OK
+@53325ef8 Z, Enter eller Space
+@8a841f9e Tilbage / Spring
+@b69df0f6 X, Esc eller Backspace
+@00c6075a Menu
+@faaa0968 C eller Tab
+@0f44fb78 Touch
+@c32d12d5 Glid på pladen
+@91b16aeb Skub pladen helt ud
+@54d5ad8f B eller tilbage-gestus
+@1ba8a031 Knappen øverst til højre
+@fac98c66 Firkant
+@9a8b3048 Gamepad
+@da917b75 D-pad eller venstre stik
+@e3c791c6 Hold {}, {} eller en skulderknap
+@91bef62a {} eller Start
+@bbea3c38 Styring - {title}
+@ddf49c5b Forkerte knapnavne? Indstillinger > Knapnavne
+@bab788e4 Både tastatur og gamepad virker.
+@e036382f Ting
+@c8b99ac6 Teknikker
+@e5847a33 Udstyr
+@2edb7f18 Dagbog
+@4d2d5d68 Gem
+@fe423d45 {} er faldet.
+@4d616a92 HP er allerede fuld.
+@7d5cb835 MP er allerede fuld.
+@9fcf6ee0 {} har ikke brug for det.
+@431d2aab Ingen er forgiftet herude.
+@699564df Det kan ikke bruges nu.
+@b864133e Brugte {}.
+@a1b6e20c Du kan kun gemme ved en gemmelygte.
+@919906a5 Nv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Næste
+@f87462d6 {} M
+@1fec9c8f Ingen teknikker endnu. Bliv ved med at kæmpe!
+@b7c10361 Våben
+@84b84174 Rustning
+@07df43f0 Amulet
+@c749a5e6 Kraft
+@fcbb60f3 Forsvar
+@b960112c Magi
+@7306d169 M.Fors
+@0a6b8020 Fart
+@d216efbb Maks HP
+@8d2225c7 Til titelskærmen?
+@15a8e24c Købte {}.
+@7ca686c2 Ikke mark nok.
+@9a63c460 Solgte {} for {}.
+@cada780b Køb
+@de897825 Sælg
+@34ce44a5 Forlad
+@76c4853b {} mark
+@29e04692 Din rejse er gemt.
+@08547d14 Kunne ikke skrive gemmefilen!
+@03cac5a0 Gem dit gennemførte spil?
+@735c2d64 Gem rejsen
+@ff7c8a40 Fortsæt rejsen
+@bd850b2f Plads {}
+@a0a17e72 - tom -
+@e3fce5b6 TIDEVANDET TAGER DIG
+@fd7c5241 Tryk {A} for at vende tilbage til sidste gemning
+@b85e6210 Den Druknede Klokke
+@1beb3be5 Kapitel 1
+@18eb372c Kapitel 2
+@19eb38bf Kapitel 3
+@16eb3406 Kapitel 4
+@43214967 MEDVIRKENDE
+@471d2166 Wren Halloway
+@f40ba3f3 fyrpasser på Saltmere Fyr
+@fd620a45 Izzy Marrow
+@71e422c0 ingeniør, bjærger, gidsel (kortvarigt)
+@3ccd0dbd præstinde i Tideordenen
+@ceb390e9 MED
+@6e1a9e69 Odile Halloway
+@9df304f5 som holdt lampen tændt
+@6a23a342 Thessaly Marrow
+@b35ae384 ældste i Gamle Mere
+@d21d9023 Helligdommens sidste tidesmed
+@364d29a4 Smedemoder Kael
+@7adb6e68 som støbte den første Klokke
+@ea6926e1 Professor Ilse Marrow
+@18eb2479 som reparerede den sidste
+@d00bd375 Rimehavens klokkesmed, daggryets vogter
+@91666dc6 SAMT
+@56bdc6af De Druknede
+@3b485e1b Gabet
+@a5f709c1 bjergets hjerte
+@1fdbbeb0 Rimkolossen
+@cb6522f1 sulten under tiden
+@83d54d75 Historie, grafik, musik & kode
+@7f2e48ea lavet med Claude
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Tak fordi du spillede.
+@d7ba3549 SLUT
+@dce19e8c Tidevandets Tidsalder - år 606
+@bf8c516f Gløders Tidsalder - år 88
+@11a0efd1 Frostens Tidsalder - år 1650
+@32a41f5d Rid på Ekkoet
+@0e712989 (du er her)
+@26b0c3e5 Sidemissioner
+@1bd58dec Ingen endnu. Tal med folk!
+@c56efe78 {} (klaret)
+
+# src/game/battle.rs
+@1fd1efbd Når en helts måler er fuld, så vælg en kommando!
+@b0ad77f7 Styrtdyk
+@72c4167e Stik
+@e8c97040 Skjoldskal
+@f55863c3 Tungesmæk
+@d27e14be Tornebrag
+@a6ca940c Saltformel
+@e82b40fc Lokkelys
+@51116174 Knus
+@3753b764 Giftbid
+@67bc8da6 Koralheling
+@9f79f94f Koralslag
+@07e3b813 Mørkt tidevand
+@074f7b7f Hult klokkeslag
+@e596d455 Drukne
+@8ba9331d Angreb
+@51e3eadb Gabeknus
+@713dc5cb Genvækst
+@a6964abe Gab
+@35001c2d Tidebølge
+@e9f55d56 Afgrundsbrøl
+@4dea6e5c Klem
+@1114dd66 Klosaks
+@36347c9f Krystalheling
+@2647c7a7 Skårregn
+@94e6b6db Glasbid
+@e59cf402 Lysløs
+@97c5eb67 Kold lygte
+@441f2636 Vogterens sorg
+@a0704100 Flakkebrand
+@28357253 Hyl
+@c7898c27 Askehugtand
+@6c3b7a34 Magmaspyt
+@7b5c6bef Hærd
+@4f7bcffc Obsidianknus
+@1b6bd184 Ildkast
+@76d2b373 Tangeknib
+@a8f72480 Brændende dyk
+@3cd347a2 Askeformel
+@749cb68d Genantænd
+@2534fcfe Gløde-ånde
+@0f5bd243 Askekølle
+@f69f41b5 Udbrud
+@cf07a290 Genantænd ventil
+@52d7bda8 Saml hede
+@353c53e8 Lavabølge
+@98eba605 Smeltet slynge
+@d1b88e5c Ildsprut
+@33375bf5 Frostbid
+@86cb074a Kuldeglød
+@b9dc5be8 Hornstød
+@aa5ab36f Tandhjulssalve
+@861c502a Stempelslag
+@f9dd05aa Hvidstorm
+@b1f0a1eb Genfrys
+@2975726f Gletsjerslag
+@168f2e67 Iskast
+@b90dc920 Frostformel
+@fba87e2a Lavine
+@c1a51162 Dampventil
+@8678ec25 Overophedning
+@f98241fa Frostkanon
+@678728cf Stempelknus
+@ce5b01fa Frysestråle
+@30430168 Stempelstød
+@7415cc33 Fortone
+@2f8fdf28 Skyggeklo
+@e279b156 Garde
+@5e704178 Ekkohug
+@25ab87b4 Stjernefald
+@c95ec81a Fortær øjeblik
+@53dd3424 Klagesang
+@dfd7cd97 Klokkekor
+@fbd1e545 Stumt klokkeslag
+@eaef8188 Opløs
+@3735643a Hul lygte
+@0e3c6075 Slet
+@f2b8c218 Ræk ud
+@0b647182 Saml mørke
+@345a51db Intethedens tidevand
+@552b1964 Greb
+@ea87109e Træk
+@bb6fb86f Gorrak spærrer sit gab op...!
+@7b7d7cd9 Pyraxis suger vulkanens hede ind i sig...!
+@247f4b5e Kolossens dampkedel hviner...!
+@4f8ef4a5 Det Hule Tidevand trækker sig tilbage som en bølge...!
+@5d992b41 Lammet
+@d3e4a64f Kraft op
+@dd2f6010 Hast
+@a53718f2 {} MP
+@14c88e9c Kureret
+@7fa5ff5c Fuld
+@bc3e60d1 Gift
+@7dddc1e5 Gorrak gror en ny klo!
+@9ac114a3 Frosset
+@c12c6bda Tid tabt
+@b8da3ab8 Brand
+@af54d17d Opløst
+@f8518708 Gruppens velsignelser opløses!
+@b139a37b En mørk hånd rækker op af tidevandet!
+@f885486c En magmaventil blusser op igen!
+@ffd2cf7b Blødning
+@c0d3a123 Lygtens kolde lys sluger hver velsignelse!
+@7ce7fed4 Vesper ringer med sin lygte... Koret svarer!
+@cf71b0f9 Forbi
+@ccf948d8 Svag!
+@047eccb7 Modstår
+@b9ca97a2 Sejr!  {} XP   {} mark
+@844a7ebc Vent på, at en helts TID-måler bliver fuld...
+@a968a4a0 Angreb: ram én fjende
+@8288b2a3 Teknik: en evne, der koster MP
+@f6e4a312 Ting: hel eller hjælp
+@c9d290ce Flygt fra kampen
+@a5978cb8 Næste helt
+@385e46de Angrib dette mål
+@ba1c5c94 Brug
+@ae1cc414 Ingen teknikker lært endnu.
+@9b35c6bc Ingen ting.
+@df014c78 Slap væk!
+@a6d53f1f  HP
+@22befb24 TID
+@24254d91 Teknik
+@1f648006 Ting
+@600e3021 Flygt
+@eb64c2d0 B:næste
+@18923d26 X:næste
+@76084774 Alle fjender
+@df7dcd9a Alle allierede
+@33d1948e {} af {}
+@793c83b5 SEJR
+@5ae235e7 Nv
+@204a9d0d Sejr!  420 XP   380 mark
+@ef8dbc4d Fandt Megatonik!
+@6dd5b625 Wren nåede Nv 21!
+@435125df Sela lærte Undines nåde!
+
+# src/game/party.rs
+@674fe636 {} nåede niveau {}!
+@d0d3a155 {} lærte {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Tal med mormor Odile i fyrtårnet.
+@f5c93355 Tag Klippevejen ned til Saltmere og find Izzy til festen.
+@6ac99112 Sig til borgmester Pell, at Izzy er klar til at hæve Klokken.
+@77d3eed4 Følg Sela til fiskerlandsbyen Gamle Mere.
+@a9623f9d Besøg den ældste, Thessaly, i det store hus i den vestlige del af Gamle Mere.
+@efa8a887 Gennemsøg Tangskoven øst for Gamle Mere efter spor af Izzy.
+@34b57d74 Følg det nedtrampede spor østpå ind i Revhulerne og red Izzy.
+@a51e5fdd Kæmp dig videre gennem Revhulerne til Klokkehelligdommen.
+@ff459fa4 Stands De Druknede i Helligdommens store hal, før de bruger Klokken.
+@816c84ae Følg Klokkens stemme.
+@b74c8ebe Kapitel 1: Den Druknede Klokke
+@7a8d6ed9 Find landsbyen mod øst, hvor røgen stiger op.
+@63fa2f53 Tal med Smedemoder Kael i Cinderfalls smedehal.
+@02844698 Tag nordvejen ud af Cinderfall ind i Askeørkenen.
+@cee78f0f Gå ned gennem Smedjedybet øst for Ørkenen til Smeltediglen og hent Hjerteilden.
+@cb079a59 Tal med Kael i Smeltediglen.
+@3ee4df5b Kapitel 2: Glødeklokken
+@6e211e2f Følg røgen østpå over den frosne bugt.
+@4cb7cc0f Find den, der holder Rimehavens kedler i gang. Prøv værkstedet.
+@c08480df Kryds Gletsjerpasset, østpå langs Den Frosne Kyst.
+@20d88a92 Gennemsøg Urværkshvælvingen bag Gletsjerpasset efter Klokkehjertet.
+@d02bd77d Bestig Klokketårnet i Rimehaven og hold Rimkolossen væk fra Klokken.
+@00a5a373 Hold øje med den frosne bugt.
+@d1ffb97f Kapitel 3: Frostklokken
+@3fec3683 Kryds Det Hule Hav og find en vej videre.
+@cfce3bf4 Besvar kaldet fra den store hal i hjertet af Ekkohallerne.
+@56067ff4 Bestig Det Hule Spir nord for Ekkohallerne til Daggryklokken. Find Vesper.
+@f337d5ea Tidevandet er roligt. Din historie er fuldendt.
+@80c2024e Kapitel 4: Det Hule Tidevand
+@0bd0c4c5 Hildes datter Sigrun gik ind i Glasgrotten sydøst for Cinderfall. Find hende.
+@45dcf23a Sigrun er i sikkerhed. Fortæl det til Hilde i Cinderfall.
+@ecbf8f84 Sigrun er hjemme hos sin mor.
+@94335cd3 Smedens datter
+@727d4990 Tag Gamle Gertas jernnøgle med til fyrtårnet ude på den frosne bugt, og se hvad der passer lampen.
+@560c79cc Den gamle lampe brænder igen over den frosne bugt.
+@e14f41f2 Fyrpasserens lampe
+@c4f86e1c Alle ekkoer på Den Hule Kyst er gået hjem.
+@8fab1611 Ekkoerne på Den Hule Kyst har mistet dele af sig selv. Mindehaven rummer tabte øjeblikke. ({}/3 bragt tilbage)
+@72031537 Ekkoerne på Den Hule Kyst har mistet dele af sig selv. Måske er øjeblikkene drevet et sted i nærheden. ({}/3 bragt tilbage)
+@96625cfe Tabte øjeblikke
+@31fd5d61 Noget gammelt og sultent rører sig i den fjerne ende af Mindehaven.
+@91096c34 Det Hules minde om Gabet er borte.
+@415ef4d5 Gabets Ekko
+
+# src/game/hints.rs
+@96d3996f Tal
+@538b10e9 Åbn
+@6ae989b7 Hvil
+@b1d12b48 Undersøg
+@f9bd04e7 Shift
+@1ec4e792 Hold nede, mens du går, for at løbe
+@be5aff4a Plade
+@267e0f90 Skub længere ud for at løbe
+@f62956df Menu - Dagbog: dit næste mål
+
+# src/game/unlock.rs
+@213e90fa Prøv igen
+@2c3d6fce Ikke nu
+@9c799975 Lås op
+@a3235014 Gendan køb
+@c6364c4f Dit køb venter stadig på betaling.
+@921afd3e Tjekker dine køb...
+@fd18b61b Tak!
+@99db4274 Kapitel 2, 3 og 4 er låst op.
+@782592f1 Tidevandet bærer dig videre...
+@e8798d2e EVENTYRET FORTSÆTTER
+@f32a4d46 Kapitel 1 var gratis. Ét køb låser resten af historien op:
+@b912d1d6 Engangskøb. Ingen reklamer, ingen abonnementer.
+@6a231aeb Dine gemte spil følger med.
+@9ec41963 Lås hele spillet op  {}
+@41dabba7 Lås hele spillet op
+@a089e184 Google Play er ikke tilgængelig. Installer spillet fra Google Play for at låse op.
+@f2b752ab Køb afventer: kapitlerne låses op, så snart betalingen er gennemført.
+@ca358793 Forbinder til Google Play...
+
+# src/engine/input.rs
+@b663d53b Kryds
+@812746a9 Cirkel
+@e58886a5 Trekant
+@3537541c piletasterne (eller WASD)
+@cb59251a pladen til venstre
+@c2ee967a D-pad eller venstre stik
+@cd57e528 Hold Shift, mens du går, for at løbe.
+@8f94bd53 Skub pladen længere ud for at løbe.
+@990e2608 Hold {}, mens du går, for at løbe.
+@6b12ec1f C (eller Tab)
+@9b7d8c35 menuknappen (øverst til højre)
+@e866661b {} (eller Start)
+@f05a5f01 Z (eller Enter)
+
+# src/app.rs
+@a41f39fd Stemmer klokkerne...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Købet blev annulleret.
+@5ee009fa Google Play er ikke tilgængelig lige nu.
+@2cfbf7aa Butikken er ikke klar endnu. Prøv igen om et øjeblik.
+@9a73db9b Sprog

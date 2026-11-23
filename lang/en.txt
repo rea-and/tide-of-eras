@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Some say time is a river.
+@c0d5a4de In Saltmere, they know better.
+@c5e31bf1 Time is a tide. It comes in. It goes out.
+@97cf0006 And now and then, it drags something back from the deep.
+@263a0589 Year 1206
+@a1e17479 The Age of Lanterns
+@ed9ce6aa Odile
+@dbb76984 [Odile] Wren! Up, up! The whole town's been down at the harbor since sunrise.
+@13e9e467 [Odile] Today's the day they haul the old bell out of the bay. Six hundred years it's slept down there.
+@d8399ebe [Odile] And if you ask me, it was in no hurry to wake.
+@f1fd9d5f Wren
+@c88371eb [Wren] You're not coming, Gran?
+@0be7d43f [Odile] Someone has to mind the lamp. Fog's coming in by dusk. I can smell it in my knees.
+@2934ee73 [Odile] Take your boathook. The gulls on the cliff road have been mean as tax collectors this season.
+@ab0dd12e [Odile] And Wren...
+@043a4016 [Odile] If that bell rings, you come straight home. Promise me.
+@859ec4c1 [Wren] ...Why would a bell at the bottom of the sea ring?
+@e25e86d5 [Odile] Old keeper's superstition. Indulge your gran. Now go on, before Izzy Marrow raises it without you.
+@3dd92165 [Wren] Izzy's back?
+@537aff29 [Odile] Back from the capital with a head full of gears and a machine the size of a whale. Go see for yourself.
+@8567fdca Saltmere Light
+@36eb58d8 Year 1206 - The Age of Lanterns
+@3a9477a5 Tip: Walk with {MOVE}. {RUN}
+@3a3c76b4 Tip: Face a person, chest or sign and press {OK} to talk, open or look. {B} goes back.
+@844b18f1 Tip: {MENU} opens the menu: items, techs, equipment and saving. Its Journal always shows where to go next.
+@0176ee49 [Odile] Mind the gulls. And come home if that bell rings, you hear?
+@1cdf2580 [Odile] See that little blue flame by the door? That's a save lantern. Old Tidewright craft.
+@4b4485ef [Odile] Touch it and the tide will remember you. My mother swore by them. Restores a body, too.
+@63748724 Tip: Face a save lantern and press {A} to rest and record your journey. Save often!
+@755d20f2 Keeper's logbooks, decades of them. One is left open:
+@23e84de0 \"Year 1180. Strange lights over the bay. The Bell heard tolling beneath the water. Third time this decade.\"
+@5c9cecc4 \"The old folk say it rings when time runs thin.\"
+@f01b780b Stairs to the lamp room. Gran doesn't like anyone up there while she trims the wick.
+@26b29c8a Your bed. Still warm. Tempting.
+@7cf8e96b A crate of lamp oil and spare wicks.
+@94ccbe3d Rainwater. Gran insists it makes better tea.
+@a0fdff90 SALTMERE LIGHT. Keep the lamp lit, keep the ships whole. -- Keepers Halloway, since 1101
+@f6a38631 Cliff Road
+@6a9a58ca Monsters roam in plain sight. Touch one and the battle begins right where you stand.
+@e2b1aec5 Avoid them if you like, but a little experience never hurt a lighthouse keeper.
+@f3cc27f6 Tip: Hurt? Use a Tonic from the menu ({MENU}), or rest at a save lantern or an inn.
+@4113cc22 Saltmere
+@5251b4f2 Festival of the Raising
+@1bb5b73b Izzy
+@8ae820ea [Izzy] Go tell the Mayor we're ready. He's been rehearsing his speech since dawn. Even the gulls left.
+@845c8c62 [Izzy] And stock up at the market if you like. I can't guarantee this won't explode.
+@6cccab35 [Izzy] Wren Halloway! Gran Odile finally let you off the rock?
+@1531ed4c [Wren] Izzy! So you're the one raising the bell?
+@65f4fe0a [Izzy] Raising it, cataloguing it, and if the Mayor blinks, keeping a little piece. Salvage rights, Wren. It's practically poetry.
+@adbc1350 [Izzy] Two years at the Engineers' College and they still wouldn't let me touch the big cranes. So I built my own.
+@770c6ead [Izzy] Oh! Look at this. Our divers found it wedged in the bell's crown.
+@cf3e8db1 Izzy holds up a brass compass etched with waves. Its needle trembles, then slowly turns.
+@75b112ef [Izzy] It doesn't point north. It doesn't point anywhere I can measure. It spins every time the tide turns.
+@4b66be02 [Wren] Gran says the bell rings when 'time runs thin.'
+@6fb545f7 [Izzy] Your gran also says the gulls are tax collectors. ...She's not wrong about that, actually.
+@4411c6fa [Izzy] Anyway! Tell the Mayor we're ready whenever he is. Best view's right here at the rail.
+@a1be38e2 Mayor Pell
+@d275bba5 [Mayor Pell] Young Halloway! Is Miss Marrow ready? Shall we begin the Raising?
+@f3b32ab5 [Mayor Pell] Take your time, take your time. History will wait. Probably.
+@f087b726 [Mayor Pell] Ah, the keeper's grandson! We begin as soon as Miss Marrow says her contraption is ready. Do go and ask her, would you?
+@3705c85d Dunmore
+@bf12694b [Dunmore] Boss? Izzy's at the winch. Don't touch anything that hisses. Or ticks. Or glows.
+@695b61f5 Merchant
+@e3caf00b [Merchant] Tonics for the festival! Nothing cures a sunburn like a good tonic.
+@fdad8130 Smith
+@c1047da6 [Smith] Blades, coats, charms. A keeper's hook won't stop everything out there.
+@68da0e9d Tobin
+@a8e5d9be [Tobin] Wren! Is it true the bell is haunted? If you hear it ring you get sent to the bottom of the sea!
+@c173d986 Mira
+@92f496f9 [Mira] Tobin's lying. If you hear the bell ring, you get sent to the BEGINNING of the sea. That's way worse.
+@b1be3784 Marta
+@45970adf [Marta] Lovely day for it! Though the gulls are acting strange. Every last one flew inland this morning.
+@f83326df Old Fen
+@5becb963 [Old Fen] My grandfather used to say the Tidewrights made that bell to hold back the sea.
+@cc2b99f8 [Old Fen] Hold back the sea! Ha. Nobody holds back the sea, boy. You just learn where to stand.
+@d18e660e Guard
+@b2b85fc8 [Guard] Festival's on the pier. Mind the cables. That salvage girl's machine is wound tighter than a fiddle string.
+@3081c4e9 Sailor
+@68b759b3 [Sailor] That bell's been ringing in my dreams all week. Bong. Bong. Wife says I talk in my sleep now.
+@8e14d220 Fisher
+@751c1730 [Fisher] Six hundred years underwater and not one barnacle on her. Unnatural, I say. Fish won't bite, either.
+@dd157d6e Townsman
+@1d06fe62 [Townsman] I've waited my whole life for this! Well. Since Tuesday. That's when I heard about it.
+@fb51e124 Townswoman
+@d6e302cd [Townswoman] They say the Tidewrights could bend the tide itself. I'd settle for bending my rent.
+@eba1b973 It's locked. Everyone's down at the docks.
+@17080147 MARROW SALVAGE CO. -- \"If it sank, we'll find it.\" The door is bolted.
+@7244f573 The town well. Someone has tossed a festival coin in for luck.
+@717ab9fa Innkeeper
+@64f8f46b [Innkeeper] Welcome to the Gull & Anchor! A bed is 10 marks. Rest a while?
+@11032977 [Innkeeper] Come back anytime, dear.
+@f1286b0c Bosun Kell
+@bcc9f48d [Bosun Kell] Marrow girl rigged that winch with steam pistons. Steam! In my day we hauled with our backs and complained like gentlemen.
+@ae98e661 Patron
+@e8ffc930 [Patron] If the bell's cursed, I'm staying right here till it's over. Purely as a precaution. Another cider, please.
+@84c68478 [Wren] ...ugh. Izzy...?
+@9b6c83b9 [???] The Echo opened... and the tide gave up a boy.
+@b0be874b [???] The foretelling spoke of 'a light from the deep.' You're... mostly damp.
+@55e72df9 [Wren] Where am I? Where's the harbor? Where's Izzy?
+@e1897cde Sela
+@cba5e3bc [Sela] Gently. I am Sela, keeper of this shrine, priestess of the Tide Order.
+@dfd5c455 [Sela] You fell out of the Bell's Echo, the water-light that opens when the great Bell sings.
+@b7ede430 [Wren] The bell... It rang. Izzy was pulled in, and I jumped after her.
+@ddfa81f9 [Sela] The Bell of Hours? The Tidewrights are hanging it at the Sanctum on Maw Rock tonight.
+@6dfe8945 [Sela] Its voice is meant to hold the Hollow Tide at bay. For an age, they say.
+@abfb5796 [Wren] Hanging it? But that bell's been at the bottom of the bay for six hundred years.
+@9309ca75 [Sela] ...Six hundred years. You speak of the Bell as something already lost.
+@77b4df06 [Sela] Then you are not from 'where.' You are from 'when.'
+@7d551a5c Year 606
+@4d47a075 The Age of Tides
+@d0393aad [Wren] Izzy had a compass. It glowed right before the bell rang.
+@79539c98 [Sela] If she fell through the Echo with you, the tide may have set her down anywhere along this coast.
+@db171a41 [Sela] The fishers of Old Mere see everything that washes ashore. Come. I'll take you there.
+@22540e41 Tip: Sela knows Tide magic. When two heroes' gauges are full, they can unleash a Dual Tech together.
+@a2063f8e [Sela] Kelpwood. Nobody goes in there without good reason. Let's ask in Old Mere first.
+@102dd10d The tide covers the cave mouth. Perhaps there's another way in through Kelpwood.
+@061fb7b1 Old Mere
+@8a8b0722 A fishing village
+@98fd6e5d [Fisher] Priestess Sela! Thank the tides you're here!
+@63765cc4 [Fisher] A strange girl washed up on the reef at dawn. Odd trousers, glass eyes on her forehead, shouting about 'salvage rights.'
+@cc18382a [Wren] Izzy! Where is she?
+@5affcbfb [Fisher] The Drowned took her. Robed folk with masks of bone. They dragged her east, through Kelpwood toward the Reef Caves.
+@05389a8c [Sela] The Drowned... Brother Hask's cult. They worship the Hollow Tide, the hunger beneath time.
+@18cffa8d [Sela] If they took her, they want something she carries.
+@dc4e62e6 [Wren] The compass.
+@e51c4024 [Sela] Elder Thessaly may know more. Hers is the large house to the west.
+@2cb49422 [Sela] And the market can outfit us. Kelpwood is no place for festival clothes.
+@ca1998bf [Fisher] East through Kelpwood, then the Reef Caves. The Drowned have been nesting there since the moon turned red.
+@dcdcfae3 Villager
+@419498d5 [Villager] The Tidewrights sail out to Maw Rock tonight to hang the Bell. My whole family's going to watch from the cliffs.
+@41385add Weaver
+@796aae8c [Weaver] Strange times. The tide came in twice this morning. Twice! And it brought YOU, apparently.
+@ba477146 Pip
+@a1161e82 [Pip] Are you from the sky? Mum says only sky people have shoes like that.
+@2e275c03 Acolyte Nev
+@43b19184 [Acolyte Nev] Sister Sela! You've brought a guest. And he's... soaked. Echo-touched?
+@e44accb9 [Acolyte Nev] Be careful in Kelpwood. The wisps there lure travelers off the path with their little lights.
+@eb32d35f Old Corrin
+@3d4ad169 [Old Corrin] Gorrak? Bah. A tale to keep children off Maw Rock. A beast as big as a hill, living under the sea? Nonsense.
+@49c2e7d1 Trader
+@9357e1a2 [Trader] Kelp-cakes, salves, moonwater. Fresh from the tide pools!
+@77fb91f8 Coral-smith
+@7ccfc2cf [Coral-smith] Coral blades grown in the warm shallows. Lighter than iron, twice as mean.
+@895c62a2 A woven reed door. From inside, someone is singing to a baby.
+@d0d1b656 A stone well carved with waves. Centuries from now, it'll still be here. You've drawn water from it.
+@c90cd49f Scrolls of tide charts, star charts, and something labeled \"Bells: Five Ages, Five Voices.\"
+@e957afda Thessaly
+@9c85898a [Thessaly] So. A boy from tomorrow, standing in my house, dripping on my floor. Sit, sit.
+@ffb747de [Thessaly] I am Thessaly Marrow, elder of Old Mere. Sela told me what you are. I believe her. I've seen stranger tides.
+@55b244e9 [Wren] ...Marrow? My friend's name is Izzy Marrow.
+@d5bcd617 [Thessaly] Is it! Then she'd better be clever and stubborn, or she's no Marrow of mine.
+@ed8dbae7 [Thessaly] Listen well. Beneath all things lies the Hollow Tide, a hunger that eats the moments between moments.
+@a34cdcc7 [Thessaly] The Tidewrights forged the Bell of Hours to sing it back. Each toll pushes the Hollow down for a generation.
+@b034dfc9 [Thessaly] The Drowned would rather feed it. And they serve a beast called Gorrak, the Maw, who sleeps beneath Maw Rock.
+@40ccff33 [Thessaly] If they have your friend's compass, I fear it's a Tidewright key. Keys open things. Some should stay closed.
+@7c4398b2 [Thessaly] Take these. And rest here whenever you need. No charge for kin of kin.
+@427f6e8f [Thessaly] Will you rest a while?
+@1b273cf8 [Thessaly] Then go swiftly. Tides wait for no one.
+@4758e7ec Kelpwood
+@20a7e65a A brass wrench lies half-buried in the moss. Its handle is engraved: I.M.
+@93e90382 [Wren] It's Izzy's. She'd never leave her tools behind. Not willingly.
+@d9cc7719 [Sela] The trampled path continues east. Many feet, all in a hurry. We're close.
+@8edcb665 Reef Caves
+@678e3a4a [Izzy] Mmf! Mmmf mmf! (Translation: get me OUT of here!)
+@4bf35238 Hask
+@ea86cc7f [Hask] ...and when the Echo opened, the Hollow One sent us a gift. A key from the drowned future.
+@37c1b963 [Izzy] It's a COMPASS. And it's MINE. Salvage rights!
+@e5f97c35 [Hask] Your rights drowned with your century, child.
+@b90f3dee [Wren] Izzy!
+@03b5961d [Izzy] Wren?! You fell through too? ...And who's the glowing lady?
+@af59fe10 [Sela] Brother Hask. The Order cast you out for feeding a man to the shrine pool.
+@2aefce51 [Hask] I fed the Tide, priestess. As all things will be fed, in the end.
+@7d224a17 [Hask] Tonight the Tidewrights hang their precious Bell. They think its voice will hold back the Hollow Tide forever.
+@7c5432d4 [Hask] Fools. A wall only teaches hunger patience.
+@99145dce [Hask] Gorrak stirs beneath Maw Rock, and this little key will wake him fully. But first...
+@df532ccc [Hask] You have walked such a long way to drown.
+@e120e573 [Hask] Hhh... Strong. Stronger than the Order deserves...
+@1fab3209 [Hask] No matter. The key is mine. And the Maw is HUNGRY!
+@06b9d671 Hask and his acolytes plunge into the black water and are gone.
+@a68761df Somewhere to the east, stone grinds against stone. A passage has opened.
+@ac58a81c [Izzy] Wren! You actually came after me. Through a hole in TIME.
+@855593b8 [Wren] Gran made me promise to come home if the bell rang. Couldn't exactly go home without you.
+@4b89ecdc [Izzy] That's sweet. Stupid, but sweet.
+@8fbe3bdf [Izzy] He took my compass. That thing's the only reason we got pulled here. It's our ticket home. I'd bet my winch on it.
+@57d445f5 [Sela] Hask flees to Maw Rock, to the Bell Sanctum. These caves run beneath the sea to it.
+@e29d2341 [Wren] Wait. If Gorrak breaks the bell before it's hung...
+@aa55574e [Izzy] ...then it sinks. And sits on the bottom of the bay for six hundred years until a very talented engineer pulls it up.
+@0777ead4 [Izzy] Oh. Oh, that's not good.
+@26256c20 [Sela] Then we stop him. I am Sela, of the Tide Order.
+@af495237 [Izzy] Izzy Marrow. Engineer, salvager, recently a hostage. Charmed.
+@aa1a888b Tip: Grapple Drop, Beacon Tide and Steam Burst are Dual Techs. Learn the right single techs and they appear in the Tech menu.
+@ccd1f89f Bell Sanctum
+@08e51bbd Maw Rock
+@072dafff Master Orin
+@697f9faf [Master Orin] Let me tend you once more. It's all these old hands can still do.
+@fa78ae4d The party's HP and MP were restored.
+@cc81ffdb [Master Orin] Travelers... careful. The Drowned came up through the sea-tunnels.
+@efb22b37 [Master Orin] The Bell hangs, but it is not yet consecrated. Unblessed, its voice is hollow. It can be... used.
+@3f63aa94 [Master Orin] My brothers fled when the water began to boil. I am Orin, last Tidewright of the Sanctum.
+@bdda4cb9 [Izzy] You MADE the bell? The casting, the alloy, the resonance chambers... I have so many questions.
+@8e6814f3 [Master Orin] Ask them after we live. Here, let me tend your wounds.
+@f185d6b2 [Hask] Hear me, Hollow One! The Bell of Hours hangs unblessed. Its voice is as empty as you!
+@a8c40de0 [Wren] Hask! Stop!
+@cadbbfff [Hask] Too late, lantern-boy. Listen...
+@c2cfb28c [Hask] RISE, Maw of the deep! Rise and FEAST!
+@c3363817 [Hask] Yes... YES! Take the Bell! Take the-- wait-- no, not ME--
+@5de59318 [Izzy] Did it just... eat him?
+@21318b0e [Sela] Gorrak devours all. Next it takes the Bell, unless we stop it here!
+@a19912b5 Gorrak thrashes in its death throes and crashes against the bell frame...
+@35ff150f [Sela] No... the Bell!
+@6c500b0f [Izzy] It's sinking...
+@727d2840 [Wren] Into the bay. Right where we found it.
+@bebb95fa [Izzy] So we didn't change anything. We just watched it happen.
+@b6763a05 [Sela] Listen. Do you hear it? Its voice... still ringing, beneath the water.
+@816e7c3f Something glints on the wet stones where Hask stood.
+@139bfa65 [Izzy] My compass! It's spinning like mad!
+@bbae0c0f [Sela] The Echo is opening. The Bell's last voice. It will carry you home.
+@9b1349d9 [Wren] Come with us, Sela. The Drowned are still out there, and you've seen what--
+@69c2b291 [Sela] My place is here, with the Order, with...
+@b019a960 [Sela] ...It's pulling me too!
+@658e3d6c The tide goes out...
+@e356fd82 Year 1206?
+@742cbf75 [Izzy] We're back. That's the harbor. I'd know that pier anywhere.
+@f7b8f4ee [Wren] Then where's the rest of it? Where's the town?
+@4151ebc9 [Sela] The water has risen over everything...
+@5ca277cf [Izzy] The bell. It never rang over Saltmere, not once. Six hundred years without it, and the tide just... came in.
+@c6b80243 [Wren] The lighthouse. Gran's lamp... it's dark.
+@d684a8b7 [Wren] Gran...
+@7676695e [Sela] Wren. The Bell of Hours was not the only one.
+@a9cc6ab4 [Sela] The Tidewrights forged five Bells, for five ages. If one fell silent, the others may still be ringing. Somewhere. Somewhen.
+@c06a7c4a [Izzy] The compass needle's moving. It's pointing... down? No...
+@3d068484 [Izzy] Back.
+@a76d1792 [Wren] Then that's where we go.
+@3dc2f4a5 CHAPTER 1
+@361cb82c The Drowned Bell  -  complete
+@eecd6fae Your journey can be recorded before the tide carries you on.
+@42f3ffe6 Chapter 2 will be waiting. If you recorded your journey, choose Continue on the title screen to pick up the story right here.
+@3ac2efec CHAPTER 2
+@73d08070 The Ember Bell
+@2cad52b7 The compass points back. Further back than any of them have ever imagined.
+@8e65571d [Mayor Pell] Splendid! Places, everyone!
+@ac8b3de0 [Mayor Pell] Citizens of Saltmere! Six centuries ago, the Drowned Bell sank beneath these very waters.
+@0b49bc94 [Mayor Pell] Today, thanks to the Marrow Salvage Company, she comes home!
+@5766a2a7 [Izzy] Okay, okay, the winch is hot! Everybody stand back from the cables!
+@77f0220c [Townsman] Ooooooh!
+@de4f9c7a [Izzy] Ha! Look at her! Not a speck of rust. Dunmore, lock the brake and--
+@19e24a11 [Izzy] ...Huh. The compass. It's glowing.
+@7014dea0 [Mayor Pell] Did... did it just ring? By itself?
+@65ef0ef3 [Wren] Izzy! Get away from the edge!
+@71051e5f [Izzy] I can't! It's pulling the compass! It's pulling ME!
+@1b1ea10e [Wren] IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 [Izzy] Ow. Ow. I have sand in places sand should not be. Black sand. Why is the sand black?
+@914f9266 [Wren] And warm. The ground's warm, Izzy.
+@05f82346 [Sela] Look at the sky. That's not cloud. That's smoke.
+@6151ffe1 [Izzy] The compass has stopped spinning. It's pointing... at the mountain. And humming. Can a compass hum?
+@1db03a34 Year 88
+@ff1f3ed0 The Age of Embers
+@a522a643 [Sela] Eighty-eight. The Tide Order's oldest scrolls barely reach this far. This is when the first Bells were made.
+@1801d3ca [Wren] Then somewhere on this island, someone's making one.
+@b5a4e8ea [???] Five Bells. Five ages. Five walls against the tide...
+@002c28fc [???] Do you never wonder what they keep out? Or what they keep in?
+@a02d4e4c [Wren] Who's there?
+@4de67434 Vesper
+@6be554f4 [Vesper] Only a listener. You carry an Echo, little keeper. I can hear it ringing in you from here.
+@51ef8d7b [Vesper] Go home. Whatever you think you can mend here, it was never yours to mend.
+@41e67f10 [Izzy] ...Okay, so we're doing ominous strangers again. Great. Love that for us.
+@71549840 [Sela] Her lantern made no sound when it rang. I felt it in my teeth.
+@099adbc1 [Wren] There's smoke from a village to the east. Let's find people who aren't vanishing.
+@e70f55d9 Emberhold
+@e3d9e1f4 Year 88 - The Age of Embers
+@01fb2015 Tip: Ember creatures shrug off fire but hate the tide. Sela's Tide magic will carry you here.
+@a0e74f61 Cinderfall
+@c9d02449 Village of the Forge-folk
+@65f1119a [Izzy] Look at those chimneys. Every house here is a forge. I think I'm in love.
+@a3d1696f [Sela] They're all watching the big hall at the top of the street.
+@f251f575 Forge Guard
+@8714ea2e [Forge Guard] Road to the Ashen Wastes is closed. Since the grey woman came, the hounds out there have gone mad.
+@66cb1bfb [Forge Guard] If you've business with the mountain, speak to the Forgemother first.
+@de1e4049 [Forge Guard] The Forgemother sent you? Then go, and the fire keep you. Mind the hounds.
+@9fd480d0 [Forge Guard] Nobody goes north without the Forgemother's word.
+@731c8808 Brann
+@3e775980 [Brann] Are you from the sea? Mum says nothing good comes from the sea. Except fish. And you, maybe.
+@a3d6390a Old Hearth
+@15dafdcf [Old Hearth] Eighty winters I've kept this village's fires. Never once seen the mountain angry like this.
+@22ad6cef [Old Hearth] The Forgemother means to pour the Great Bell at the Crucible. Some say the mountain doesn't want to give up its heart.
+@813ddd3f Forger Dagny
+@32164e6c [Forger Dagny] We cast our first bell last spring. It cracked. The Forgemother says this one will sing for a thousand years.
+@fd75a0ec Forger Ulla
+@53fe057d [Forger Ulla] A bell to sing back the dark? I just want it finished so I can sleep. Twelve days we've been feeding that furnace.
+@d558a5a3 The door is warm to the touch. Someone inside is hammering in rhythm.
+@0daea41e Not water: the well is full of slow, glowing embers. The village's fires are lit from it.
+@ab73eecf Ulla's Sister
+@9f6e137d [Ulla's Sister] Salves for burns and draughts for the heat. Buying or just sweating?
+@8f7ba624 Smith Torvi
+@f1adf760 [Smith Torvi] Obsidian edges, fireproof weave. The Forgemother's own designs.
+@3f782193 Hearthkeeper
+@21c966a6 [Hearthkeeper] Rest by the hearth? Twenty marks and I'll keep the embers banked all night.
+@42e8b461 [Hearthkeeper] Suit yourself.
+@20a1b00b Forge Hall
+@cae07c2a Forger Halm
+@9b849208 [Forger Halm] The great mould's down at the Crucible, under the mountain. We can't pour without heartfire.
+@c25a9489 A great anvil, scarred by a thousand hammer blows. Still warm.
+@ac9735b0 Kael
+@113dd3a4 [Kael] The Crucible lies under the mountain, past the Ashen Wastes and the Forge Depths. Bring back the heartfire.
+@7940db2e [Kael] And rest here before you go. A tired arm swings a crooked hammer.
+@7672f6b6 [Kael] Then go. The mountain won't wait.
+@ebdce637 [Kael] Strangers. In my hall. Wearing... is that a coat with seven pockets?
+@08628c5f [Izzy] Nine. Two are secret.
+@aab3156d [Kael] Ha! I like her. I'm Kael, Forgemother of Cinderfall. Speak quick. I'm busy saving the world.
+@8d53181a [Wren] The Bell. You're casting a Bell to hold back the Hollow Tide.
+@3f317819 [Kael] ...Few know that name. Fewer say it out loud. Who sent you?
+@24df5069 [Sela] No one, Forgemother. We come from the ages that your Bell will protect. One of those Bells has already fallen.
+@75f88634 [Kael] ...You're from after.
+@59faaeb4 [Wren] Saltmere. Twelve hundred years from now. A Bell sank, and the sea swallowed everything.
+@2ec368ec [Kael] Hm. And I thought my week was going badly.
+@6c60395c [Kael] Listen. A Bell is bronze and tin and sea-salt, yes. But its voice comes from heartfire: living flame from the deep forge, the Crucible.
+@378393f9 [Kael] Three days ago a grey woman came down from the mountain. Since then the Crucible's been boiling, and the hounds of the Wastes hunt anyone on the road.
+@47266f81 [Izzy] Grey coat, silver hair, sad eyes, lantern that rings with no sound?
+@8652ceb7 [Kael] ...So you've met Vesper.
+@e1315455 [Kael] She came to my hall. Asked me, very politely, not to finish the Bell. Said the Hollow was 'only rest.' I threw her out. Then the mountain woke.
+@d3f8cd74 [Kael] My people can't fight what's down there. If you came all this way to save a Bell... save this one.
+@35f7f760 [Wren] We'll bring you the heartfire.
+@b69c5df4 [Kael] Good. The north road is open to you. And here, from my own forge.
+@27215bdd Received 3 Hi-Tonics and an Ember Charm.
+@dae6045b Ashen Wastes
+@1a90ac09 [Izzy] That's not a hound. That's a hound's nightmare.
+@de2479c3 [Sela] Embers for eyes... it's been fed something. Something hollow.
+@54e651a5 A faint, soundless chime hangs in the smoke. The beast's head turns toward it, then toward you.
+@e3264ccd [Wren] It's... going to ash. Like it was never alive at all.
+@abed9131 [Sela] She shaped it from the mountain's anger. Vesper isn't just watching. She's fighting us.
+@7a76a1ba [Izzy] The Forge Depths are east. Let's go before she makes a bigger one.
+@be6a5ef2 Forge Depths
+@3bcd8ee1 [Izzy] Rivers of lava. Bridges of rock. Zero railings. Very authentic.
+@3bc2f17f CHAPTER 3
+@91ab0017 The Frost Bell
+@94e44783 [Kael] Listen to her sing! A thousand years, I said. I'll hold her to it.
+@1efab43b [Vesper] You came anyway. Of course you did. Keepers always come.
+@fb09df1e [Wren] Step away from the mould, Vesper.
+@3f459f84 [Vesper] Do you know what a Bell does, Wren Halloway? It holds a wave in the air. Forever. It never lets it fall.
+@e4308cbd [Vesper] Every age you save is a held breath. I have seen where the breath runs out. It is cold, and it is long, and it is very lonely.
+@ae588644 [Sela] Then why not let the people of those ages choose?
+@990910f7 [Vesper] Because they always choose one more day. And one more. And then they freeze in the dark, still choosing.
+@72875ce0 [Vesper] I am sorry. I truly am. But the mountain will keep its heart.
+@3834e1d9 [Izzy] Something's coming up out of the lava! Something BIG!
+@e4b18849 [Sela] Pyraxis, the mountain's wyrm. The old songs say it sleeps beneath every forge in the world.
+@4c161631 [Wren] Then let's put it back to sleep!
+@c60804c3 Pyraxis sinks back into the lava with a long, shuddering sigh. Where it fell, the lake glows white-gold.
+@54e8c176 [Sela] Heartfire... the wyrm was holding it.
+@01ca916b You gathered the Heartfire. It purrs like a cat made of sunrise.
+@a5ec815d [Kael] We felt the mountain go quiet from the village. You did it, you mad, wonderful strangers!
+@71bf73f0 [Kael] Now. Everyone to the mould! Heartfire in! Bellows! BELLOWS!
+@9999d542 [Kael] The Ember Bell. First of five. Hear her? She doesn't ring. She ROARS.
+@c6f77565 [Izzy] Wren! The compass! It's swinging round and round, and now... it's pointing forward. Far forward.
+@dd867072 [Sela] Past your age? Past 1206?
+@ac83b82d [Izzy] Way past. Whatever's there, it's calling louder than anything.
+@40feeee0 [Kael] Go, then. Bells talk to each other, my grandmother used to say. Maybe ours can help yours.
+@a66c3a83 [Kael] And if you see that grey woman again...
+@6e306a3b [Kael] Tell her the forge-folk of Cinderfall don't take rest. We take breaks.
+@cf1247da Kael pressed 1500 marks into Wren's hand. 'For the road. Wherever it goes.'
+@341972a8 [Sela] The Bell's voice is opening the Echo. It's our way on.
+@de8fdcd2 [Wren] Thank you, Forgemother.
+@8525f341 [Kael] Thank YOU, keeper. Now go, before I put you all to work.
+@18e0ba0c The Ember Bell  -  complete
+
+# src/content/story/ch3.rs
+@bb324d54 [Izzy] C-c-cold! Okay! Volcano to glacier! Nobody warned me about the glacier!
+@d480d6b5 [Sela] We're standing on the sea. It's frozen solid, as far as I can see.
+@f08f9c6e [Wren] ...Izzy. Look at the ice. Under your feet.
+@cf0527fb [Izzy] That's a roof. Those are roofs. That's the Gull and Anchor's weathervane.
+@a4e71ea5 [Wren] And that's the lighthouse. Gran's lighthouse. Frozen into the bay.
+@fef560be Year 1650
+@a4d59e52 The Age of Frost
+@ed421645 [Sela] Saltmere. Four hundred years after the flood. The sea came in... and then it froze.
+@6d056bb4 [Izzy] This is what happens if we fail. Isn't it. This is where the timeline goes.
+@3427a5a6 [Wren] Then we don't fail.
+@2c8447e6 [Sela] There's smoke rising beyond the bay, to the east. Someone still lives here.
+@6f58add1 [Izzy] The compass is pointing that way too. And it's shaking. Like it's scared.
+@0c299abb Frozen Bay
+@7f8f2a00 Year 1650 - The Age of Frost
+@ddf014fd Tip: Frost creatures fear fire. Izzy's Thermite and Flash Bomb will melt a path.
+@f172d7ed Saltmere Light, sealed in ice to the gallery. The great lamp at the top is dark.
+@6ea3b22b [Wren] Gran always said the lamp was older than the tower. Older than anything.
+@336bf314 Beneath the ice, a window. Behind it, a kitchen table still set for supper, four hundred years ago.
+@1b19d7ee Rimehaven
+@b41a875b Last city of the Frozen Sea
+@5bf15317 [Izzy] Steam pipes! Boilers! Somebody here understands pressure valves. I may cry.
+@9da1b9e6 [Sela] The tower in the middle... there's a Bell up there. I can feel it. It sounds tired.
+@b8198c4f Gate Guard
+@a95662ba [Gate Guard] Glacier Pass is sealed by order of the Professor. The Choir's automatons hunt the pass. No exceptions.
+@dadb705f Tower Guard
+@f630e41c [Tower Guard] The Belfry's for Bellwrights only. And we haven't had a real Bellwright in twenty years.
+@0a2c6c99 [Gate Guard] The Professor vouched for you. Glacier Pass is east. Don't stop moving out there; the cold gets in when you stop.
+@1587dc43 [Gate Guard] East gate's sealed. Talk to Professor Marrow at the workshop if you've got business outside.
+@a16c4425 [Tower Guard] Hear that groaning? That's the Frost Bell. Cracked down the middle. Every winter it sings a little quieter.
+@d7479eed Pim
+@5703d30a [Pim] I've never seen the sun not grey. Grandpa says it used to be yellow. I think he's making it up.
+@d0ee6afe Coalman Ivo
+@a3a0a562 [Coalman Ivo] The Bell keeps the deep cold from reaching the city. When it stops... well. Look at the bay.
+@b7168723 Seamstress Rue
+@e0bab1f4 [Seamstress Rue] The Rime Choir. Machines that walk out of the snow singing hymns. They steal bell-coal. Who sends machines to steal coal?
+@816c3593 Old Gerta
+@b859d438 [Old Gerta] My grandmother used to tell of a woman who could make the Bell sing like summer. A Bellwright. Vesper, her name was.
+@273424ff [Old Gerta] She walked out into the snow one winter and never came back. The Bell has been dying ever since.
+@744dd082 A heavy door, edged in felt against the draught. A family is singing inside to keep warm.
+@b225b457 Provisioner
+@852410e2 [Provisioner] Hot tonics, tidewater, festival cakes. We don't have festivals anymore, but the recipe survived.
+@06997622 Armourer
+@1044fb14 [Armourer] Furmail and Marrow arc-rifles. The Professor's designs. Pricey, but so's freezing.
+@4936febe [Innkeeper] The Boilerside Inn: bed by the pipes, 40 marks. Warmest room in the city.
+@5f877734 [Innkeeper] Don't freeze out there, now.
+@cfab53f4 A humming engine of brass and frost-glass. A label reads: DO NOT TOUCH (THIS MEANS YOU, PIM).
+@659c3fb3 Bellwright texts, copied by hand. One spine reads: 'Tidewright Engines and Their Hearts, by I. Marrow, after V.'
+@cca098fc Ilse
+@f5a607cd [Ilse] The Bellheart's in. Up to the Belfry! I want to hear her sing before I believe it.
+@3119dd6a [Ilse] The Clockwork Vault lies past Glacier Pass. The Bellheart sits in the old engine at its centre.
+@2b1cc5fd [Ilse] Rest before you go? My pipes are warm and my couch only bites a little.
+@81b54008 [Ilse] Then go! And mind the Choir.
+@5e3963fc [Ilse] Shut the door! Heat! Precious, precious heat! ...Who are you three? You're dressed for spring.
+@86f3daf3 [Izzy] Uh. Hi. I'm Izzy. That's Wren, that's Sela. We're... travellers.
+@e562d90f [Ilse] Professor Ilse Marrow. Engineer of Rimehaven, keeper of the boilers, and the reason this city hasn't frozen solid.
+@9d1d2a33 [Izzy] Marrow?! As in Marrow Salvage? As in Saltmere?
+@abd0a2b7 [Ilse] As in, my family built half the pipes in this city. Our founder raised something from the old bay, or so the family stories go.
+@4e3f6418 [Izzy] ...That was me. That was literally last week. For me.
+@5dbc80ef [Ilse] ...Hm. Explain.
+@29acebbf Izzy explains. Ilse listens without interrupting, her brass fingers tapping the table.
+@4d723cc5 [Ilse] Time-travel. Echo-walking. Five Bells. Fine. I've seen the Choir walk out of a blizzard. I'll believe anything twice.
+@cc794aa1 [Ilse] Here's my problem. The Frost Bell is cracked. Its Bellheart, the core that keeps it singing, is burned out.
+@a41b2dca [Ilse] There's another one in the old Tidewright engine under the glacier. The Clockwork Vault. Nobody who's gone for it has come back. The Choir guards it.
+@ab109b76 [Wren] Then we'll get it.
+@fc553924 [Ilse] Just like that?
+@3e8b4423 [Sela] We have walked through fire for a Bell already, Professor. We can walk through snow.
+@db5f3f20 [Ilse] ...Ha. My old teacher used to talk like that. Before she gave up.
+@66d110cf [Ilse] I'll tell the gate guard to let you through. Glacier Pass is east of the city.
+@57ae99a4 Received 2 Mega Tonics and a Frost Ring.
+@568e143e [Ilse] Oh, and Izzy? Your crossbow is held together with fishing wire. Take this before I faint.
+@23bc892a Received an Arc Rifle!
+@2f3a1707 Glacier Pass
+@b1938a13 [Izzy] That boulder just stood up.
+@be6e7800 [Sela] An old guardian of the pass, carved from the glacier itself. Something's wound it up again.
+@c53d64e2 From somewhere inside the ice comes a slow hymn, sung by no one.
+@c53e49e4 [Wren] The Vault is just ahead. Keep moving. The cold gets in when you stop.
+@0f53600c Clockwork Vault
+@e7885702 [Izzy] A Tidewright engine. Gears as big as houses, all of it still turning after who knows how long.
+@3615efe4 [Sela] And singing. Listen to the pipes. It's the same hymn we heard in the pass.
+@815f91c4 Vesper's journal lies open where you left it.
+@0bf527d4 Wedged in a frozen gear: a leather journal. The name inside is 'Vesper, Bellwright of Rimehaven.'
+@ccd4b1e8 \"Winter of 1628. The Bell faltered for one night. One night. The cold came through the walls.\"
+@5413fe08 \"Lysa was asleep. She was always cold, my girl. In the morning she was so quiet.\"
+@f6357048 \"Winter of 1629. I have learned to walk the Echo. Every age I visit is the same: they build Bells, they hold their breath, they wait.\"
+@00eebe1a \"No one ever asks what happens when the breath runs out. I have seen it. It is this city. It is my daughter.\"
+@1cacda93 \"Better the tide goes out gently, everywhere, all at once. No one left behind in the cold. Not ever again.\"
+@c65dc571 [Sela] ...She lost her child to the cold. And decided no one should have to keep holding on.
+@06adaf9a [Wren] She's not wrong that it hurts. She's wrong about what to do with it.
+@37e68989 [Izzy] We'll show this to Ilse. She deserves to know what happened to her teacher.
+@a734a967 At the heart of the engine, cradled in brass, a sphere of light turns slowly: the Bellheart.
+@70f59277 You took the Bellheart.
+@8efa3414 [Izzy] And the whole engine just stopped. Oh. Oh, that's a bad noise.
+@82d78400 [Sela] Something is moving above us. Something huge. Heading for the city.
+@a9469bea [Wren] The Choir knows we have it. Back to Rimehaven, now!
+@2ae2497b [Ilse] You did it! You actually... is that the real one? Give it here, give it HERE!
+@577f3df0 [Izzy] Ilse. Before that. You should read this.
+@c5cf4303 Ilse reads Vesper's journal. For a long time, she says nothing.
+@d4ecff1d [Ilse] ...Lysa. She never told me. Twenty years, and she never told me why she left.
+@08ea955f [Ilse] She taught me everything. How to tune a Bell. How to keep a city warm. And then she walked out into the snow.
+@4c6423bb [Ilse] Well. She taught me well enough to finish the job without her.
+@c9d8e237 Rime Guard
+@55eef019 [Rime Guard] Professor! Something's climbing the Belfry! Something made of ice and iron!
+@d7999e7f [Ilse] The Rime Colossus. Her old project. She swore she'd scrapped it.
+@8e330f0e [Ilse] I'll fit the Bellheart. You three, keep that thing off my Bell. The tower is open to you!
+@38c2ecc6 CHAPTER 4
+@4b707771 The Hollow Tide
+@7db3ab4a [Izzy] Ilse's fitting the Bellheart below. We just have to hold this platform!
+@eee22d8d A frozen giant hauls itself over the parapet: a war-engine of iron and rime, singing the Choir's hymn through its boiler.
+@08276130 [Sela] It's going for the Bell!
+@614f46d4 [Wren] Not while we're standing here!
+@a630e417 The Colossus topples back over the parapet and shatters on the ice far below.
+@096103df [Ilse] Bellheart's in! Stand back. She's been asleep a long time.
+@7a405b4b The Frost Bell rings. The crack along its side glows, and closes.
+@d961a6ab [Ilse] Listen to her... Like summer. Just like the stories.
+@4d00bff7 [Vesper] Like summer. Yes. I used to make her sing like that.
+@7e1b6196 [Ilse] Master Vesper...
+@cb776ea3 [Vesper] Hello, Ilse. You grew up. You fixed my Bell. I knew you would. You were always too stubborn to let things end.
+@a733a160 [Ilse] I read your journal. About Lysa.
+@7a3b0819 [Vesper] Then you understand.
+@d780f506 [Ilse] No. I don't. You left a whole city to freeze so that no one would freeze. That's not mercy. That's grief with a plan.
+@46a8382b [Wren] Vesper. Every Bell we've saved, people fought for. Kael. Ilse. Gran. You can't decide for all of them.
+@9baa0458 [Vesper] Someone must. The Hollow Tide is patient, keeper. Every Bell you mend, it waits behind. In the end, everything you love ends in the cold.
+@5888b2ba [Vesper] I will go to where the tide begins and let it go out. All at once. Gently. And no one will be left behind, ever again.
+@5186cbc6 [Vesper] Don't follow me. Please.
+@9e15f6e3 [Izzy] The compass... it's not pointing anywhere. It's pointing INTO that.
+@6163d06b [Sela] Into the Hollow. Outside time. She's gone to the source.
+@236ab05d [Ilse] Then go after her. The Frost Bell alone can't open the way. Bells talk to each other. You need another voice.
+@a1505256 [Wren] ...Gran's lamp. The lighthouse in the bay. The Lantern Bell.
+@04cf9fda [Ilse] Frozen four hundred years. But a Bell remembers. Ring mine, and see who answers.
+@4982512b Across the frozen bay, at the top of a lighthouse buried in ice, a light flickers. Once. Twice. And holds.
+@43671fd9 [Wren] She's answering.
+@3976b410 [Ilse] Then go. Bring my teacher home, if you can. And if you can't... stop her.
+@9e0bd52d The Frost Bell  -  complete
+
+# src/content/story/ch4.rs
+@84b306c7 [Sela] ...There's no sky. No sea. Just... this.
+@61d80d11 [Izzy] The compass isn't spinning. It isn't pointing. It's just... still. Like a stopped clock.
+@e67a56d6 [Wren] Look over there. That's a roof from Old Mere. And a lighthouse stair. Bits of everywhere.
+@a2433c28 [Sela] Moments the Hollow has eaten. They drift here when there's nothing left to hold them.
+@2ffb14e2 The Hollow  -  outside time
+@e00cfc3a [Izzy] Is it me, or are those... people? Pale ones. Walking like they're remembering how.
+@218642e2 [Sela] Echoes. Whatever is left of someone when their moments are gone.
+@3e8ac6fb [Wren] Then let's find Vesper before there's nothing left of anyone.
+@ea52d42f Hollow Shore
+@8f04682d Outside time
+@683aadec Tip: Hollow creatures are made of shadow. Light hurts them: Wren's Lamp Strike, Izzy's Shock Net, Spark techs.
+@3b7d6ba4 Echo
+@c8caf85e [Echo] ...was it Tuesday? I was going to say something. Something important. It's on the tip of my...
+@df316c50 [Echo] I had a boat. Blue. Or green. I'd know it if I saw it. Have you seen a boat?
+@85533e42 Echo of a Trader
+@7eb88bff [Echo of a Trader] I remember selling things. I'll keep doing it until I remember why.
+@8fff9ed9 Echo of a Smith
+@dcde845d [Echo of a Smith] Armour from every age. Nobody here needs it any more.
+@7277bf3f [Odile] Go on, lamp-boy. Mind the gulls. ...There are no gulls here, are there.
+@dacba1e7 [Wren] Gran?!
+@a03b63f6 [Odile] Wren? Is that you? Funny. I was just trimming the wick, and then... everything went quiet.
+@8a83dc3b [Odile] The lamp went out, Wren. Six hundred years without the Bell, and the tide took the town, and then it took the light.
+@4ea80cdd [Wren] I know. I saw. I'm going to fix it, Gran.
+@fa81e8c3 [Odile] Of course you are. You made me a promise, you remember? If the bell rang, you'd come straight home.
+@efe03592 [Wren] ...I'm trying. It's taking a while.
+@9bb4cb8f [Odile] Ha! Your grandfather took eleven years to come home from one fishing trip. You're doing fine.
+@471a8835 [Odile] Listen. The lamp was never just a lamp. My mother told me. It sings, in its way. Like a bell made of light.
+@79f8dc1b [Odile] When you get where you're going, listen for it. I'll keep it lit as long as I'm able.
+@ea9966fe [Izzy] Wren... she's fading.
+@2cb583cc [Odile] Go home, Wren. Bring everyone with you.
+@482db53b Received 2 Dawn Dews. They smell like Gran's tea.
+@2119a1cc Echo Halls
+@0a69395b [Sela] The way up is closed. There's no stair, only... silence.
+@63a2196f [Wren] The great hall in the middle. Something's calling from there.
+@4153c28b Four voices ring out of the silence, faint and far away.
+@3fe96d6d [Kael] ...Bells talk to each other. My grandmother used to say so.
+@c26d2e76 [Master Orin] ...Unblessed, its voice is hollow. Blessed, it carries across every age.
+@019639bb [Ilse] ...Ring mine, and see who answers.
+@23f9f44f [Odile] ...a bell made of light.
+@1ac12f2b [Sela] Every Bell we've touched. They're all calling, all at once.
+@62d33ca3 [Izzy] Wren, the compass! It's glowing. All three of us are... humming?
+@6ac34bbe [Wren] Ember. Tide. Lantern. Frost. And us, from three different ages, standing in one place.
+@d7739c39 [Sela] Then let's answer them. Together.
+@6829ba34 Wren, Izzy and Sela learned the Triple Tech \"Tide of Eras\"!
+@ebe23c06 Tip: when all three heroes' gauges are full, choose Tide of Eras from the Tech menu.
+@7d8024ca Somewhere to the north, a stair of light unfolds into the dark.
+@076c4161 Hollow Spire
+@a97bf134 [Vesper] You followed me. Even here.
+@3423f97f [Wren] You asked us not to. We're not very good at being told.
+@ee11eea8 [Vesper] Look at it. The Dawn Bell. Never cast, never rung. It hangs here at the start of all things, waiting for every age to sing at once.
+@1d540ba7 [Vesper] If it never rings, the Hollow Tide goes out. Everywhere. No more cold, no more waiting, no more losing.
+@62bdece4 [Izzy] No more anything! That's not peace, Vesper, that's just... nothing!
+@c0ed1661 [Vesper] Nothing doesn't hurt.
+@47c48315 [Sela] Neither does stone. But I would not trade my heart for one.
+@dc401d9c [Vesper] ...Lysa used to say that. That she'd rather be cold and here than warm and gone.
+@3ab9e35e [Vesper] I'm sorry. I can't go back now. I've come too far.
+@ec588320 [Vesper] If you want the Bell to ring... take it from me.
+@1e64c97f [Vesper] Hh... You fight like people with somewhere to be.
+@fc159e5f [Wren] We do. And so do you. Ilse's waiting. A whole city's waiting.
+@5295a409 Vesper's lantern cracks. Its silent toll stops, and the dark around the platform begins to move.
+@b82b7d01 [Vesper] No... the lantern was holding it back. I was holding it. The Tide, it's...
+@6683bf6f [???] ...SO MANY MOMENTS...  SO MANY BELLS...  ALL OF THEM... MINE...
+@649bb109 [Sela] The Hollow Tide. Not a tide at all. It's alive. It's hungry.
+@70c200e7 [Vesper] It wanted rest no more than a fire wants rest. I fed it. For twenty years. I'm sorry. I'm so sorry.
+@486954a3 [Vesper] Here. The last light in my lantern. Take it.
+@9bc2d349 A soft violet light washes over the party. HP and MP fully restored.
+@9544d44c [Wren] Then help us starve it. Izzy! Sela! Everything we've got!
+@abb76330 [Izzy] Every pocket! Even the secret ones!
+@6df37734 The Hollow Tide breaks against the platform and draws back, howling, into the dark beneath everything.
+@ccc7711f [Vesper] It's retreating. It won't stay gone. It never does. Unless...
+@e904cf6b [Vesper] Unless someone stays to ring the Dawn Bell. Every morning, in every age. Forever.
+@ea9c7b2a [Wren] Vesper...
+@f6d46ff5 [Vesper] I spent twenty years trying to end time. Let me spend the rest of it keeping time instead.
+@92b75ad9 [Vesper] Tell Ilse... tell her I'm proud of her. And that it sounds like summer.
+@827e7c98 [Vesper] Now listen. All of you. Listen to the Bells.
+@9c5274d9 [Kael] Ring her, you lot! LOUDER!
+@57d715da [Master Orin] The Bell of Hours... blessed at last.
+@e6e1d912 [Odile] Light the lamp, Wren.
+@17e9d2e3 [Ilse] Like summer...
+@34b5b8b7 And for the first time since before the first age, the Dawn Bell rings.
+@b0f68da2 The tide comes in.
+@325874e0 The tide goes out.
+@6de74dbd And this time, it carries everyone home.
+@fd33fb3c Year 1206 - festival day
+@53b00aa0 [Izzy] ...Gulls. Real, horrible, screaming gulls. I have never been so happy to hear gulls.
+@4f01ffe8 [Sela] The town is there. All of it. And the harbor full of boats.
+@b2b05909 [Odile] Wren? There you are! The whole town's been at the harbor since sunrise. Where on earth did you get to?
+@0210533e [Wren] Gran!
+@a46b3f1e [Odile] Oof! What's all this? You've only been gone the morning!
+@27a130b0 [Wren] ...It felt longer.
+@03d4ccc0 [Odile] Hm. You look older. Taller. Sadder around the eyes, and happier everywhere else.
+@9833428c [Odile] The bell rang, didn't it? Out there in the bay. I heard it all the way up here. And the lamp sang back. It's never done that before.
+@53a7493a [Wren] I came straight home, Gran. Like I promised. It just... took the long way.
+@7518ca99 [Odile] Well. You're here. That's the promise kept.
+@633ed8e3 [Sela] Wren.
+@087aace8 Out on the water, a soft blue light is opening: the Echo, waiting.
+@5888233f [Sela] The Bells are calling me back. My age needs its priestess. The Order, Old Mere, Thessaly... they're all still there because of us.
+@be2de8d1 [Izzy] You could stay! We have pie! We have SO many pies, Sela.
+@1f9b72c8 [Sela] Then eat one for me. Every festival day.
+@1974dbc2 [Wren] Will we ever see you again?
+@ebff44e1 [Sela] Six hundred years is a long time. But the tide remembers. And so will I.
+@ded2e05f [Sela] Thank you, both of you. For falling out of the sky into my shrine. Mostly damp.
+@e973c2e2 [Izzy] ...She didn't take any pie.
+@918fb8e0 [Wren] Come on. The Mayor's probably still rehearsing his speech.
+@e0397deb [Odile] Oh, he is. Go on, the both of you. I'll keep the lamp lit.
+@48b6652f Some weeks later, in the ruins of the old Tide Shrine...
+@16b61ebe ...Wren finds words carved into the stone, worn soft by six hundred years:
+@ffe7e5ff \"The tide remembers. So will I.\"
+@e45ceefd - S.
+@331f8524 [Odile] Go on, lamp-boy. The festival won't wait.
+
+# src/content/story/side.rs
+@7f1fa3ec Isle of the Forge-folk
+@c8f278a8 The Frozen Coast
+@72428c6d [Sela] Everything we walked across in Saltmere... buried under snow.
+@acc8b62c The Hollow Sea
+@5b835fb8 Wandering Trader
+@8da5c8aa [Wandering Trader] Lost in Kelpwood? Me too! For eleven years. Business is excellent. Nobody else sells out here.
+@1897600e A cave mouth glittering with black glass. Something inside clicks, like a thousand tiny hammers.
+@14d7467c [Wren] No reason to go poking in there. ...Yet.
+@9b6e3fb5 Hilde
+@ccb8fba4 [Hilde] She's already talking about going back for more glass. I'm going to tie her to the anvil.
+@d5b25df5 [Hilde] You brought her home. You actually brought my girl home.
+@938a950d [Hilde] I'm a forger, not a poet. So here: the best I have, and every mark in my purse.
+@7b87f3fa Received 2 Life Embers and 1200 marks.
+@606db185 [Hilde] The Glass Grotto is south-east, on the coast past the lava river. Please hurry.
+@55d47dd3 [Hilde] You're the strangers who talked to the Forgemother. Please, I need help, and no one here will go.
+@4b773185 [Hilde] My daughter Sigrun went to the Glass Grotto two days ago to gather obsidian for her first blade.
+@83c609e7 [Hilde] She didn't come back. The forgers say the Grotto has a Matriarch. Something big. Something that keeps what it catches.
+@1d5e03da [Hilde] Will you look for her?
+@de386cf4 [Wren] We'll find her.
+@abadb16b [Hilde] The Grotto is south-east of the village, on the coast. The fire keep you.
+@d8380fd4 [Hilde] ...I understand. Everyone has their own fires to tend.
+@e287bd43 Sigrun
+@ec9dc0a3 [Sigrun] The Matriarch spun me up in threads of glass. Pretty, actually. If you ignore the screaming. Mine.
+@a1cdae29 [Sigrun] I kept a shard from her back. When I'm a real smith I'll make something worthy of it.
+@c2099516 Glass Grotto
+@458fe712 [Izzy] Every wall is a mirror. Every mirror has me in it. Too many Izzys.
+@434bac84 [Sigrun] Hello?! Is somebody there? Don't touch the threads, they ring when you touch them, and then SHE comes...
+@9ce31305 [Sela] Too late. Behind her!
+@fdc4e753 Glass legs unfold from the dark, one after another after another.
+@2c128550 [Sigrun] You... you broke her. She's all just glass now.
+@f9b120a8 [Wren] Your mother sent us. Let's get you home.
+@73afd4f5 [Sigrun] Mum sent you? Oh, I'm in so much trouble.
+@b1fa9490 [Izzy] Yeah. But it's the good kind of trouble. The kind where people were worried about you.
+@9c93ca62 Sigrun ran ahead to Cinderfall.
+@a0219864 Bellows-man Arne
+@dde2f405 [Bellows-man Arne] You killed the ash hound? Then the road's open! I can finally get coal from the Wastes again.
+@8d6a765e [Bellows-man Arne] Twelve days pumping these bellows. I dream in hisses. Whoosh. Whoosh.
+@257762d1 Ash Poet Edda
+@172e5c85 [Ash Poet Edda] 'The mountain dreams in fire, the sea dreams in salt, and we dream in bells.' ...Too much? I'm workshopping it.
+@6030bddb Little Tova
+@a03fab6d [Little Tova] Sigrun's back! She says you fought a GLASS SPIDER. I want to fight a glass spider.
+@ae153f44 [Little Tova] Sigrun promised to bring me a shiny rock from the Grotto. She's been gone for ages.
+@4915c079 Lookout Ragna
+@7436224e [Lookout Ragna] From here you can see the whole river of fire. My grandfather said the lava used to run blue. I think he was drunk.
+@78a61a36 [Lookout Ragna] There's a chest down by the old lookout post. Nobody's opened it in years. Nobody's brave enough to step that close to the lava.
+@a3345da2 The lighthouse door is sealed by ice a foot thick. From somewhere high above comes a faint, slow tapping.
+@7d3e3026 [Wren] Gran's door. I've opened it a thousand times. I can't open it now.
+@8eca301b [Sela] Perhaps someone in Rimehaven knows a way in.
+@6fbaf15e [Old Gerta] I saw it last night. The old lamp on the bay, burning! For the first time in my life.
+@b510be5d [Old Gerta] My great-great-grandmother would have cried. So did I, a little.
+@bb05fea5 [Old Gerta] The key fits the lighthouse door, if you can find it under the ice. It's on the bay, west of the city.
+@d63844fa [Old Gerta] And her grandmother before her was a lighthouse keeper's girl. From old Saltmere, before the sea came in.
+@3c155319 [Old Gerta] She said the lamp was a Bell, of a kind. A Bell made of light. And that the keeper never left it, even when the ice came.
+@e9207db4 [Wren] ...The keeper's family. Do you remember the name?
+@a1302b28 [Old Gerta] Halloway. Like the old song. Why do you look like that, boy?
+@af1d7593 [Wren] That's my name.
+@9c9ceb96 [Old Gerta] ...Then this is yours. It's been passed down for four hundred years, waiting for a Halloway.
+@0d80c04c Old Gerta gave Wren an iron key, cold enough to burn.
+@f44b6ed0 [Old Gerta] The lighthouse is out on the frozen bay. Go and see what's still keeping the lamp.
+@c345e11d [Wren] The stairs Gran climbed every night. Frozen solid. Tap... tap... Something's still up there.
+@cac5504c [???] ...Is it you? Is the tide coming home? I kept the lamp... I kept it as long as I could...
+@c6748f92 [Izzy] Wren. Wren, it's a ghost. It's a ghost holding a lantern. I'm going to scream, politely.
+@545852b6 [Wren] It's a keeper. Look at the coat. It's the same oilskin Gran wears.
+@80a2ba79 [???] No. No... you're not the tide. You're more thieves of the dark. You want to put my lamp out too.
+@6c5a5685 [Sela] Wait! We don't want to hurt you!
+@d964ba1e The Last Keeper
+@b26e94af [The Last Keeper] NO ONE TOUCHES THE LAMP!
+@75803cac [The Last Keeper] ...Ah. You fight like a Halloway. Stubborn. All elbows.
+@2c5e2ce2 [Wren] I'm Wren Halloway. Odile's grandson.
+@6cb9b45a [The Last Keeper] Odile's... Then she had a grandson after all. Good. Good.
+@563b101e [The Last Keeper] I'm so tired, boy. Four hundred years of trimming a wick that wouldn't take. Will you light it? Just once?
+@c4425052 Wren strikes a light. The great lamp catches, sputters... and blazes.
+@f9015746 [The Last Keeper] There. Like it used to be. A bell made of light.
+@d27e9b45 [The Last Keeper] Take my lantern. Keep the lamp, keeper. In every age.
+@5bc596e1 The Last Keeper fades into the light. Only a lantern remains on the frosted stones.
+@609ee153 [Wren] I'm all right. He's not alone anymore. That's all a keeper ever wants.
+@4f55174e Boiler-tender Mak
+@304893d8 [Boiler-tender Mak] The pipes are singing! Hear that? The Bell's back, and the whole city's warm enough to complain about being too warm.
+@031cb96b [Boiler-tender Mak] Every pipe in the city runs to the Belfry. When the Bell weakens, the pipes go cold. Feel that? Cold.
+@730ea1ba Watchman Oda
+@c5c26f2d [Watchman Oda] Did you see the bay last night? The old lighthouse, burning! Folk are calling it a sign.
+@64631972 [Watchman Oda] Forty years I've watched the frozen bay. Nothing moves out there but the Choir. And the snow. And me, eventually.
+@9bc7d6fa Teacher Lin
+@45badd3c [Teacher Lin] I teach the children about the old world. The sea that moved. Gulls. Summer.
+@3d8d9309 [Teacher Lin] They think I'm making it up. Some days I think so too.
+@7c4e1559 Nilo
+@5e90b03d [Nilo] The lighthouse ghost is gone! My big brother says you EXORCISED it. I don't know what that means but it sounds cool.
+@8620a521 [Nilo] There's a ghost in the old lighthouse. It taps on the glass at night. Tap. Tap. My brother says it's waiting for someone.
+@0006d8b0 Ice-fisher Bram
+@a8d37407 [Ice-fisher Bram] We cut holes in the ice and fish for whatever's still swimming under old Saltmere. Mostly boots.
+@d3898858 [Ice-fisher Bram] Pulled up a weathervane once. A gull. I keep it over my door for luck.
+@f5f20d8f Memory Garden
+@cc5f1fd2 [Sela] Flowers. In the Hollow. ...These are moments. Small, happy ones that the Hollow hasn't finished eating.
+@ef1eb0e5 [Izzy] The echoes on the shore were missing pieces of themselves. Maybe they're here.
+@b55bd94a ...was it Tuesday? I was going to say something. Something important. A name. It's on the tip of my...
+@0802a03a Tuesday. TUESDAY. That was my daughter's name! Tuesday Marsh. How could I forget... thank you. Thank you.
+@0c3af3e6 Blue! It was blue, with a white stripe, and I called her the Gull's Folly. I remember now. I remember the sea.
+@da7a4c36 There was a song my mother sang. Three notes. I can hear the space where it was.
+@5ba2cc5a ...La, la, laa. That's it. That's her. Oh, I can go now. I can finally go home.
+@e45067f5 [Izzy] No. No no no. We killed you. Six hundred years ago. Last month. Whenever!
+@53b9386d [Sela] An echo. The Hollow remembers its hunger better than anything.
+@94c41b5b [Wren] Then let's make it forget.
+@2fda6e39 The Echo of Gorrak unravels into drifting light. Something heavy and old is left behind in it.
+@861a0174 [Sela] A Tidewright crest. The first Bell-makers wore these. It's warm.
+@2845f084 Wren holds out the lost moment. It drifts from his hands like a warm breath.
+@48a26f8c The echo smiles, and is gone. Somewhere, a moment closes gently, like a door.
+
+# src/content/data.rs
+@d7c1ee80 Physical
+@e3f63371 Tide
+@cb9dde0a Spark
+@d2c95de4 Ember
+@534f5a2a Shade
+@9a8c1bbd Gaff Strike
+@96277343 A hooking blow that bites deep.
+@3611fb4f Lantern Flare
+@0024b22c Lighthouse lamp-light sears all foes.
+@1b3b7248 Riptide Sweep
+@f84106d5 A wide spinning sweep around a foe.
+@c8e92071 Second Wind
+@2a8c82d8 Restore vigor and raise power.
+@ff2005ba Bolt Shot
+@78de1264 A rivet bolt that never misses.
+@4ff9d62d Patch Kit
+@13a833bd Quick field repairs for one ally.
+@161e3e83 Flash Bomb
+@14db62b0 Blinding blast that may stun.
+@46542a81 Chain Harpoon
+@81a3eda9 Pierces every foe in a line.
+@f1c5efbd Mend
+@e8caa168 Soothing water heals one ally.
+@49f80431 Undertow
+@ded9ffd1 Drags a foe into crushing water.
+@67d0142d Tidal Veil
+@3940dc0f A veil of water guards the party.
+@44f0cba1 Deluge
+@c65b2b64 A crashing wave hits all foes.
+@e7cf8e29 Rouse
+@bd7c6195 Wakes a fallen ally.
+@d857ec6b Lamp Strike
+@0292ecc0 A lantern-lit blow. Shade-things hate it.
+@1e20dc61 Tide Breaker
+@fa4a897d A charging thrust through a line of foes.
+@5ab7f6ed Keeper's Rally
+@9a1e1d37 Raises the whole party's power.
+@96fd88c4 Lighthouse Beam
+@77e9c65e Sweeps every foe with blinding light.
+@0b8c754f Thermite
+@6d3b6eaa A white-hot charge. Melts frost.
+@243d9d0b Overclock
+@356718e9 Fills an ally's gauge instantly.
+@549f12e6 Shock Net
+@75897010 A crackling net that may stun all.
+@c235017f Big Bertha
+@db94e42f One enormous, very illegal shell.
+@a9b6dd30 Riptide
+@88f34f99 A churning current around a foe.
+@a7c56cd7 Tidal Renewal
+@5a67e4b0 Gentle waters heal the whole party.
+@36a75d3e Undine's Grace
+@25420691 Fully restores a fallen ally.
+@ef18b8e9 Maelstrom
+@0264fdc7 The sea itself rises against all foes.
+@5ed333c9 Grapple Drop
+@4961211c Izzy harpoons, Wren drops from above.
+@053437f7 Beacon Tide
+@a6b7675f Lamp-light rides a shining wave.
+@442ddd0d Steam Burst
+@3b031e69 Bomb meets tide: scalding steam!
+@4fa25780 Lamp Lance
+@6e6837d5 Izzy's arc-line rides Wren's lit hook.
+@1afb0c5f Aurora Tide
+@dc2e8095 A wave of light like the northern sky.
+@4fd96cef Geyser Cannon
+@e56c2f5c Pressurised sea, fired point-blank.
+@f4acbe4d Tide of Eras
+@8a97404a Three ages, one tide. Every Bell answers.
+@388aba02 Tonic
+@409184be Restores 60 HP.
+@ec2d65f2 Hi-Tonic
+@11bef150 Restores 220 HP.
+@9374d02f Moonwater
+@6168aef5 Restores 15 MP.
+@f62da50a Rousing Salt
+@f3abf0f0 Revives a fallen ally.
+@8d11380d Clearwater
+@1d63156b Cures poison.
+@ff1726ad Tidecake
+@ab6aa5ee Restores 100 HP to the whole party.
+@3d36f8d6 Mega Tonic
+@b88a5876 Restores 600 HP.
+@1cf34dfc Tidewater
+@2f186cb4 Restores 45 MP.
+@715cc8ac Life Ember
+@7ff1b40d Revives an ally with full HP.
+@a412215b Festival Cake
+@d4242a1c Restores 450 HP to the whole party.
+@d09b3a8f Dawn Dew
+@22575b0a Fully restores one ally's HP and MP.
+@6b5f3444 Boathook
+@cdc742dd Wren's trusty lighthouse hook.
+@b84ecd81 Iron Gaff
+@3803607d A salvager's iron gaff.
+@19c21321 Coral Pike
+@950aad79 Light, sharp, and grown not forged.
+@8a69a5c6 Tideglass Spear
+@692f12e1 Ancient Tidewright glass spear.
+@c87b561b Rivet Bow
+@ebb374d3 Izzy's homemade crossbow.
+@2b694d32 Harpoon Gun
+@e9d98c83 Spring-loaded and very loud.
+@47e8cd4b Tempest Launcher
+@0b0e3cf0 Fires storm-charged bolts.
+@de534a67 Driftwood Staff
+@9ff23789 Carved from shrine driftwood.
+@f456e907 Coral Rod
+@0b5c743e Hums with the tide's pull.
+@f81dbb05 Pearl Scepter
+@0c936760 Relic of the Tide Order.
+@c32260cf Obsidian Hook
+@88e7bad4 Volcanic glass, sharp as a promise.
+@8c2fcae0 Ember Repeater
+@f5d40aab Forge-tuned, fires three bolts a breath.
+@6e0e2971 Ember Rod
+@f70ef834 Warm to the touch. Always.
+@fc08849d Glassedge Hook
+@d54cdc61 Cut from the Matriarch's own crystal.
+@124cb535 Frostbrand Hook
+@e7a29ecc Rimehaven steel, quenched in snowmelt.
+@84c9f92d Arc Rifle
+@7db55fca A Marrow family design. Hums ominously.
+@3822f94f Aurora Staff
+@2137d6a4 Holds a sliver of the northern lights.
+@c82bf844 Dawn Lance
+@4a5068a9 Forged from all five Bells' echoes.
+@9f05ee43 Tidebreaker
+@2c294112 Izzy's masterpiece. Mostly safe.
+@1ecae012 Dawnstar Rod
+@32a992cb The first light after the longest night.
+@c7861fb2 Sailcloth Vest
+@c2d57807 Sturdy, salt-stiff canvas.
+@64c98551 Leather Coat
+@f693ec26 Oiled leather, warm and tough.
+@9106d82e Sharkskin Mail
+@4c4fe6af Rough scales turn blades.
+@8b86570a Tidewright Robe
+@de67fb88 Woven with ward-threads.
+@31878dee Slag Plate
+@d38e9d56 Forge-hammered plates over leather.
+@7e5b0b64 Emberweave Robe
+@12537079 Fireproof, mostly.
+@62df0f51 Furmail
+@47b63a66 Mail lined with white bear fur.
+@d6e1ce0d Rime Coat
+@dc2aea8d Bellwright's coat, rune-stitched.
+@505e0138 Echo Plate
+@cdc27e37 Armour remembered from every age.
+@988394c3 Dawnweave
+@7f2edd72 Light as morning, tough as tide.
+@256c035d Lucky Shell
+@12fd74cf Speed +1. Waves favor you.
+@a76d0129 Power Band
+@636187e9 Power +4.
+@782a5126 Seaglass Pendant
+@1977350e Max HP +25, M.Def +6.
+@74ec4adf Ember Charm
+@78d6b450 Magic +7.
+@c96a3b8a Forge Ring
+@e3443c55 Power +8.
+@fb5040f9 Frost Ring
+@12bff84b Defense +7, M.Def +7.
+@986521b3 Speed Gear
+@cba00559 Speed +2. Tick tock.
+@828e1e74 Hero's Crest
+@2998033a Power +10, Magic +10, HP +80.
+@c1cba94e Sunstone
+@7448a118 Power +6, Magic +6, Speed +1.
+@239b8865 Keeper's Lantern
+@601a5cbe A Halloway lantern. All stats up.
+@768835fb Tidewright Crest
+@458ca6a0 The mark of the first Bell-makers.
+@c1dc21d1 Lost Moment: a Name
+@41a340d5 A warm moment someone forgot. It whispers 'Tuesday'.
+@4f0f5898 Lost Moment: a Boat
+@cf8dcf45 A small blue boat, bobbing in a memory.
+@ae27de23 Lost Moment: a Song
+@ea003f04 A lullaby, three notes long.
+@a946500f Heartfire
+@e555f532 Living flame from the Crucible. It purrs.
+@22bb89d4 Bellheart
+@d5dde25b The resonance core of an old Tidewright engine.
+@284f0e5d Vesper's Journal
+@089b1b02 A Bellwright's journal. The last pages are frozen shut.
+@0498c189 Tide Compass
+@d797b587 Izzy's salvaged relic. Its needle points to... when?
+@e9fbcc80 Bell Shard
+@1cc5fffe A fragment of the Drowned Bell. It hums.
+@9b910a08 Gullhawk
+@9f278d47 Tidejelly
+@bf89762e Shellback
+@d0cb87fc Mossback
+@8a255656 Thornling
+@f10c881d Drowned Acolyte
+@5988bac6 Lantern Wisp
+@128d362f Reef Crab
+@648aea02 Spine Eel
+@4d10c23e Coral Golem
+@101a4502 Brother Hask
+@1886656f Gorrak
+@e6bc6718 Gorrak's Claw
+@769abebc Cinderling
+@b55a1a85 Ash Hound
+@6a649f45 Magma Slug
+@e769eebc Obsidian Golem
+@b1347716 Forge Imp
+@81e6836e Scorchwing
+@655151f3 Ember Wisp
+@1122fb7f Hollow Acolyte
+@3ed06ac6 Cinderjaw
+@12dd9d11 Pyraxis
+@8a99c539 Magma Vent
+@30104287 Frostfang
+@a75d0fdd Rime Wisp
+@286dec93 Ice Beetle
+@9eca5baf Clockwork Sentry
+@0bd27fe9 Snow Wraith
+@63f19dde Glacier Golem
+@c9bd6808 Rime Crab
+@d75da678 Rime Imp
+@281f6365 Choir Acolyte
+@c5ccc669 Old Frostwarden
+@9cd1f22f Rime Colossus
+@ec625c4a Piston Arm
+@a3679d93 Hollow Shade
+@04001c21 Echo Knight
+@9602cdc1 Voidray
+@7a029e69 Time Eater
+@b3068b23 Bell Wraith
+@67013b04 Echo of the Reef
+@762ef321 Echo of the Forge
+@f83b057d Echo of the Ice
+@c1d7ce3d Echo of the Drowned
+@3234554e Echo Hound
+@df903028 Glass Matriarch
+@c177961d Echo of Gorrak
+@a1ae3103 Echo Claw
+@019c4a3f Hollow Hand
+
+# src/content/world.rs
+@0b644217 Gull & Anchor Inn
+@727bfa7d Tidecaller Shrine
+@cd2fd0dd Coast of Mere
+@bd728145 Elder's House
+@0cedc2ef Drowned Chapel
+@8f2a51a7 Saltmere?
+@cbc9c998 Emberhold Shore
+@aaec0081 The Crucible
+@858beee2 Marrow Workshop
+@3623b3ad Frost Belfry
+@7eb4e97f The Dawn Bell
+@63c5f5db Saltmere Light (frozen)
+
+# src/game/mod.rs
+@75a17ae6 Found {} Marks!
+@367a47d4 Found {} x{}!
+@ef93d5a4 Found {}!
+@bda5b52f It's empty.
+@e71b69ed The blue flame flickers warmly. Your party is fully restored.
+@1ff2061c Record your journey?
+@8ef7d9c9 The flame hums with the Echo. Ride it to another age?
+@43202680 Received {} x{}.
+@ce483430 Received {}.
+@91b94274 {} joined the party!
+@8943df54 You don't have enough Marks.
+@5a7e9e94 Everyone feels rested and restored!
+@b3a43630 Yes
+@61e6be1a No
+
+# src/game/menus.rs
+@3a21ea8d TIDE OF ERAS
+@cbf62675 Five Bells. Five Ages. One Tide.
+@9aad9c31 New Game
+@ab43d664 Continue
+@353e0d45 Options
+@c7b3d356 Quit
+@d09c1b1b Z/Enter: select   F2: 4:3 / 16:9   F11: fullscreen
+@38bbf938 {A}: select   {B}: back   Controls in Options
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Screen
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@9a73db9b Language
+@584a1d74 Music
+@976b38a2 Sound FX
+@3d2aca78 Fullscreen
+@60e47df0 On
+@0dc6b4aa Off
+@00d2e9d7 Pad buttons
+@f6f22637 Controls
+@c2954bc2 Back
+@27d1a714 Keyboard
+@7f2c2a34 Move
+@467cdbfa Arrow keys / WASD
+@8d57e66a Run
+@a61ee79c Hold Shift
+@cc82be94 Talk / OK
+@53325ef8 Z, Enter or Space
+@8a841f9e Back / Skip
+@b69df0f6 X, Esc or Backspace
+@00c6075a Menu
+@faaa0968 C or Tab
+@0f44fb78 Touch
+@c32d12d5 Slide on the pad
+@91b16aeb Push the pad to its edge
+@54d5ad8f B or the Back gesture
+@1ba8a031 Top-right button
+@fac98c66 Square
+@9a8b3048 Gamepad
+@da917b75 D-pad or left stick
+@e3c791c6 Hold {}, {} or a shoulder
+@91bef62a {} or Start
+@bbea3c38 Controls - {title}
+@ddf49c5b Wrong button names? Options > Pad buttons
+@bab788e4 Keyboard and gamepad both work.
+@e036382f Items
+@c8b99ac6 Techs
+@e5847a33 Equip
+@2edb7f18 Journal
+@4d2d5d68 Save
+@fe423d45 {} is down.
+@4d616a92 HP is already full.
+@7d5cb835 MP is already full.
+@9fcf6ee0 {} doesn't need that.
+@431d2aab No one is poisoned out here.
+@699564df That can't be used now.
+@b864133e Used {}.
+@a1b6e20c You can only save at a save lantern.
+@919906a5 Lv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Next
+@f87462d6 {} M
+@1fec9c8f No techs yet. Keep fighting!
+@b7c10361 Weapon
+@84b84174 Armor
+@07df43f0 Charm
+@c749a5e6 Power
+@fcbb60f3 Defense
+@b960112c Magic
+@7306d169 M.Def
+@0a6b8020 Speed
+@d216efbb Max HP
+@8d2225c7 Return to title?
+@15a8e24c Bought {}.
+@7ca686c2 Not enough Marks.
+@9a63c460 Sold {} for {}.
+@cada780b Buy
+@de897825 Sell
+@34ce44a5 Exit
+@76c4853b {} Marks
+@29e04692 Your journey has been recorded.
+@08547d14 Could not write save file!
+@03cac5a0 Save your cleared game?
+@735c2d64 Save Journey
+@ff7c8a40 Continue Journey
+@bd850b2f Slot {}
+@a0a17e72 - empty -
+@e3fce5b6 THE TIDE CLAIMS YOU
+@fd7c5241 Press {A} to return to the last save
+@b85e6210 The Drowned Bell
+@1beb3be5 Chapter 1
+@18eb372c Chapter 2
+@19eb38bf Chapter 3
+@16eb3406 Chapter 4
+@43214967 STARRING
+@471d2166 Wren Halloway
+@f40ba3f3 keeper of Saltmere Light
+@fd620a45 Izzy Marrow
+@71e422c0 engineer, salvager, hostage (briefly)
+@3ccd0dbd priestess of the Tide Order
+@ceb390e9 WITH
+@6e1a9e69 Odile Halloway
+@9df304f5 who kept the lamp lit
+@6a23a342 Thessaly Marrow
+@b35ae384 elder of Old Mere
+@d21d9023 last Tidewright of the Sanctum
+@364d29a4 Forgemother Kael
+@7adb6e68 who cast the first Bell
+@ea6926e1 Professor Ilse Marrow
+@18eb2479 who mended the last
+@d00bd375 Bellwright of Rimehaven, keeper of the Dawn
+@91666dc6 AND
+@56bdc6af the Drowned
+@3b485e1b the Maw
+@a5f709c1 the mountain's heart
+@1fdbbeb0 The Rime Colossus
+@cb6522f1 the hunger beneath time
+@83d54d75 Story, art, music & code
+@7f2e48ea made with Claude
+@db61155b Engine
+@a5eff141 Rust + macroquad
+@196b8611 Thank you for playing.
+@d7ba3549 THE END
+@dce19e8c Age of Tides - year 606
+@bf8c516f Age of Embers - year 88
+@11a0efd1 Age of Frost - year 1650
+@32a41f5d Ride the Echo
+@0e712989 (you are here)
+@26b0c3e5 Side Quests
+@1bd58dec None yet. Talk to people!
+@c56efe78 {} (done)
+
+# src/game/battle.rs
+@1fd1efbd When a hero's gauge fills, choose a command!
+@b0ad77f7 Dive
+@72c4167e Sting
+@e8c97040 Shell Guard
+@f55863c3 Tongue Lash
+@d27e14be Bramble Burst
+@a6ca940c Brine Hex
+@e82b40fc Lure Glow
+@51116174 Crush
+@3753b764 Venom Bite
+@67bc8da6 Coral Mend
+@9f79f94f Coral Slam
+@07e3b813 Dark Tide
+@074f7b7f Hollow Toll
+@e596d455 Drown
+@8ba9331d Attack
+@51e3eadb Maw Crush
+@713dc5cb Regrow
+@a6964abe Gape
+@35001c2d Tidal Surge
+@e9f55d56 Abyssal Roar
+@4dea6e5c Clamp
+@1114dd66 Pincer
+@36347c9f Crystal Mend
+@2647c7a7 Shard Rain
+@94e6b6db Glass Bite
+@e59cf402 Lightless
+@97c5eb67 Cold Lantern
+@441f2636 Keeper's Grief
+@a0704100 Flicker Burn
+@28357253 Howl
+@c7898c27 Ash Fang
+@6c3b7a34 Magma Spit
+@7b5c6bef Harden
+@4f7bcffc Obsidian Smash
+@1b6bd184 Fire Toss
+@76d2b373 Tong Pinch
+@a8f72480 Searing Dive
+@3cd347a2 Ash Hex
+@749cb68d Rekindle
+@2534fcfe Ember Breath
+@0f5bd243 Cinder Maul
+@f69f41b5 Eruption
+@cf07a290 Rekindle Vent
+@52d7bda8 Gather Heat
+@353c53e8 Lava Wave
+@98eba605 Molten Coil
+@d1b88e5c Fire Spout
+@33375bf5 Frost Bite
+@86cb074a Chill Glow
+@b9dc5be8 Horn Ram
+@aa5ab36f Gear Volley
+@861c502a Piston Strike
+@f9dd05aa Whiteout
+@b1f0a1eb Refreeze
+@2975726f Glacier Slam
+@168f2e67 Ice Toss
+@b90dc920 Frost Hex
+@fba87e2a Avalanche
+@c1a51162 Steam Vent
+@8678ec25 Overheat
+@f98241fa Frost Cannon
+@678728cf Piston Crush
+@ce5b01fa Freeze Ray
+@30430168 Piston Punch
+@7415cc33 Fade
+@2f8fdf28 Shadow Claw
+@e279b156 Guard Stance
+@5e704178 Echo Cleave
+@25ab87b4 Starfall
+@c95ec81a Devour Moment
+@53dd3424 Dirge
+@dfd7cd97 Choir of Bells
+@fbd1e545 Silent Toll
+@eaef8188 Unwind
+@3735643a Hollow Lantern
+@0e3c6075 Erase
+@f2b8c218 Reach
+@0b647182 Gather Dark
+@345a51db Tide of Nothing
+@552b1964 Grasp
+@ea87109e Pull
+@bb6fb86f Gorrak opens its maw wide...!
+@7b7d7cd9 Pyraxis draws the volcano's heat into itself...!
+@247f4b5e The Colossus's boiler shrieks...!
+@4f8ef4a5 The Hollow Tide draws back like a wave...!
+@5d992b41 Stun
+@d3e4a64f Power Up
+@dd2f6010 Haste
+@a53718f2 {} MP
+@14c88e9c Cured
+@7fa5ff5c Full
+@bc3e60d1 Poison
+@7dddc1e5 Gorrak regrows a claw!
+@9ac114a3 Frozen
+@c12c6bda Time lost
+@b8da3ab8 Burn
+@af54d17d Unwound
+@f8518708 The party's blessings unravel!
+@b139a37b A dark hand reaches out of the tide!
+@f885486c A magma vent flares back to life!
+@ffd2cf7b Bleed
+@c0d3a123 The lantern's cold light swallows every blessing!
+@7ce7fed4 Vesper rings her lantern... the Choir answers!
+@cf71b0f9 Miss
+@ccf948d8 Weak!
+@047eccb7 Resist
+@b9ca97a2 Victory!  {} XP   {} Marks
+@844a7ebc Wait for a hero's TIME gauge to fill...
+@a968a4a0 Attack: hit one enemy
+@8288b2a3 Tech: a skill that costs MP
+@f6e4a312 Item: heal or help
+@c9d290ce Run away from this fight
+@a5978cb8 Next hero
+@385e46de Strike this target
+@ba1c5c94 Use
+@ae1cc414 No techs learned yet.
+@9b35c6bc No items.
+@df014c78 Got away!
+@a6d53f1f  HP
+@22befb24 TIME
+@24254d91 Tech
+@1f648006 Item
+@600e3021 Flee
+@eb64c2d0 B:next
+@18923d26 X:next
+@76084774 All enemies
+@df7dcd9a All allies
+@33d1948e {} of {}
+@793c83b5 VICTORY
+@5ae235e7 Lv
+@204a9d0d Victory!  420 XP   380 Marks
+@ef8dbc4d Found Mega Tonic!
+@6dd5b625 Wren reached Lv 21!
+@435125df Sela learned Undine's Grace!
+
+# src/game/party.rs
+@674fe636 {} reached level {}!
+@d0d3a155 {} learned {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Talk to Gran Odile in the lighthouse.
+@f5c93355 Take the Cliff Road down to Saltmere and find Izzy at the festival.
+@6ac99112 Tell Mayor Pell that Izzy is ready to raise the Bell.
+@77d3eed4 Follow Sela to the fishing village of Old Mere.
+@a9623f9d Visit Elder Thessaly in the large house on the west side of Old Mere.
+@efa8a887 Search Kelpwood, east of Old Mere, for any sign of Izzy.
+@34b57d74 Follow the trampled trail east into the Reef Caves and rescue Izzy.
+@a51e5fdd Press on through the Reef Caves to the Bell Sanctum.
+@ff459fa4 Stop the Drowned in the Sanctum's great hall, before they use the Bell.
+@816c84ae Follow the Bell's voice.
+@b74c8ebe Chapter 1: The Drowned Bell
+@7a8d6ed9 Find the village to the east, where the smoke rises.
+@63fa2f53 Speak with Forgemother Kael in Cinderfall's forge hall.
+@02844698 Take the north road out of Cinderfall into the Ashen Wastes.
+@cee78f0f Descend through the Forge Depths, east of the Wastes, to the Crucible and claim the Heartfire.
+@cb079a59 Speak with Kael in the Crucible.
+@3ee4df5b Chapter 2: The Ember Bell
+@6e211e2f Follow the smoke east across the frozen bay.
+@4cb7cc0f Find whoever keeps Rimehaven's boilers running. Try the laboratory.
+@c08480df Cross the Glacier Pass, east along the Frozen Coast.
+@20d88a92 Search the Clockwork Vault beyond the Glacier Pass for the Bellheart.
+@d02bd77d Climb the Belfry in Rimehaven and keep the Rime Colossus off the Bell.
+@00a5a373 Watch the frozen bay.
+@d1ffb97f Chapter 3: The Frost Bell
+@3fec3683 Cross the Hollow Sea and find a way onward.
+@cfce3bf4 Answer the call from the great hall at the heart of the Echo Halls.
+@56067ff4 Climb the Hollow Spire, north of the Echo Halls, to the Dawn Bell. Find Vesper.
+@f337d5ea The tide is calm. Your story is complete.
+@80c2024e Chapter 4: The Hollow Tide
+@0bd0c4c5 Hilde's daughter Sigrun went into the Glass Grotto, south-east of Cinderfall. Find her.
+@45dcf23a Sigrun is safe. Tell Hilde in Cinderfall.
+@ecbf8f84 Sigrun is home with her mother.
+@94335cd3 The Forger's Daughter
+@727d4990 Take Old Gerta's iron key to the lighthouse out on the frozen bay and see what keeps the lamp.
+@560c79cc The old lamp burns again over the frozen bay.
+@e14f41f2 The Keeper's Lamp
+@c4f86e1c Every echo on Hollow Shore has gone home.
+@8fab1611 Echoes on Hollow Shore have lost pieces of themselves. The Memory Garden holds lost moments. ({}/3 returned)
+@72031537 Echoes on Hollow Shore have lost pieces of themselves. Maybe the moments drifted somewhere nearby. ({}/3 returned)
+@96625cfe Lost Moments
+@31fd5d61 Something old and hungry stirs at the far end of the Memory Garden.
+@91096c34 The Hollow's memory of the Maw is gone.
+@415ef4d5 Echo of the Maw
+
+# src/game/hints.rs
+@96d3996f Talk
+@538b10e9 Open
+@6ae989b7 Rest
+@b1d12b48 Examine
+@f9bd04e7 Shift
+@1ec4e792 Hold while walking to run
+@be5aff4a Pad
+@267e0f90 Push it further out to run
+@f62956df Menu - Journal: your next goal
+
+# src/game/unlock.rs
+@213e90fa Try again
+@2c3d6fce Not now
+@9c799975 Unlock
+@a3235014 Restore purchase
+@c6364c4f Your purchase is still waiting for payment.
+@921afd3e Checking your purchases...
+@fd18b61b Thank you!
+@99db4274 Chapters 2, 3 and 4 are unlocked.
+@782592f1 The tide carries you on...
+@e8798d2e THE ADVENTURE CONTINUES
+@f32a4d46 Chapter 1 was free. One purchase unlocks the rest of the story:
+@b912d1d6 One-time purchase. No ads, no subscriptions.
+@6a231aeb Your saves carry over.
+@9ec41963 Unlock the full game  {}
+@41dabba7 Unlock the full game
+@a089e184 Google Play isn't available. Install the game from Google Play to unlock.
+@f2b752ab Purchase pending: the chapters unlock as soon as payment completes.
+@ca358793 Connecting to Google Play...
+
+# src/engine/input.rs
+@b663d53b Cross
+@812746a9 Circle
+@e58886a5 Triangle
+@3537541c the arrow keys (or WASD)
+@cb59251a the pad on the left
+@c2ee967a the D-pad or left stick
+@cd57e528 Hold Shift while walking to run.
+@8f94bd53 Push the pad further out to run.
+@990e2608 Hold {} while walking to run.
+@6b12ec1f C (or Tab)
+@9b7d8c35 the menu button (top right)
+@e866661b {} (or Start)
+@f05a5f01 Z (or Enter)
+
+# src/app.rs
+@a41f39fd Tuning the bells...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Purchase cancelled.
+@5ee009fa Google Play is not available right now.
+@2cfbf7aa The store isn't ready yet. Please try again in a moment.

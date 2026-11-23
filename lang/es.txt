@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Hay quien dice que el tiempo es un río.
+@c0d5a4de En Saltmere lo saben mejor.
+@c5e31bf1 El tiempo es una marea. Sube. Baja.
+@97cf0006 Y de vez en cuando, arrastra algo de vuelta desde el fondo.
+@263a0589 Año 1206
+@a1e17479 La Era de los Faroles
+@ed9ce6aa Odile
+@dbb76984 ¡Wren! ¡Arriba, arriba! Todo el pueblo lleva en el puerto desde el amanecer.
+@13e9e467 Hoy sacan la vieja campana de la bahía. Seiscientos años lleva dormida ahí abajo.
+@d8399ebe Y si me preguntas, no tenía ninguna prisa por despertar.
+@f1fd9d5f Wren
+@c88371eb ¿No vienes, abuela?
+@0be7d43f Alguien tiene que cuidar el faro. Habrá niebla al anochecer. Me lo dicen las rodillas.
+@2934ee73 Llévate el bichero. Las gaviotas del camino del acantilado están este año más pesadas que los recaudadores.
+@ab0dd12e Y Wren...
+@043a4016 Si esa campana suena, vuelves derechito a casa. Prométemelo.
+@859ec4c1 ...¿Por qué iba a sonar una campana que está en el fondo del mar?
+@e25e86d5 Supersticiones de vieja farera. Dale el gusto a tu abuela. Venga, ve, antes de que Izzy Marrow la saque sin ti.
+@3dd92165 ¿Izzy ha vuelto?
+@537aff29 Ha vuelto de la capital con la cabeza llena de engranajes y una máquina del tamaño de una ballena. Ve a verlo tú mismo.
+@8567fdca Faro de Saltmere
+@36eb58d8 Año 1206 - La Era de los Faroles
+@3a9477a5 Consejo: Camina con {MOVE}. {RUN}
+@3a3c76b4 Consejo: Ponte frente a una persona, cofre o cartel y pulsa {OK} para hablar, abrir o mirar. {B} vuelve atrás.
+@844b18f1 Consejo: {MENU} abre el menú: objetos, técnicas, equipo y guardado. Su Diario siempre indica adónde ir.
+@0176ee49 Cuidado con las gaviotas. Y vuelve a casa si suena esa campana, ¿me oyes?
+@1cdf2580 ¿Ves esa llamita azul junto a la puerta? Es un farol de guardado. Viejo arte de los Forjamareas.
+@4b4485ef Tócalo y la marea te recordará. Mi madre juraba por ellos. Y además repone el cuerpo.
+@63748724 Consejo: Ponte frente a un farol de guardado y pulsa {A} para descansar y registrar tu viaje. ¡Guarda a menudo!
+@755d20f2 Bitácoras del farero, décadas de ellas. Una está abierta:
+@23e84de0 «Año 1180. Luces extrañas sobre la bahía. Se oyó la Campana tañer bajo el agua. Tercera vez esta década.»
+@5c9cecc4 «Los viejos dicen que suena cuando el tiempo se adelgaza.»
+@f01b780b Escaleras a la sala de la lámpara. A la abuela no le gusta que nadie suba mientras recorta la mecha.
+@26b29c8a Tu cama. Todavía caliente. Tentadora.
+@7cf8e96b Una caja de aceite para la lámpara y mechas de repuesto.
+@94ccbe3d Agua de lluvia. La abuela insiste en que hace mejor té.
+@a0fdff90 FARO DE SALTMERE. Mantén la lámpara encendida y los barcos enteros. -- Fareros Halloway, desde 1101
+@f6a38631 Camino del Acantilado
+@6a9a58ca Los monstruos se mueven a la vista. Toca uno y el combate empieza justo donde estás.
+@e2b1aec5 Puedes evitarlos, pero un poco de experiencia nunca le hizo daño a un farero.
+@f3cc27f6 Consejo: ¿Herido? Usa un Tónico desde el menú ({MENU}) o descansa en un farol de guardado o una posada.
+@4113cc22 Saltmere
+@5251b4f2 Fiesta del Izado
+@1bb5b73b Izzy
+@8ae820ea Ve a decirle al alcalde que estamos listos. Lleva ensayando el discurso desde el alba. Hasta las gaviotas se han ido.
+@845c8c62 Y aprovisiónate en el mercado si quieres. No te garantizo que esto no explote.
+@6cccab35 ¡Wren Halloway! ¿Por fin la abuela Odile te deja bajar de la roca?
+@1531ed4c ¡Izzy! ¿Así que eres tú quien saca la campana?
+@65f4fe0a Sacarla, catalogarla y, si el alcalde se despista, quedarme un trocito. Derechos de rescate, Wren. Es casi poesía.
+@adbc1350 Dos años en el Colegio de Ingenieros y seguían sin dejarme tocar las grúas grandes. Así que me construí la mía.
+@770c6ead ¡Oh! Mira esto. Nuestros buzos lo encontraron encajado en la corona de la campana.
+@cf3e8db1 Izzy alza una brújula de latón grabada con olas. Su aguja tiembla y luego gira despacio.
+@75b112ef No apunta al norte. No apunta a nada que yo pueda medir. Gira cada vez que cambia la marea.
+@4b66be02 La abuela dice que la campana suena cuando «el tiempo se adelgaza».
+@6fb545f7 Tu abuela también dice que las gaviotas son recaudadores. ...En eso no se equivoca, la verdad.
+@4411c6fa ¡En fin! Dile al alcalde que estamos listos cuando él quiera. La mejor vista es aquí, en la baranda.
+@a1be38e2 Alcalde Pell
+@d275bba5 ¡Joven Halloway! ¿Está lista la señorita Marrow? ¿Comenzamos el Izado?
+@f3b32ab5 Sin prisa, sin prisa. La historia esperará. Seguramente.
+@f087b726 ¡Ah, el nieto de la farera! Empezaremos en cuanto la señorita Marrow diga que su artilugio está listo. ¿Serías tan amable de preguntarle?
+@3705c85d Dunmore
+@bf12694b ¿Jefa? Izzy está en el cabrestante. No toques nada que silbe. Ni que haga tictac. Ni que brille.
+@695b61f5 Mercader
+@e3caf00b ¡Tónicos para la fiesta! No hay nada como un buen tónico para las quemaduras del sol.
+@fdad8130 Herrero
+@c1047da6 Espadas, abrigos, amuletos. El bichero de un farero no lo para todo ahí fuera.
+@68da0e9d Tobin
+@a8e5d9be ¡Wren! ¿Es verdad que la campana está embrujada? ¡Si la oyes sonar te manda al fondo del mar!
+@c173d986 Mira
+@92f496f9 Tobin miente. Si oyes sonar la campana, te manda al PRINCIPIO del mar. Que es muchísimo peor.
+@b1be3784 Marta
+@45970adf ¡Qué día tan bonito! Aunque las gaviotas están raras. Esta mañana se fueron todas tierra adentro.
+@f83326df Viejo Fen
+@5becb963 Mi abuelo decía que los Forjamareas hicieron esa campana para contener el mar.
+@cc2b99f8 ¡Contener el mar! Ja. Nadie contiene el mar, chico. Solo aprendes dónde ponerte.
+@d18e660e Guardia
+@b2b85fc8 La fiesta es en el muelle. Cuidado con los cables. La máquina de esa chica del rescate está más tensa que una cuerda de violín.
+@3081c4e9 Marinero
+@68b759b3 Esa campana lleva toda la semana sonando en mis sueños. Dong. Dong. Mi mujer dice que ahora hablo dormido.
+@8e14d220 Pescador
+@751c1730 Seiscientos años bajo el agua y ni un percebe. Antinatural, digo yo. Y los peces no pican.
+@dd157d6e Vecino
+@1d06fe62 ¡Llevo toda la vida esperando esto! Bueno. Desde el martes. Que fue cuando me enteré.
+@fb51e124 Vecina
+@d6e302cd Dicen que los Forjamareas podían doblegar la marea. Yo me conformaría con doblegar el alquiler.
+@eba1b973 Está cerrado. Todo el mundo está en los muelles.
+@17080147 SALVAMENTOS MARROW -- «Si se hundió, lo encontramos.» La puerta tiene el cerrojo echado.
+@7244f573 El pozo del pueblo. Alguien ha tirado una moneda de la fiesta para tener suerte.
+@717ab9fa Posadero
+@64f8f46b ¡Bienvenido a La Gaviota y el Ancla! Una cama cuesta 10 marcos. ¿Descansas un rato?
+@11032977 Vuelve cuando quieras, cielo.
+@f1286b0c Contramaestre Kell
+@bcc9f48d La chica Marrow ha montado el cabrestante con pistones de vapor. ¡Vapor! En mis tiempos tirábamos con la espalda y nos quejábamos como caballeros.
+@ae98e661 Cliente
+@e8ffc930 Si la campana está maldita, yo me quedo aquí hasta que acabe. Por pura precaución. Otra sidra, por favor.
+@84c68478 ...uf. ¿Izzy...?
+@9b6c83b9 El Eco se abrió... y la marea nos devolvió a un muchacho.
+@b0be874b La profecía hablaba de «una luz desde el abismo». Tú estás... más bien mojado.
+@55e72df9 ¿Dónde estoy? ¿Dónde está el puerto? ¿Dónde está Izzy?
+@e1897cde Sela
+@cba5e3bc Despacio. Soy Sela, guardiana de este santuario, sacerdotisa de la Orden de la Marea.
+@dfd5c455 Caíste del Eco de la Campana, la luz de agua que se abre cuando canta la gran Campana.
+@b7ede430 La campana... Sonó. Izzy fue arrastrada y yo salté tras ella.
+@ddfa81f9 ¿La Campana de las Horas? Los Forjamareas la cuelgan esta noche en el Santuario de la Roca de la Fauce.
+@6dfe8945 Su voz debe mantener a raya la Marea del Vacío. Durante una era, dicen.
+@abfb5796 ¿Colgarla? Pero si esa campana lleva seiscientos años en el fondo de la bahía.
+@9309ca75 ...Seiscientos años. Hablas de la Campana como de algo ya perdido.
+@77b4df06 Entonces no vienes de «dónde». Vienes de «cuándo».
+@7d551a5c Año 606
+@4d47a075 La Era de las Mareas
+@d0393aad Izzy tenía una brújula. Brilló justo antes de que sonara la campana.
+@79539c98 Si cayó contigo por el Eco, la marea pudo dejarla en cualquier punto de esta costa.
+@db171a41 Los pescadores de Mere Antigua ven todo lo que llega a la orilla. Ven. Te llevaré allí.
+@22540e41 Consejo: Sela domina la magia de Marea. Cuando dos héroes tienen la barra llena, pueden desatar juntos una Técnica Dual.
+@a2063f8e El Bosque de Algas. Nadie entra ahí sin un buen motivo. Preguntemos antes en Mere Antigua.
+@102dd10d La marea cubre la boca de la cueva. Quizá haya otra entrada por el Bosque de Algas.
+@061fb7b1 Mere Antigua
+@8a8b0722 Una aldea de pescadores
+@98fd6e5d ¡Sacerdotisa Sela! ¡Gracias a las mareas que está aquí!
+@63765cc4 Una chica rara apareció en el arrecife al amanecer. Pantalones extraños, ojos de cristal en la frente, gritando no sé qué de «derechos de rescate».
+@cc18382a ¡Izzy! ¿Dónde está?
+@5affcbfb Se la llevaron los Ahogados. Gente con túnica y máscaras de hueso. La arrastraron al este, por el Bosque de Algas hacia las Cuevas del Arrecife.
+@05389a8c Los Ahogados... El culto del hermano Hask. Adoran a la Marea del Vacío, el hambre que hay bajo el tiempo.
+@18cffa8d Si se la llevaron, quieren algo que ella lleva.
+@dc4e62e6 La brújula.
+@e51c4024 La anciana Thessaly quizá sepa más. Suya es la casa grande del oeste.
+@2cb49422 Y en el mercado podemos equiparnos. El Bosque de Algas no es sitio para ropa de fiesta.
+@ca1998bf Al este por el Bosque de Algas, luego las Cuevas del Arrecife. Los Ahogados anidan allí desde que la luna se volvió roja.
+@dcdcfae3 Aldeano
+@419498d5 Los Forjamareas zarpan esta noche hacia la Roca de la Fauce para colgar la Campana. Toda mi familia irá a verlo desde los acantilados.
+@41385add Tejedora
+@796aae8c Tiempos raros. La marea subió dos veces esta mañana. ¡Dos veces! Y por lo visto te trajo A TI.
+@ba477146 Pip
+@a1161e82 ¿Vienes del cielo? Mamá dice que solo la gente del cielo tiene zapatos así.
+@2e275c03 Acólito Nev
+@43b19184 ¡Hermana Sela! Traes un invitado. Y está... empapado. ¿Tocado por el Eco?
+@e44accb9 Tened cuidado en el Bosque de Algas. Los fuegos fatuos atraen a los viajeros fuera del camino con sus lucecitas.
+@eb32d35f Viejo Corrin
+@3d4ad169 ¿Gorrak? Bah. Un cuento para que los niños no se acerquen a la Roca de la Fauce. ¿Una bestia grande como una colina viviendo bajo el mar? Tonterías.
+@49c2e7d1 Comerciante
+@9357e1a2 Pasteles de alga, ungüentos, agua lunar. ¡Recién sacados de las pozas!
+@77fb91f8 Herrero de coral
+@7ccfc2cf Espadas de coral criadas en los bajíos templados. Más ligeras que el hierro y el doble de malas.
+@895c62a2 Una puerta de junco trenzado. Dentro, alguien le canta a un bebé.
+@d0d1b656 Un pozo de piedra tallado con olas. Dentro de siglos seguirá aquí. Tú has sacado agua de él.
+@c90cd49f Rollos de cartas de mareas, cartas estelares y algo titulado «Campanas: cinco eras, cinco voces».
+@e957afda Thessaly
+@9c85898a Vaya. Un muchacho del mañana, en mi casa, goteando en mi suelo. Siéntate, siéntate.
+@ffb747de Soy Thessaly Marrow, anciana de Mere Antigua. Sela me ha dicho lo que eres. La creo. He visto mareas más raras.
+@55b244e9 ...¿Marrow? Mi amiga se llama Izzy Marrow.
+@d5bcd617 ¡No me digas! Entonces más le vale ser lista y testaruda, o no es Marrow de las mías.
+@ed8dbae7 Escucha bien. Bajo todas las cosas yace la Marea del Vacío, un hambre que devora los instantes entre los instantes.
+@a34cdcc7 Los Forjamareas forjaron la Campana de las Horas para hacerla retroceder con su canto. Cada tañido hunde el Vacío durante una generación.
+@b034dfc9 Los Ahogados prefieren alimentarla. Y sirven a una bestia llamada Gorrak, la Fauce, que duerme bajo la Roca de la Fauce.
+@40ccff33 Si tienen la brújula de tu amiga, me temo que es una llave de los Forjamareas. Las llaves abren cosas. Algunas deberían seguir cerradas.
+@7c4398b2 Toma esto. Y descansa aquí cuando lo necesites. A la familia de la familia no se le cobra.
+@427f6e8f ¿Quieres descansar un rato?
+@1b273cf8 Entonces ve deprisa. Las mareas no esperan a nadie.
+@4758e7ec Bosque de Algas
+@20a7e65a Una llave inglesa de latón medio enterrada en el musgo. El mango lleva grabado: I.M.
+@93e90382 Es de Izzy. Nunca dejaría sus herramientas atrás. No por voluntad propia.
+@d9cc7719 El sendero pisoteado sigue al este. Muchos pies, todos con prisa. Estamos cerca.
+@8edcb665 Cuevas del Arrecife
+@678e3a4a ¡Mmf! ¡Mmmf mmf! (Traducción: ¡sacadme de AQUÍ!)
+@4bf35238 Hask
+@ea86cc7f ...y cuando el Eco se abrió, el Vacío nos envió un regalo. Una llave del futuro ahogado.
+@37c1b963 Es una BRÚJULA. Y es MÍA. ¡Derechos de rescate!
+@e5f97c35 Tus derechos se ahogaron con tu siglo, niña.
+@b90f3dee ¡Izzy!
+@03b5961d ¡¿Wren?! ¿Tú también te caíste? ...¿Y quién es la señora que brilla?
+@af59fe10 Hermano Hask. La Orden te expulsó por arrojar a un hombre al estanque del santuario.
+@2aefce51 Alimenté a la Marea, sacerdotisa. Como todo será alimento, al final.
+@7d224a17 Esta noche los Forjamareas cuelgan su preciosa Campana. Creen que su voz contendrá la Marea del Vacío para siempre.
+@7c5432d4 Necios. Un muro solo le enseña paciencia al hambre.
+@99145dce Gorrak se agita bajo la Roca de la Fauce, y esta llavecita lo despertará del todo. Pero antes...
+@df532ccc Habéis recorrido un camino muy largo para ahogaros.
+@e120e573 Hhh... Fuertes. Más fuertes de lo que la Orden merece...
+@1fab3209 No importa. La llave es mía. ¡Y la Fauce tiene HAMBRE!
+@06b9d671 Hask y sus acólitos se zambullen en el agua negra y desaparecen.
+@a68761df En algún lugar al este, la piedra rechina contra la piedra. Se ha abierto un pasaje.
+@ac58a81c ¡Wren! Viniste a por mí de verdad. Por un agujero en el TIEMPO.
+@855593b8 La abuela me hizo prometer que volvería a casa si sonaba la campana. No podía volver sin ti, ¿no?
+@4b89ecdc Qué tierno. Tonto, pero tierno.
+@8fbe3bdf Se llevó mi brújula. Ese trasto es la única razón de que acabáramos aquí. Es nuestro billete de vuelta. Me apuesto el cabrestante.
+@57d445f5 Hask huye a la Roca de la Fauce, al Santuario de la Campana. Estas cuevas llegan hasta allí bajo el mar.
+@e29d2341 Un momento. Si Gorrak rompe la campana antes de que la cuelguen...
+@aa55574e ...entonces se hunde. Y se queda en el fondo de la bahía seiscientos años, hasta que una ingeniera con mucho talento la saca.
+@0777ead4 Oh. Oh, eso no es bueno.
+@26256c20 Entonces lo detenemos. Soy Sela, de la Orden de la Marea.
+@af495237 Izzy Marrow. Ingeniera, rescatadora, rehén hasta hace un rato. Encantada.
+@aa1a888b Consejo: Garfio en Picado, Marea Faro y Vaporazo son Técnicas Duales. Aprende las técnicas simples adecuadas y aparecerán en el menú Técnicas.
+@ccd1f89f Santuario de la Campana
+@08e51bbd Roca de la Fauce
+@072dafff Maestro Orin
+@697f9faf Dejad que os cure una vez más. Es todo lo que estas viejas manos aún pueden hacer.
+@fa78ae4d Se han restaurado los PV y PM del grupo.
+@cc81ffdb Viajeros... cuidado. Los Ahogados subieron por los túneles marinos.
+@efb22b37 La Campana está colgada, pero aún no consagrada. Sin bendecir, su voz está hueca. Puede ser... utilizada.
+@3f63aa94 Mis hermanos huyeron cuando el agua empezó a hervir. Soy Orin, último Forjamareas del Santuario.
+@bdda4cb9 ¿Usted HIZO la campana? La fundición, la aleación, las cámaras de resonancia... Tengo tantísimas preguntas.
+@8e6814f3 Házmelas cuando sigamos vivos. Ven, deja que te cure las heridas.
+@f185d6b2 ¡Escúchame, Vacío! La Campana de las Horas cuelga sin bendecir. ¡Su voz está tan vacía como tú!
+@a8c40de0 ¡Hask! ¡Detente!
+@cadbbfff Demasiado tarde, chico del farol. Escucha...
+@c2cfb28c ¡ÁLZATE, Fauce del abismo! ¡Álzate y DEVORA!
+@c3363817 Sí... ¡SÍ! ¡Toma la Campana! ¡Toma el...! Espera... no, a MÍ no...
+@5de59318 ¿Se lo acaba de... comer?
+@21318b0e Gorrak lo devora todo. ¡Lo siguiente será la Campana, si no lo detenemos aquí!
+@a19912b5 Gorrak se retuerce en su agonía y choca contra el armazón de la campana...
+@35ff150f No... ¡la Campana!
+@6c500b0f Se está hundiendo...
+@727d2840 En la bahía. Justo donde la encontramos.
+@bebb95fa Así que no cambiamos nada. Solo vimos cómo pasaba.
+@b6763a05 Escuchad. ¿Lo oís? Su voz... sigue sonando bajo el agua.
+@816e7c3f Algo brilla sobre las piedras mojadas donde estaba Hask.
+@139bfa65 ¡Mi brújula! ¡Gira como loca!
+@bbae0c0f El Eco se está abriendo. La última voz de la Campana. Os llevará a casa.
+@9b1349d9 Ven con nosotros, Sela. Los Ahogados siguen ahí fuera, y ya has visto lo que...
+@69c2b291 Mi lugar está aquí, con la Orden, con...
+@b019a960 ...¡A mí también me arrastra!
+@658e3d6c La marea baja...
+@e356fd82 ¿Año 1206?
+@742cbf75 Hemos vuelto. Ese es el puerto. Reconocería ese muelle en cualquier parte.
+@f7b8f4ee ¿Y dónde está todo lo demás? ¿Dónde está el pueblo?
+@4151ebc9 El agua lo ha cubierto todo...
+@5ca277cf La campana. Nunca sonó sobre Saltmere, ni una vez. Seiscientos años sin ella, y la marea simplemente... subió.
+@c6b80243 El faro. La lámpara de la abuela... está apagada.
+@d684a8b7 Abuela...
+@7676695e Wren. La Campana de las Horas no era la única.
+@a9cc6ab4 Los Forjamareas forjaron cinco Campanas, para cinco eras. Si una calló, las otras quizá sigan sonando. En algún lugar. En algún cuándo.
+@c06a7c4a La aguja de la brújula se mueve. Apunta... ¿abajo? No...
+@3d068484 Atrás.
+@a76d1792 Pues allí vamos.
+@3dc2f4a5 CAPÍTULO 1
+@361cb82c La Campana Ahogada  -  completado
+@eecd6fae Puedes registrar tu viaje antes de que la marea te lleve más allá.
+@42f3ffe6 El capítulo 2 te espera. Si registraste tu viaje, elige Continuar en la pantalla de título para retomar la historia aquí mismo.
+@3ac2efec CAPÍTULO 2
+@73d08070 La Campana de Ascuas
+@2cad52b7 La brújula apunta atrás. Más atrás de lo que ninguno de ellos había imaginado.
+@8e65571d ¡Espléndido! ¡Todos a sus puestos!
+@ac8b3de0 ¡Ciudadanos de Saltmere! Hace seis siglos, la Campana Ahogada se hundió bajo estas mismas aguas.
+@0b49bc94 ¡Hoy, gracias a Salvamentos Marrow, vuelve a casa!
+@5766a2a7 ¡Vale, vale, el cabrestante está caliente! ¡Todo el mundo lejos de los cables!
+@77f0220c ¡Ooooooh!
+@de4f9c7a ¡Ja! ¡Miradla! Ni una mota de óxido. Dunmore, echa el freno y...
+@19e24a11 ...Anda. La brújula. Está brillando.
+@7014dea0 ¿Ha... ha sonado? ¿Ella sola?
+@65ef0ef3 ¡Izzy! ¡Apártate del borde!
+@71051e5f ¡No puedo! ¡Tira de la brújula! ¡Tira de MÍ!
+@1b1ea10e ¡IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Ay. Ay. Tengo arena en sitios donde la arena no debería estar. Arena negra. ¿Por qué es negra la arena?
+@914f9266 Y caliente. El suelo está caliente, Izzy.
+@05f82346 Mirad el cielo. Eso no son nubes. Es humo.
+@6151ffe1 La brújula ha dejado de girar. Apunta... a la montaña. Y zumba. ¿Puede zumbar una brújula?
+@1db03a34 Año 88
+@ff1f3ed0 La Era de las Ascuas
+@a522a643 Ochenta y ocho. Los rollos más antiguos de la Orden apenas llegan hasta aquí. Es cuando se hicieron las primeras Campanas.
+@1801d3ca Entonces, en algún lugar de esta isla, alguien está haciendo una.
+@b5a4e8ea Cinco Campanas. Cinco eras. Cinco muros contra la marea...
+@002c28fc ¿Nunca os preguntáis qué mantienen fuera? ¿O qué mantienen dentro?
+@a02d4e4c ¿Quién anda ahí?
+@4de67434 Vesper
+@6be554f4 Solo alguien que escucha. Llevas un Eco, pequeño farero. Lo oigo sonar dentro de ti desde aquí.
+@51ef8d7b Vete a casa. Lo que creas que puedes arreglar aquí, nunca te correspondió a ti.
+@41e67f10 ...Vale, otra vez desconocidos siniestros. Genial. Nos encanta.
+@71549840 Su farol no hizo ningún ruido al sonar. Lo sentí en los dientes.
+@099adbc1 Sale humo de una aldea al este. Busquemos gente que no se desvanezca.
+@e70f55d9 Emberhold
+@e3d9e1f4 Año 88 - La Era de las Ascuas
+@01fb2015 Consejo: Las criaturas de ascuas aguantan el fuego pero odian la marea. Aquí la magia de Marea de Sela os salvará.
+@a0e74f61 Cinderfall
+@c9d02449 Aldea de la gente de la forja
+@65f1119a Mira esas chimeneas. Cada casa es una forja. Creo que me he enamorado.
+@a3d1696f Todos miran hacia el gran salón al final de la calle.
+@f251f575 Guardia de la forja
+@8714ea2e El camino al Yermo Ceniciento está cerrado. Desde que llegó la mujer gris, los sabuesos de allí se han vuelto locos.
+@66cb1bfb Si tenéis asuntos con la montaña, hablad antes con la Madre Forjadora.
+@de1e4049 ¿Os envía la Madre Forjadora? Entonces id, y que el fuego os guarde. Cuidado con los sabuesos.
+@9fd480d0 Nadie va al norte sin la palabra de la Madre Forjadora.
+@731c8808 Brann
+@3e775980 ¿Venís del mar? Mamá dice que del mar no viene nada bueno. Salvo el pescado. Y vosotros, quizá.
+@a3d6390a Viejo Hogar
+@15dafdcf Ochenta inviernos llevo cuidando los fuegos de esta aldea. Nunca había visto la montaña tan enfadada.
+@22ad6cef La Madre Forjadora quiere fundir la Gran Campana en el Crisol. Hay quien dice que la montaña no quiere entregar su corazón.
+@813ddd3f Forjadora Dagny
+@32164e6c Fundimos nuestra primera campana la primavera pasada. Se rajó. La Madre Forjadora dice que esta cantará mil años.
+@fd75a0ec Forjadora Ulla
+@53fe057d ¿Una campana para hacer retroceder la oscuridad? Yo solo quiero que la terminen para poder dormir. Doce días alimentando ese horno.
+@d558a5a3 La puerta está caliente al tacto. Dentro, alguien martillea con ritmo.
+@0daea41e No es agua: el pozo está lleno de brasas lentas y brillantes. De él se encienden los fuegos de la aldea.
+@ab73eecf Hermana de Ulla
+@9f6e137d Ungüentos para quemaduras y brebajes para el calor. ¿Compras o solo sudas?
+@8f7ba624 Herrero Torvi
+@f1adf760 Filos de obsidiana, tejido ignífugo. Diseños de la propia Madre Forjadora.
+@3f782193 Guardahogar
+@21c966a6 ¿Descansar junto al hogar? Veinte marcos y mantengo las brasas vivas toda la noche.
+@42e8b461 Como quieras.
+@20a1b00b Salón de la Forja
+@cae07c2a Forjador Halm
+@9b849208 El gran molde está abajo, en el Crisol, bajo la montaña. No podemos fundir sin Corazón de Fuego.
+@c25a9489 Un gran yunque, marcado por mil martillazos. Todavía caliente.
+@ac9735b0 Kael
+@113dd3a4 El Crisol está bajo la montaña, pasado el Yermo Ceniciento y las Profundidades de la Forja. Traed el Corazón de Fuego.
+@7940db2e Y descansad aquí antes de iros. Un brazo cansado da martillazos torcidos.
+@7672f6b6 Entonces id. La montaña no esperará.
+@ebdce637 Desconocidos. En mi salón. Llevando... ¿eso es un abrigo con siete bolsillos?
+@08628c5f Nueve. Dos son secretos.
+@aab3156d ¡Ja! Me cae bien. Soy Kael, Madre Forjadora de Cinderfall. Hablad rápido. Estoy ocupada salvando el mundo.
+@8d53181a La Campana. Estás fundiendo una Campana para contener la Marea del Vacío.
+@3f317819 ...Pocos conocen ese nombre. Menos aún lo dicen en voz alta. ¿Quién os envía?
+@24df5069 Nadie, Madre Forjadora. Venimos de las eras que tu Campana protegerá. Una de esas Campanas ya ha caído.
+@75f88634 ...Venís del después.
+@59faaeb4 Saltmere. Dentro de mil doscientos años. Una Campana se hundió y el mar se lo tragó todo.
+@2ec368ec Hm. Y yo que pensaba que tenía una mala semana.
+@6c60395c Escuchad. Una Campana es bronce, estaño y sal marina, sí. Pero su voz viene del Corazón de Fuego: la llama viva de la forja profunda, el Crisol.
+@378393f9 Hace tres días, una mujer gris bajó de la montaña. Desde entonces el Crisol hierve y los sabuesos del Yermo cazan a cualquiera que vaya por el camino.
+@47266f81 ¿Abrigo gris, pelo plateado, ojos tristes y un farol que suena sin hacer ruido?
+@8652ceb7 ...Así que conocéis a Vesper.
+@e1315455 Vino a mi salón. Me pidió, muy educadamente, que no terminara la Campana. Dijo que el Vacío era «solo descanso». La eché. Entonces despertó la montaña.
+@d3f8cd74 Mi gente no puede luchar contra lo que hay ahí abajo. Si habéis venido desde tan lejos para salvar una Campana... salvad esta.
+@35f7f760 Te traeremos el Corazón de Fuego.
+@b69c5df4 Bien. El camino del norte está abierto para vosotros. Y tomad, de mi propia forja.
+@27215bdd Recibes 3 Supertónicos y un Amuleto de Ascuas.
+@dae6045b Yermo Ceniciento
+@1a90ac09 Eso no es un sabueso. Eso es la pesadilla de un sabueso.
+@de2479c3 Brasas por ojos... lo han alimentado con algo. Algo vacío.
+@54e651a5 Un tañido débil y sin sonido flota en el humo. La bestia gira la cabeza hacia él, y luego hacia ti.
+@e3264ccd Se está... volviendo ceniza. Como si nunca hubiera estado vivo.
+@abed9131 Lo moldeó con la ira de la montaña. Vesper no solo observa. Está luchando contra nosotros.
+@7a76a1ba Las Profundidades de la Forja están al este. Vamos antes de que haga uno más grande.
+@be6a5ef2 Profundidades de la Forja
+@3bcd8ee1 Ríos de lava. Puentes de roca. Cero barandillas. Muy auténtico.
+@3bc2f17f CAPÍTULO 3
+@91ab0017 La Campana de Escarcha
+@94e44783 ¡Escuchad cómo canta! Mil años, dije. Y pienso exigírselo.
+@1efab43b Habéis venido de todos modos. Claro que sí. Los fareros siempre vienen.
+@fb09df1e Apártate del molde, Vesper.
+@3f459f84 ¿Sabes lo que hace una Campana, Wren Halloway? Sostiene una ola en el aire. Para siempre. Nunca la deja caer.
+@e4308cbd Cada era que salváis es un aliento contenido. Yo he visto dónde se acaba el aliento. Es frío, es largo y es muy solitario.
+@ae588644 Entonces, ¿por qué no dejar que elija la gente de esas eras?
+@990910f7 Porque siempre eligen un día más. Y otro. Y luego se congelan en la oscuridad, eligiendo todavía.
+@72875ce0 Lo siento. De verdad. Pero la montaña conservará su corazón.
+@3834e1d9 ¡Algo sale de la lava! ¡Algo ENORME!
+@e4b18849 Pyraxis, la sierpe de la montaña. Las viejas canciones dicen que duerme bajo todas las forjas del mundo.
+@4c161631 ¡Pues volvamos a dormirla!
+@c60804c3 Pyraxis se hunde de nuevo en la lava con un largo suspiro estremecido. Donde cayó, el lago brilla blanco y dorado.
+@54e8c176 El Corazón de Fuego... la sierpe lo estaba guardando.
+@01ca916b Has obtenido el Corazón de Fuego. Ronronea como un gato hecho de amanecer.
+@a5ec815d Sentimos callar la montaña desde la aldea. ¡Lo habéis logrado, desconocidos locos y maravillosos!
+@71bf73f0 Ahora. ¡Todos al molde! ¡Corazón de Fuego dentro! ¡Fuelles! ¡FUELLES!
+@9999d542 La Campana de Ascuas. La primera de cinco. ¿La oís? No suena. RUGE.
+@c6f77565 ¡Wren! ¡La brújula! Da vueltas y vueltas, y ahora... apunta adelante. Muy adelante.
+@dd867072 ¿Más allá de tu era? ¿Más allá de 1206?
+@ac83b82d Mucho más allá. Lo que haya allí llama más fuerte que nada.
+@40feeee0 Id, entonces. Las Campanas hablan entre ellas, decía mi abuela. Quizá la nuestra pueda ayudar a las vuestras.
+@a66c3a83 Y si volvéis a ver a esa mujer gris...
+@6e306a3b Decidle que la gente de la forja de Cinderfall no descansa. Hacemos pausas.
+@cf1247da Kael puso 1500 marcos en la mano de Wren. «Para el camino. Vaya adonde vaya.»
+@341972a8 La voz de la Campana está abriendo el Eco. Es nuestro camino.
+@de8fdcd2 Gracias, Madre Forjadora.
+@8525f341 Gracias a TI, farero. Ahora id, antes de que os ponga a trabajar a todos.
+@18e0ba0c La Campana de Ascuas  -  completado
+
+# src/content/story/ch3.rs
+@bb324d54 ¡F-f-frío! ¡Vale! ¡De volcán a glaciar! ¡Nadie me avisó del glaciar!
+@d480d6b5 Estamos de pie sobre el mar. Está congelado, hasta donde alcanza la vista.
+@f08f9c6e ...Izzy. Mira el hielo. Bajo tus pies.
+@cf0527fb Eso es un tejado. Son tejados. Esa es la veleta de La Gaviota y el Ancla.
+@a4e71ea5 Y ese es el faro. El faro de la abuela. Atrapado en el hielo de la bahía.
+@fef560be Año 1650
+@a4d59e52 La Era de la Escarcha
+@ed421645 Saltmere. Cuatrocientos años después de la inundación. El mar entró... y luego se heló.
+@6d056bb4 Esto es lo que pasa si fallamos. ¿Verdad? Aquí es adonde va la línea temporal.
+@3427a5a6 Entonces no fallaremos.
+@2c8447e6 Sube humo más allá de la bahía, al este. Alguien sigue viviendo aquí.
+@6f58add1 La brújula también apunta hacia allí. Y tiembla. Como si tuviera miedo.
+@0c299abb Bahía Helada
+@7f8f2a00 Año 1650 - La Era de la Escarcha
+@ddf014fd Consejo: Las criaturas de escarcha temen el fuego. La Termita y la Bomba Cegadora de Izzy abrirán camino.
+@f172d7ed El Faro de Saltmere, sellado en hielo hasta la galería. La gran lámpara de arriba está apagada.
+@6ea3b22b La abuela siempre decía que la lámpara era más vieja que la torre. Más vieja que nada.
+@336bf314 Bajo el hielo, una ventana. Tras ella, una mesa de cocina aún puesta para la cena, hace cuatrocientos años.
+@1b19d7ee Rimehaven
+@b41a875b Última ciudad del Mar Helado
+@5bf15317 ¡Tuberías de vapor! ¡Calderas! Aquí alguien entiende de válvulas de presión. Igual lloro.
+@9da1b9e6 La torre del centro... hay una Campana allá arriba. La siento. Suena cansada.
+@b8198c4f Guardia de la puerta
+@a95662ba El Paso del Glaciar está sellado por orden de la Profesora. Los autómatas del Coro cazan en el paso. Sin excepciones.
+@dadb705f Guardia de la torre
+@f630e41c El Campanario es solo para Campaneros. Y hace veinte años que no tenemos un Campanero de verdad.
+@0a2c6c99 La Profesora responde por vosotros. El Paso del Glaciar está al este. No os paréis ahí fuera; el frío entra cuando te paras.
+@1587dc43 La puerta este está sellada. Hablad con la profesora Marrow en el taller si tenéis asuntos fuera.
+@a16c4425 ¿Oís ese gemido? Es la Campana de Escarcha. Rajada por la mitad. Cada invierno canta un poco más bajo.
+@d7479eed Pim
+@5703d30a Nunca he visto el sol de otro color que gris. El abuelo dice que antes era amarillo. Creo que se lo inventa.
+@d0ee6afe Carbonero Ivo
+@a3a0a562 La Campana impide que el frío profundo llegue a la ciudad. Cuando se detiene... bueno. Mirad la bahía.
+@b7168723 Costurera Rue
+@e0bab1f4 El Coro Gélido. Máquinas que salen de la nieve cantando himnos. Roban carbón de la campana. ¿Quién manda máquinas a robar carbón?
+@816c3593 Vieja Gerta
+@b859d438 Mi abuela hablaba de una mujer que hacía cantar a la Campana como el verano. Una Campanera. Se llamaba Vesper.
+@273424ff Un invierno se adentró en la nieve y nunca volvió. Desde entonces la Campana se está muriendo.
+@744dd082 Una puerta pesada, ribeteada de fieltro contra las corrientes. Dentro, una familia canta para entrar en calor.
+@b225b457 Proveedor
+@852410e2 Tónicos calientes, agua de marea, pasteles de fiesta. Ya no hay fiestas, pero la receta sobrevivió.
+@06997622 Armero
+@1044fb14 Malla forrada y rifles de arco Marrow. Diseños de la Profesora. Caros, pero también lo es congelarse.
+@4936febe Posada Junto a la Caldera: cama junto a las tuberías, 40 marcos. El cuarto más cálido de la ciudad.
+@5f877734 No os congeléis ahí fuera, ¿eh?
+@cfab53f4 Un motor zumbante de latón y vidrio helado. Una etiqueta dice: NO TOCAR (VA POR TI, PIM).
+@659c3fb3 Textos de Campaneros, copiados a mano. Un lomo dice: «Los motores Forjamareas y sus corazones, por I. Marrow, según V.»
+@cca098fc Ilse
+@f5a607cd El Corazón de Campana está puesto. ¡Al Campanario! Quiero oírla cantar antes de creérmelo.
+@3119dd6a La Bóveda Mecánica está pasado el Paso del Glaciar. El Corazón de Campana está en el viejo motor de su centro.
+@2b1cc5fd ¿Descansáis antes de iros? Mis tuberías están calientes y mi sofá solo muerde un poco.
+@81b54008 ¡Pues id! Y cuidado con el Coro.
+@5e3963fc ¡Cerrad la puerta! ¡El calor! ¡El preciado, preciado calor! ...¿Quiénes sois vosotros tres? Vais vestidos de primavera.
+@86f3daf3 Eh. Hola. Soy Izzy. Este es Wren, esta es Sela. Somos... viajeros.
+@e562d90f Profesora Ilse Marrow. Ingeniera de Rimehaven, guardiana de las calderas y la razón de que esta ciudad no esté congelada.
+@9d1d2a33 ¡¿Marrow?! ¿Como en Salvamentos Marrow? ¿Como en Saltmere?
+@abd0a2b7 Como en que mi familia construyó la mitad de las tuberías de esta ciudad. Nuestra fundadora sacó algo de la vieja bahía, o eso cuentan en la familia.
+@4e3f6418 ...Esa fui yo. Fue literalmente la semana pasada. Para mí.
+@5dbc80ef ...Hm. Explícate.
+@29acebbf Izzy se lo explica. Ilse escucha sin interrumpir, tamborileando en la mesa con sus dedos de latón.
+@4d723cc5 Viajes en el tiempo. Caminar por el Eco. Cinco Campanas. Vale. He visto al Coro salir de una ventisca. Me creo cualquier cosa dos veces.
+@cc794aa1 Este es mi problema. La Campana de Escarcha está rajada. Su Corazón de Campana, el núcleo que la hace cantar, está quemado.
+@a41b2dca Hay otro en el viejo motor Forjamareas bajo el glaciar. La Bóveda Mecánica. Nadie que haya ido a por él ha vuelto. El Coro lo custodia.
+@ab109b76 Entonces iremos a por él.
+@fc553924 ¿Así, sin más?
+@3e8b4423 Ya hemos atravesado el fuego por una Campana, Profesora. Podemos atravesar la nieve.
+@db5f3f20 ...Ja. Mi vieja maestra hablaba así. Antes de rendirse.
+@66d110cf Le diré al guardia de la puerta que os deje pasar. El Paso del Glaciar está al este de la ciudad.
+@57ae99a4 Recibes 2 Megatónicos y un Anillo Gélido.
+@568e143e Ah, ¿e Izzy? Tu ballesta se sostiene con sedal de pesca. Toma esto antes de que me desmaye.
+@23bc892a ¡Recibes un Rifle de Arco!
+@2f3a1707 Paso del Glaciar
+@b1938a13 Esa roca acaba de ponerse de pie.
+@be6e7800 Un viejo guardián del paso, tallado en el propio glaciar. Algo le ha vuelto a dar cuerda.
+@c53d64e2 Desde algún lugar dentro del hielo llega un himno lento, cantado por nadie.
+@c53e49e4 La Bóveda está justo delante. Seguid moviéndoos. El frío entra cuando te paras.
+@0f53600c Bóveda Mecánica
+@e7885702 Un motor Forjamareas. Engranajes grandes como casas, todo girando todavía después de a saber cuánto tiempo.
+@3615efe4 Y cantando. Escuchad las tuberías. Es el mismo himno que oímos en el paso.
+@815f91c4 El diario de Vesper está abierto donde lo dejaste.
+@0bf527d4 Encajado en un engranaje helado: un diario de cuero. El nombre de dentro dice «Vesper, Campanera de Rimehaven».
+@ccd4b1e8 «Invierno de 1628. La Campana flaqueó una noche. Una sola noche. El frío atravesó los muros.»
+@5413fe08 «Lysa estaba dormida. Siempre tenía frío, mi niña. Por la mañana estaba tan callada.»
+@f6357048 «Invierno de 1629. He aprendido a caminar por el Eco. Todas las eras que visito son iguales: construyen Campanas, contienen el aliento, esperan.»
+@00eebe1a «Nadie pregunta qué pasa cuando se acaba el aliento. Yo lo he visto. Es esta ciudad. Es mi hija.»
+@1cacda93 «Mejor que la marea baje con suavidad, en todas partes, a la vez. Que nadie se quede atrás en el frío. Nunca más.»
+@c65dc571 ...Perdió a su hija por el frío. Y decidió que nadie debería tener que seguir aguantando.
+@06adaf9a No se equivoca en que duele. Se equivoca en qué hacer con ello.
+@37e68989 Se lo enseñaremos a Ilse. Merece saber qué le pasó a su maestra.
+@a734a967 En el corazón del motor, acunada en latón, gira despacio una esfera de luz: el Corazón de Campana.
+@70f59277 Has tomado el Corazón de Campana.
+@8efa3414 Y el motor entero se ha parado. Oh. Oh, qué ruido más feo.
+@82d78400 Algo se mueve sobre nosotros. Algo enorme. Va hacia la ciudad.
+@a9469bea El Coro sabe que lo tenemos. ¡De vuelta a Rimehaven, ya!
+@2ae2497b ¡Lo habéis logrado! De verdad... ¿es el auténtico? ¡Dádmelo, dádmelo YA!
+@577f3df0 Ilse. Antes de eso. Deberías leer esto.
+@c5cf4303 Ilse lee el diario de Vesper. Durante un largo rato, no dice nada.
+@d4ecff1d ...Lysa. Nunca me lo contó. Veinte años, y nunca me dijo por qué se marchó.
+@08ea955f Me lo enseñó todo. Cómo afinar una Campana. Cómo mantener caliente una ciudad. Y luego se adentró en la nieve.
+@4c6423bb Bueno. Me enseñó lo bastante bien como para terminar el trabajo sin ella.
+@c9d8e237 Guardia gélido
+@55eef019 ¡Profesora! ¡Algo está trepando por el Campanario! ¡Algo hecho de hielo y hierro!
+@d7999e7f El Coloso Gélido. Su viejo proyecto. Juró que lo había desguazado.
+@8e330f0e Yo instalaré el Corazón de Campana. Vosotros tres, mantened a esa cosa lejos de mi Campana. ¡La torre está abierta para vosotros!
+@38c2ecc6 CAPÍTULO 4
+@4b707771 La Marea del Vacío
+@7db3ab4a Ilse está instalando el Corazón de Campana abajo. ¡Solo tenemos que defender esta plataforma!
+@eee22d8d Un gigante helado se arrastra sobre el parapeto: una máquina de guerra de hierro y escarcha que canta el himno del Coro por su caldera.
+@08276130 ¡Va a por la Campana!
+@614f46d4 ¡No mientras sigamos aquí!
+@a630e417 El Coloso cae de espaldas por el parapeto y se hace añicos contra el hielo, muy abajo.
+@096103df ¡Corazón de Campana instalado! Atrás. Lleva mucho tiempo dormida.
+@7a405b4b La Campana de Escarcha suena. La grieta de su costado brilla y se cierra.
+@d961a6ab Escuchadla... Como el verano. Igual que en las historias.
+@4d00bff7 Como el verano. Sí. Yo la hacía cantar así.
+@7e1b6196 Maestra Vesper...
+@cb776ea3 Hola, Ilse. Has crecido. Has arreglado mi Campana. Sabía que lo harías. Siempre fuiste demasiado testaruda para dejar que las cosas acabaran.
+@a733a160 He leído tu diario. Lo de Lysa.
+@7a3b0819 Entonces lo entiendes.
+@d780f506 No. No lo entiendo. Dejaste que una ciudad entera se helara para que nadie se helara. Eso no es piedad. Es dolor con un plan.
+@46a8382b Vesper. Por cada Campana que hemos salvado, hubo gente que luchó. Kael. Ilse. La abuela. No puedes decidir por todos ellos.
+@9baa0458 Alguien debe hacerlo. La Marea del Vacío es paciente, farero. Tras cada Campana que reparas, espera. Al final, todo lo que amas acaba en el frío.
+@5888b2ba Iré a donde nace la marea y dejaré que baje. Toda a la vez. Con suavidad. Y nadie se quedará atrás, nunca más.
+@5186cbc6 No me sigáis. Por favor.
+@9e15f6e3 La brújula... no apunta a ningún sitio. Apunta HACIA DENTRO de eso.
+@6163d06b Hacia el Vacío. Fuera del tiempo. Ha ido al origen.
+@236ab05d Entonces id tras ella. La Campana de Escarcha sola no puede abrir el camino. Las Campanas hablan entre ellas. Necesitáis otra voz.
+@a1505256 ...La lámpara de la abuela. El faro de la bahía. La Campana del Farol.
+@04cf9fda Helada durante cuatrocientos años. Pero una Campana recuerda. Haced sonar la mía, y a ver quién responde.
+@4982512b Al otro lado de la bahía helada, en lo alto de un faro sepultado en hielo, parpadea una luz. Una vez. Dos. Y se mantiene.
+@43671fd9 Está respondiendo.
+@3976b410 Entonces id. Traed a mi maestra a casa, si podéis. Y si no podéis... detenedla.
+@9e0bd52d La Campana de Escarcha  -  completado
+
+# src/content/story/ch4.rs
+@84b306c7 ...No hay cielo. Ni mar. Solo... esto.
+@61d80d11 La brújula no gira. No apunta. Está... quieta. Como un reloj parado.
+@e67a56d6 Mirad allí. Eso es un tejado de Mere Antigua. Y una escalera de faro. Trocitos de todas partes.
+@a2433c28 Instantes que el Vacío ha devorado. Vienen a la deriva aquí cuando ya no queda nada que los sostenga.
+@2ffb14e2 El Vacío  -  fuera del tiempo
+@e00cfc3a ¿Soy yo, o eso son... personas? Pálidas. Caminan como si intentaran recordar cómo se hace.
+@218642e2 Ecos. Lo que queda de alguien cuando sus instantes desaparecen.
+@3e8ac6fb Entonces encontremos a Vesper antes de que no quede nada de nadie.
+@ea52d42f Orilla del Vacío
+@8f04682d Fuera del tiempo
+@683aadec Consejo: Las criaturas del Vacío están hechas de sombra. La luz las daña: Golpe de Farol de Wren, Red Eléctrica de Izzy, técnicas de Chispa.
+@3b7d6ba4 Eco
+@c8caf85e ...¿era martes? Iba a decir algo. Algo importante. Lo tengo en la punta de la...
+@df316c50 Tenía una barca. Azul. O verde. La reconocería si la viera. ¿Has visto una barca?
+@85533e42 Eco de un comerciante
+@7eb88bff Recuerdo que vendía cosas. Seguiré haciéndolo hasta recordar por qué.
+@8fff9ed9 Eco de un herrero
+@dcde845d Armaduras de todas las eras. Aquí ya nadie las necesita.
+@7277bf3f Venga, chico del farol. Cuidado con las gaviotas. ...Aquí no hay gaviotas, ¿verdad?
+@dacba1e7 ¡¿Abuela?!
+@a03b63f6 ¿Wren? ¿Eres tú? Qué curioso. Estaba recortando la mecha y entonces... todo se quedó en silencio.
+@8a83dc3b La lámpara se apagó, Wren. Seiscientos años sin la Campana, y la marea se llevó el pueblo, y luego se llevó la luz.
+@4ea80cdd Lo sé. Lo vi. Voy a arreglarlo, abuela.
+@fa81e8c3 Claro que sí. Me hiciste una promesa, ¿te acuerdas? Si la campana sonaba, volverías derechito a casa.
+@efe03592 ...Lo estoy intentando. Me está llevando un rato.
+@9bb4cb8f ¡Ja! Tu abuelo tardó once años en volver de una sola salida de pesca. Lo estás haciendo bien.
+@471a8835 Escucha. La lámpara nunca fue solo una lámpara. Me lo dijo mi madre. Canta, a su manera. Como una campana hecha de luz.
+@79f8dc1b Cuando llegues adonde vas, escúchala. Yo la mantendré encendida mientras pueda.
+@ea9966fe Wren... se está desvaneciendo.
+@2cb583cc Vuelve a casa, Wren. Tráelos a todos contigo.
+@482db53b Recibes 2 Rocíos del Alba. Huelen como el té de la abuela.
+@2119a1cc Salas del Eco
+@0a69395b El camino hacia arriba está cerrado. No hay escalera, solo... silencio.
+@63a2196f El gran salón del centro. Algo llama desde allí.
+@4153c28b Cuatro voces resuenan en el silencio, débiles y lejanas.
+@3fe96d6d ...Las Campanas hablan entre ellas. Eso decía mi abuela.
+@c26d2e76 ...Sin bendecir, su voz está hueca. Bendecida, atraviesa todas las eras.
+@019639bb ...Haced sonar la mía, y a ver quién responde.
+@23f9f44f ...una campana hecha de luz.
+@1ac12f2b Todas las Campanas que hemos tocado. Todas llaman, todas a la vez.
+@62d33ca3 ¡Wren, la brújula! Está brillando. Los tres estamos... ¿zumbando?
+@6ac34bbe Ascuas. Marea. Farol. Escarcha. Y nosotros, de tres eras distintas, en un mismo lugar.
+@d7739c39 Entonces respondámosles. Juntos.
+@6829ba34 ¡Wren, Izzy y Sela han aprendido la Técnica Triple «Marea de las Eras»!
+@ebe23c06 Consejo: cuando los tres héroes tengan la barra llena, elige Marea de las Eras en el menú Técnicas.
+@7d8024ca En algún lugar al norte, una escalera de luz se despliega en la oscuridad.
+@076c4161 Aguja del Vacío
+@a97bf134 Me habéis seguido. Incluso aquí.
+@3423f97f Nos pediste que no lo hiciéramos. No se nos da muy bien obedecer.
+@ee11eea8 Miradla. La Campana del Alba. Nunca fundida, nunca tañida. Cuelga aquí, en el principio de todo, esperando a que todas las eras canten a la vez.
+@1d540ba7 Si nunca suena, la Marea del Vacío baja. En todas partes. No más frío, no más espera, no más pérdidas.
+@62bdece4 ¡No más nada! Eso no es paz, Vesper, eso es... ¡nada!
+@c0ed1661 La nada no duele.
+@47c48315 La piedra tampoco. Pero yo no cambiaría mi corazón por una.
+@dc401d9c ...Lysa solía decir eso. Que prefería estar fría y aquí que caliente y ausente.
+@3ab9e35e Lo siento. Ya no puedo volver atrás. He llegado demasiado lejos.
+@ec588320 Si queréis que suene la Campana... arrebatádmela.
+@1e64c97f Hh... Lucháis como quien tiene adónde ir.
+@fc159e5f Lo tenemos. Y tú también. Ilse te espera. Una ciudad entera te espera.
+@5295a409 El farol de Vesper se agrieta. Su tañido silencioso cesa, y la oscuridad alrededor de la plataforma empieza a moverse.
+@b82b7d01 No... el farol la estaba conteniendo. Yo la contenía. La Marea, está...
+@6683bf6f ...TANTOS INSTANTES...  TANTAS CAMPANAS...  TODOS... MÍOS...
+@649bb109 La Marea del Vacío. No es una marea en absoluto. Está viva. Tiene hambre.
+@70c200e7 No quería descanso, igual que el fuego no quiere descanso. La alimenté. Durante veinte años. Lo siento. Lo siento tanto.
+@486954a3 Tomad. La última luz de mi farol. Tomadla.
+@9bc2d349 Una suave luz violeta baña al grupo. PV y PM totalmente restaurados.
+@9544d44c Entonces ayúdanos a matarla de hambre. ¡Izzy! ¡Sela! ¡Todo lo que tengamos!
+@abb76330 ¡Todos los bolsillos! ¡Hasta los secretos!
+@6df37734 La Marea del Vacío rompe contra la plataforma y se retira, aullando, a la oscuridad que hay bajo todo.
+@ccc7711f Se retira. No se irá para siempre. Nunca lo hace. A menos que...
+@e904cf6b A menos que alguien se quede a tañer la Campana del Alba. Cada mañana, en cada era. Para siempre.
+@ea9c7b2a Vesper...
+@f6d46ff5 Pasé veinte años intentando acabar con el tiempo. Dejadme pasar el resto marcándolo.
+@92b75ad9 Decidle a Ilse... decidle que estoy orgullosa de ella. Y que suena como el verano.
+@827e7c98 Ahora escuchad. Todos. Escuchad las Campanas.
+@9c5274d9 ¡Hacedla sonar, panda! ¡MÁS FUERTE!
+@57d715da La Campana de las Horas... bendecida por fin.
+@e6e1d912 Enciende la lámpara, Wren.
+@17e9d2e3 Como el verano...
+@34b5b8b7 Y por primera vez desde antes de la primera era, la Campana del Alba suena.
+@b0f68da2 La marea sube.
+@325874e0 La marea baja.
+@6de74dbd Y esta vez, lleva a todos a casa.
+@fd33fb3c Año 1206 - día de la fiesta
+@53b00aa0 ...Gaviotas. Gaviotas de verdad, horribles y chillonas. Nunca me había alegrado tanto de oír gaviotas.
+@4f01ffe8 El pueblo está ahí. Entero. Y el puerto lleno de barcos.
+@b2b05909 ¿Wren? ¡Ahí estás! Todo el pueblo lleva en el puerto desde el amanecer. ¿Dónde demonios te habías metido?
+@0210533e ¡Abuela!
+@a46b3f1e ¡Uf! ¿Y esto a qué viene? ¡Solo te has ido una mañana!
+@27a130b0 ...Se me ha hecho más largo.
+@03d4ccc0 Hm. Pareces mayor. Más alto. Más triste en los ojos, y más feliz en todo lo demás.
+@9833428c Sonó la campana, ¿verdad? Allí en la bahía. La oí desde aquí arriba. Y la lámpara le respondió cantando. Nunca lo había hecho.
+@53a7493a Vine derechito a casa, abuela. Como prometí. Solo que... di un buen rodeo.
+@7518ca99 Bueno. Estás aquí. Promesa cumplida.
+@633ed8e3 Wren.
+@087aace8 Sobre el agua se abre una suave luz azul: el Eco, esperando.
+@5888233f Las Campanas me llaman de vuelta. Mi era necesita a su sacerdotisa. La Orden, Mere Antigua, Thessaly... siguen ahí gracias a nosotros.
+@be2de8d1 ¡Podrías quedarte! ¡Tenemos tarta! Tenemos MUCHÍSIMAS tartas, Sela.
+@1f9b72c8 Entonces comeos una por mí. Cada día de fiesta.
+@1974dbc2 ¿Volveremos a verte?
+@ebff44e1 Seiscientos años es mucho tiempo. Pero la marea recuerda. Y yo también.
+@ded2e05f Gracias, a los dos. Por caer del cielo en mi santuario. Más bien mojados.
+@e973c2e2 ...No se ha llevado tarta.
+@918fb8e0 Vamos. El alcalde seguramente sigue ensayando su discurso.
+@e0397deb Oh, sí que sigue. Id, los dos. Yo mantendré la lámpara encendida.
+@48b6652f Unas semanas después, en las ruinas del viejo Santuario de la Marea...
+@16b61ebe ...Wren encuentra unas palabras grabadas en la piedra, suavizadas por seiscientos años:
+@ffe7e5ff «La marea recuerda. Y yo también.»
+@e45ceefd - S.
+@331f8524 Venga, chico del farol. La fiesta no esperará.
+
+# src/content/story/side.rs
+@7f1fa3ec Isla de la gente de la forja
+@c8f278a8 La Costa Helada
+@72428c6d Todo lo que recorrimos en Saltmere... enterrado bajo la nieve.
+@acc8b62c El Mar del Vacío
+@5b835fb8 Comerciante errante
+@8da5c8aa ¿Perdido en el Bosque de Algas? ¡Yo también! Desde hace once años. El negocio va de maravilla. Aquí no vende nadie más.
+@1897600e La boca de una cueva brillante de vidrio negro. Algo dentro chasquea, como mil martillitos.
+@14d7467c No hay motivo para ir a husmear ahí. ...Todavía.
+@9b6e3fb5 Hilde
+@ccb8fba4 Ya está hablando de volver a por más vidrio. La voy a atar al yunque.
+@d5b25df5 La habéis traído a casa. De verdad habéis traído a mi niña a casa.
+@938a950d Soy forjadora, no poeta. Así que tomad: lo mejor que tengo, y cada marco de mi bolsa.
+@7b87f3fa Recibes 2 Ascuas Vitales y 1200 marcos.
+@606db185 La Gruta de Cristal está al sureste, en la costa, pasado el río de lava. Daos prisa, por favor.
+@55d47dd3 Sois los desconocidos que hablaron con la Madre Forjadora. Por favor, necesito ayuda, y aquí nadie quiere ir.
+@4b773185 Mi hija Sigrun fue a la Gruta de Cristal hace dos días a recoger obsidiana para su primera espada.
+@83c609e7 No ha vuelto. Los forjadores dicen que en la Gruta vive una Matriarca. Algo grande. Algo que se queda con lo que atrapa.
+@1d5e03da ¿La buscaréis?
+@de386cf4 La encontraremos.
+@abadb16b La Gruta está al sureste de la aldea, en la costa. Que el fuego os guarde.
+@d8380fd4 ...Lo entiendo. Cada cual tiene sus propios fuegos que cuidar.
+@e287bd43 Sigrun
+@ec9dc0a3 La Matriarca me envolvió en hilos de vidrio. Bonito, la verdad. Si ignoras los gritos. Los míos.
+@a1cdae29 Me guardé un fragmento de su lomo. Cuando sea herrera de verdad, haré algo digno de él.
+@c2099516 Gruta de Cristal
+@458fe712 Cada pared es un espejo. En cada espejo estoy yo. Demasiadas Izzys.
+@434bac84 ¡¿Hola?! ¿Hay alguien ahí? No toquéis los hilos, suenan cuando los tocas, y entonces ELLA viene...
+@9ce31305 Demasiado tarde. ¡Detrás de ella!
+@fdc4e753 Patas de cristal se despliegan desde la oscuridad, una tras otra tras otra.
+@2c128550 La... la habéis roto. Ya solo es vidrio.
+@f9b120a8 Nos envía tu madre. Vamos a llevarte a casa.
+@73afd4f5 ¿Mamá os envía? Ay, me la voy a cargar.
+@b1fa9490 Sí. Pero es el lío bueno. Ese en el que la gente estaba preocupada por ti.
+@9c93ca62 Sigrun se adelantó corriendo a Cinderfall.
+@a0219864 Fuellero Arne
+@dde2f405 ¿Habéis matado al sabueso de ceniza? ¡Entonces el camino está abierto! Por fin podré traer carbón del Yermo otra vez.
+@8d6a765e Doce días dándole a estos fuelles. Sueño con resoplidos. Fuuu. Fuuu.
+@257762d1 Edda, poeta de ceniza
+@172e5c85 «La montaña sueña en fuego, el mar sueña en sal, y nosotros soñamos en campanas.» ...¿Demasiado? Lo estoy puliendo.
+@6030bddb Pequeña Tova
+@a03fab6d ¡Sigrun ha vuelto! Dice que luchasteis contra una ARAÑA DE CRISTAL. Yo quiero luchar contra una araña de cristal.
+@ae153f44 Sigrun me prometió traerme una piedra brillante de la Gruta. Hace siglos que se fue.
+@4915c079 Vigía Ragna
+@7436224e Desde aquí se ve todo el río de fuego. Mi abuelo decía que antes la lava era azul. Creo que estaba borracho.
+@78a61a36 Hay un cofre junto al viejo puesto de vigía. Nadie lo ha abierto en años. Nadie se atreve a acercarse tanto a la lava.
+@a3345da2 La puerta del faro está sellada por un palmo de hielo. Desde muy arriba llega un golpeteo débil y lento.
+@7d3e3026 La puerta de la abuela. La he abierto mil veces. Y ahora no puedo abrirla.
+@8eca301b Quizá alguien en Rimehaven sepa cómo entrar.
+@6fbaf15e Lo vi anoche. ¡La vieja lámpara de la bahía, encendida! Por primera vez en mi vida.
+@b510be5d Mi tatarabuela habría llorado. Yo también lloré, un poquito.
+@bb05fea5 La llave abre la puerta del faro, si la encuentras bajo el hielo. Está en la bahía, al oeste de la ciudad.
+@d63844fa Y su abuela, antes que ella, era hija de un farero. Del viejo Saltmere, antes de que entrara el mar.
+@3c155319 Decía que la lámpara era una Campana, en cierto modo. Una Campana hecha de luz. Y que el farero nunca la abandonó, ni cuando llegó el hielo.
+@e9207db4 ...La familia del farero. ¿Recuerdas el apellido?
+@a1302b28 Halloway. Como la vieja canción. ¿Por qué pones esa cara, chico?
+@af1d7593 Ese es mi apellido.
+@9c9ceb96 ...Entonces esto es tuyo. Ha pasado de mano en mano durante cuatrocientos años, esperando a un Halloway.
+@0d80c04c La vieja Gerta le dio a Wren una llave de hierro, tan fría que quema.
+@f44b6ed0 El faro está en la bahía helada. Ve a ver qué sigue cuidando la lámpara.
+@c345e11d Las escaleras que la abuela subía cada noche. Congeladas. Tac... tac... Algo sigue ahí arriba.
+@cac5504c ...¿Eres tú? ¿Vuelve la marea a casa? Mantuve la lámpara... la mantuve todo lo que pude...
+@c6748f92 Wren. Wren, es un fantasma. Es un fantasma con un farol. Voy a gritar, educadamente.
+@545852b6 Es un farero. Mira el abrigo. Es el mismo hule que lleva la abuela.
+@80a2ba79 No. No... no sois la marea. Sois más ladrones de la oscuridad. Queréis apagar mi lámpara también.
+@6c5a5685 ¡Espera! ¡No queremos hacerte daño!
+@d964ba1e El Último Farero
+@b26e94af ¡NADIE TOCA LA LÁMPARA!
+@75803cac ...Ah. Luchas como un Halloway. Testarudo. Todo codos.
+@2c5e2ce2 Soy Wren Halloway. El nieto de Odile.
+@6cb9b45a ¿De Odile...? Entonces al final tuvo un nieto. Bien. Bien.
+@563b101e Estoy tan cansado, chico. Cuatrocientos años recortando una mecha que no prendía. ¿La encenderás tú? ¿Solo una vez?
+@c4425052 Wren enciende una llama. La gran lámpara prende, chisporrotea... y resplandece.
+@f9015746 Ya está. Como antes. Una campana hecha de luz.
+@d27e9b45 Toma mi farol. Cuida la lámpara, farero. En todas las eras.
+@5bc596e1 El Último Farero se desvanece en la luz. Solo queda un farol sobre las piedras escarchadas.
+@609ee153 Estoy bien. Ya no está solo. Es todo lo que un farero quiere.
+@4f55174e Calderero Mak
+@304893d8 ¡Las tuberías cantan! ¿Lo oís? La Campana ha vuelto, y toda la ciudad está tan caliente que se queja de que hace demasiado calor.
+@031cb96b Todas las tuberías de la ciudad llegan al Campanario. Cuando la Campana se debilita, se enfrían. ¿Lo notáis? Frío.
+@730ea1ba Vigilante Oda
+@c5c26f2d ¿Visteis la bahía anoche? ¡El viejo faro, encendido! La gente dice que es una señal.
+@64631972 Cuarenta años vigilando la bahía helada. Ahí fuera no se mueve nada más que el Coro. Y la nieve. Y yo, de vez en cuando.
+@9bc7d6fa Maestra Lin
+@45badd3c Les enseño a los niños el viejo mundo. El mar que se movía. Las gaviotas. El verano.
+@3d8d9309 Creen que me lo invento. Algunos días yo también lo creo.
+@7c4e1559 Nilo
+@5e90b03d ¡El fantasma del faro se ha ido! Mi hermano mayor dice que lo EXORCIZASTEIS. No sé qué significa, pero suena genial.
+@8620a521 Hay un fantasma en el viejo faro. Golpea el cristal por la noche. Toc. Toc. Mi hermano dice que espera a alguien.
+@0006d8b0 Pescador de hielo Bram
+@a8d37407 Hacemos agujeros en el hielo y pescamos lo que siga nadando bajo el viejo Saltmere. Botas, sobre todo.
+@d3898858 Una vez saqué una veleta. Una gaviota. La tengo sobre la puerta para que dé suerte.
+@f5f20d8f Jardín de la Memoria
+@cc5f1fd2 Flores. En el Vacío. ...Son instantes. Pequeños instantes felices que el Vacío aún no ha terminado de devorar.
+@ef1eb0e5 A los ecos de la orilla les faltaban trozos de sí mismos. Quizá estén aquí.
+@b55bd94a ...¿era martes? Iba a decir algo. Algo importante. Un nombre. Lo tengo en la punta de la...
+@0802a03a Martes. MARTES. ¡Así se llamaba mi hija! Martes Marsh. Cómo pude olvidarlo... gracias. Gracias.
+@0c3af3e6 ¡Azul! Era azul, con una franja blanca, y la llamé la Locura de la Gaviota. Ahora lo recuerdo. Recuerdo el mar.
+@da7a4c36 Había una canción que cantaba mi madre. Tres notas. Oigo el hueco donde estaba.
+@5ba2cc5a ...La, la, laa. Eso es. Es ella. Oh, ya puedo irme. Por fin puedo volver a casa.
+@e45067f5 No. No no no. Te matamos. Hace seiscientos años. El mes pasado. ¡Cuando fuera!
+@53b9386d Un eco. El Vacío recuerda su hambre mejor que nada.
+@94c41b5b Entonces hagamos que la olvide.
+@2fda6e39 El Eco de Gorrak se deshace en luz a la deriva. Algo pesado y antiguo queda atrás en ella.
+@861a0174 Un emblema de los Forjamareas. Los primeros fabricantes de Campanas los llevaban. Está caliente.
+@2845f084 Wren tiende el instante perdido. Se aleja de sus manos como un aliento cálido.
+@48a26f8c El eco sonríe, y se va. En algún lugar, un instante se cierra con suavidad, como una puerta.
+
+# src/content/data.rs
+@d7c1ee80 Físico
+@e3f63371 Marea
+@cb9dde0a Chispa
+@d2c95de4 Ascua
+@534f5a2a Sombra
+@9a8c1bbd Golpe Gancho
+@96277343 Un golpe de gancho que muerde hondo.
+@3611fb4f Destello Faro
+@0024b22c La luz del faro abrasa a todos.
+@1b3b7248 Barrido Resaca
+@f84106d5 Un amplio barrido giratorio.
+@c8e92071 Segundo Aire
+@2a8c82d8 Recupera vigor y sube el poder.
+@ff2005ba Disparo Perno
+@78de1264 Un perno remachado que nunca falla.
+@4ff9d62d Kit Parches
+@13a833bd Arreglos rápidos para un aliado.
+@161e3e83 Bomba Cegadora
+@14db62b0 Estallido cegador; puede aturdir.
+@46542a81 Arpón Cadena
+@81a3eda9 Atraviesa a los enemigos en línea.
+@f1c5efbd Sanar
+@e8caa168 Agua calmante que cura a un aliado.
+@49f80431 Arrastre
+@ded9ffd1 Hunde a un enemigo en agua aplastante.
+@67d0142d Velo Marino
+@3940dc0f Un velo de agua protege al grupo.
+@44f0cba1 Diluvio
+@c65b2b64 Una ola golpea a todos los enemigos.
+@e7cf8e29 Despertar
+@bd7c6195 Despierta a un aliado caído.
+@d857ec6b Golpe de Farol
+@0292ecc0 Golpe iluminado. Las sombras lo odian.
+@1e20dc61 Rompeolas
+@fa4a897d Embestida que cruza una fila enemiga.
+@5ab7f6ed Arenga Farera
+@9a1e1d37 Sube el poder de todo el grupo.
+@96fd88c4 Haz del Faro
+@77e9c65e Barre a todos con luz cegadora.
+@0b8c754f Termita
+@6d3b6eaa Carga al rojo blanco. Funde escarcha.
+@243d9d0b Sobrecarga
+@356718e9 Llena al instante la barra de un aliado.
+@549f12e6 Red Eléctrica
+@75897010 Red chispeante; puede aturdir a todos.
+@c235017f Gran Berta
+@db94e42f Un obús enorme y muy ilegal.
+@a9b6dd30 Resaca
+@88f34f99 Corriente turbulenta alrededor.
+@a7c56cd7 Renovación
+@5a67e4b0 Aguas suaves curan a todo el grupo.
+@36a75d3e Gracia Ondina
+@25420691 Restaura del todo a un aliado caído.
+@ef18b8e9 Vorágine
+@0264fdc7 El mar se alza contra todos.
+@5ed333c9 Garfio en Picado
+@4961211c Izzy arponea, Wren cae desde arriba.
+@053437f7 Marea Faro
+@a6b7675f La luz cabalga una ola brillante.
+@442ddd0d Vaporazo
+@3b031e69 Bomba y marea: ¡vapor hirviente!
+@4fa25780 Lanza Farol
+@6e6837d5 El arco de Izzy en el gancho de Wren.
+@1afb0c5f Marea Aurora
+@dc2e8095 Una ola de luz como el cielo boreal.
+@4fd96cef Cañón Géiser
+@e56c2f5c Mar a presión, a quemarropa.
+@f4acbe4d Marea de las Eras
+@8a97404a Tres eras, una marea. Todo responde.
+@388aba02 Tónico
+@409184be Restaura 60 PV.
+@ec2d65f2 Supertónico
+@11bef150 Restaura 220 PV.
+@9374d02f Agua Lunar
+@6168aef5 Restaura 15 PM.
+@f62da50a Sal Vigorizante
+@f3abf0f0 Reanima a un aliado caído.
+@8d11380d Agua Clara
+@1d63156b Cura el veneno.
+@ff1726ad Pastel Marea
+@ab6aa5ee Restaura 100 PV a todo el grupo.
+@3d36f8d6 Megatónico
+@b88a5876 Restaura 600 PV.
+@1cf34dfc Agua de Marea
+@2f186cb4 Restaura 45 PM.
+@715cc8ac Ascua Vital
+@7ff1b40d Reanima a un aliado con todos los PV.
+@a412215b Pastel Festivo
+@d4242a1c Restaura 450 PV a todo el grupo.
+@d09b3a8f Rocío del Alba
+@22575b0a Restaura PV y PM de un aliado.
+@6b5f3444 Bichero
+@cdc742dd El fiel gancho farero de Wren.
+@b84ecd81 Garfio Férreo
+@3803607d Garfio de hierro de rescatador.
+@19c21321 Pica de Coral
+@950aad79 Ligera, afilada, criada y no forjada.
+@8a69a5c6 Lanza Vidriomar
+@692f12e1 Antigua lanza de vidrio Forjamareas.
+@c87b561b Arco Remache
+@ebb374d3 La ballesta casera de Izzy.
+@2b694d32 Arpón de Muelle
+@e9d98c83 Con resorte y muy ruidoso.
+@47e8cd4b Lanzatormentas
+@0b0e3cf0 Dispara pernos de tormenta.
+@de534a67 Bastón Deriva
+@9ff23789 Tallado en madera del santuario.
+@f456e907 Vara de Coral
+@0b5c743e Vibra con la fuerza de la marea.
+@f81dbb05 Cetro de Perla
+@0c936760 Reliquia de la Orden de la Marea.
+@c32260cf Gancho Obsidiana
+@88e7bad4 Vidrio volcánico, afilado como una promesa.
+@8c2fcae0 Repetidor Ascua
+@f5d40aab Afinado en forja: tres pernos por aliento.
+@6e0e2971 Vara de Ascuas
+@f70ef834 Caliente al tacto. Siempre.
+@fc08849d Gancho Cristal
+@d54cdc61 Tallado del cristal de la Matriarca.
+@124cb535 Gancho Gélido
+@e7a29ecc Acero de Rimehaven templado en deshielo.
+@84c9f92d Rifle de Arco
+@7db55fca Diseño de los Marrow. Zumba siniestro.
+@3822f94f Bastón Aurora
+@2137d6a4 Guarda un trocito de aurora boreal.
+@c82bf844 Lanza del Alba
+@4a5068a9 Forjada con los ecos de las cinco Campanas.
+@9f05ee43 Rompemareas
+@2c294112 La obra maestra de Izzy. Casi segura.
+@1ecae012 Vara Lucero
+@32a992cb La primera luz tras la noche más larga.
+@c7861fb2 Chaleco de Vela
+@c2d57807 Lona recia, tiesa de sal.
+@64c98551 Abrigo de Cuero
+@f693ec26 Cuero engrasado, cálido y duro.
+@9106d82e Malla Tiburón
+@4c4fe6af Sus escamas ásperas desvían filos.
+@8b86570a Túnica Forjamareas
+@de67fb88 Tejida con hilos de protección.
+@31878dee Placa Escoria
+@d38e9d56 Placas forjadas sobre cuero.
+@7e5b0b64 Túnica Ascuas
+@12537079 Ignífuga, casi siempre.
+@62df0f51 Malla Forrada
+@47b63a66 Malla forrada de piel de oso blanco.
+@d6e1ce0d Abrigo Gélido
+@dc2aea8d Abrigo de Campanero con runas.
+@505e0138 Placas del Eco
+@cdc27e37 Armadura recordada de todas las eras.
+@988394c3 Tejido del Alba
+@7f2edd72 Ligero como el alba, duro como la marea.
+@256c035d Concha Suerte
+@12fd74cf Velocidad +1. Las olas te favorecen.
+@a76d0129 Brazal Poder
+@636187e9 Poder +4.
+@782a5126 Colgante Vidriomar
+@1977350e PV máx. +25, Def.M +6.
+@74ec4adf Amuleto de Ascuas
+@78d6b450 Magia +7.
+@c96a3b8a Anillo Forja
+@e3443c55 Poder +8.
+@fb5040f9 Anillo Gélido
+@12bff84b Defensa +7, Def.M +7.
+@986521b3 Engranaje Veloz
+@cba00559 Velocidad +2. Tic, tac.
+@828e1e74 Emblema Héroe
+@2998033a Poder +10, Magia +10, PV +80.
+@c1cba94e Piedra Solar
+@7448a118 Poder +6, Magia +6, Velocidad +1.
+@239b8865 Farol del Farero
+@601a5cbe Un farol Halloway. Mejora todo.
+@768835fb Emblema Forjamareas
+@458ca6a0 La marca de los primeros campaneros.
+@c1dc21d1 Instante perdido: un nombre
+@41a340d5 Un instante cálido olvidado. Susurra «Martes».
+@4f0f5898 Instante perdido: una barca
+@cf8dcf45 Una barquita azul que flota en un recuerdo.
+@ae27de23 Instante perdido: una canción
+@ea003f04 Una nana de tres notas.
+@a946500f Corazón de Fuego
+@e555f532 Llama viva del Crisol. Ronronea.
+@22bb89d4 Corazón de Campana
+@d5dde25b Núcleo resonante de un motor Forjamareas.
+@284f0e5d Diario de Vesper
+@089b1b02 Diario de una Campanera. Las últimas páginas están congeladas.
+@0498c189 Brújula de Marea
+@d797b587 Reliquia de Izzy. Su aguja apunta a... ¿cuándo?
+@e9fbcc80 Esquirla
+@1cc5fffe Un fragmento de la Campana Ahogada. Zumba.
+@9b910a08 Gaviótor
+@9f278d47 Medusa Marea
+@bf89762e Lomoconcha
+@d0cb87fc Lomomusgo
+@8a255656 Espinillo
+@f10c881d Acólito Ahogado
+@5988bac6 Fuego Fatuo
+@128d362f Cangrejo
+@648aea02 Anguila Espina
+@4d10c23e Gólem de Coral
+@101a4502 Hermano Hask
+@1886656f Gorrak
+@e6bc6718 Garra de Gorrak
+@769abebc Cenicillo
+@b55a1a85 Sabueso de Ceniza
+@6a649f45 Babosa de Magma
+@e769eebc Gólem de Obsidiana
+@b1347716 Trasgo Ígneo
+@81e6836e Alaígnea
+@655151f3 Fatuo de Ascuas
+@1122fb7f Acólito del Vacío
+@3ed06ac6 Fauceniza
+@12dd9d11 Pyraxis
+@8a99c539 Fumarola
+@30104287 Colmillo Gélido
+@a75d0fdd Fatuo Gélido
+@286dec93 Escarabajo
+@9eca5baf Centinela Mecánico
+@0bd27fe9 Espectro de Nieve
+@63f19dde Gólem Glaciar
+@c9bd6808 Cangrejo Gélido
+@d75da678 Trasgo Gélido
+@281f6365 Acólito del Coro
+@c5ccc669 Viejo Guardián Glaciar
+@9cd1f22f Coloso Gélido
+@ec625c4a Brazo Pistón
+@a3679d93 Sombra del Vacío
+@04001c21 Caballero del Eco
+@9602cdc1 Raya del Vacío
+@7a029e69 Devoratiempo
+@b3068b23 Espectro Campana
+@67013b04 Eco del Arrecife
+@762ef321 Eco de la Forja
+@f83b057d Eco del Hielo
+@c1d7ce3d Eco del Ahogado
+@3234554e Sabueso del Eco
+@df903028 Matriarca de Cristal
+@c177961d Eco de Gorrak
+@a1ae3103 Garra del Eco
+@019c4a3f Mano del Vacío
+
+# src/content/world.rs
+@0b644217 La Gaviota y el Ancla
+@727bfa7d Santuario de la Marea
+@cd2fd0dd Costa de Mere
+@bd728145 Casa de la anciana
+@0cedc2ef Capilla Ahogada
+@8f2a51a7 ¿Saltmere?
+@cbc9c998 Costa de Emberhold
+@aaec0081 El Crisol
+@858beee2 Taller Marrow
+@3623b3ad Campanario
+@7eb4e97f La Campana del Alba
+@63c5f5db Faro de Saltmere (helado)
+
+# src/game/mod.rs
+@75a17ae6 ¡Encuentras {} marcos!
+@367a47d4 ¡Encuentras {} x{}!
+@ef93d5a4 ¡Encuentras {}!
+@bda5b52f Está vacío.
+@e71b69ed La llama azul titila con calidez. El grupo se recupera del todo.
+@1ff2061c ¿Registrar tu viaje?
+@8ef7d9c9 La llama zumba con el Eco. ¿Viajar a otra era?
+@43202680 Recibes {} x{}.
+@ce483430 Recibes {}.
+@91b94274 ¡{} se une al grupo!
+@8943df54 No tienes suficientes marcos.
+@5a7e9e94 ¡Todos se sienten descansados y recuperados!
+@b3a43630 Sí
+@61e6be1a No
+
+# src/game/menus.rs
+@3a21ea8d TIDE OF ERAS
+@cbf62675 Cinco Campanas. Cinco eras. Una marea.
+@9aad9c31 Nueva partida
+@ab43d664 Continuar
+@353e0d45 Opciones
+@c7b3d356 Salir
+@d09c1b1b Z/Enter: elegir   F2: 4:3 / 16:9   F11: pantalla completa
+@38bbf938 {A}: elegir   {B}: atrás   Controles en Opciones
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Pantalla
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Música
+@976b38a2 Efectos
+@3d2aca78 Pant. completa
+@60e47df0 Sí
+@0dc6b4aa No
+@00d2e9d7 Botones mando
+@f6f22637 Controles
+@c2954bc2 Atrás
+@27d1a714 Teclado
+@7f2c2a34 Mover
+@467cdbfa Flechas / WASD
+@8d57e66a Correr
+@a61ee79c Mantén Shift
+@cc82be94 Hablar / OK
+@53325ef8 Z, Enter o Space
+@8a841f9e Atrás / Saltar
+@b69df0f6 X, Esc o Backspace
+@00c6075a Menú
+@faaa0968 C o Tab
+@0f44fb78 Táctil
+@c32d12d5 Desliza en el pad
+@91b16aeb Lleva el pad al borde
+@54d5ad8f B o gesto Atrás
+@1ba8a031 Botón arriba dcha.
+@fac98c66 Cuadrado
+@9a8b3048 Mando
+@da917b75 D-pad o stick izq.
+@e3c791c6 Mantén {}, {} o un gatillo
+@91bef62a {} o Start
+@bbea3c38 Controles - {title}
+@ddf49c5b ¿Botones erróneos? Opciones > Botones mando
+@bab788e4 Funcionan teclado y mando.
+@e036382f Objetos
+@c8b99ac6 Técnicas
+@e5847a33 Equipo
+@2edb7f18 Diario
+@4d2d5d68 Guardar
+@fe423d45 {} ha caído.
+@4d616a92 Los PV ya están al máximo.
+@7d5cb835 Los PM ya están al máximo.
+@9fcf6ee0 {} no lo necesita.
+@431d2aab Aquí nadie está envenenado.
+@699564df Ahora no se puede usar.
+@b864133e Usas {}.
+@a1b6e20c Solo puedes guardar en un farol de guardado.
+@919906a5 Nv {}
+@70eb52e5 PV
+@32dfb858 PM
+@dce2da08 Sig.
+@f87462d6 {} M
+@1fec9c8f Aún no hay técnicas. ¡Sigue luchando!
+@b7c10361 Arma
+@84b84174 Armadura
+@07df43f0 Amuleto
+@c749a5e6 Poder
+@fcbb60f3 Defensa
+@b960112c Magia
+@7306d169 Def.M
+@0a6b8020 Velocidad
+@d216efbb PV máx.
+@8d2225c7 ¿Volver al título?
+@15a8e24c Compras {}.
+@7ca686c2 No hay suficientes marcos.
+@9a63c460 Vendes {} por {}.
+@cada780b Comprar
+@de897825 Vender
+@34ce44a5 Salir
+@76c4853b {} marcos
+@29e04692 Tu viaje ha quedado registrado.
+@08547d14 ¡No se pudo escribir la partida!
+@03cac5a0 ¿Guardar la partida completada?
+@735c2d64 Guardar viaje
+@ff7c8a40 Continuar viaje
+@bd850b2f Ranura {}
+@a0a17e72 - vacía -
+@e3fce5b6 LA MAREA TE RECLAMA
+@fd7c5241 Pulsa {A} para volver al último guardado
+@b85e6210 La Campana Ahogada
+@1beb3be5 Capítulo 1
+@18eb372c Capítulo 2
+@19eb38bf Capítulo 3
+@16eb3406 Capítulo 4
+@43214967 PROTAGONISTAS
+@471d2166 Wren Halloway
+@f40ba3f3 farero del Faro de Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 ingeniera, rescatadora, rehén (un rato)
+@3ccd0dbd sacerdotisa de la Orden de la Marea
+@ceb390e9 CON
+@6e1a9e69 Odile Halloway
+@9df304f5 que mantuvo la lámpara encendida
+@6a23a342 Thessaly Marrow
+@b35ae384 anciana de Mere Antigua
+@d21d9023 último Forjamareas del Santuario
+@364d29a4 Madre Forjadora Kael
+@7adb6e68 que fundió la primera Campana
+@ea6926e1 Profesora Ilse Marrow
+@18eb2479 que reparó la última
+@d00bd375 Campanera de Rimehaven, guardiana del Alba
+@91666dc6 Y
+@56bdc6af los Ahogados
+@3b485e1b la Fauce
+@a5f709c1 el corazón de la montaña
+@1fdbbeb0 El Coloso Gélido
+@cb6522f1 el hambre bajo el tiempo
+@83d54d75 Historia, arte, música y código
+@7f2e48ea hecho con Claude
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Gracias por jugar.
+@d7ba3549 FIN
+@dce19e8c Era de las Mareas - año 606
+@bf8c516f Era de las Ascuas - año 88
+@11a0efd1 Era de la Escarcha - año 1650
+@32a41f5d Viajar por el Eco
+@0e712989 (estás aquí)
+@26b0c3e5 Encargos
+@1bd58dec Ninguna aún. ¡Habla con la gente!
+@c56efe78 {} (hecha)
+
+# src/game/battle.rs
+@1fd1efbd ¡Cuando se llene la barra de un héroe, elige una orden!
+@b0ad77f7 Picado
+@72c4167e Aguijón
+@e8c97040 Caparazón
+@f55863c3 Lengüetazo
+@d27e14be Estallido Zarza
+@a6ca940c Embrujo Sal
+@e82b40fc Luz Señuelo
+@51116174 Aplastar
+@3753b764 Mordisco Tóxico
+@67bc8da6 Cura Coral
+@9f79f94f Golpe Coral
+@07e3b813 Marea Oscura
+@074f7b7f Tañido Hueco
+@e596d455 Ahogar
+@8ba9331d Atacar
+@51e3eadb Fauce Feroz
+@713dc5cb Regenerar
+@a6964abe Bostezo
+@35001c2d Oleada
+@e9f55d56 Rugido Abisal
+@4dea6e5c Atenazar
+@1114dd66 Pinza
+@36347c9f Cura Cristal
+@2647c7a7 Esquirlas
+@94e6b6db Mordisco Cristal
+@e59cf402 Sin Luz
+@97c5eb67 Farol Frío
+@441f2636 Pena del Farero
+@a0704100 Llama Trémula
+@28357253 Aullido
+@c7898c27 Colmillo Ceniza
+@6c3b7a34 Escupir Magma
+@7b5c6bef Endurecer
+@4f7bcffc Golpe Obsidiana
+@1b6bd184 Lanzar Fuego
+@76d2b373 Pellizco Tenaza
+@a8f72480 Picado Ardiente
+@3cd347a2 Embrujo Ceniza
+@749cb68d Reavivar
+@2534fcfe Aliento Ascua
+@0f5bd243 Mazo de Ceniza
+@f69f41b5 Erupción
+@cf07a290 Reavivar Fumarola
+@52d7bda8 Acumular Calor
+@353c53e8 Ola de Lava
+@98eba605 Espiral Fundida
+@d1b88e5c Chorro de Fuego
+@33375bf5 Mordisco Helado
+@86cb074a Brillo Gélido
+@b9dc5be8 Cornada
+@aa5ab36f Ráfaga Engranaje
+@861c502a Golpe Pistón
+@f9dd05aa Ventisca
+@b1f0a1eb Recongelar
+@2975726f Golpe Glaciar
+@168f2e67 Lanzar Hielo
+@b90dc920 Embrujo Gélido
+@fba87e2a Avalancha
+@c1a51162 Chorro de Vapor
+@8678ec25 Sobrecalentar
+@f98241fa Cañón Gélido
+@678728cf Pistón Aplastante
+@ce5b01fa Rayo Congelante
+@30430168 Puño Pistón
+@7415cc33 Desvanecer
+@2f8fdf28 Garra Sombría
+@e279b156 En Guardia
+@5e704178 Tajo del Eco
+@25ab87b4 Lluvia Estelar
+@c95ec81a Devorar Instante
+@53dd3424 Endecha
+@dfd7cd97 Coro de Campanas
+@fbd1e545 Tañido Mudo
+@eaef8188 Deshacer
+@3735643a Farol Hueco
+@0e3c6075 Borrar
+@f2b8c218 Alcanzar
+@0b647182 Reunir Sombra
+@345a51db Marea de la Nada
+@552b1964 Agarrar
+@ea87109e Tirón
+@bb6fb86f ¡Gorrak abre de par en par sus fauces...!
+@7b7d7cd9 ¡Pyraxis absorbe el calor del volcán...!
+@247f4b5e ¡La caldera del Coloso chirría...!
+@4f8ef4a5 ¡La Marea del Vacío se retira como una ola...!
+@5d992b41 Aturdido
+@d3e4a64f Poder +
+@dd2f6010 Prisa
+@a53718f2 {} PM
+@14c88e9c Curado
+@7fa5ff5c Lleno
+@bc3e60d1 Veneno
+@7dddc1e5 ¡A Gorrak le vuelve a crecer una garra!
+@9ac114a3 Congelado
+@c12c6bda Tiempo perdido
+@b8da3ab8 Quemado
+@af54d17d Deshecho
+@f8518708 ¡Las bendiciones del grupo se deshacen!
+@b139a37b ¡Una mano oscura surge de la marea!
+@f885486c ¡Una fumarola de magma vuelve a la vida!
+@ffd2cf7b Sangrado
+@c0d3a123 ¡La luz fría del farol se traga todas las bendiciones!
+@7ce7fed4 Vesper hace sonar su farol... ¡el Coro responde!
+@cf71b0f9 Fallo
+@ccf948d8 ¡Débil!
+@047eccb7 Resiste
+@b9ca97a2 ¡Victoria!  {} EXP   {} marcos
+@844a7ebc Espera a que se llene la barra de TIEMPO de un héroe...
+@a968a4a0 Atacar: golpea a un enemigo
+@8288b2a3 Técnica: habilidad que gasta PM
+@f6e4a312 Objeto: cura o ayuda
+@c9d290ce Huye de este combate
+@a5978cb8 Siguiente héroe
+@385e46de Golpear a este objetivo
+@ba1c5c94 Usar
+@ae1cc414 Aún no has aprendido técnicas.
+@9b35c6bc No hay objetos.
+@df014c78 ¡Escapas!
+@a6d53f1f  PV
+@22befb24 TIEMPO
+@24254d91 Técnica
+@1f648006 Objeto
+@600e3021 Huir
+@eb64c2d0 B:sig.
+@18923d26 X:sig.
+@76084774 Todo enemigo
+@df7dcd9a Todo aliado
+@33d1948e {} de {}
+@793c83b5 VICTORIA
+@5ae235e7 Nv
+@204a9d0d ¡Victoria!  420 EXP   380 marcos
+@ef8dbc4d ¡Encuentras un Megatónico!
+@6dd5b625 ¡Wren alcanza el Nv 21!
+@435125df ¡Sela aprende Gracia Ondina!
+
+# src/game/party.rs
+@674fe636 ¡{} alcanza el nivel {}!
+@d0d3a155 ¡{} aprende {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Habla con la abuela Odile en el faro.
+@f5c93355 Baja por el Camino del Acantilado hasta Saltmere y busca a Izzy en la fiesta.
+@6ac99112 Dile al alcalde Pell que Izzy está lista para sacar la Campana.
+@77d3eed4 Sigue a Sela hasta la aldea pesquera de Mere Antigua.
+@a9623f9d Visita a la anciana Thessaly en la casa grande del oeste de Mere Antigua.
+@efa8a887 Busca alguna señal de Izzy en el Bosque de Algas, al este de Mere Antigua.
+@34b57d74 Sigue el sendero pisoteado al este hasta las Cuevas del Arrecife y rescata a Izzy.
+@a51e5fdd Atraviesa las Cuevas del Arrecife hasta el Santuario de la Campana.
+@ff459fa4 Detén a los Ahogados en el gran salón del Santuario antes de que usen la Campana.
+@816c84ae Sigue la voz de la Campana.
+@b74c8ebe Capítulo 1: La Campana Ahogada
+@7a8d6ed9 Busca la aldea del este, donde se alza el humo.
+@63fa2f53 Habla con la Madre Forjadora Kael en el Salón de la Forja de Cinderfall.
+@02844698 Toma el camino del norte de Cinderfall hacia el Yermo Ceniciento.
+@cee78f0f Desciende por las Profundidades de la Forja, al este del Yermo, hasta el Crisol y consigue el Corazón de Fuego.
+@cb079a59 Habla con Kael en el Crisol.
+@3ee4df5b Capítulo 2: La Campana de Ascuas
+@6e211e2f Sigue el humo hacia el este a través de la bahía helada.
+@4cb7cc0f Busca a quien mantiene en marcha las calderas de Rimehaven. Prueba en el laboratorio.
+@c08480df Cruza el Paso del Glaciar, al este por la Costa Helada.
+@20d88a92 Busca el Corazón de Campana en la Bóveda Mecánica, más allá del Paso del Glaciar.
+@d02bd77d Sube al Campanario de Rimehaven y mantén al Coloso Gélido lejos de la Campana.
+@00a5a373 Observa la bahía helada.
+@d1ffb97f Capítulo 3: La Campana de Escarcha
+@3fec3683 Cruza el Mar del Vacío y encuentra un camino.
+@cfce3bf4 Responde a la llamada del gran salón en el corazón de las Salas del Eco.
+@56067ff4 Sube a la Aguja del Vacío, al norte de las Salas del Eco, hasta la Campana del Alba. Encuentra a Vesper.
+@f337d5ea La marea está en calma. Tu historia ha concluido.
+@80c2024e Capítulo 4: La Marea del Vacío
+@0bd0c4c5 Sigrun, la hija de Hilde, entró en la Gruta de Cristal, al sureste de Cinderfall. Encuéntrala.
+@45dcf23a Sigrun está a salvo. Avisa a Hilde en Cinderfall.
+@ecbf8f84 Sigrun está en casa con su madre.
+@94335cd3 La hija de la forjadora
+@727d4990 Lleva la llave de hierro de la vieja Gerta al faro de la bahía helada y mira qué cuida la lámpara.
+@560c79cc La vieja lámpara vuelve a arder sobre la bahía helada.
+@e14f41f2 La lámpara del farero
+@c4f86e1c Todos los ecos de la Orilla del Vacío han vuelto a casa.
+@8fab1611 A los ecos de la Orilla del Vacío les faltan trozos de sí mismos. El Jardín de la Memoria guarda instantes perdidos. ({}/3 devueltos)
+@72031537 A los ecos de la Orilla del Vacío les faltan trozos de sí mismos. Quizá los instantes fueron a la deriva cerca. ({}/3 devueltos)
+@96625cfe Instantes perdidos
+@31fd5d61 Algo viejo y hambriento se agita al fondo del Jardín de la Memoria.
+@91096c34 El recuerdo que el Vacío tenía de la Fauce ha desaparecido.
+@415ef4d5 Eco de la Fauce
+
+# src/game/hints.rs
+@96d3996f Hablar
+@538b10e9 Abrir
+@6ae989b7 Descansar
+@b1d12b48 Examinar
+@f9bd04e7 Shift
+@1ec4e792 Mantén al andar para correr
+@be5aff4a Pad
+@267e0f90 Llévalo más lejos para correr
+@f62956df Menú - Diario: tu próximo objetivo
+
+# src/game/unlock.rs
+@213e90fa Reintentar
+@2c3d6fce Ahora no
+@9c799975 Desbloquear
+@a3235014 Restaurar compra
+@c6364c4f Tu compra sigue pendiente de pago.
+@921afd3e Comprobando tus compras...
+@fd18b61b ¡Gracias!
+@99db4274 Los capítulos 2, 3 y 4 están desbloqueados.
+@782592f1 La marea te lleva más allá...
+@e8798d2e LA AVENTURA CONTINÚA
+@f32a4d46 El capítulo 1 era gratis. Una sola compra desbloquea el resto de la historia:
+@b912d1d6 Pago único. Sin anuncios ni suscripciones.
+@6a231aeb Tus partidas se conservan.
+@9ec41963 Desbloquear el juego  {}
+@41dabba7 Desbloquear el juego completo
+@a089e184 Google Play no está disponible. Instala el juego desde Google Play para desbloquearlo.
+@f2b752ab Compra pendiente: los capítulos se desbloquearán en cuanto se complete el pago.
+@ca358793 Conectando con Google Play...
+
+# src/engine/input.rs
+@b663d53b Cruz
+@812746a9 Círculo
+@e58886a5 Triángulo
+@3537541c las flechas (o WASD)
+@cb59251a el pad de la izquierda
+@c2ee967a el D-pad o el stick izquierdo
+@cd57e528 Mantén Shift al andar para correr.
+@8f94bd53 Lleva el pad más lejos para correr.
+@990e2608 Mantén {} al andar para correr.
+@6b12ec1f C (o Tab)
+@9b7d8c35 el botón de menú (arriba a la derecha)
+@e866661b {} (o Start)
+@f05a5f01 Z (o Enter)
+
+# src/app.rs
+@a41f39fd Afinando las campanas...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Compra cancelada.
+@5ee009fa Google Play no está disponible ahora mismo.
+@2cfbf7aa La tienda aún no está lista. Inténtalo de nuevo en un momento.
+@9a73db9b Idioma

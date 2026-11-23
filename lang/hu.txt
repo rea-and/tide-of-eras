@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Van, aki szerint az idő folyó.
+@c0d5a4de Saltmere-ben jobban tudják.
+@c5e31bf1 Az idő árapály. Jön. Megy.
+@97cf0006 És olykor visszahoz valamit a mélyből.
+@263a0589 1206
+@a1e17479 A Lámpások Kora
+@ed9ce6aa Odile
+@dbb76984 Wren! Fel, fel! Napkelte óta az egész város lent van a kikötőben.
+@13e9e467 Ma húzzák ki a régi harangot az öbölből. Hatszáz évig aludt odalent.
+@d8399ebe És ha engem kérdezel, egyáltalán nem sietett felébredni.
+@f1fd9d5f Wren
+@c88371eb Te nem jössz, Nagyi?
+@0be7d43f Valakinek vigyáznia kell a lámpára. Alkonyatra köd jön. Érzem a térdemben.
+@2934ee73 Vidd a csáklyádat. A sirályok a Sziklaúton idén gonoszabbak, mint az adószedők.
+@ab0dd12e És Wren...
+@043a4016 Ha az a harang megszólal, egyenesen hazajössz. Ígérd meg.
+@859ec4c1 ...Miért szólalna meg egy harang a tenger fenekén?
+@e25e86d5 Öreg toronyőr-babona. Kedvezz a nagyidnak. Most eredj, mielőtt Izzy Marrow nélküled emeli ki.
+@3dd92165 Izzy hazajött?
+@537aff29 Hazajött a fővárosból, tele a feje fogaskerekekkel, és hozott egy bálna méretű gépet. Menj, nézd meg magad.
+@8567fdca Saltmere-i Világítótorony
+@36eb58d8 1206 - A Lámpások Kora
+@3a9477a5 Tipp: Járás: {MOVE}. {RUN}
+@3a3c76b4 Tipp: Fordulj egy ember, láda vagy tábla felé, és nyomd meg: {OK} - beszéd, nyitás, nézés. {B}: vissza.
+@844b18f1 Tipp: {MENU} nyitja a menüt: tárgyak, technikák, felszerelés, mentés. A Napló mindig megmutatja, merre tovább.
+@0176ee49 Vigyázz a sirályokkal. És ha a harang megszólal, gyere haza, hallod?
+@1cdf2580 Látod azt a kis kék lángot az ajtónál? Az egy mentőlámpás. Régi ármester-mesterség.
+@4b4485ef Érintsd meg, és az árapály emlékezni fog rád. Anyám esküdött rájuk. Ráadásul a testet is helyrehozza.
+@63748724 Tipp: Fordulj a mentőlámpás felé, és nyomd meg: {A} - pihenés és a kaland rögzítése. Ments gyakran!
+@755d20f2 Toronyőr-naplók, évtizedeknyi. Az egyik nyitva maradt:
+@23e84de0 \"1180. Különös fények az öböl felett. A Harangot a víz alatt kongani hallották. Harmadszor ebben az évtizedben.\"
+@5c9cecc4 \"Az öregek szerint akkor szól, amikor elvékonyodik az idő.\"
+@f01b780b Lépcső a lámpaterembe. Nagyi nem szereti, ha bárki fent van, amíg a kanócot igazítja.
+@26b29c8a Az ágyad. Még meleg. Csábító.
+@7cf8e96b Egy láda lámpaolaj és tartalék kanóc.
+@94ccbe3d Esővíz. Nagyi szerint ebből jobb a tea.
+@a0fdff90 SALTMERE-I VILÁGÍTÓTORONY. Égjen a lámpa, épek maradjanak a hajók. -- A Halloway toronyőrök, 1101 óta
+@f6a38631 Sziklaút
+@6a9a58ca A szörnyek szem előtt kóborolnak. Érints meg egyet, és ott helyben kezdődik a harc.
+@e2b1aec5 Kikerülheted őket, de egy kis tapasztalat még egy toronyőrnek sem ártott.
+@f3cc27f6 Tipp: Megsérültél? Használj Tonikot a menüből ({MENU}), vagy pihenj mentőlámpásnál vagy fogadóban.
+@4113cc22 Saltmere
+@5251b4f2 A Kiemelés Ünnepe
+@1bb5b73b Izzy
+@8ae820ea Szólj a polgármesternek, hogy készen állunk. Hajnal óta a beszédét gyakorolja. Még a sirályok is elmentek.
+@845c8c62 És vásárolj be a piacon, ha akarsz. Nem garantálom, hogy ez nem robban fel.
+@6cccab35 Wren Halloway! Odile nagyi végre leengedett a szikláról?
+@1531ed4c Izzy! Szóval te emeled ki a harangot?
+@65f4fe0a Kiemelem, katalogizálom, és ha a polgármester pislog, egy kis darabot meg is tartok. Mentési jog, Wren. Szinte költészet.
+@adbc1350 Két év a Mérnöki Kollégiumban, és még mindig nem engedték, hogy a nagy darukhoz nyúljak. Hát építettem sajátot.
+@770c6ead Ó! Ezt nézd. A búvárjaink a harang koronájába szorulva találták.
+@cf3e8db1 Izzy felmutat egy hullámokkal díszített sárgaréz iránytűt. A tűje megremeg, aztán lassan elfordul.
+@75b112ef Nem északra mutat. Semerre sem mutat, amit meg tudnék mérni. Minden apálykor és dagálykor körbepörög.
+@4b66be02 Nagyi szerint a harang akkor szól, amikor „elvékonyodik az idő”.
+@6fb545f7 A nagyid azt is mondja, hogy a sirályok adószedők. ...Bár ebben igazából nem téved.
+@4411c6fa Na mindegy! Szólj a polgármesternek, hogy amikor ő kész, mi is. A legjobb kilátás itt van a korlátnál.
+@a1be38e2 Pell polgármester
+@d275bba5 Ifjú Halloway! Kész van Marrow kisasszony? Kezdhetjük a Kiemelést?
+@f3b32ab5 Csak nyugodtan, csak nyugodtan. A történelem várni fog. Valószínűleg.
+@f087b726 Ó, a toronyőr unokája! Kezdünk, amint Marrow kisasszony szól, hogy kész a szerkentyűje. Megkérdeznéd tőle, kérlek?
+@3705c85d Dunmore
+@bf12694b Főnök? Izzy a csörlőnél van. Ne nyúlj semmihez, ami sziszeg. Vagy ketyeg. Vagy világít.
+@695b61f5 Kereskedő
+@e3caf00b Tonikok az ünnepre! Leégésre nincs is jobb egy jó toniknál.
+@fdad8130 Kovács
+@c1047da6 Pengék, kabátok, amulettek. Egy toronyőr-csáklya odakint nem állít meg mindent.
+@68da0e9d Tobin
+@a8e5d9be Wren! Igaz, hogy a harangban kísértet lakik? Ha meghallod a kongását, a tenger fenekére kerülsz!
+@c173d986 Mira
+@92f496f9 Tobin hazudik. Ha meghallod a harangot, a tenger KEZDETÉRE kerülsz. Az sokkal rosszabb.
+@b1be3784 Marta
+@45970adf Gyönyörű nap ehhez! Bár a sirályok furcsán viselkednek. Reggel mind egy szálig a szárazföld felé repült.
+@f83326df Öreg Fen
+@5becb963 Nagyapám mindig mondta, hogy az ármesterek azért csinálták azt a harangot, hogy visszatartsák a tengert.
+@cc2b99f8 Visszatartani a tengert! Ha. A tengert senki sem tartja vissza, fiam. Csak megtanulod, hová állj.
+@d18e660e Őr
+@b2b85fc8 Az ünnep a mólón van. Vigyázz a kábelekkel. Annak a roncsmentő lánynak a gépe feszesebb, mint egy hegedűhúr.
+@3081c4e9 Matróz
+@68b759b3 Az a harang egész héten szólt az álmaimban. Bimm. Bamm. Az asszony szerint most már beszélek álmomban.
+@8e14d220 Halász
+@751c1730 Hatszáz év a víz alatt, és egyetlen kagyló sincs rajta. Természetellenes, mondom én. A hal se harap.
+@dd157d6e Városi férfi
+@1d06fe62 Egész életemben erre vártam! Na jó. Kedd óta. Akkor hallottam róla.
+@fb51e124 Városi asszony
+@d6e302cd Azt mondják, az ármesterek magát az árapályt is meg tudták hajlítani. Én beérném, ha a lakbéremet hajlíthatnám.
+@eba1b973 Zárva. Mindenki lent van a dokkoknál.
+@17080147 MARROW ROMENTŐ VÁLLALAT -- \"Ha elsüllyedt, megtaláljuk.\" Az ajtó be van reteszelve.
+@7244f573 A város kútja. Valaki egy ünnepi érmét dobott bele szerencsére.
+@717ab9fa Fogadós
+@64f8f46b Üdv a Sirály és Horgonyban! Egy ágy 10 Márka. Megpihensz?
+@11032977 Gyere vissza bármikor, kedvesem.
+@f1286b0c Kell fedélzetmester
+@bcc9f48d A Marrow lány gőzdugattyúkkal szerelte fel azt a csörlőt. Gőzzel! Az én időmben háttal húztunk, és úriemberek módjára panaszkodtunk.
+@ae98e661 Vendég
+@e8ffc930 Ha a harang átkozott, itt maradok, amíg vége. Pusztán óvatosságból. Még egy almabort, legyen szíves.
+@84c68478 ...uh. Izzy...?
+@9b6c83b9 Megnyílt a Visszhang... és az ár kiadott egy fiút.
+@b0be874b A jóslat „mélyből jövő fényről” szólt. Te... leginkább nedves vagy.
+@55e72df9 Hol vagyok? Hol a kikötő? Hol van Izzy?
+@e1897cde Sela
+@cba5e3bc Csak lassan. Sela vagyok, e szentély őrzője, az Ár Rendjének papnője.
+@dfd5c455 A Harang Visszhangjából estél ki, abból a vízfényből, amely akkor nyílik meg, ha a nagy Harang énekel.
+@b7ede430 A harang... Megszólalt. Izzyt beszippantotta, én meg utánaugrottam.
+@ddfa81f9 Az Órák Harangja? Az ármesterek ma éjjel akasztják fel a Szentélyben, a Torok-sziklán.
+@6dfe8945 A hangjának kell féken tartania az Üres Árat. Egy korszakon át, úgy mondják.
+@abfb5796 Felakasztják? De az a harang hatszáz éve az öböl fenekén van.
+@9309ca75 ...Hatszáz éve. Úgy beszélsz a Harangról, mintha már elveszett volna.
+@77b4df06 Akkor nem „máshonnan” jöttél. Hanem „máskorból”.
+@7d551a5c 606
+@4d47a075 Az Árak Kora
+@d0393aad Izzynél volt egy iránytű. Felizzott, mielőtt a harang megszólalt.
+@79539c98 Ha veled együtt zuhant át a Visszhangon, az ár bárhol letehette ezen a parton.
+@db171a41 Ó-Mere halászai mindent látnak, amit kivet a tenger. Gyere. Elviszlek oda.
+@22540e41 Tipp: Sela Ár-mágiát ismer. Ha két hős csíkja megtelt, együtt bevethetnek egy Kettős Technikát.
+@a2063f8e Hínárerdő. Jó ok nélkül oda senki sem megy be. Előbb kérdezzünk Ó-Mere-ben.
+@102dd10d Az ár elborítja a barlang száját. Talán a Hínárerdőn át van másik bejárat.
+@061fb7b1 Ó-Mere
+@8a8b0722 Halászfalu
+@98fd6e5d Sela papnő! Hála az áraknak, hogy itt vagy!
+@63765cc4 Hajnalban egy furcsa lányt vetett partra a víz a zátonyon. Fura nadrág, üvegszemek a homlokán, és a „mentési jogait” kiabálta.
+@cc18382a Izzy! Hol van?
+@5affcbfb A Vízbefúltak vitték el. Csuhás népek csontmaszkban. Keletre hurcolták, a Hínárerdőn át a Zátonybarlangok felé.
+@05389a8c A Vízbefúltak... Hask testvér szektája. Az Üres Árat imádják, az idő alatti éhséget.
+@18cffa8d Ha elvitték, akkor valami kell nekik, ami nála van.
+@dc4e62e6 Az iránytű.
+@e51c4024 Thessaly vén talán többet tud. Az övé a nagy ház nyugaton.
+@2cb49422 A piacon pedig felszerelkezhetünk. A Hínárerdő nem ünneplőruhába való hely.
+@ca1998bf Keletre a Hínárerdőn át, aztán a Zátonybarlangok. A Vízbefúltak azóta fészkelnek ott, hogy vörös lett a hold.
+@dcdcfae3 Falusi
+@419498d5 Az ármesterek ma éjjel hajóznak ki a Torok-sziklára, hogy felakasszák a Harangot. Az egész családom a szirtekről nézi majd.
+@41385add Takács
+@796aae8c Különös idők. Ma reggel kétszer jött a dagály. Kétszer! És úgy látszik, TÉGED hozott.
+@ba477146 Pip
+@a1161e82 Az égből jöttél? Anya szerint csak az égi népeknek van ilyen cipőjük.
+@2e275c03 Nev akolitus
+@43b19184 Sela nővér! Vendéget hoztál. És ő... csuromvizes. Visszhang érintette?
+@e44accb9 Vigyázzatok a Hínárerdőben. Az ottani lidércek kis fényeikkel letérítik az utazókat az ösvényről.
+@eb32d35f Öreg Corrin
+@3d4ad169 Gorrak? Ugyan. Mese, hogy a gyerekek ne menjenek a Torok-sziklára. Egy domb nagyságú szörny a tenger alatt? Ostobaság.
+@49c2e7d1 Árus
+@9357e1a2 Hínárpogácsa, kenőcsök, holdvíz. Frissen a dagálymedencékből!
+@77fb91f8 Korallkovács
+@7ccfc2cf Meleg sekélyesben nőtt korallpengék. Könnyebbek a vasnál, és kétszer gonoszabbak.
+@895c62a2 Szőtt nádajtó. Bentről valaki egy kisbabának énekel.
+@d0d1b656 Hullámokkal faragott kőkút. Évszázadok múlva is itt lesz. Ittál már belőle.
+@c90cd49f Dagálytérképek, csillagtérképek tekercsei, és egy, amelyen ez áll: \"Harangok: Öt kor, öt hang.\"
+@e957afda Thessaly
+@9c85898a Nocsak. Egy fiú a holnapból, a házamban áll, és csöpög a padlómra. Ülj le, ülj le.
+@ffb747de Thessaly Marrow vagyok, Ó-Mere vénje. Sela elmondta, mi vagy. Hiszek neki. Láttam már különösebb árakat is.
+@55b244e9 ...Marrow? A barátomat Izzy Marrownak hívják.
+@d5bcd617 Nahát! Akkor legyen okos és makacs, különben nem az én véremből való Marrow.
+@ed8dbae7 Figyelj jól. Minden alatt ott az Üres Ár, egy éhség, amely a pillanatok közti pillanatokat falja fel.
+@a34cdcc7 Az ármesterek az Órák Harangját azért kovácsolták, hogy visszaénekeljék. Minden kongás egy nemzedékre lenyomja az Ürességet.
+@b034dfc9 A Vízbefúltak inkább etetnék. És egy Gorrak nevű szörnyet szolgálnak, a Torkot, amely a Torok-szikla alatt alszik.
+@40ccff33 Ha a barátod iránytűje náluk van, attól tartok, ármester-kulcs. A kulcsok kinyitnak dolgokat. Van, aminek zárva kell maradnia.
+@7c4398b2 Fogadd el ezeket. És pihenj itt, amikor csak kell. Rokon rokonától nem kérek pénzt.
+@427f6e8f Megpihensz egy kicsit?
+@1b273cf8 Akkor siess. Az ár senkire sem vár.
+@4758e7ec Hínárerdő
+@20a7e65a Egy sárgaréz csavarkulcs félig a mohába süppedve. A nyelébe vésve: I.M.
+@93e90382 Izzyé. Sosem hagyná itt a szerszámait. Önszántából biztos nem.
+@d9cc7719 A letaposott ösvény keletre folytatódik. Sok láb, mind sietett. Közel járunk.
+@8edcb665 Zátonybarlangok
+@678e3a4a Mmf! Mmmf mmf! (Fordítás: szedjetek KI innen!)
+@4bf35238 Hask
+@ea86cc7f ...és amikor megnyílt a Visszhang, az Üres küldött nekünk egy ajándékot. Kulcsot a vízbefúlt jövőből.
+@37c1b963 Ez egy IRÁNYTŰ. És az ENYÉM. Mentési jog!
+@e5f97c35 A jogaid a századoddal együtt fulladtak vízbe, gyermek.
+@b90f3dee Izzy!
+@03b5961d Wren?! Te is átestél? ...És ki ez a világító hölgy?
+@af59fe10 Hask testvér. A Rend kitaszított, mert egy embert etettél a szentély medencéjének.
+@2aefce51 Az Árat etettem, papnő. Ahogy a végén mindent megetetnek vele.
+@7d224a17 Ma éjjel az ármesterek felakasztják drága Harangjukat. Azt hiszik, a hangja örökre visszatartja az Üres Árat.
+@7c5432d4 Bolondok. A fal csak türelemre tanítja az éhséget.
+@99145dce Gorrak mocorog a Torok-szikla alatt, és ez a kis kulcs teljesen felébreszti. De előbb...
+@df532ccc Milyen hosszú utat tettetek meg, hogy vízbe fúljatok.
+@e120e573 Hhh... Erősek vagytok. Erősebbek, mint amit a Rend megérdemel...
+@1fab3209 Nem számít. A kulcs az enyém. És a Torok ÉHES!
+@06b9d671 Hask és akolitusai a fekete vízbe vetik magukat, és eltűnnek.
+@a68761df Valahol keleten kő csikordul a kövön. Megnyílt egy átjáró.
+@ac58a81c Wren! Tényleg utánam jöttél. Egy lyukon át az IDŐBEN.
+@855593b8 Nagyi megígértette, hogy hazamegyek, ha a harang megszólal. Nélküled mégsem mehettem haza.
+@4b89ecdc Ez édes. Hülyeség, de édes.
+@8fbe3bdf Elvette az iránytűmet. Csak miatta kerültünk ide. Az a jegyünk hazafelé. A csörlőmet tenném rá.
+@57d445f5 Hask a Torok-sziklára menekül, a Harangszentélybe. Ezek a barlangok a tenger alatt vezetnek oda.
+@e29d2341 Várjunk. Ha Gorrak eltöri a harangot, mielőtt felakasztják...
+@aa55574e ...akkor elsüllyed. És hatszáz évig ül az öböl fenekén, amíg egy nagyon tehetséges mérnök ki nem húzza.
+@0777ead4 Ó. Ó, ez nem jó.
+@26256c20 Akkor megállítjuk. Sela vagyok, az Ár Rendjéből.
+@af495237 Izzy Marrow. Mérnök, roncsmentő, nemrég túsz. Elbűvölő.
+@aa1a888b Tipp: a Csáklyazuhanás, a Jelzőár és a Gőzkitörés Kettős Technikák. Tanuld meg a megfelelő egyéni technikákat, és megjelennek a Technika menüben.
+@ccd1f89f Harangszentély
+@08e51bbd Torok-szikla
+@072dafff Orin mester
+@697f9faf Hadd ápoljalak még egyszer. Ennyire képes még ez a vén kéz.
+@fa78ae4d A csapat HP-ja és MP-je helyreállt.
+@cc81ffdb Utazók... vigyázzatok. A Vízbefúltak a tengeri alagutakon jöttek fel.
+@efb22b37 A Harang függ, de még nincs felszentelve. Áldás nélkül üres a hangja. Fel lehet... használni.
+@3f63aa94 A testvéreim elmenekültek, amikor forrni kezdett a víz. Orin vagyok, a Szentély utolsó ármestere.
+@bdda4cb9 Te CSINÁLTAD a harangot? Az öntés, az ötvözet, a rezonanciakamrák... Annyi kérdésem van.
+@8e6814f3 Kérdezz, ha túléltük. Gyere, hadd lássam el a sebeidet.
+@f185d6b2 Hallj engem, Üres! Az Órák Harangja áldatlanul függ. A hangja üres, akárcsak te!
+@a8c40de0 Hask! Állj!
+@cadbbfff Késő, lámpásfiú. Figyelj...
+@c2cfb28c KELJ FEL, mélység Torka! Kelj fel és LAKOMÁZZ!
+@c3363817 Igen... IGEN! Vidd a Harangot! Vidd a-- várj-- ne, ne ENGEM--
+@5de59318 Ez most... megette?
+@21318b0e Gorrak mindent felfal. Most a Harang jön, ha itt meg nem állítjuk!
+@a19912b5 Gorrak haláltusájában vergődik, és nekicsapódik a harangállványnak...
+@35ff150f Ne... a Harang!
+@6c500b0f Süllyed...
+@727d2840 Az öbölbe. Pont oda, ahol megtaláltuk.
+@bebb95fa Szóval semmit sem változtattunk. Csak végignéztük.
+@b6763a05 Figyeljetek. Halljátok? A hangja... még mindig szól a víz alatt.
+@816e7c3f Valami megcsillan a nedves köveken, ahol Hask állt.
+@139bfa65 Az iránytűm! Pörög, mint az őrült!
+@bbae0c0f Megnyílik a Visszhang. A Harang utolsó hangja. Hazavisz titeket.
+@9b1349d9 Gyere velünk, Sela. A Vízbefúltak még odakint vannak, és láttad, mit--
+@69c2b291 Az én helyem itt van, a Renddel, a...
+@b019a960 ...Engem is húz!
+@658e3d6c Az ár visszahúzódik...
+@e356fd82 1206?
+@742cbf75 Visszajöttünk. Ez a kikötő. Azt a mólót bárhol felismerném.
+@f7b8f4ee Akkor hol a többi? Hol a város?
+@4151ebc9 A víz mindent elborított...
+@5ca277cf A harang. Egyszer sem szólt Saltmere felett. Hatszáz év nélküle, és az ár egyszerűen... bejött.
+@c6b80243 A világítótorony. Nagyi lámpája... sötét.
+@d684a8b7 Nagyi...
+@7676695e Wren. Nem az Órák Harangja volt az egyetlen.
+@a9cc6ab4 Az ármesterek öt Harangot kovácsoltak, öt korszaknak. Ha az egyik elnémult, a többi talán még szól. Valahol. Valamikor.
+@c06a7c4a Mozog az iránytű tűje. Arra mutat... lefelé? Nem...
+@3d068484 Vissza.
+@a76d1792 Akkor oda megyünk.
+@3dc2f4a5 1. FEJEZET
+@361cb82c Az Elsüllyedt Harang  -  vége
+@eecd6fae A kalandod rögzíthető, mielőtt az ár továbbvisz.
+@42f3ffe6 A 2. fejezet várni fog. Ha rögzítetted a kalandot, válaszd a Folytatást a címképernyőn, és innen folytathatod a történetet.
+@3ac2efec 2. FEJEZET
+@73d08070 A Parázsharang
+@2cad52b7 Az iránytű visszafelé mutat. Messzebbre, mint ahogy bármelyikük valaha is képzelte.
+@8e65571d Nagyszerű! Mindenki a helyére!
+@ac8b3de0 Saltmere polgárai! Hat évszázaddal ezelőtt az Elsüllyedt Harang éppen e vizek alá merült.
+@0b49bc94 Ma, a Marrow Roncsmentő Vállalatnak hála, hazatér!
+@5766a2a7 Jól van, jól van, forró a csörlő! Mindenki álljon hátrébb a kábelektől!
+@77f0220c Óóóóóóó!
+@de4f9c7a Ha! Nézzétek! Egy szem rozsda sincs rajta. Dunmore, rögzítsd a féket, és--
+@19e24a11 ...Hm. Az iránytű. Világít.
+@7014dea0 Ez... ez most megszólalt? Magától?
+@65ef0ef3 Izzy! Gyere el a széléről!
+@71051e5f Nem tudok! Húzza az iránytűt! ENGEM húz!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Áu. Áu. Olyan helyeken van homok, ahol homoknak nem kéne lennie. Fekete homok. Miért fekete a homok?
+@914f9266 És meleg. Meleg a talaj, Izzy.
+@05f82346 Nézzétek az eget. Az nem felhő. Az füst.
+@6151ffe1 Az iránytű abbahagyta a pörgést. A hegyre mutat... És zümmög. Tud egy iránytű zümmögni?
+@1db03a34 88
+@ff1f3ed0 A Parázs Kora
+@a522a643 Nyolcvannyolc. Az Ár Rendjének legrégebbi tekercsei is alig érnek el idáig. Ekkor készültek az első Harangok.
+@1801d3ca Akkor valahol ezen a szigeten valaki épp egyet készít.
+@b5a4e8ea Öt Harang. Öt kor. Öt fal az ár ellen...
+@002c28fc Sosem tűnődtök el, mit tartanak kint? Vagy mit tartanak bent?
+@a02d4e4c Ki van ott?
+@4de67434 Vesper
+@6be554f4 Csak egy hallgató. Visszhangot hordozol, kis toronyőr. Innen is hallom, ahogy cseng benned.
+@51ef8d7b Menj haza. Bármit hiszel, hogy itt helyrehozhatsz, sosem a te dolgod volt helyrehozni.
+@41e67f10 ...Oké, szóval megint baljós idegenekkel van dolgunk. Remek. Imádom.
+@71549840 A lámpása nem adott hangot, amikor csengett. A fogaimban éreztem.
+@099adbc1 Keleten egy falu füstje száll. Keressünk embereket, akik nem tűnnek el.
+@e70f55d9 Emberhold
+@e3d9e1f4 88 - A Parázs Kora
+@01fb2015 Tipp: A parázslények fittyet hánynak a tűzre, de utálják az árat. Itt Sela Ár-mágiája lesz a mentsvárad.
+@a0e74f61 Cinderfall
+@c9d02449 A kovácsnép faluja
+@65f1119a Nézd azokat a kéményeket. Itt minden ház egy kovácsműhely. Azt hiszem, szerelmes vagyok.
+@a3d1696f Mind a nagy csarnokot nézik az utca tetején.
+@f251f575 Kohóőr
+@8714ea2e A Hamupusztára vezető út lezárva. Amióta a szürke asszony jött, megvadultak odakint a kopók.
+@66cb1bfb Ha a heggyel van dolgod, előbb beszélj a Kovácsanyával.
+@de1e4049 A Kovácsanya küldött? Akkor menj, és óvjon a tűz. Vigyázz a kopókkal.
+@9fd480d0 A Kovácsanya szava nélkül senki sem megy északra.
+@731c8808 Brann
+@3e775980 A tengerből jöttetek? Anya szerint a tengerből semmi jó nem jön. Csak hal. Meg talán ti.
+@a3d6390a Öreg Tűzhely
+@15dafdcf Nyolcvan tele őrzöm e falu tüzeit. Soha nem láttam még így haragudni a hegyet.
+@22ad6cef A Kovácsanya a Tégelynél akarja kiönteni a Nagy Harangot. Van, aki szerint a hegy nem akarja odaadni a szívét.
+@813ddd3f Dagny kovács
+@32164e6c Tavaly tavasszal öntöttük az első harangunkat. Megrepedt. A Kovácsanya szerint ez ezer évig fog énekelni.
+@fd75a0ec Ulla kovács
+@53fe057d Egy harang, ami visszaénekli a sötétet? Én csak azt akarom, hogy kész legyen, és aludhassak. Tizenkét napja etetjük azt a kemencét.
+@d558a5a3 Az ajtó meleg. Odabent valaki ütemesen kalapál.
+@0daea41e Nem víz: a kút tele van lassú, izzó parázzsal. Innen gyújtják a falu tüzeit.
+@ab73eecf Ulla nővére
+@9f6e137d Kenőcs égésre, ital a hőség ellen. Vásárolsz, vagy csak izzadsz?
+@8f7ba624 Torvi kovács
+@f1adf760 Obszidián élek, tűzálló szövet. A Kovácsanya saját tervei.
+@3f782193 Tűzőr
+@21c966a6 Pihensz a tűzhelynél? Húsz Márka, és egész éjjel parázson tartom a tüzet.
+@42e8b461 Ahogy akarod.
+@20a1b00b Kohócsarnok
+@cae07c2a Halm kovács
+@9b849208 A nagy öntőforma lent van a Tégelynél, a hegy alatt. Szívtűz nélkül nem önthetünk.
+@c25a9489 Hatalmas üllő, ezer kalapácsütés sebhelyeivel. Még meleg.
+@ac9735b0 Kael
+@113dd3a4 A Tégely a hegy alatt van, a Hamupusztán és a Kohómélységen túl. Hozzátok vissza a szívtüzet.
+@7940db2e És pihenjetek itt, mielőtt mentek. Fáradt kar görbén suhint.
+@7672f6b6 Akkor menjetek. A hegy nem vár.
+@ebdce637 Idegenek. A csarnokomban. Rajtad... az egy hétzsebes kabát?
+@08628c5f Kilenc. Kettő titkos.
+@aab3156d Ha! Ő tetszik. Kael vagyok, Cinderfall Kovácsanyja. Gyorsan beszéljetek. Épp a világot mentem.
+@8d53181a A Harang. Egy Harangot öntesz, hogy visszatartsa az Üres Árat.
+@3f317819 ...Kevesen ismerik ezt a nevet. Még kevesebben mondják ki. Ki küldött?
+@24df5069 Senki, Kovácsanya. Azokból a korokból jövünk, amelyeket a Harangod védeni fog. Az egyik Harang már elbukott.
+@75f88634 ...Ti az utánból jöttök.
+@59faaeb4 Saltmere. Ezerkétszáz év múlva. Elsüllyedt egy Harang, és a tenger mindent elnyelt.
+@2ec368ec Hm. Én meg azt hittem, nekem van rossz hetem.
+@6c60395c Figyeljetek. A Harang bronz, ón és tengeri só, igen. De a hangja a szívtűzből jön: a mély kohó, a Tégely élő lángjából.
+@378393f9 Három napja egy szürke asszony jött le a hegyről. Azóta forr a Tégely, és a puszta kopói mindenkire vadásznak az úton.
+@47266f81 Szürke kabát, ezüst haj, szomorú szem, hangtalanul csengő lámpás?
+@8652ceb7 ...Szóval találkoztatok Vesperrel.
+@e1315455 Eljött a csarnokomba. Nagyon udvariasan megkért, hogy ne fejezzem be a Harangot. Azt mondta, az Üresség „csak pihenés”. Kidobtam. Aztán felébredt a hegy.
+@d3f8cd74 A népem nem tud harcolni azzal, ami odalent van. Ha ilyen messziről jöttetek megmenteni egy Harangot... mentsétek meg ezt.
+@35f7f760 Elhozzuk neked a szívtüzet.
+@b69c5df4 Jó. Az északi út nyitva áll előttetek. És tessék, a saját kohómból.
+@27215bdd Megszerezve: 3 Szupertonik és egy Parázsamulett.
+@dae6045b Hamupuszta
+@1a90ac09 Ez nem kopó. Ez egy kopó rémálma.
+@de2479c3 Parázs a szeme helyén... etettek vele valamit. Valami ürességet.
+@54e651a5 Halk, hangtalan csengés lebeg a füstben. A szörny feje felé fordul, aztán feléd.
+@e3264ccd Hamuvá... porlad. Mintha sosem élt volna.
+@abed9131 A hegy haragjából formálta. Vesper nem csak figyel. Harcol ellenünk.
+@7a76a1ba A Kohómélység keletre van. Menjünk, mielőtt egy nagyobbat csinál.
+@be6a5ef2 Kohómélység
+@3bcd8ee1 Lávafolyók. Kőhidak. Nulla korlát. Nagyon autentikus.
+@3bc2f17f 3. FEJEZET
+@91ab0017 A Fagyharang
+@94e44783 Halljátok, hogy énekel! Ezer évet mondtam. Számon is kérem rajta.
+@1efab43b Mégis eljöttetek. Persze hogy eljöttetek. A toronyőrök mindig eljönnek.
+@fb09df1e Lépj el az öntőformától, Vesper.
+@3f459f84 Tudod, mit csinál egy Harang, Wren Halloway? Egy hullámot tart a levegőben. Örökké. Sosem engedi lehullani.
+@e4308cbd Minden kor, amit megmentesz, egy visszatartott lélegzet. Láttam, hol fogy el a lélegzet. Hideg ott, és hosszú, és nagyon magányos.
+@ae588644 Akkor miért nem hagyod, hogy azoknak a koroknak a népe döntsön?
+@990910f7 Mert mindig még egy napot választanak. És még egyet. Aztán megfagynak a sötétben, még mindig választva.
+@72875ce0 Sajnálom. Őszintén. De a hegy megtartja a szívét.
+@3834e1d9 Valami jön fel a lávából! Valami NAGY!
+@e4b18849 Pyraxis, a hegy sárkánya. A régi dalok szerint a világ minden kohója alatt ő alszik.
+@4c161631 Akkor altassuk vissza!
+@c60804c3 Pyraxis hosszú, reszkető sóhajjal visszasüllyed a lávába. Ahol elbukott, a tó fehéraranyan izzik.
+@54e8c176 Szívtűz... a sárkány őrizte.
+@01ca916b Összegyűjtötted a Szívtüzet. Úgy dorombol, mint egy napfelkeltéből gyúrt macska.
+@a5ec815d A faluból éreztük, ahogy elcsendesül a hegy. Megcsináltátok, ti őrült, csodálatos idegenek!
+@71bf73f0 Na. Mindenki a formához! Szívtüzet bele! Fújtatók! FÚJTATÓK!
+@9999d542 A Parázsharang. Az első az ötből. Halljátok? Nem cseng. ÜVÖLT.
+@c6f77565 Wren! Az iránytű! Körbe-körbe forog, és most... előre mutat. Messze előre.
+@dd867072 A ti korotokon túl? 1206-on túl?
+@ac83b82d Jócskán túl. Bármi is van ott, mindennél hangosabban hív.
+@40feeee0 Akkor menjetek. A harangok beszélnek egymással, mondogatta a nagyanyám. Talán a miénk segíthet a tiéteken.
+@a66c3a83 És ha újra látjátok azt a szürke asszonyt...
+@6e306a3b Mondjátok meg neki, hogy Cinderfall kovácsnépe nem pihen. Csak szünetet tart.
+@cf1247da Kael 1500 Márkát nyomott Wren kezébe. „Az útra. Bárhová is vezet.”
+@341972a8 A Harang hangja megnyitja a Visszhangot. Ez a mi utunk tovább.
+@de8fdcd2 Köszönjük, Kovácsanya.
+@8525f341 ÉN köszönöm, toronyőr. Most menjetek, mielőtt mindannyiótokat munkára fogok.
+@18e0ba0c A Parázsharang  -  vége
+
+# src/content/story/ch3.rs
+@bb324d54 H-h-hideg! Oké! Vulkánból gleccserre! Senki nem szólt a gleccserről!
+@d480d6b5 A tengeren állunk. Ameddig a szem ellát, csontkeményre fagyott.
+@f08f9c6e ...Izzy. Nézd a jeget. A lábad alatt.
+@cf0527fb Az egy tető. Azok tetők. Az a Sirály és Horgony szélkakasa.
+@a4e71ea5 És az ott a világítótorony. Nagyi tornya. Belefagyva az öbölbe.
+@fef560be 1650
+@a4d59e52 A Fagy Kora
+@ed421645 Saltmere. Négyszáz évvel az áradás után. Bejött a tenger... aztán megfagyott.
+@6d056bb4 Ez történik, ha kudarcot vallunk. Ugye? Erre tart az idővonal.
+@3427a5a6 Akkor nem vallunk kudarcot.
+@2c8447e6 Az öbölön túl, keleten füst száll fel. Valaki még él itt.
+@6f58add1 Az iránytű is arra mutat. És remeg. Mintha félne.
+@0c299abb Fagyott-öböl
+@7f8f2a00 1650 - A Fagy Kora
+@ddf014fd Tipp: A fagylények félnek a tűztől. Izzy Termitje és Vakítóbombája utat olvaszt.
+@f172d7ed A Saltmere-i Világítótorony, a karzatig jégbe zárva. A nagy lámpa a tetején sötét.
+@6ea3b22b Nagyi mindig mondta, hogy a lámpa öregebb a toronynál. Öregebb mindennél.
+@336bf314 A jég alatt egy ablak. Mögötte egy konyhaasztal, még mindig megterítve vacsorához, négyszáz évvel ezelőttről.
+@1b19d7ee Rimehaven
+@b41a875b A Fagyott Tenger utolsó városa
+@5bf15317 Gőzcsövek! Kazánok! Valaki itt érti a nyomásszelepeket. Mindjárt elsírom magam.
+@9da1b9e6 A középső torony... ott fent van egy Harang. Érzem. Fáradtnak hangzik.
+@b8198c4f Kapuőr
+@a95662ba A Gleccserhágót a Professzor parancsára lezárták. A Kórus automatái vadásznak a hágón. Nincs kivétel.
+@dadb705f Toronyőr
+@f630e41c A Harangtorony csak harangmestereknek való. És húsz éve nem volt igazi harangmesterünk.
+@0a2c6c99 A Professzor kezeskedett értetek. A Gleccserhágó keletre van. Odakint ne álljatok meg; ha megálltok, beférkőzik a hideg.
+@1587dc43 A keleti kapu zárva. Beszéljetek Marrow professzorral a műhelyben, ha dolgotok van odakint.
+@a16c4425 Hallod azt a nyögést? Az a Fagyharang. Középen megrepedt. Minden télen egy kicsit halkabban énekel.
+@d7479eed Pim
+@5703d30a Sosem láttam még a napot nem szürkének. Nagypapa szerint régen sárga volt. Szerintem kitalálja.
+@d0ee6afe Ivo, a szenes
+@a3a0a562 A Harang tartja távol a mély hideget a várostól. Ha elhallgat... nos. Nézzétek az öblöt.
+@b7168723 Rue varrónő
+@e0bab1f4 A Zúzmarakórus. Gépek, amik himnuszokat énekelve sétálnak ki a hóból. Harangszenet lopnak. Ki küld gépeket szenet lopni?
+@816c3593 Öreg Gerta
+@b859d438 A nagyanyám mesélt egy asszonyról, aki úgy tudta énekeltetni a Harangot, mint a nyarat. Egy harangmester. Vespernek hívták.
+@273424ff Egy télen kisétált a hóba, és sosem tért vissza. A Harang azóta haldoklik.
+@744dd082 Nehéz ajtó, a huzat ellen filccel szegélyezve. Bent egy család énekel, hogy melegen tartsa magát.
+@b225b457 Ellátó
+@852410e2 Forró tonikok, dagályvíz, ünnepi sütemény. Ünnepeink már nincsenek, de a recept túlélte.
+@06997622 Fegyverkovács
+@1044fb14 Prémvért és Marrow ívpuskák. A Professzor tervei. Drága, de a megfagyás is az.
+@4936febe A Kazánparti Fogadó: ágy a csövek mellett, 40 Márka. A város legmelegebb szobája.
+@5f877734 Aztán meg ne fagyjatok odakint.
+@cfab53f4 Sárgarézből és fagyüvegből készült zümmögő gép. A címkén: NE NYÚLJ HOZZÁ (EZ RÁD IS VONATKOZIK, PIM).
+@659c3fb3 Kézzel másolt harangmester-szövegek. Az egyik gerincén: „Ármester-gépek és szívük, írta I. Marrow, V. nyomán”.
+@cca098fc Ilse
+@f5a607cd Bent a Harangszív. Fel a Harangtoronyba! Hallani akarom, ahogy énekel, mielőtt elhiszem.
+@3119dd6a Az Óramű-csarnok a Gleccserhágón túl van. A Harangszív a közepén álló régi gépben ül.
+@2b1cc5fd Pihentek, mielőtt mentek? A csöveim melegek, a kanapém meg csak egy kicsit harap.
+@81b54008 Akkor menjetek! És vigyázzatok a Kórussal.
+@5e3963fc Csukjátok be az ajtót! Hő! Drága, drága hő! ...Kik vagytok ti hárman? Tavaszi ruhában vagytok.
+@86f3daf3 Öhm. Szia. Izzy vagyok. Ő Wren, ő Sela. Mi... utazók vagyunk.
+@e562d90f Ilse Marrow professzor. Rimehaven mérnöke, a kazánok őre, és az oka annak, hogy ez a város még nem fagyott csontkeményre.
+@9d1d2a33 Marrow?! Mint a Marrow Roncsmentő? Mint Saltmere?
+@abd0a2b7 Mint, hogy a családom építette a város csöveinek felét. Az alapítónk kiemelt valamit a régi öbölből, legalábbis így szól a családi legenda.
+@4e3f6418 ...Az én voltam. Az szó szerint a múlt héten volt. Nekem.
+@5dbc80ef ...Hm. Magyarázd meg.
+@29acebbf Izzy elmagyarázza. Ilse közbeszólás nélkül hallgatja, sárgaréz ujjai az asztalon dobolnak.
+@4d723cc5 Időutazás. Visszhangjárás. Öt Harang. Rendben. Láttam a Kórust kisétálni egy hóviharból. Bármit elhiszek kétszer.
+@cc794aa1 Itt a gondom. A Fagyharang megrepedt. A Harangszíve, a mag, ami énekelteti, kiégett.
+@a41b2dca Van egy másik a régi ármester-gépben a gleccser alatt. Az Óramű-csarnokban. Aki elment érte, nem jött vissza. A Kórus őrzi.
+@ab109b76 Akkor megszerezzük.
+@fc553924 Csak így?
+@3e8b4423 Egy Harangért már tűzön is átmentünk, Professzor. A havon is átjutunk.
+@db5f3f20 ...Ha. A régi tanárom beszélt így. Mielőtt feladta.
+@66d110cf Szólok a kapuőrnek, hogy engedjen át. A Gleccserhágó a várostól keletre van.
+@57ae99a4 Megszerezve: 2 Megatonik és egy Fagygyűrű.
+@568e143e Ja, és Izzy? A számszeríjadat horgászzsinór tartja egyben. Fogd ezt, mielőtt elájulok.
+@23bc892a Megszerezve: Ívpuska!
+@2f3a1707 Gleccserhágó
+@b1938a13 Az a szikla most felállt.
+@be6e7800 A hágó ősi őrzője, magából a gleccserből faragva. Valami újra felhúzta.
+@c53d64e2 Valahonnan a jég mélyéről lassú himnusz szól, amelyet senki sem énekel.
+@c53e49e4 A Csarnok már előttünk van. Mozogjatok. Ha megálltok, beférkőzik a hideg.
+@0f53600c Óramű-csarnok
+@e7885702 Egy ármester-gép. Háznyi fogaskerekek, és mind forog még, ki tudja, mióta.
+@3615efe4 És énekel. Hallgassátok a csöveket. Ugyanaz a himnusz, amit a hágóban hallottunk.
+@815f91c4 Vesper naplója nyitva fekszik, ahol hagytad.
+@0bf527d4 Egy befagyott fogaskerékbe szorulva: bőrkötéses napló. Benne a név: „Vesper, Rimehaven harangmestere”.
+@ccd4b1e8 \"1628 tele. A Harang egy éjszakára megingott. Egy éjszakára. A hideg átjött a falakon.\"
+@5413fe08 \"Lysa aludt. Mindig fázott, az én kislányom. Reggelre olyan csendes lett.\"
+@f6357048 \"1629 tele. Megtanultam járni a Visszhangot. Minden kor, ahová eljutok, ugyanolyan: Harangokat építenek, visszatartják a lélegzetüket, várnak.\"
+@00eebe1a \"Senki sem kérdezi, mi lesz, ha elfogy a lélegzet. Én láttam. Ez a város az. Ez a lányom.\"
+@1cacda93 \"Jobb, ha az ár szelíden vonul vissza, mindenhol, egyszerre. Senki sem marad hátra a hidegben. Soha többé.\"
+@c65dc571 ...Elvesztette a gyermekét a hidegben. És úgy döntött, senkinek sem kell tovább kapaszkodnia.
+@06adaf9a Abban igaza van, hogy fáj. Abban téved, mit kezdjen vele.
+@37e68989 Megmutatjuk Ilsének. Megérdemli, hogy tudja, mi történt a tanárával.
+@a734a967 A gép szívében, sárgarézbe ölelve, lassan forog egy fénygömb: a Harangszív.
+@70f59277 Elvetted a Harangszívet.
+@8efa3414 És az egész gép leállt. Ó. Ó, ez rossz hang.
+@82d78400 Valami mozog fölöttünk. Valami hatalmas. A város felé tart.
+@a9469bea A Kórus tudja, hogy nálunk van. Vissza Rimehavenbe, most!
+@2ae2497b Megcsináltátok! Tényleg... ez az igazi? Ide vele, IDE VELE!
+@577f3df0 Ilse. Előbb ezt. El kéne olvasnod.
+@c5cf4303 Ilse elolvassa Vesper naplóját. Sokáig nem szól semmit.
+@d4ecff1d ...Lysa. Sosem mondta el. Húsz év, és sosem mondta el, miért ment el.
+@08ea955f Mindenre megtanított. Hogyan kell hangolni egy Harangot. Hogyan kell melegen tartani egy várost. Aztán kisétált a hóba.
+@4c6423bb Nos. Elég jól megtanított ahhoz, hogy nélküle is befejezzem a munkát.
+@c9d8e237 Zúzmaraőr
+@55eef019 Professzor! Valami mászik fel a Harangtoronyra! Valami jégből és vasból!
+@d7999e7f A Zúzmarakolosszus. A régi projektje. Megesküdött, hogy szétszerelte.
+@8e330f0e Beszerelem a Harangszívet. Ti hárman tartsátok távol azt a dolgot a Harangomtól. A torony nyitva áll előttetek!
+@38c2ecc6 4. FEJEZET
+@4b707771 Az Üres Ár
+@7db3ab4a Ilse lent szereli be a Harangszívet. Csak ezt a teraszt kell tartanunk!
+@eee22d8d Fagyott óriás vonszolja át magát a mellvéden: vasból és zúzmarából készült hadigép, kazánján át a Kórus himnuszát énekli.
+@08276130 A Harangra megy!
+@614f46d4 Amíg mi itt állunk, nem!
+@a630e417 A Kolosszus hátrabukik a mellvéden, és darabokra törik a jégen, mélyen odalent.
+@096103df Bent a Harangszív! Hátrébb. Régóta alszik.
+@7a405b4b Megszólal a Fagyharang. Az oldalán futó repedés felizzik, és összezárul.
+@d961a6ab Halljátok... Mint a nyár. Pont, mint a mesékben.
+@4d00bff7 Mint a nyár. Igen. Régen én énekeltettem így.
+@7e1b6196 Vesper mester...
+@cb776ea3 Szia, Ilse. Felnőttél. Megjavítottad a Harangomat. Tudtam, hogy megteszed. Mindig túl makacs voltál ahhoz, hogy hagyd véget érni a dolgokat.
+@a733a160 Olvastam a naplódat. Lysáról.
+@7a3b0819 Akkor megérted.
+@d780f506 Nem. Nem értem. Hagytál megfagyni egy egész várost, hogy senki se fagyjon meg. Ez nem irgalom. Ez gyász, tervvel.
+@46a8382b Vesper. Minden Harangért, amit megmentettünk, emberek harcoltak. Kael. Ilse. Nagyi. Nem dönthetsz mindannyiuk helyett.
+@9baa0458 Valakinek muszáj. Az Üres Ár türelmes, toronyőr. Minden Harang mögött, amit megjavítasz, ott vár. A végén minden, amit szeretsz, a hidegben ér véget.
+@5888b2ba Elmegyek oda, ahol az ár kezdődik, és hagyom visszavonulni. Egyszerre. Szelíden. És soha többé senki sem marad hátra.
+@5186cbc6 Ne kövessetek. Kérlek.
+@9e15f6e3 Az iránytű... nem mutat sehová. BELE mutat abba.
+@6163d06b Az Ürességbe. Az időn kívülre. A forráshoz ment.
+@236ab05d Akkor menjetek utána. A Fagyharang egyedül nem nyithatja meg az utat. A harangok beszélnek egymással. Kell egy másik hang.
+@a1505256 ...Nagyi lámpája. A világítótorony az öbölben. A Lámpásharang.
+@04cf9fda Négyszáz éve fagyott be. De a Harang emlékszik. Kongassátok meg az enyémet, és lássuk, ki felel.
+@4982512b A fagyott öböl túloldalán, egy jégbe temetett világítótorony tetején fény villan. Egyszer. Kétszer. És megmarad.
+@43671fd9 Válaszol.
+@3976b410 Akkor menjetek. Hozzátok haza a tanáromat, ha tudjátok. És ha nem... állítsátok meg.
+@9e0bd52d A Fagyharang  -  vége
+
+# src/content/story/ch4.rs
+@84b306c7 ...Nincs ég. Nincs tenger. Csak... ez.
+@61d80d11 Az iránytű nem pörög. Nem mutat. Csak... áll. Mint egy megállt óra.
+@e67a56d6 Nézzétek ott. Az egy tető Ó-Mere-ből. És egy világítótorony-lépcső. Darabkák mindenhonnan.
+@a2433c28 Pillanatok, amelyeket az Üresség felfalt. Ide sodródnak, amikor már semmi sem tartja őket.
+@2ffb14e2 Az Üresség  -  időn kívül
+@e00cfc3a Csak nekem tűnik úgy, vagy azok... emberek? Sápadtak. Úgy járnak, mintha próbálnának emlékezni, hogyan kell.
+@218642e2 Visszhangok. Ami valakiből megmarad, amikor elfogynak a pillanatai.
+@3e8ac6fb Akkor keressük meg Vespert, mielőtt senkiből sem marad semmi.
+@ea52d42f Az Üresség Partja
+@8f04682d Időn kívül
+@683aadec Tipp: Az üres lények árnyékból vannak. A fény fáj nekik: Wren Lámpacsapása, Izzy Sokkhálója, Szikra-technikák.
+@3b7d6ba4 Visszhang
+@c8caf85e ...kedd volt? Mondani akartam valamit. Valami fontosat. A nyelvem hegyén van...
+@df316c50 Volt egy csónakom. Kék. Vagy zöld. Megismerném, ha látnám. Láttatok csónakot?
+@85533e42 Egy árus visszhangja
+@7eb88bff Emlékszem, hogy árultam. Addig csinálom, amíg eszembe nem jut, miért.
+@8fff9ed9 Egy kovács visszhangja
+@dcde845d Páncél minden korból. Itt már senkinek sem kell.
+@7277bf3f Eredj csak, lámpásfiú. Vigyázz a sirályokkal. ...Itt nincsenek is sirályok, ugye.
+@dacba1e7 Nagyi?!
+@a03b63f6 Wren? Te vagy az? Furcsa. Épp a kanócot igazítottam, aztán... minden elcsendesedett.
+@8a83dc3b Kialudt a lámpa, Wren. Hatszáz év Harang nélkül, és az ár elvitte a várost, aztán elvitte a fényt is.
+@4ea80cdd Tudom. Láttam. Helyrehozom, Nagyi.
+@fa81e8c3 Persze hogy helyrehozod. Megígérted nekem, emlékszel? Ha a harang megszólal, egyenesen hazajössz.
+@efe03592 ...Próbálok. Kicsit sokáig tart.
+@9bb4cb8f Ha! A nagyapád tizenegy évig jött haza egyetlen halászútról. Jól haladsz.
+@471a8835 Figyelj. A lámpa sosem volt csak lámpa. Anyám mondta. A maga módján énekel. Mint egy fényből készült harang.
+@79f8dc1b Ha odaérsz, ahová tartasz, figyelj rá. Égve tartom, ameddig csak bírom.
+@ea9966fe Wren... halványul.
+@2cb583cc Menj haza, Wren. És hozz magaddal mindenkit.
+@482db53b Megszerezve: 2 Hajnalharmat. Olyan az illatuk, mint Nagyi teájának.
+@2119a1cc Visszhangtermek
+@0a69395b A felfelé vezető út zárva. Nincs lépcső, csak... csend.
+@63a2196f A nagy terem középen. Valami onnan hív.
+@4153c28b Négy hang csendül fel a csendből, halkan és messziről.
+@3fe96d6d ...A harangok beszélnek egymással. A nagyanyám mondogatta.
+@c26d2e76 ...Áldás nélkül üres a hangja. Megáldva átszól minden koron.
+@019639bb ...Kongassátok meg az enyémet, és lássuk, ki felel.
+@23f9f44f ...fényből készült harang.
+@1ac12f2b Minden Harang, amihez hozzáértünk. Mind hívnak, egyszerre.
+@62d33ca3 Wren, az iránytű! Világít. Mindhárman... zümmögünk?
+@6ac34bbe Parázs. Ár. Lámpás. Fagy. És mi, három különböző korból, egy helyen állva.
+@d7739c39 Akkor feleljünk nekik. Együtt.
+@6829ba34 Wren, Izzy és Sela megtanulta a \"Korok Árja\" Hármas Technikát!
+@ebe23c06 Tipp: ha mindhárom hős csíkja megtelt, válaszd a Korok Árját a Technika menüből.
+@7d8024ca Valahol északon fénylépcső bomlik ki a sötétbe.
+@076c4161 Az Üresség Tornya
+@a97bf134 Követtetek. Még ide is.
+@3423f97f Megkértél, hogy ne tegyük. Nem nagyon megy nekünk, ha megmondják, mit csináljunk.
+@ee11eea8 Nézzétek. A Hajnalharang. Sosem öntötték, sosem kongatták. Itt függ minden dolgok kezdetén, és várja, hogy minden kor egyszerre énekeljen.
+@1d540ba7 Ha sosem szólal meg, az Üres Ár visszavonul. Mindenhol. Nincs több hideg, nincs több várakozás, nincs több veszteség.
+@62bdece4 Nincs több semmi! Az nem béke, Vesper, az csak... semmi!
+@c0ed1661 A semmi nem fáj.
+@47c48315 A kő sem. Mégsem cserélném el érte a szívemet.
+@dc401d9c ...Lysa mondta ezt. Hogy inkább legyen hideg és itt, mint meleg és sehol.
+@3ab9e35e Sajnálom. Most már nem fordulhatok vissza. Túl messzire jöttem.
+@ec588320 Ha azt akarjátok, hogy a Harang megszólaljon... vegyétek el tőlem.
+@1e64c97f Hh... Úgy harcoltok, mint akiket várnak valahol.
+@fc159e5f Várnak is. És téged is. Ilse vár. Egy egész város vár.
+@5295a409 Vesper lámpása megreped. Néma kongása elhallgat, és a sötétség megmozdul a terasz körül.
+@b82b7d01 Ne... a lámpás tartotta vissza. Én tartottam vissza. Az Ár, az...
+@6683bf6f ...ANNYI PILLANAT...  ANNYI HARANG...  MIND... AZ ENYÉM...
+@649bb109 Az Üres Ár. Egyáltalán nem ár. Él. És éhes.
+@70c200e7 Annyira akart pihenni, mint a tűz. Etettem. Húsz évig. Sajnálom. Annyira sajnálom.
+@486954a3 Tessék. Az utolsó fény a lámpásomban. Fogjátok.
+@9bc2d349 Lágy ibolyaszín fény önti el a csapatot. HP és MP teljesen helyreállt.
+@9544d44c Akkor segíts kiéheztetni. Izzy! Sela! Mindent bele!
+@abb76330 Minden zsebet! Még a titkosakat is!
+@6df37734 Az Üres Ár megtörik a teraszon, és üvöltve visszahúzódik a minden alatti sötétbe.
+@ccc7711f Visszavonul. De nem marad távol. Sosem marad. Hacsak...
+@e904cf6b Hacsak valaki nem marad, hogy kongassa a Hajnalharangot. Minden reggel, minden korban. Örökké.
+@ea9c7b2a Vesper...
+@f6d46ff5 Húsz évig próbáltam véget vetni az időnek. Hadd töltsem a maradékot azzal, hogy inkább ütemet adok neki.
+@92b75ad9 Mondjátok meg Ilsének... mondjátok meg, hogy büszke vagyok rá. És hogy olyan a hangja, mint a nyár.
+@827e7c98 Most figyeljetek. Mindannyian. Hallgassátok a Harangokat.
+@9c5274d9 Kongassátok, emberek! HANGOSABBAN!
+@57d715da Az Órák Harangja... végre megáldva.
+@e6e1d912 Gyújtsd meg a lámpát, Wren.
+@17e9d2e3 Mint a nyár...
+@34b5b8b7 És az első kor előtti idők óta először megszólal a Hajnalharang.
+@b0f68da2 Jön a dagály.
+@325874e0 Jön az apály.
+@6de74dbd És ezúttal mindenkit hazavisz.
+@fd33fb3c 1206 - az ünnep napja
+@53b00aa0 ...Sirályok. Igazi, szörnyű, rikácsoló sirályok. Még sosem örültem így sirályoknak.
+@4f01ffe8 A város itt van. Az egész. És a kikötő tele hajókkal.
+@b2b05909 Wren? Hát itt vagy! Napkelte óta az egész város a kikötőben van. Hol a csudában jártál?
+@0210533e Nagyi!
+@a46b3f1e Hoppá! Mi ez az egész? Csak egy délelőttre mentél el!
+@27a130b0 ...Hosszabbnak tűnt.
+@03d4ccc0 Hm. Idősebbnek látszol. Magasabbnak. A szemed körül szomorúbbnak, mindenhol máshol boldogabbnak.
+@9833428c Megszólalt a harang, ugye? Odakint az öbölben. Egészen idáig hallottam. És a lámpa visszaénekelt. Ilyet még sosem csinált.
+@53a7493a Egyenesen hazajöttem, Nagyi. Ahogy megígértem. Csak... kerülőúton.
+@7518ca99 Nos. Itt vagy. Az ígéret teljesült.
+@633ed8e3 Wren.
+@087aace8 Kint a vízen lágy kék fény nyílik: a Visszhang, várakozva.
+@5888233f A Harangok visszahívnak. A koromnak szüksége van a papnőjére. A Rend, Ó-Mere, Thessaly... miattunk vannak még mind ott.
+@be2de8d1 Maradhatnál! Van pite! ANNYI piténk van, Sela.
+@1f9b72c8 Akkor egyetek egyet helyettem. Minden ünnepnapon.
+@1974dbc2 Látunk még valaha?
+@ebff44e1 Hatszáz év hosszú idő. De az ár emlékszik. És én is emlékezni fogok.
+@ded2e05f Köszönöm, mindkettőtöknek. Hogy kipottyantatok az égből a szentélyembe. Leginkább nedvesen.
+@e973c2e2 ...Nem vitt el pitét.
+@918fb8e0 Gyere. A polgármester valószínűleg még mindig a beszédét gyakorolja.
+@e0397deb Ó, de még mennyire. Eredjetek csak, mindketten. Én égve tartom a lámpát.
+@48b6652f Néhány héttel később, a régi Ár-szentély romjai között...
+@16b61ebe ...Wren a kőbe vésett szavakra bukkan, amelyeket hatszáz év koptatott puhára:
+@ffe7e5ff \"Az ár emlékszik. Én is emlékezni fogok.\"
+@e45ceefd - S.
+@331f8524 Eredj csak, lámpásfiú. Az ünnep nem vár.
+
+# src/content/story/side.rs
+@7f1fa3ec A kovácsnép szigete
+@c8f278a8 A Fagyott Part
+@72428c6d Minden, amin Saltmere-ben végigsétáltunk... hó alá temetve.
+@acc8b62c Az Üresség Tengere
+@5b835fb8 Vándorárus
+@8da5c8aa Eltévedtél a Hínárerdőben? Én is! Tizenegy éve. Az üzlet remekül megy. Senki más nem árul errefelé.
+@1897600e Fekete üvegtől csillogó barlangszáj. Bent valami kattog, mint ezer apró kalapács.
+@14d7467c Nincs okunk ott turkálni. ...Egyelőre.
+@9b6e3fb5 Hilde
+@ccb8fba4 Már arról beszél, hogy visszamegy még üvegért. Odakötözöm az üllőhöz.
+@d5b25df5 Hazahoztátok. Tényleg hazahoztátok a lányomat.
+@938a950d Kovács vagyok, nem költő. Hát tessék: a legjobb, amim van, és az erszényem minden Márkája.
+@7b87f3fa Megszerezve: 2 Életparázs és 1200 Márka.
+@606db185 Az Üvegbarlang délkeletre van, a parton, a lávafolyón túl. Kérlek, siessetek.
+@55d47dd3 Ti vagytok az idegenek, akik a Kovácsanyával beszéltek. Kérlek, segítség kell, és itt senki sem hajlandó elmenni.
+@4b773185 A lányom, Sigrun, két napja ment az Üvegbarlangba obszidiánért az első pengéjéhez.
+@83c609e7 Nem jött vissza. A kovácsok szerint a Barlangnak Anyja van. Valami nagy. Valami, ami megtartja, amit elkap.
+@1d5e03da Megkeresitek?
+@de386cf4 Megtaláljuk.
+@abadb16b A Barlang a falutól délkeletre van, a parton. Óvjon a tűz.
+@d8380fd4 ...Értem. Mindenkinek megvannak a maga tüzei.
+@e287bd43 Sigrun
+@ec9dc0a3 Az Anya üvegszálakba szőtt. Igazából szép volt. Ha nem számítjuk a sikoltozást. Az enyémet.
+@a1cdae29 Megtartottam egy szilánkot a hátáról. Ha igazi kovács leszek, méltó dolgot készítek belőle.
+@c2099516 Üvegbarlang
+@458fe712 Minden fal tükör. Minden tükörben én vagyok. Túl sok Izzy.
+@434bac84 Halló?! Van ott valaki? Ne érjetek a szálakhoz, csengenek, ha hozzájuk értek, és akkor jön Ő...
+@9ce31305 Túl késő. Mögötted!
+@fdc4e753 Üveglábak bomlanak ki a sötétből, egyik a másik után, és még egy.
+@2c128550 Ti... összetörtétek. Most már csak üveg.
+@f9b120a8 Az anyád küldött minket. Vigyünk haza.
+@73afd4f5 Anya küldött? Jaj, nagy bajban vagyok.
+@b1fa9490 Aha. De ez a jó fajta baj. Az a fajta, amikor aggódtak érted.
+@9c93ca62 Sigrun előreszaladt Cinderfallba.
+@a0219864 Arne fújtatómester
+@dde2f405 Megöltétek a hamukopót? Akkor szabad az út! Végre megint hozhatok szenet a pusztáról.
+@8d6a765e Tizenkét napja pumpálom ezeket a fújtatókat. Sziszegésben álmodom. Huss. Huss.
+@257762d1 Edda, a hamu költője
+@172e5c85 „A hegy tűzben álmodik, a tenger sóban, mi pedig harangokban.” ...Túl sok? Még csiszolom.
+@6030bddb Kis Tova
+@a03fab6d Sigrun visszajött! Azt mondja, ÜVEGPÓKKAL harcoltatok. Én is akarok üvegpókkal harcolni.
+@ae153f44 Sigrun megígérte, hogy hoz nekem egy fényes követ a Barlangból. Már ezer éve elment.
+@4915c079 Ragna, az őrszem
+@7436224e Innen az egész tűzfolyót látni. Nagyapám szerint a láva régen kék volt. Szerintem részeg volt.
+@78a61a36 A régi őrhelynél lent van egy láda. Évek óta senki sem nyitotta ki. Senki sem elég bátor ahhoz, hogy olyan közel menjen a lávához.
+@a3345da2 A világítótorony ajtaját arasznyi vastag jég zárja. Valahonnan magasról halk, lassú kopogás hallatszik.
+@7d3e3026 Nagyi ajtaja. Ezerszer kinyitottam. Most nem tudom.
+@8eca301b Talán Rimehavenben valaki tudja, hogyan lehet bejutni.
+@6fbaf15e Tegnap éjjel láttam. A régi lámpa az öblön, égett! Életemben először.
+@b510be5d Az ük-ükanyám sírt volna. Én is sírtam, egy kicsit.
+@bb05fea5 A kulcs a világítótorony ajtajába illik, ha megtalálod a jég alatt. Az öblön van, a várostól nyugatra.
+@d63844fa És az ő nagyanyja előtte egy toronyőr lánya volt. A régi Saltmere-ből, mielőtt bejött a tenger.
+@3c155319 Azt mondta, a lámpa egyfajta Harang. Fényből készült Harang. És hogy a toronyőr sosem hagyta el, még amikor jött a jég sem.
+@e9207db4 ...A toronyőr családja. Emlékszel a nevükre?
+@a1302b28 Halloway. Mint a régi dalban. Miért nézel így, fiam?
+@af1d7593 Ez az én nevem.
+@9c9ceb96 ...Akkor ez a tiéd. Négyszáz éve adják kézről kézre, egy Hallowayra várva.
+@0d80c04c Öreg Gerta egy vaskulcsot adott Wrennek, olyan hideget, hogy szinte égetett.
+@f44b6ed0 A világítótorony kint van a fagyott öblön. Menj, nézd meg, mi tartja még a lámpát.
+@c345e11d A lépcső, amin Nagyi minden éjjel felmászott. Csontkeményre fagyva. Kop... kop... Valami még ott van fent.
+@cac5504c ...Te vagy az? Hazatér az ár? Őriztem a lámpát... ameddig csak tudtam...
+@c6748f92 Wren. Wren, ez egy szellem. Egy lámpást tartó szellem. Sikítani fogok, udvariasan.
+@545852b6 Ez egy toronyőr. Nézd a kabátját. Ugyanaz a viharkabát, amit Nagyi hord.
+@80a2ba79 Nem. Nem... ti nem az ár vagytok. Újabb sötétség-tolvajok vagytok. Az én lámpámat is el akarjátok oltani.
+@6c5a5685 Várj! Nem akarunk bántani!
+@d964ba1e Az Utolsó Toronyőr
+@b26e94af SENKI SEM NYÚLHAT A LÁMPÁHOZ!
+@75803cac ...Ah. Úgy harcolsz, mint egy Halloway. Makacsul. Csupa könyök.
+@2c5e2ce2 Wren Halloway vagyok. Odile unokája.
+@6cb9b45a Odile... Szóval mégis lett unokája. Jó. Jó.
+@563b101e Olyan fáradt vagyok, fiam. Négyszáz évig igazgattam egy kanócot, ami nem akart lángra kapni. Meggyújtod? Csak egyszer?
+@c4425052 Wren tüzet csihol. A nagy lámpa lángra kap, pislákol... és fellobban.
+@f9015746 Na tessék. Mint régen. Fényből készült harang.
+@d27e9b45 Vedd a lámpásomat. Őrizd a lámpát, toronyőr. Minden korban.
+@5bc596e1 Az Utolsó Toronyőr beleolvad a fénybe. Csak egy lámpás marad a deres köveken.
+@609ee153 Jól vagyok. Már nincs egyedül. Egy toronyőr csak ennyit akar.
+@4f55174e Mak kazánfűtő
+@304893d8 Énekelnek a csövek! Halljátok? Visszajött a Harang, és az egész város elég meleg ahhoz, hogy azon panaszkodjon, hogy túl meleg van.
+@031cb96b A város minden csöve a Harangtoronyba fut. Ha a Harang gyengül, kihűlnek a csövek. Érzed? Hideg.
+@730ea1ba Oda őr
+@c5c26f2d Láttátok tegnap éjjel az öblöt? A régi világítótorony égett! Az emberek jelnek tartják.
+@64631972 Negyven éve figyelem a fagyott öblöt. Semmi sem mozdul odakint, csak a Kórus. Meg a hó. Meg előbb-utóbb én.
+@9bc7d6fa Lin tanító
+@45badd3c A régi világról tanítom a gyerekeket. A tengerről, ami mozgott. Sirályokról. Nyárról.
+@3d8d9309 Azt hiszik, kitalálom. Néha én is azt hiszem.
+@7c4e1559 Nilo
+@5e90b03d Eltűnt a világítótorony szelleme! A bátyám szerint ti KIŰZTÉTEK. Nem tudom, mit jelent, de jól hangzik.
+@8620a521 Szellem van a régi világítótoronyban. Éjjel kopogtat az üvegen. Kop. Kop. A bátyám szerint vár valakire.
+@0006d8b0 Bram, a jéghalász
+@a8d37407 Lyukat vágunk a jégbe, és kifogjuk, ami még úszik a régi Saltmere alatt. Leginkább csizmákat.
+@d3898858 Egyszer egy szélkakast húztam fel. Egy sirályt. Az ajtóm fölött tartom szerencsére.
+@f5f20d8f Emlékkert
+@cc5f1fd2 Virágok. Az Ürességben. ...Ezek pillanatok. Kicsi, boldog pillanatok, amelyeket az Üresség még nem falt fel egészen.
+@ef1eb0e5 A part visszhangjaiból hiányzott egy-egy darab. Talán itt vannak.
+@b55bd94a ...kedd volt? Mondani akartam valamit. Valami fontosat. Egy nevet. A nyelvem hegyén van...
+@0802a03a Kedd. KEDD. Így hívták a lányomat! Kedd Marsh. Hogy felejthettem el... köszönöm. Köszönöm.
+@0c3af3e6 Kék! Kék volt, fehér csíkkal, és Sirálybolondságnak hívtam. Most már emlékszem. Emlékszem a tengerre.
+@da7a4c36 Volt egy dal, amit anyám énekelt. Három hang. Hallom a helyét, ahol volt.
+@5ba2cc5a ...La, la, láá. Ez az. Ez ő. Ó, most már mehetek. Végre hazamehetek.
+@e45067f5 Nem. Nem, nem, nem. Megöltünk. Hatszáz évvel ezelőtt. Múlt hónapban. Mindegy, mikor!
+@53b9386d Egy visszhang. Az Üresség mindennél jobban emlékszik az éhségére.
+@94c41b5b Akkor feledtessük el vele.
+@2fda6e39 Gorrak Visszhangja sodródó fénnyé foszlik. Valami nehéz és ősi marad utána.
+@861a0174 Ármester-címer. Az első harangkészítők viselték. Meleg.
+@2845f084 Wren kinyújtja az elveszett pillanatot. Meleg lehelletként száll el a kezéből.
+@48a26f8c A visszhang elmosolyodik, és eltűnik. Valahol egy pillanat szelíden bezárul, mint egy ajtó.
+
+# src/content/data.rs
+@d7c1ee80 Fizikai
+@e3f63371 Ár
+@cb9dde0a Szikra
+@d2c95de4 Parázs
+@534f5a2a Árny
+@9a8c1bbd Csáklyacsapás
+@96277343 Mélyre harapó horgas ütés.
+@3611fb4f Lámpásfény
+@0024b22c Toronyfény perzsel minden ellenséget.
+@1b3b7248 Örvénysöprés
+@f84106d5 Széles, pörgő söprés egy ellenség körül.
+@c8e92071 Új erő
+@2a8c82d8 Felfrissít és növeli az erőt.
+@ff2005ba Szegecslövés
+@78de1264 Szegecs, ami sosem hibáz.
+@4ff9d62d Foltozókészlet
+@13a833bd Gyors terepi javítás egy társnak.
+@161e3e83 Vakítóbomba
+@14db62b0 Vakító robbanás, kábíthat.
+@46542a81 Láncszigony
+@81a3eda9 Átdöf egy sornyi ellenséget.
+@f1c5efbd Ápolás
+@e8caa168 Nyugtató víz gyógyít egy társat.
+@49f80431 Mélyár
+@ded9ffd1 Zúzó vízbe ránt egy ellenséget.
+@67d0142d Árfátyol
+@3940dc0f Vízfátyol védi a csapatot.
+@44f0cba1 Özönvíz
+@c65b2b64 Lecsapó hullám minden ellenségre.
+@e7cf8e29 Ébresztés
+@bd7c6195 Feléleszt egy elesett társat.
+@d857ec6b Lámpacsapás
+@0292ecc0 Lámpafényes ütés. Az árnyak gyűlölik.
+@1e20dc61 Árszegő
+@fa4a897d Rohamdöfés egy sornyi ellenségen át.
+@5ab7f6ed Őrkiáltás
+@9a1e1d37 Az egész csapat erejét növeli.
+@96fd88c4 Toronysugár
+@77e9c65e Vakító fénnyel söpör végig mindenkin.
+@0b8c754f Termit
+@6d3b6eaa Fehéren izzó töltet. Fagyot olvaszt.
+@243d9d0b Túlhajtás
+@356718e9 Azonnal feltölti egy társ csíkját.
+@549f12e6 Sokkháló
+@75897010 Pattogó háló, mindenkit kábíthat.
+@c235017f Nagy Berta
+@db94e42f Egy hatalmas, nagyon illegális lövedék.
+@a9b6dd30 Forgóár
+@88f34f99 Kavargó áramlat egy ellenség körül.
+@a7c56cd7 Árújulás
+@5a67e4b0 Szelíd víz gyógyítja a csapatot.
+@36a75d3e Undina Kegye
+@25420691 Teljesen feléleszt egy elesett társat.
+@ef18b8e9 Örvény
+@0264fdc7 Maga a tenger kel fel mindenki ellen.
+@5ed333c9 Csáklyazuhanás
+@4961211c Izzy szigonyoz, Wren lecsap felülről.
+@053437f7 Jelzőár
+@a6b7675f Lámpafény lovagol egy fénylő hullámon.
+@442ddd0d Gőzkitörés
+@3b031e69 Bomba és ár: forró gőz!
+@4fa25780 Lámpalándzsa
+@6e6837d5 Izzy íve Wren izzó horgán fut.
+@1afb0c5f Sarkfényár
+@dc2e8095 Fényhullám, mint az északi égbolt.
+@4fd96cef Gejzírágyú
+@e56c2f5c Nyomás alatti tenger, közelről.
+@f4acbe4d Korok Árja
+@8a97404a Három kor, egy ár. Minden Harang felel.
+@388aba02 Tonik
+@409184be 60 HP-t állít vissza.
+@ec2d65f2 Szupertonik
+@11bef150 220 HP-t állít vissza.
+@9374d02f Holdvíz
+@6168aef5 15 MP-t állít vissza.
+@f62da50a Ébresztősó
+@f3abf0f0 Feléleszt egy elesett társat.
+@8d11380d Tisztavíz
+@1d63156b Méregtelenít.
+@ff1726ad Árpogácsa
+@ab6aa5ee 100 HP az egész csapatnak.
+@3d36f8d6 Megatonik
+@b88a5876 600 HP-t állít vissza.
+@1cf34dfc Dagályvíz
+@2f186cb4 45 MP-t állít vissza.
+@715cc8ac Életparázs
+@7ff1b40d Teljes HP-val éleszt fel egy társat.
+@a412215b Ünnepi torta
+@d4242a1c 450 HP az egész csapatnak.
+@d09b3a8f Hajnalharmat
+@22575b0a Egy társ HP-ját és MP-jét tölti fel.
+@6b5f3444 Csónakhorog
+@cdc742dd Wren hűséges toronyőr-horga.
+@b84ecd81 Vascsáklya
+@3803607d Egy roncsmentő vascsáklyája.
+@19c21321 Korallpika
+@950aad79 Könnyű, éles, nem kovácsolt, hanem nőtt.
+@8a69a5c6 Árüveg-dárda
+@692f12e1 Ősi ármester üvegdárda.
+@c87b561b Szegecsíj
+@ebb374d3 Izzy házi készítésű számszeríja.
+@2b694d32 Szigonypuska
+@e9d98c83 Rugós, és nagyon hangos.
+@47e8cd4b Viharvető
+@0b0e3cf0 Viharral töltött lövedékeket lő.
+@de534a67 Uszadékbot
+@9ff23789 Szentélyi uszadékfából faragva.
+@f456e907 Korallpálca
+@0b5c743e Zümmög az ár vonzásától.
+@f81dbb05 Gyöngyjogar
+@0c936760 Az Ár Rendjének ereklyéje.
+@c32260cf Obszidiánhorog
+@88e7bad4 Vulkáni üveg, éles, mint egy ígéret.
+@8c2fcae0 Parázsismétlő
+@f5d40aab Kohóhangolt, egy szusszal hármat lő.
+@6e0e2971 Parázspálca
+@f70ef834 Meleg tapintású. Mindig.
+@fc08849d Üvegélhorog
+@d54cdc61 Az Üveganya kristályából vágva.
+@124cb535 Fagyhorog
+@e7a29ecc Rimehaveni acél, hólében edzve.
+@84c9f92d Ívpuska
+@7db55fca Marrow-családi terv. Baljósan zümmög.
+@3822f94f Sarkfénybot
+@2137d6a4 Egy szilánkot őriz az északi fényből.
+@c82bf844 Hajnallándzsa
+@4a5068a9 Mind az öt Harang visszhangjából.
+@9f05ee43 Hullámtörő
+@2c294112 Izzy mesterműve. Többnyire biztonságos.
+@1ecae012 Hajnalcsillag
+@32a992cb Első fény a leghosszabb éj után.
+@c7861fb2 Vitorlamellény
+@c2d57807 Erős, sótól merev vászon.
+@64c98551 Bőrkabát
+@f693ec26 Olajozott bőr, meleg és strapabíró.
+@9106d82e Cápabőr vért
+@4c4fe6af Érdes pikkelyek, kivédik a pengét.
+@8b86570a Ármester-köpeny
+@de67fb88 Óvó fonalakkal szőve.
+@31878dee Salakvért
+@d38e9d56 Kohóban kalapált lemezek bőrön.
+@7e5b0b64 Parázsköpeny
+@12537079 Tűzálló. Többnyire.
+@62df0f51 Szőrmepáncél
+@47b63a66 Fehér medvebundával bélelt páncél.
+@d6e1ce0d Zúzmarakabát
+@dc2aea8d Harangmester-kabát, rúnákkal varrva.
+@505e0138 Visszhangvért
+@cdc27e37 Minden korból felidézett páncél.
+@988394c3 Hajnalszövet
+@7f2edd72 Könnyű, mint a reggel, erős, mint az ár.
+@256c035d Szerencsekagyló
+@12fd74cf Gyorsaság +1. A hullámok kedvelnek.
+@a76d0129 Erőpánt
+@636187e9 Erő +4.
+@782a5126 Tengeriüveg-medál
+@1977350e Max HP +25, M.véd +6.
+@74ec4adf Parázsamulett
+@78d6b450 Mágia +7.
+@c96a3b8a Kohógyűrű
+@e3443c55 Erő +8.
+@fb5040f9 Fagygyűrű
+@12bff84b Védelem +7, M.véd +7.
+@986521b3 Fürge fogaskerék
+@cba00559 Gyorsaság +2. Tik-tak.
+@828e1e74 Hőscímer
+@2998033a Erő +10, Mágia +10, HP +80.
+@c1cba94e Napkő
+@7448a118 Erő +6, Mágia +6, Gyorsaság +1.
+@239b8865 Őrlámpás
+@601a5cbe Halloway-lámpás. Minden érték nő.
+@768835fb Ármester-címer
+@458ca6a0 Az első harangkészítők jele.
+@c1dc21d1 Elveszett pillanat: egy név
+@41a340d5 Meleg, elfeledett pillanat. Azt suttogja: „Kedd”.
+@4f0f5898 Elveszett pillanat: egy csónak
+@cf8dcf45 Kis kék csónak, egy emlékben ringatózik.
+@ae27de23 Elveszett pillanat: egy dal
+@ea003f04 Háromhangnyi altatódal.
+@a946500f Szívtűz
+@e555f532 Élő láng a Tégelyből. Dorombol.
+@22bb89d4 Harangszív
+@d5dde25b Egy régi ármester-gép rezonanciamagja.
+@284f0e5d Vesper naplója
+@089b1b02 Harangmester naplója. Utolsó lapjai befagytak.
+@0498c189 Ároránytű
+@d797b587 Izzy kincse. A tűje mutat... mikor?
+@e9fbcc80 Harangszilánk
+@1cc5fffe Darab az Elsüllyedt Harangból. Zümmög.
+@9b910a08 Sirályhéja
+@9f278d47 Ármedúza
+@bf89762e Páncélhát
+@d0cb87fc Mohahát
+@8a255656 Tüskefi
+@f10c881d Vízbefúlt hívő
+@5988bac6 Lidérc
+@128d362f Zátonyrák
+@648aea02 Tüskeangolna
+@4d10c23e Korallgólem
+@101a4502 Hask testvér
+@1886656f Gorrak
+@e6bc6718 Gorrak karma
+@769abebc Hamvacska
+@b55a1a85 Hamueb
+@6a649f45 Magmacsiga
+@e769eebc Obszidiángólem
+@b1347716 Kohóördög
+@81e6836e Perzselőszárny
+@655151f3 Parázslidérc
+@1122fb7f Üres hívő
+@3ed06ac6 Hamupofa
+@12dd9d11 Pyraxis
+@8a99c539 Magmakürtő
+@30104287 Fagyfog
+@a75d0fdd Dérlidérc
+@286dec93 Jégbogár
+@9eca5baf Óramű-őr
+@0bd27fe9 Hókísértet
+@63f19dde Gleccsergólem
+@c9bd6808 Dérrák
+@d75da678 Dérördög
+@281f6365 Kórushívő
+@c5ccc669 Vén Fagyőr
+@9cd1f22f Zúzmarakolosszus
+@ec625c4a Dugattyúkar
+@a3679d93 Üres árny
+@04001c21 Visszhanglovag
+@9602cdc1 Semmirája
+@7a029e69 Időfaló
+@b3068b23 Harangkísértet
+@67013b04 A Zátony Visszhangja
+@762ef321 A Kohó Visszhangja
+@f83b057d A Jég Visszhangja
+@c1d7ce3d A Vízbefúltak Visszhangja
+@3234554e Visszhangeb
+@df903028 Üveganya
+@c177961d Gorrak Visszhangja
+@a1ae3103 Visszhangkarom
+@019c4a3f Üres Kéz
+
+# src/content/world.rs
+@0b644217 Sirály és Horgony fogadó
+@727bfa7d Árhívó-szentély
+@cd2fd0dd Mere-part
+@bd728145 A Vén háza
+@0cedc2ef Vízbefúltak kápolnája
+@8f2a51a7 Saltmere?
+@cbc9c998 Emberhold partja
+@aaec0081 A Tégely
+@858beee2 Marrow-műhely
+@3623b3ad Fagyharangtorony
+@7eb4e97f A Hajnalharang
+@63c5f5db Saltmere-i Világítótorony (fagyott)
+
+# src/game/mod.rs
+@75a17ae6 Találtál {} Márkát!
+@367a47d4 Találtál: {} x{}!
+@ef93d5a4 Találtál: {}!
+@bda5b52f Üres.
+@e71b69ed A kék láng melegen lobog. A csapat teljesen helyreállt.
+@1ff2061c Rögzíted a kalandot?
+@8ef7d9c9 A láng zümmög a Visszhangtól. Átkelsz egy másik korba?
+@43202680 Megszerezve: {} x{}.
+@ce483430 Megszerezve: {}.
+@91b94274 Új társ: {}!
+@8943df54 Nincs elég Márkád.
+@5a7e9e94 Mindenki kipihente magát!
+@b3a43630 Igen
+@61e6be1a Nem
+
+# src/game/menus.rs
+@3a21ea8d KOROK ÁRJA
+@cbf62675 Öt Harang. Öt Kor. Egy Ár.
+@9aad9c31 Új játék
+@ab43d664 Folytatás
+@353e0d45 Beállítások
+@c7b3d356 Kilépés
+@d09c1b1b Z/Enter: választás   F2: 4:3 / 16:9   F11: teljes képernyő
+@38bbf938 {A}: választás   {B}: vissza   Irányítás: Beállítások
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Képernyő
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Zene
+@976b38a2 Hangok
+@3d2aca78 Teljes képernyő
+@60e47df0 Be
+@0dc6b4aa Ki
+@00d2e9d7 Gombnevek
+@f6f22637 Irányítás
+@c2954bc2 Vissza
+@27d1a714 Billentyűzet
+@7f2c2a34 Mozgás
+@467cdbfa Nyilak / WASD
+@8d57e66a Futás
+@a61ee79c Tartsd: Shift
+@cc82be94 Beszéd / OK
+@53325ef8 Z, Enter vagy Space
+@8a841f9e Vissza / Átugrás
+@b69df0f6 X, Esc vagy Backspace
+@00c6075a Menü
+@faaa0968 C vagy Tab
+@0f44fb78 Érintés
+@c32d12d5 Csúsztass a padon
+@91b16aeb Told a pad széléig
+@54d5ad8f B vagy Vissza gesztus
+@1ba8a031 Jobb felső gomb
+@fac98c66 Négyzet
+@9a8b3048 Kontroller
+@da917b75 D-pad vagy bal kar
+@e3c791c6 Tartsd: {}, {} vagy váll
+@91bef62a {} vagy Start
+@bbea3c38 Irányítás - {title}
+@ddf49c5b Rossz gombnevek? Beállítások > Gombnevek
+@bab788e4 Billentyűzet és kontroller is működik.
+@e036382f Tárgyak
+@c8b99ac6 Technikák
+@e5847a33 Felszerelés
+@2edb7f18 Napló
+@4d2d5d68 Mentés
+@fe423d45 Kiesett: {}.
+@4d616a92 A HP már teli.
+@7d5cb835 Az MP már teli.
+@9fcf6ee0 Erre nincs szüksége: {}.
+@431d2aab Itt senki sincs megmérgezve.
+@699564df Ezt most nem lehet használni.
+@b864133e Használva: {}.
+@a1b6e20c Csak mentőlámpásnál menthetsz.
+@919906a5 Lv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Köv.
+@f87462d6 {} M
+@1fec9c8f Még nincs technika. Harcolj tovább!
+@b7c10361 Fegyver
+@84b84174 Páncél
+@07df43f0 Amulett
+@c749a5e6 Erő
+@fcbb60f3 Védelem
+@b960112c Mágia
+@7306d169 M.véd
+@0a6b8020 Gyorsaság
+@d216efbb Max HP
+@8d2225c7 Vissza a címképernyőre?
+@15a8e24c Megvetted: {}.
+@7ca686c2 Nincs elég Márka.
+@9a63c460 Eladva: {}, ár: {}.
+@cada780b Vétel
+@de897825 Eladás
+@34ce44a5 Kilépés
+@76c4853b {} Márka
+@29e04692 A kalandod rögzítve.
+@08547d14 Nem sikerült írni a mentést!
+@03cac5a0 Mented a befejezett játékot?
+@735c2d64 Kaland mentése
+@ff7c8a40 Kaland folytatása
+@bd850b2f {}. hely
+@a0a17e72 - üres -
+@e3fce5b6 ELNYEL AZ ÁR
+@fd7c5241 {A}: vissza az utolsó mentéshez
+@b85e6210 Az Elsüllyedt Harang
+@1beb3be5 1. fejezet
+@18eb372c 2. fejezet
+@19eb38bf 3. fejezet
+@16eb3406 4. fejezet
+@43214967 SZEREPLŐK
+@471d2166 Wren Halloway
+@f40ba3f3 a Saltmere-i Világítótorony őre
+@fd620a45 Izzy Marrow
+@71e422c0 mérnök, roncsmentő, túsz (rövid ideig)
+@3ccd0dbd az Ár Rendjének papnője
+@ceb390e9 TOVÁBBÁ
+@6e1a9e69 Odile Halloway
+@9df304f5 aki égve tartotta a lámpát
+@6a23a342 Thessaly Marrow
+@b35ae384 Old Mere vénje
+@d21d9023 a Szentély utolsó ármestere
+@364d29a4 Kael Kovácsanya
+@7adb6e68 aki az első Harangot öntötte
+@ea6926e1 Ilse Marrow professzor
+@18eb2479 aki az utolsót megjavította
+@d00bd375 Rimehaven harangmestere, a Hajnal őre
+@91666dc6 ÉS
+@56bdc6af a Vízbefúltak
+@3b485e1b a Torok
+@a5f709c1 a hegy szíve
+@1fdbbeb0 A Zúzmarakolosszus
+@cb6522f1 az idő alatti éhség
+@83d54d75 Történet, grafika, zene és kód
+@7f2e48ea Claude-dal készült
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Köszönjük, hogy játszottál.
+@d7ba3549 VÉGE
+@dce19e8c Az Árak Kora - 606
+@bf8c516f A Parázs Kora - 88
+@11a0efd1 A Fagy Kora - 1650
+@32a41f5d Át a Visszhangon
+@0e712989 (itt vagy)
+@26b0c3e5 Mellékküldetések
+@1bd58dec Még nincs. Beszélgess!
+@c56efe78 {} (kész)
+
+# src/game/battle.rs
+@1fd1efbd Ha egy hős csíkja megtelt, válassz parancsot!
+@b0ad77f7 Zuhanás
+@72c4167e Fullánk
+@e8c97040 Héjvédelem
+@f55863c3 Nyelvcsapás
+@d27e14be Tüskerobbanás
+@a6ca940c Sós átok
+@e82b40fc Csalifény
+@51116174 Zúzás
+@3753b764 Méregharapás
+@67bc8da6 Korallgyógyír
+@9f79f94f Korallcsapás
+@07e3b813 Sötét ár
+@074f7b7f Üres kongás
+@e596d455 Fullasztás
+@8ba9331d Támadás
+@51e3eadb Torokzúzás
+@713dc5cb Visszanövés
+@a6964abe Tátogás
+@35001c2d Árhullám
+@e9f55d56 Mélységi üvöltés
+@4dea6e5c Szorítás
+@1114dd66 Csípés
+@36347c9f Kristálygyógyír
+@2647c7a7 Szilánkeső
+@94e6b6db Üvegharapás
+@e59cf402 Fénytelen
+@97c5eb67 Hideg lámpás
+@441f2636 Az őr gyásza
+@a0704100 Lobbanás
+@28357253 Vonyítás
+@c7898c27 Hamuagyar
+@6c3b7a34 Magmaköpés
+@7b5c6bef Keményedés
+@4f7bcffc Obszidiánzúzás
+@1b6bd184 Tűzdobás
+@76d2b373 Fogócsípés
+@a8f72480 Izzó zuhanás
+@3cd347a2 Hamuátok
+@749cb68d Újragyújtás
+@2534fcfe Parázsdöh
+@0f5bd243 Hamupöröly
+@f69f41b5 Kitörés
+@cf07a290 Kürtőgyújtás
+@52d7bda8 Hőgyűjtés
+@353c53e8 Lávahullám
+@98eba605 Olvadt tekercs
+@d1b88e5c Tűzokádás
+@33375bf5 Fagyharapás
+@86cb074a Hideg fény
+@b9dc5be8 Szarvdöfés
+@aa5ab36f Fogaskerék-zápor
+@861c502a Dugattyúütés
+@f9dd05aa Hófúvás
+@b1f0a1eb Újrafagyás
+@2975726f Gleccsercsapás
+@168f2e67 Jégdobás
+@b90dc920 Fagyátok
+@fba87e2a Lavina
+@c1a51162 Gőzkürtő
+@8678ec25 Túlhevülés
+@f98241fa Fagyágyú
+@678728cf Dugattyúzúzás
+@ce5b01fa Fagysugár
+@30430168 Dugattyúököl
+@7415cc33 Elhalványulás
+@2f8fdf28 Árnykarom
+@e279b156 Védőállás
+@5e704178 Visszhangvágás
+@25ab87b4 Csillaghullás
+@c95ec81a Pillanatfalás
+@53dd3424 Gyászdal
+@dfd7cd97 Harangok kórusa
+@fbd1e545 Néma kongás
+@eaef8188 Felfejtés
+@3735643a Üres lámpás
+@0e3c6075 Törlés
+@f2b8c218 Nyúlás
+@0b647182 Sötétgyűjtés
+@345a51db A Semmi Árja
+@552b1964 Markolás
+@ea87109e Rántás
+@bb6fb86f Gorrak szélesre tárja torkát...!
+@7b7d7cd9 Pyraxis magába szívja a vulkán hőjét...!
+@247f4b5e Felsikolt a Kolosszus kazánja...!
+@4f8ef4a5 Az Üres Ár visszahúzódik, mint egy hullám...!
+@5d992b41 Kábulat
+@d3e4a64f Erő fel
+@dd2f6010 Gyorsítás
+@a53718f2 {} MP
+@14c88e9c Gyógyult
+@7fa5ff5c Teli
+@bc3e60d1 Méreg
+@7dddc1e5 Gorraknak új karma nő!
+@9ac114a3 Fagyott
+@c12c6bda Elvesztett idő
+@b8da3ab8 Égés
+@af54d17d Felfejtve
+@f8518708 A csapat áldásai felfeslenek!
+@b139a37b Sötét kéz nyúl ki az árból!
+@f885486c Egy magmakürtő újra fellobban!
+@ffd2cf7b Vérzés
+@c0d3a123 A lámpás hideg fénye minden áldást elnyel!
+@7ce7fed4 Vesper megkongatja lámpását... a Kórus felel!
+@cf71b0f9 Mellé
+@ccf948d8 Gyenge!
+@047eccb7 Ellenáll
+@b9ca97a2 Győzelem!  {} XP   {} Márka
+@844a7ebc Várj, amíg egy hős IDŐ-csíkja megtelik...
+@a968a4a0 Támadás: üss meg egy ellenséget
+@8288b2a3 Technika: MP-be kerülő képesség
+@f6e4a312 Tárgy: gyógyít vagy segít
+@c9d290ce Menekülés a harcból
+@a5978cb8 Következő hős
+@385e46de Ezt a célpontot!
+@ba1c5c94 Használ
+@ae1cc414 Még nincs megtanult technika.
+@9b35c6bc Nincs tárgy.
+@df014c78 Megléptél!
+@a6d53f1f  HP
+@22befb24 IDŐ
+@24254d91 Technika
+@1f648006 Tárgy
+@600e3021 Futás
+@eb64c2d0 B:köv.
+@18923d26 X:köv.
+@76084774 Minden ellenség
+@df7dcd9a Minden társ
+@33d1948e {}/{}
+@793c83b5 GYŐZELEM
+@5ae235e7 Lv
+@204a9d0d Győzelem!  420 XP   380 Márka
+@ef8dbc4d Találtál: Megatonik!
+@6dd5b625 Wren elérte a 21. szintet!
+@435125df Sela megtanulta: Undina Kegye!
+
+# src/game/party.rs
+@674fe636 Szintlépés: {}, {}. szint!
+@d0d3a155 {} új technikája: {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Beszélj Odile nagyival a világítótoronyban.
+@f5c93355 Menj le a Sziklaúton Saltmere-be, és keresd meg Izzyt az ünnepen.
+@6ac99112 Szólj Pell polgármesternek, hogy Izzy kész kiemelni a Harangot.
+@77d3eed4 Kövesd Selát Old Mere halászfalujába.
+@a9623f9d Látogasd meg Thessaly vént Old Mere nyugati részén, a nagy házban.
+@efa8a887 Kutasd át a Hínárerdőt Old Mere-től keletre, Izzy nyomát keresve.
+@34b57d74 Kövesd a letaposott ösvényt keletre, a Zátonybarlangokba, és mentsd meg Izzyt.
+@a51e5fdd Haladj tovább a Zátonybarlangokon át a Harangszentélyig.
+@ff459fa4 Állítsd meg a Vízbefúltakat a Szentély nagytermében, mielőtt felhasználják a Harangot.
+@816c84ae Kövesd a Harang hangját.
+@b74c8ebe 1. fejezet: Az Elsüllyedt Harang
+@7a8d6ed9 Keresd meg a keleti falut, ahol a füst száll.
+@63fa2f53 Beszélj Kael Kovácsanyával Cinderfall kohócsarnokában.
+@02844698 Indulj Cinderfallból az északi úton a Hamupusztára.
+@cee78f0f Ereszkedj le a Kohómélységen át, a Pusztától keletre, a Tégelyig, és szerezd meg a Szívtüzet.
+@cb079a59 Beszélj Kaellel a Tégelyben.
+@3ee4df5b 2. fejezet: A Parázsharang
+@6e211e2f Kövesd a füstöt keletre a befagyott öblön át.
+@4cb7cc0f Keresd meg, ki tartja üzemben Rimehaven kazánjait. Próbáld a laborban.
+@c08480df Kelj át a Gleccserhágón, keletre a Fagyott Part mentén.
+@20d88a92 Keresd a Harangszívet az Óramű-csarnokban, a Gleccserhágón túl.
+@d02bd77d Mássz fel Rimehaven Harangtornyába, és tartsd távol a Zúzmarakolosszust a Harangtól.
+@00a5a373 Figyeld a befagyott öblöt.
+@d1ffb97f 3. fejezet: A Fagyharang
+@3fec3683 Kelj át az Üresség Tengerén, és találj továbbvezető utat.
+@cfce3bf4 Felelj a hívásra a Visszhangtermek szívében álló nagyteremből.
+@56067ff4 Mássz fel az Üresség Tornyába, a Visszhangtermektől északra, a Hajnalharangig. Keresd meg Vespert.
+@f337d5ea Az ár csendes. A történeted véget ért.
+@80c2024e 4. fejezet: Az Üres Ár
+@0bd0c4c5 Hilde lánya, Sigrun bement az Üvegbarlangba, Cinderfalltól délkeletre. Keresd meg.
+@45dcf23a Sigrun biztonságban van. Szólj Hildének Cinderfallban.
+@ecbf8f84 Sigrun otthon van az anyjával.
+@94335cd3 A kovács lánya
+@727d4990 Vidd Gerta anyó vaskulcsát a befagyott öböl világítótornyához, és nézd meg, mi őrzi a lámpát.
+@560c79cc A régi lámpa újra ég a befagyott öböl felett.
+@e14f41f2 A toronyőr lámpája
+@c4f86e1c Az Üresség Partjának minden visszhangja hazatért.
+@8fab1611 Az Üresség Partjának visszhangjai elvesztették önmaguk egy részét. Az Emlékkert elveszett pillanatokat őriz. ({}/3 visszaadva)
+@72031537 Az Üresség Partjának visszhangjai elvesztették önmaguk egy részét. Talán a pillanatok valahová a közelbe sodródtak. ({}/3 visszaadva)
+@96625cfe Elveszett pillanatok
+@31fd5d61 Valami ősi és éhes mocorog az Emlékkert túlsó végén.
+@91096c34 Az Üresség emléke a Torokról eltűnt.
+@415ef4d5 A Torok Visszhangja
+
+# src/game/hints.rs
+@96d3996f Beszéd
+@538b10e9 Nyitás
+@6ae989b7 Pihenés
+@b1d12b48 Vizsgálat
+@f9bd04e7 Shift
+@1ec4e792 Tartsd lenyomva séta közben a futáshoz
+@be5aff4a Pad
+@267e0f90 Told tovább kifelé a futáshoz
+@f62956df Menü - Napló: a következő cél
+
+# src/game/unlock.rs
+@213e90fa Újra
+@2c3d6fce Most nem
+@9c799975 Feloldás
+@a3235014 Vásárlás visszaállítása
+@c6364c4f A vásárlásod még fizetésre vár.
+@921afd3e Vásárlások ellenőrzése...
+@fd18b61b Köszönjük!
+@99db4274 A 2., 3. és 4. fejezet feloldva.
+@782592f1 Az ár továbbvisz...
+@e8798d2e A KALAND FOLYTATÓDIK
+@f32a4d46 Az 1. fejezet ingyenes volt. Egyetlen vásárlás feloldja a történet többi részét:
+@b912d1d6 Egyszeri vásárlás. Nincs reklám, nincs előfizetés.
+@6a231aeb A mentéseid megmaradnak.
+@9ec41963 A teljes játék feloldása  {}
+@41dabba7 A teljes játék feloldása
+@a089e184 A Google Play nem érhető el. A feloldáshoz telepítsd a játékot a Google Playről.
+@f2b752ab Függő vásárlás: a fejezetek feloldódnak, amint a fizetés teljesül.
+@ca358793 Csatlakozás a Google Playhez...
+
+# src/engine/input.rs
+@b663d53b Kereszt
+@812746a9 Kör
+@e58886a5 Háromszög
+@3537541c a nyílbillentyűk (vagy WASD)
+@cb59251a a bal oldali pad
+@c2ee967a a D-pad vagy a bal kar
+@cd57e528 Futáshoz tartsd lenyomva a Shiftet séta közben.
+@8f94bd53 Futáshoz told kijjebb a padot.
+@990e2608 Futáshoz tartsd lenyomva séta közben: {}.
+@6b12ec1f C (vagy Tab)
+@9b7d8c35 a menügomb (jobb felül)
+@e866661b {} (vagy Start)
+@f05a5f01 Z (vagy Enter)
+
+# src/app.rs
+@a41f39fd A harangok hangolása...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Vásárlás megszakítva.
+@5ee009fa A Google Play most nem érhető el.
+@2cfbf7aa Az áruház még nem áll készen. Próbáld újra egy kicsit később.
+@9a73db9b Nyelv

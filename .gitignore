@@ -1,0 +1,10 @@
+/target
+.DS_Store
+*.jks
+*.keystore
+*.p12
+*.pem
+*.pfx
+.env
+.env.*
+local.properties

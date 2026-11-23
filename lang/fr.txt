@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Certains disent que le temps est un fleuve.
+@c0d5a4de À Saltmere, on sait que c'est faux.
+@c5e31bf1 Le temps est une marée. Il monte. Il descend.
+@97cf0006 Et parfois, il ramène quelque chose des profondeurs.
+@263a0589 An 1206
+@a1e17479 L'Ère des Lanternes
+@ed9ce6aa Odile
+@dbb76984 Wren ! Debout, debout ! Toute la ville est au port depuis l'aube.
+@13e9e467 C'est aujourd'hui qu'on sort la vieille cloche de la baie. Six cents ans qu'elle dort là-dessous.
+@d8399ebe Et si tu veux mon avis, elle n'était pas pressée de se réveiller.
+@f1fd9d5f Wren
+@c88371eb Tu ne viens pas, Mamie ?
+@0be7d43f Il faut bien que quelqu'un garde la lampe. Le brouillard arrive ce soir. Je le sens dans mes genoux.
+@2934ee73 Prends ta gaffe. Les mouettes de la route de la falaise sont teigneuses comme des percepteurs, cette saison.
+@ab0dd12e Et Wren...
+@043a4016 Si cette cloche sonne, tu rentres tout droit à la maison. Promets-le-moi.
+@859ec4c1 ... Pourquoi une cloche au fond de la mer sonnerait-elle ?
+@e25e86d5 Superstition de vieille gardienne. Fais plaisir à ta mamie. Allez, file, avant qu'Izzy Marrow ne la remonte sans toi.
+@3dd92165 Izzy est revenue ?
+@537aff29 Revenue de la capitale, la tête pleine d'engrenages et avec une machine grosse comme une baleine. Va donc voir.
+@8567fdca Phare de Saltmere
+@36eb58d8 An 1206 - L'Ère des Lanternes
+@3a9477a5 Astuce : déplacez-vous avec {MOVE}. {RUN}
+@3a3c76b4 Astuce : face à une personne, un coffre ou un panneau, appuyez sur {OK} pour parler, ouvrir ou regarder. {B} pour revenir.
+@844b18f1 Astuce : {MENU} ouvre le menu : objets, techs, équipement et sauvegarde. Le Journal indique toujours où aller.
+@0176ee49 Attention aux mouettes. Et rentre si la cloche sonne, tu m'entends ?
+@1cdf2580 Tu vois la petite flamme bleue près de la porte ? C'est une lanterne de sauvegarde. Un vieil artisanat façonne-marée.
+@4b4485ef Touche-la et la marée se souviendra de toi. Ma mère ne jurait que par elles. Ça requinque, en plus.
+@63748724 Astuce : face à une lanterne de sauvegarde, appuyez sur {A} pour vous reposer et noter votre voyage. Sauvegardez souvent !
+@755d20f2 Des registres de gardiens, des décennies entières. L'un d'eux est ouvert :
+@23e84de0 « An 1180. Lueurs étranges sur la baie. La Cloche entendue sonner sous l'eau. Troisième fois cette décennie. »
+@5c9cecc4 « Les anciens disent qu'elle sonne quand le temps s'amincit. »
+@f01b780b L'escalier de la salle de la lampe. Mamie n'aime pas qu'on monte quand elle taille la mèche.
+@26b29c8a Ton lit. Encore tiède. Tentant.
+@7cf8e96b Une caisse d'huile à lampe et de mèches de rechange.
+@94ccbe3d De l'eau de pluie. Mamie jure que le thé est meilleur avec.
+@a0fdff90 PHARE DE SALTMERE. Lampe allumée, navires entiers. -- Gardiens Halloway, depuis 1101
+@f6a38631 Route de la falaise
+@6a9a58ca Les monstres rôdent à découvert. Touchez-en un et le combat commence là où vous êtes.
+@e2b1aec5 Libre à vous de les éviter, mais un peu d'expérience n'a jamais fait de mal à un gardien de phare.
+@f3cc27f6 Astuce : blessé ? Utilisez un Tonique depuis le menu ({MENU}), ou reposez-vous à une lanterne de sauvegarde ou à l'auberge.
+@4113cc22 Saltmere
+@5251b4f2 Fête du Renflouage
+@1bb5b73b Izzy
+@8ae820ea Va dire au maire qu'on est prêts. Il répète son discours depuis l'aube. Même les mouettes sont parties.
+@845c8c62 Et fais des provisions au marché si tu veux. Je ne garantis pas que ça n'explosera pas.
+@6cccab35 Wren Halloway ! Mamie Odile t'a enfin laissé quitter ton rocher ?
+@1531ed4c Izzy ! C'est donc toi qui remontes la cloche ?
+@65f4fe0a La remonter, la cataloguer, et si le maire cligne des yeux, en garder un petit bout. Droit d'épave, Wren. C'est presque de la poésie.
+@adbc1350 Deux ans à l'École des ingénieurs et ils refusaient toujours que je touche aux grandes grues. Alors j'ai construit la mienne.
+@770c6ead Oh ! Regarde ça. Nos plongeurs l'ont trouvée coincée dans la couronne de la cloche.
+@cf3e8db1 Izzy brandit une boussole de laiton gravée de vagues. Son aiguille tremble, puis tourne lentement.
+@75b112ef Elle n'indique pas le nord. Elle n'indique rien que je puisse mesurer. Elle tourne chaque fois que la marée change.
+@4b66be02 Mamie dit que la cloche sonne quand « le temps s'amincit ».
+@6fb545f7 Ta mamie dit aussi que les mouettes sont des percepteurs. ... Remarque, elle n'a pas tort là-dessus.
+@4411c6fa Bref ! Dis au maire qu'on est prêts quand il veut. La meilleure vue, c'est ici, à la rambarde.
+@a1be38e2 Maire Pell
+@d275bba5 Jeune Halloway ! Mlle Marrow est-elle prête ? Commençons-nous le Renflouage ?
+@f3b32ab5 Prenez votre temps, prenez votre temps. L'Histoire attendra. Sans doute.
+@f087b726 Ah, le petit-fils de la gardienne ! Nous commencerons dès que Mlle Marrow dira que sa machine est prête. Allez donc le lui demander, voulez-vous ?
+@3705c85d Dunmore
+@bf12694b Patron ? Izzy est au treuil. Ne touchez à rien qui siffle. Ou qui fait tic-tac. Ou qui brille.
+@695b61f5 Marchand
+@e3caf00b Toniques pour la fête ! Rien de tel qu'un bon tonique contre les coups de soleil.
+@fdad8130 Forgeron
+@c1047da6 Lames, manteaux, talismans. Une gaffe de gardien n'arrêtera pas tout, là dehors.
+@68da0e9d Tobin
+@a8e5d9be Wren ! C'est vrai que la cloche est hantée ? Si tu l'entends sonner, tu es envoyé au fond de la mer !
+@c173d986 Mira
+@92f496f9 Tobin ment. Si tu entends la cloche sonner, tu es envoyé au DÉBUT de la mer. C'est bien pire.
+@b1be3784 Marta
+@45970adf Belle journée pour ça ! Mais les mouettes sont bizarres. Elles sont toutes parties dans les terres ce matin.
+@f83326df Vieux Fen
+@5becb963 Mon grand-père disait que les Façonne-marées avaient fait cette cloche pour retenir la mer.
+@cc2b99f8 Retenir la mer ! Ha. Personne ne retient la mer, petit. On apprend juste où se tenir.
+@d18e660e Garde
+@b2b85fc8 La fête, c'est sur la jetée. Attention aux câbles. La machine de la ferrailleuse est plus tendue qu'une corde de violon.
+@3081c4e9 Marin
+@68b759b3 Cette cloche sonne dans mes rêves toute la semaine. Dong. Dong. Ma femme dit que je parle en dormant maintenant.
+@8e14d220 Pêcheur
+@751c1730 Six cents ans sous l'eau et pas une bernache dessus. C'est pas naturel, moi je dis. Et les poissons ne mordent plus.
+@dd157d6e Citadin
+@1d06fe62 J'ai attendu ça toute ma vie ! Enfin. Depuis mardi. C'est là que j'en ai entendu parler.
+@fb51e124 Citadine
+@d6e302cd On dit que les Façonne-marées pouvaient plier la marée elle-même. Moi, je me contenterais de plier mon loyer.
+@eba1b973 C'est fermé à clé. Tout le monde est au port.
+@17080147 RENFLOUAGE MARROW & CIE -- « Si ça a coulé, on le trouvera. » La porte est verrouillée.
+@7244f573 Le puits de la ville. Quelqu'un y a jeté une pièce de fête pour la chance.
+@717ab9fa Aubergiste
+@64f8f46b Bienvenue à La Mouette et l'Ancre ! Un lit coûte 10 marques. Vous vous reposez un peu ?
+@11032977 Revenez quand vous voulez, mon petit.
+@f1286b0c Maître Kell
+@bcc9f48d La petite Marrow a gréé ce treuil avec des pistons à vapeur. À vapeur ! De mon temps, on halait à la force du dos et on se plaignait en gentlemen.
+@ae98e661 Client
+@e8ffc930 Si la cloche est maudite, je reste ici jusqu'à ce que ce soit fini. Par simple précaution. Un autre cidre, s'il vous plaît.
+@84c68478 ... ugh. Izzy... ?
+@9b6c83b9 L'Écho s'est ouvert... et la marée a rendu un garçon.
+@b0be874b La prophétie parlait d'« une lumière venue des profondeurs ». Vous êtes... surtout mouillé.
+@55e72df9 Où suis-je ? Où est le port ? Où est Izzy ?
+@e1897cde Sela
+@cba5e3bc Doucement. Je suis Sela, gardienne de ce temple, prêtresse de l'Ordre des Marées.
+@dfd5c455 Vous êtes tombé de l'Écho de la Cloche, la lumière d'eau qui s'ouvre quand la grande Cloche chante.
+@b7ede430 La cloche... Elle a sonné. Izzy a été aspirée, et j'ai sauté derrière elle.
+@ddfa81f9 La Cloche des Heures ? Les Façonne-marées la suspendent ce soir au Sanctuaire, sur le Roc de la Gueule.
+@6dfe8945 Sa voix doit tenir la Marée du Néant à distance. Pour une ère entière, dit-on.
+@abfb5796 La suspendre ? Mais cette cloche est au fond de la baie depuis six cents ans.
+@9309ca75 ... Six cents ans. Vous parlez de la Cloche comme d'une chose déjà perdue.
+@77b4df06 Alors vous ne venez pas d'un « où ». Vous venez d'un « quand ».
+@7d551a5c An 606
+@4d47a075 L'Ère des Marées
+@d0393aad Izzy avait une boussole. Elle a brillé juste avant que la cloche sonne.
+@79539c98 Si elle est tombée dans l'Écho avec vous, la marée a pu la déposer n'importe où sur cette côte.
+@db171a41 Les pêcheurs d'Old Mere voient tout ce qui s'échoue. Venez. Je vous y conduis.
+@22540e41 Astuce : Sela maîtrise la magie des Marées. Quand les jauges de deux héros sont pleines, ils peuvent lancer une Tech double.
+@a2063f8e Bois-Varech. Personne n'y entre sans bonne raison. Demandons d'abord à Old Mere.
+@102dd10d La marée recouvre l'entrée de la grotte. Il y a peut-être un autre passage par Bois-Varech.
+@061fb7b1 Old Mere
+@8a8b0722 Un village de pêcheurs
+@98fd6e5d Prêtresse Sela ! Loués soient les flots, vous voilà !
+@63765cc4 Une drôle de fille s'est échouée sur le récif à l'aube. Pantalon bizarre, yeux de verre sur le front, à crier qu'elle a un « droit d'épave ».
+@cc18382a Izzy ! Où est-elle ?
+@5affcbfb Les Noyés l'ont emmenée. Des gens en robe avec des masques d'os. Ils l'ont traînée vers l'est, par Bois-Varech, jusqu'aux Grottes du récif.
+@05389a8c Les Noyés... La secte de Frère Hask. Ils vénèrent la Marée du Néant, la faim tapie sous le temps.
+@18cffa8d S'ils l'ont prise, c'est qu'ils veulent quelque chose qu'elle porte.
+@dc4e62e6 La boussole.
+@e51c4024 L'Ancienne Thessaly en sait peut-être plus. C'est la grande maison à l'ouest.
+@2cb49422 Et le marché peut nous équiper. Bois-Varech n'est pas un endroit pour des habits de fête.
+@ca1998bf À l'est par Bois-Varech, puis les Grottes du récif. Les Noyés y nichent depuis que la lune est devenue rouge.
+@dcdcfae3 Villageois
+@419498d5 Les Façonne-marées partent ce soir pour le Roc de la Gueule suspendre la Cloche. Toute ma famille va regarder depuis les falaises.
+@41385add Tisserande
+@796aae8c Drôle d'époque. La marée est montée deux fois ce matin. Deux fois ! Et elle vous a amené, apparemment.
+@ba477146 Pip
+@a1161e82 Tu viens du ciel ? Maman dit que seuls les gens du ciel ont des chaussures comme ça.
+@2e275c03 Acolyte Nev
+@43b19184 Sœur Sela ! Vous amenez un invité. Et il est... trempé. Touché par l'Écho ?
+@e44accb9 Prenez garde à Bois-Varech. Les feux follets y attirent les voyageurs hors du sentier avec leurs petites lueurs.
+@eb32d35f Vieux Corrin
+@3d4ad169 Gorrak ? Bah. Une fable pour éloigner les enfants du Roc de la Gueule. Une bête grosse comme une colline, sous la mer ? Balivernes.
+@49c2e7d1 Négociant
+@9357e1a2 Galettes de varech, baumes, eau de lune. Tout frais des mares !
+@77fb91f8 Forgeron de corail
+@7ccfc2cf Des lames de corail poussées dans les hauts-fonds chauds. Plus légères que le fer, deux fois plus méchantes.
+@895c62a2 Une porte de roseaux tressés. À l'intérieur, quelqu'un chante pour un bébé.
+@d0d1b656 Un puits de pierre sculpté de vagues. Dans des siècles, il sera toujours là. Vous y avez déjà puisé de l'eau.
+@c90cd49f Des rouleaux de cartes des marées, des étoiles, et un intitulé « Cloches : cinq ères, cinq voix ».
+@e957afda Thessaly
+@9c85898a Eh bien. Un garçon de demain, debout chez moi, qui dégouline sur mon plancher. Assieds-toi, assieds-toi.
+@ffb747de Je suis Thessaly Marrow, l'ancienne d'Old Mere. Sela m'a dit ce que tu es. Je la crois. J'ai vu des marées plus étranges.
+@55b244e9 ... Marrow ? Mon amie s'appelle Izzy Marrow.
+@d5bcd617 Vraiment ! Alors elle a intérêt à être maligne et têtue, ou ce n'est pas une Marrow de ma lignée.
+@ed8dbae7 Écoute bien. Sous toute chose s'étend la Marée du Néant, une faim qui dévore les instants entre les instants.
+@a34cdcc7 Les Façonne-marées ont forgé la Cloche des Heures pour la repousser par son chant. Chaque coup l'enfonce pour une génération.
+@b034dfc9 Les Noyés préféreraient la nourrir. Et ils servent une bête nommée Gorrak, la Gueule, qui dort sous le Roc de la Gueule.
+@40ccff33 S'ils ont la boussole de ton amie, je crains que ce soit une clé façonne-marée. Les clés ouvrent des choses. Certaines doivent rester fermées.
+@7c4398b2 Prends ceci. Et repose-toi ici quand tu veux. C'est gratuit pour la famille de la famille.
+@427f6e8f Tu veux te reposer un peu ?
+@1b273cf8 Alors fais vite. La marée n'attend personne.
+@4758e7ec Bois-Varech
+@20a7e65a Une clé à molette en laiton à moitié enfouie dans la mousse. Le manche porte les initiales I.M.
+@93e90382 C'est celle d'Izzy. Elle n'abandonnerait jamais ses outils. Pas de son plein gré.
+@d9cc7719 Le sentier piétiné continue vers l'est. Beaucoup de pas, tous pressés. Nous approchons.
+@8edcb665 Grottes du récif
+@678e3a4a Mmf ! Mmmf mmf ! (Traduction : sortez-moi de LÀ !)
+@4bf35238 Hask
+@ea86cc7f ... et quand l'Écho s'est ouvert, le Néant nous a envoyé un présent. Une clé venue du futur englouti.
+@37c1b963 C'est une BOUSSOLE. Et elle est À MOI. Droit d'épave !
+@e5f97c35 Tes droits se sont noyés avec ton siècle, petite.
+@b90f3dee Izzy !
+@03b5961d Wren ?! Toi aussi tu es tombé ? ... Et c'est qui, la dame qui brille ?
+@af59fe10 Frère Hask. L'Ordre t'a chassé pour avoir livré un homme au bassin du temple.
+@2aefce51 J'ai nourri la Marée, prêtresse. Comme toute chose sera nourrie, à la fin.
+@7d224a17 Ce soir, les Façonne-marées suspendent leur précieuse Cloche. Ils croient que sa voix retiendra la Marée du Néant à jamais.
+@7c5432d4 Insensés. Un mur n'apprend à la faim que la patience.
+@99145dce Gorrak remue sous le Roc de la Gueule, et cette petite clé va le réveiller pour de bon. Mais d'abord...
+@df532ccc Vous avez fait un si long chemin pour vous noyer.
+@e120e573 Hhh... Forts. Plus forts que l'Ordre ne le mérite...
+@1fab3209 Peu importe. La clé est à moi. Et la Gueule a FAIM !
+@06b9d671 Hask et ses acolytes plongent dans l'eau noire et disparaissent.
+@a68761df Quelque part à l'est, la pierre grince contre la pierre. Un passage s'est ouvert.
+@ac58a81c Wren ! Tu es vraiment venu me chercher. À travers un trou dans le TEMPS.
+@855593b8 Mamie m'a fait promettre de rentrer si la cloche sonnait. Je pouvais pas vraiment rentrer sans toi.
+@4b89ecdc C'est mignon. Idiot, mais mignon.
+@8fbe3bdf Il a pris ma boussole. C'est à cause d'elle qu'on a été aspirés ici. C'est notre billet de retour. J'en parierais mon treuil.
+@57d445f5 Hask s'enfuit vers le Roc de la Gueule, au Sanctuaire de la Cloche. Ces grottes y mènent sous la mer.
+@e29d2341 Attends. Si Gorrak brise la cloche avant qu'elle soit suspendue...
+@aa55574e ... alors elle coule. Et elle reste au fond de la baie six cents ans, jusqu'à ce qu'une ingénieure très douée la remonte.
+@0777ead4 Oh. Oh, ça, c'est pas bon.
+@26256c20 Alors arrêtons-le. Je suis Sela, de l'Ordre des Marées.
+@af495237 Izzy Marrow. Ingénieure, renfloueuse, otage récemment. Enchantée.
+@aa1a888b Astuce : Chute-grappin, Marée-phare et Jet de vapeur sont des Techs doubles. Apprenez les bonnes techs simples et elles apparaîtront dans le menu Techs.
+@ccd1f89f Sanctuaire de la Cloche
+@08e51bbd Roc de la Gueule
+@072dafff Maître Orin
+@697f9faf Laissez-moi vous soigner encore une fois. C'est tout ce que ces vieilles mains savent encore faire.
+@fa78ae4d Les PV et PM du groupe sont restaurés.
+@cc81ffdb Voyageurs... prudence. Les Noyés sont remontés par les tunnels marins.
+@efb22b37 La Cloche est suspendue, mais pas encore consacrée. Non bénie, sa voix est creuse. Elle peut être... détournée.
+@3f63aa94 Mes frères ont fui quand l'eau s'est mise à bouillir. Je suis Orin, dernier Façonne-marée du Sanctuaire.
+@bdda4cb9 Vous avez FABRIQUÉ la cloche ? La fonte, l'alliage, les chambres de résonance... J'ai tellement de questions.
+@8e6814f3 Posez-les quand nous aurons survécu. Venez, que je soigne vos blessures.
+@f185d6b2 Entends-moi, ô Néant ! La Cloche des Heures pend, non bénie. Sa voix est aussi vide que toi !
+@a8c40de0 Hask ! Arrête !
+@cadbbfff Trop tard, gamin à la lanterne. Écoute...
+@c2cfb28c LÈVE-TOI, Gueule des abysses ! Lève-toi et FESTOIE !
+@c3363817 Oui... OUI ! Prends la Cloche ! Prends le... attends... non, pas MOI...
+@5de59318 Il vient de... le manger ?
+@21318b0e Gorrak dévore tout. Ensuite, il prendra la Cloche, à moins qu'on l'arrête ici !
+@a19912b5 Gorrak se débat dans son agonie et s'écrase contre la charpente de la cloche...
+@35ff150f Non... la Cloche !
+@6c500b0f Elle coule...
+@727d2840 Dans la baie. Pile là où on l'a trouvée.
+@bebb95fa Alors on n'a rien changé. On a juste regardé ça arriver.
+@b6763a05 Écoutez. Vous l'entendez ? Sa voix... qui sonne encore, sous l'eau.
+@816e7c3f Quelque chose brille sur les pierres mouillées, là où se tenait Hask.
+@139bfa65 Ma boussole ! Elle tourne comme une folle !
+@bbae0c0f L'Écho s'ouvre. La dernière voix de la Cloche. Elle vous ramènera chez vous.
+@9b1349d9 Viens avec nous, Sela. Les Noyés sont toujours là, et tu as vu ce que...
+@69c2b291 Ma place est ici, avec l'Ordre, avec...
+@b019a960 ... Il m'emporte aussi !
+@658e3d6c La marée descend...
+@e356fd82 An 1206 ?
+@742cbf75 On est revenus. C'est le port. Je reconnaîtrais cette jetée n'importe où.
+@f7b8f4ee Alors où est le reste ? Où est la ville ?
+@4151ebc9 L'eau a tout recouvert...
+@5ca277cf La cloche. Elle n'a jamais sonné sur Saltmere, pas une fois. Six cents ans sans elle, et la marée a simplement... monté.
+@c6b80243 Le phare. La lampe de Mamie... elle est éteinte.
+@d684a8b7 Mamie...
+@7676695e Wren. La Cloche des Heures n'était pas la seule.
+@a9cc6ab4 Les Façonne-marées ont forgé cinq Cloches, pour cinq ères. Si l'une s'est tue, les autres sonnent peut-être encore. Quelque part. Quelque quand.
+@c06a7c4a L'aiguille de la boussole bouge. Elle pointe... vers le bas ? Non...
+@3d068484 En arrière.
+@a76d1792 Alors c'est là qu'on va.
+@3dc2f4a5 CHAPITRE 1
+@361cb82c La Cloche engloutie  -  terminé
+@eecd6fae Vous pouvez noter votre voyage avant que la marée ne vous emporte.
+@42f3ffe6 Le chapitre 2 vous attend. Si vous avez sauvegardé, choisissez Continuer sur l'écran titre pour reprendre l'histoire ici même.
+@3ac2efec CHAPITRE 2
+@73d08070 La Cloche de braise
+@2cad52b7 La boussole pointe vers le passé. Plus loin qu'aucun d'eux ne l'a jamais imaginé.
+@8e65571d Splendide ! À vos places, tout le monde !
+@ac8b3de0 Citoyens de Saltmere ! Il y a six siècles, la Cloche engloutie sombrait sous ces mêmes eaux.
+@0b49bc94 Aujourd'hui, grâce à Renflouage Marrow & Cie, elle rentre au port !
+@5766a2a7 OK, OK, le treuil chauffe ! Tout le monde s'écarte des câbles !
+@77f0220c Ooooooh !
+@de4f9c7a Ha ! Regardez-la ! Pas une trace de rouille. Dunmore, bloque le frein et...
+@19e24a11 ... Tiens. La boussole. Elle brille.
+@7014dea0 Est-ce que... est-ce qu'elle vient de sonner ? Toute seule ?
+@65ef0ef3 Izzy ! Écarte-toi du bord !
+@71051e5f Je peux pas ! Elle attire la boussole ! Elle M'ATTIRE !
+@1b1ea10e IZZY !
+
+# src/content/story/ch2.rs
+@cc370902 Aïe. Aïe. J'ai du sable là où le sable n'a rien à faire. Du sable noir. Pourquoi le sable est noir ?
+@914f9266 Et chaud. Le sol est chaud, Izzy.
+@05f82346 Regardez le ciel. Ce ne sont pas des nuages. C'est de la fumée.
+@6151ffe1 La boussole a cessé de tourner. Elle pointe... vers la montagne. Et elle bourdonne. Une boussole, ça bourdonne ?
+@1db03a34 An 88
+@ff1f3ed0 L'Ère des Braises
+@a522a643 Quatre-vingt-huit. Les plus vieux rouleaux de l'Ordre des Marées remontent à peine jusque-là. C'est l'époque où les premières Cloches furent faites.
+@1801d3ca Alors quelque part sur cette île, quelqu'un en fabrique une.
+@b5a4e8ea Cinq Cloches. Cinq ères. Cinq murs contre la marée...
+@002c28fc Ne vous demandez-vous jamais ce qu'elles retiennent dehors ? Ou ce qu'elles retiennent dedans ?
+@a02d4e4c Qui est là ?
+@4de67434 Vesper
+@6be554f4 Rien qu'une auditrice. Tu portes un Écho, petit gardien. Je l'entends sonner en toi d'ici.
+@51ef8d7b Rentre chez toi. Quoi que tu croies pouvoir réparer ici, ce n'était pas à toi de le faire.
+@41e67f10 ... Bon, on refait le coup des inconnus inquiétants. Super. Vraiment ravie pour nous.
+@71549840 Sa lanterne n'a fait aucun bruit en sonnant. Je l'ai sentie dans mes dents.
+@099adbc1 Il y a de la fumée d'un village à l'est. Allons trouver des gens qui ne disparaissent pas.
+@e70f55d9 Emberhold
+@e3d9e1f4 An 88 - L'Ère des Braises
+@01fb2015 Astuce : les créatures de braise se moquent du feu mais détestent la marée. La magie des Marées de Sela vous sera précieuse ici.
+@a0e74f61 Cinderfall
+@c9d02449 Village du peuple des forges
+@65f1119a Regardez ces cheminées. Chaque maison ici est une forge. Je crois que je suis amoureuse.
+@a3d1696f Ils regardent tous la grande halle en haut de la rue.
+@f251f575 Garde de la forge
+@8714ea2e La route des Terres cendrées est fermée. Depuis que la femme grise est venue, les molosses là-bas sont devenus fous.
+@66cb1bfb Si vous avez affaire à la montagne, parlez d'abord à la Mère-Forge.
+@de1e4049 La Mère-Forge vous envoie ? Alors allez, et que le feu vous garde. Attention aux molosses.
+@9fd480d0 Personne ne va au nord sans l'accord de la Mère-Forge.
+@731c8808 Brann
+@3e775980 Vous venez de la mer ? Maman dit que rien de bon ne vient de la mer. Sauf le poisson. Et vous, peut-être.
+@a3d6390a Vieil Âtre
+@15dafdcf Quatre-vingts hivers que j'entretiens les feux de ce village. Jamais vu la montagne en colère comme ça.
+@22ad6cef La Mère-Forge veut couler la Grande Cloche au Creuset. Certains disent que la montagne ne veut pas céder son cœur.
+@813ddd3f Forgeronne Dagny
+@32164e6c On a coulé notre première cloche au printemps dernier. Elle s'est fêlée. La Mère-Forge dit que celle-ci chantera mille ans.
+@fd75a0ec Forgeronne Ulla
+@53fe057d Une cloche pour repousser les ténèbres ? Moi, je veux juste qu'elle soit finie pour pouvoir dormir. Douze jours qu'on nourrit ce fourneau.
+@d558a5a3 La porte est chaude au toucher. À l'intérieur, quelqu'un martèle en rythme.
+@0daea41e Pas d'eau : le puits est plein de braises lentes et rougeoyantes. Les feux du village y sont allumés.
+@ab73eecf Sœur d'Ulla
+@9f6e137d Baumes pour les brûlures et potions contre la chaleur. Vous achetez ou vous transpirez ?
+@8f7ba624 Forgeron Torvi
+@f1adf760 Tranchants d'obsidienne, tissage ignifuge. Les modèles de la Mère-Forge en personne.
+@3f782193 Gardien de l'âtre
+@21c966a6 Vous reposer près de l'âtre ? Vingt marques et je garde les braises couvertes toute la nuit.
+@42e8b461 Comme vous voudrez.
+@20a1b00b Halle de la forge
+@cae07c2a Forgeron Halm
+@9b849208 Le grand moule est en bas, au Creuset, sous la montagne. On ne peut pas couler sans le Cœur-de-feu.
+@c25a9489 Une grande enclume, marquée par mille coups de marteau. Encore chaude.
+@ac9735b0 Kael
+@113dd3a4 Le Creuset est sous la montagne, au-delà des Terres cendrées et des Profondeurs de la Forge. Rapportez le Cœur-de-feu.
+@7940db2e Et reposez-vous ici avant de partir. Un bras fatigué frappe de travers.
+@7672f6b6 Alors allez. La montagne n'attendra pas.
+@ebdce637 Des étrangers. Dans ma halle. Qui portent... c'est un manteau à sept poches, ça ?
+@08628c5f Neuf. Deux sont secrètes.
+@aab3156d Ha ! Elle me plaît. Je suis Kael, Mère-Forge de Cinderfall. Parlez vite. Je suis occupée à sauver le monde.
+@8d53181a La Cloche. Vous coulez une Cloche pour retenir la Marée du Néant.
+@3f317819 ... Peu connaissent ce nom. Moins encore le disent tout haut. Qui vous envoie ?
+@24df5069 Personne, Mère-Forge. Nous venons des ères que votre Cloche protégera. L'une de ces Cloches est déjà tombée.
+@75f88634 ... Vous venez d'après.
+@59faaeb4 Saltmere. Dans mille deux cents ans. Une Cloche a coulé, et la mer a tout englouti.
+@2ec368ec Hm. Et moi qui croyais avoir une mauvaise semaine.
+@6c60395c Écoutez. Une Cloche, c'est du bronze, de l'étain et du sel marin, oui. Mais sa voix vient du Cœur-de-feu : la flamme vivante de la forge profonde, le Creuset.
+@378393f9 Il y a trois jours, une femme grise est descendue de la montagne. Depuis, le Creuset bouillonne, et les molosses des Terres chassent quiconque prend la route.
+@47266f81 Manteau gris, cheveux argentés, regard triste, lanterne qui sonne sans bruit ?
+@8652ceb7 ... Vous avez donc rencontré Vesper.
+@e1315455 Elle est venue dans ma halle. M'a demandé, très poliment, de ne pas finir la Cloche. A dit que le Néant n'était « que du repos ». Je l'ai jetée dehors. Puis la montagne s'est réveillée.
+@d3f8cd74 Mon peuple ne peut pas combattre ce qu'il y a là-dessous. Si vous êtes venus de si loin pour sauver une Cloche... sauvez celle-ci.
+@35f7f760 Nous vous rapporterons le Cœur-de-feu.
+@b69c5df4 Bien. La route du nord vous est ouverte. Et tenez, de ma propre forge.
+@27215bdd Reçu 3 Toniques+ et un Charme braise.
+@dae6045b Terres cendrées
+@1a90ac09 Ça, c'est pas un molosse. C'est le cauchemar d'un molosse.
+@de2479c3 Des braises pour yeux... On l'a nourri de quelque chose. Quelque chose de creux.
+@54e651a5 Un faible carillon silencieux flotte dans la fumée. La tête de la bête se tourne vers lui, puis vers vous.
+@e3264ccd Il... tombe en cendres. Comme s'il n'avait jamais été vivant.
+@abed9131 Elle l'a façonné à partir de la colère de la montagne. Vesper ne fait pas que regarder. Elle nous combat.
+@7a76a1ba Les Profondeurs de la Forge sont à l'est. Allons-y avant qu'elle en fasse un plus gros.
+@be6a5ef2 Profondeurs de la Forge
+@3bcd8ee1 Des rivières de lave. Des ponts de roche. Zéro garde-fou. Très authentique.
+@3bc2f17f CHAPITRE 3
+@91ab0017 La Cloche de givre
+@94e44783 Écoutez-la chanter ! Mille ans, j'ai dit. Je l'y tiendrai.
+@1efab43b Vous êtes venus quand même. Évidemment. Les gardiens viennent toujours.
+@fb09df1e Écarte-toi du moule, Vesper.
+@3f459f84 Sais-tu ce que fait une Cloche, Wren Halloway ? Elle tient une vague suspendue dans l'air. Pour toujours. Elle ne la laisse jamais retomber.
+@e4308cbd Chaque ère que tu sauves est un souffle retenu. J'ai vu l'endroit où le souffle s'épuise. Il est froid, il est long, et il est terriblement solitaire.
+@ae588644 Alors pourquoi ne pas laisser les gens de ces ères choisir ?
+@990910f7 Parce qu'ils choisissent toujours un jour de plus. Et encore un. Et puis ils gèlent dans le noir, en choisissant encore.
+@72875ce0 Je suis désolée. Sincèrement. Mais la montagne gardera son cœur.
+@3834e1d9 Quelque chose sort de la lave ! Quelque chose d'ÉNORME !
+@e4b18849 Pyraxis, la vouivre de la montagne. Les vieux chants disent qu'elle dort sous chaque forge du monde.
+@4c161631 Alors rendormons-la !
+@c60804c3 Pyraxis s'enfonce dans la lave avec un long soupir frémissant. Là où elle est tombée, le lac luit d'or blanc.
+@54e8c176 Le Cœur-de-feu... la vouivre le retenait.
+@01ca916b Vous avez recueilli le Cœur-de-feu. Il ronronne comme un chat fait de soleil levant.
+@a5ec815d On a senti la montagne se calmer depuis le village. Vous l'avez fait, bande d'étrangers fous et merveilleux !
+@71bf73f0 Maintenant. Tout le monde au moule ! Le Cœur-de-feu dedans ! Soufflets ! SOUFFLETS !
+@9999d542 La Cloche de braise. Première des cinq. Vous l'entendez ? Elle ne sonne pas. Elle RUGIT.
+@c6f77565 Wren ! La boussole ! Elle tourne et tourne, et maintenant... elle pointe vers l'avant. Très loin en avant.
+@dd867072 Au-delà de votre époque ? Au-delà de 1206 ?
+@ac83b82d Bien au-delà. Quoi qu'il y ait là-bas, ça appelle plus fort que tout.
+@40feeee0 Allez-y, alors. Les Cloches se parlent entre elles, disait ma grand-mère. Peut-être que la nôtre peut aider la vôtre.
+@a66c3a83 Et si vous revoyez cette femme grise...
+@6e306a3b Dites-lui que le peuple des forges de Cinderfall ne prend pas de repos. On prend des pauses.
+@cf1247da Kael glisse 1500 marques dans la main de Wren. « Pour la route. Où qu'elle mène. »
+@341972a8 La voix de la Cloche ouvre l'Écho. C'est notre chemin.
+@de8fdcd2 Merci, Mère-Forge.
+@8525f341 Merci à VOUS, gardien. Maintenant filez, avant que je vous mette tous au travail.
+@18e0ba0c La Cloche de braise  -  terminé
+
+# src/content/story/ch3.rs
+@bb324d54 F-f-froid ! D'accord ! Du volcan au glacier ! Personne ne m'avait prévenue pour le glacier !
+@d480d6b5 Nous nous tenons sur la mer. Elle est gelée, aussi loin que porte le regard.
+@f08f9c6e ... Izzy. Regarde la glace. Sous tes pieds.
+@cf0527fb C'est un toit. Ce sont des toits. Ça, c'est la girouette de La Mouette et l'Ancre.
+@a4e71ea5 Et ça, c'est le phare. Le phare de Mamie. Pris dans la glace de la baie.
+@fef560be An 1650
+@a4d59e52 L'Ère du Givre
+@ed421645 Saltmere. Quatre cents ans après le déluge. La mer est montée... puis elle a gelé.
+@6d056bb4 Voilà ce qui arrive si on échoue. Pas vrai ? C'est là que mène le fil du temps.
+@3427a5a6 Alors on n'échoue pas.
+@2c8447e6 De la fumée s'élève au-delà de la baie, à l'est. Quelqu'un vit encore ici.
+@6f58add1 La boussole pointe aussi par là. Et elle tremble. Comme si elle avait peur.
+@0c299abb Baie gelée
+@7f8f2a00 An 1650 - L'Ère du Givre
+@ddf014fd Astuce : les créatures du givre craignent le feu. La Thermite et la Bombe flash d'Izzy feront fondre le chemin.
+@f172d7ed Le phare de Saltmere, pris dans la glace jusqu'à la galerie. La grande lampe au sommet est éteinte.
+@6ea3b22b Mamie disait toujours que la lampe était plus vieille que la tour. Plus vieille que tout.
+@336bf314 Sous la glace, une fenêtre. Derrière, une table de cuisine encore mise pour le souper, il y a quatre cents ans.
+@1b19d7ee Rimehaven
+@b41a875b Dernière cité de la Mer gelée
+@5bf15317 Des conduites de vapeur ! Des chaudières ! Quelqu'un ici comprend les soupapes de pression. Je vais pleurer.
+@9da1b9e6 La tour au centre... il y a une Cloche là-haut. Je la sens. Elle semble fatiguée.
+@b8198c4f Garde de la porte
+@a95662ba Le Col du Glacier est fermé sur ordre de la Professeure. Les automates du Chœur chassent dans le col. Aucune exception.
+@dadb705f Garde de la tour
+@f630e41c Le Beffroi est réservé aux fondeurs de cloches. Et on n'a pas eu de vrai fondeur depuis vingt ans.
+@0a2c6c99 La Professeure s'est portée garante pour vous. Le Col du Glacier est à l'est. Ne vous arrêtez pas, là-bas : le froid entre quand on s'arrête.
+@1587dc43 La porte est est fermée. Parlez à la Professeure Marrow à l'atelier si vous avez affaire dehors.
+@a16c4425 Vous entendez ce gémissement ? C'est la Cloche de givre. Fêlée par le milieu. Chaque hiver, elle chante un peu moins fort.
+@d7479eed Pim
+@5703d30a J'ai jamais vu le soleil autrement que gris. Grand-père dit qu'avant il était jaune. Je crois qu'il invente.
+@d0ee6afe Charbonnier Ivo
+@a3a0a562 La Cloche empêche le grand froid d'atteindre la ville. Quand elle s'arrête... eh bien. Regardez la baie.
+@b7168723 Couturière Rue
+@e0bab1f4 Le Chœur de givre. Des machines qui sortent de la neige en chantant des hymnes. Elles volent le charbon de la cloche. Qui envoie des machines voler du charbon ?
+@816c3593 Vieille Gerta
+@b859d438 Ma grand-mère parlait d'une femme qui faisait chanter la Cloche comme l'été. Une fondeuse de cloches. Vesper, elle s'appelait.
+@273424ff Elle est partie dans la neige un hiver et n'est jamais revenue. Depuis, la Cloche se meurt.
+@744dd082 Une lourde porte bordée de feutre contre les courants d'air. À l'intérieur, une famille chante pour se tenir chaud.
+@b225b457 Fournisseur
+@852410e2 Toniques chauds, eau marine, gâteaux de fête. On n'a plus de fêtes, mais la recette a survécu.
+@06997622 Armurier
+@1044fb14 Mailles fourrées et fusils à arc Marrow. Les modèles de la Professeure. Chers, mais geler aussi, ça coûte.
+@4936febe L'Auberge des Chaudières : un lit près des tuyaux, 40 marques. La chambre la plus chaude de la ville.
+@5f877734 Ne gelez pas, là dehors.
+@cfab53f4 Un moteur ronronnant de laiton et de verre-givre. Une étiquette : NE PAS TOUCHER (C'EST À TOI QUE JE PARLE, PIM).
+@659c3fb3 Des textes de fondeurs, copiés à la main. Sur un dos : « Les moteurs façonne-marée et leur cœur, par I. Marrow, d'après V. »
+@cca098fc Ilse
+@f5a607cd Le Cœur de cloche est en place. Au Beffroi ! Je veux l'entendre chanter avant d'y croire.
+@3119dd6a Le Caveau mécanique se trouve au-delà du Col du Glacier. Le Cœur de cloche est dans le vieux moteur, en son centre.
+@2b1cc5fd Vous reposer avant de partir ? Mes tuyaux sont chauds et mon canapé ne mord qu'un peu.
+@81b54008 Alors allez-y ! Et méfiez-vous du Chœur.
+@5e3963fc Fermez la porte ! La chaleur ! Précieuse, précieuse chaleur ! ... Qui êtes-vous, tous les trois ? Vous êtes habillés pour le printemps.
+@86f3daf3 Euh. Salut. Moi c'est Izzy. Lui c'est Wren, elle c'est Sela. On est... des voyageurs.
+@e562d90f Professeure Ilse Marrow. Ingénieure de Rimehaven, gardienne des chaudières, et la raison pour laquelle cette ville n'a pas gelé.
+@9d1d2a33 Marrow ?! Comme Renflouage Marrow ? Comme Saltmere ?
+@abd0a2b7 Comme dans : ma famille a construit la moitié des tuyaux de cette ville. Notre fondatrice aurait remonté quelque chose de la vieille baie, à en croire les histoires de famille.
+@4e3f6418 ... C'était moi. C'était littéralement la semaine dernière. Pour moi.
+@5dbc80ef ... Hm. Expliquez-vous.
+@29acebbf Izzy explique. Ilse écoute sans l'interrompre, ses doigts de laiton tapotant la table.
+@4d723cc5 Voyage dans le temps. Marche dans l'Écho. Cinq Cloches. Soit. J'ai vu le Chœur sortir d'un blizzard. Je crois n'importe quoi deux fois.
+@cc794aa1 Voici mon problème. La Cloche de givre est fêlée. Son Cœur de cloche, le noyau qui la fait chanter, est grillé.
+@a41b2dca Il y en a un autre dans le vieux moteur façonne-marée sous le glacier. Le Caveau mécanique. Personne parti le chercher n'est revenu. Le Chœur le garde.
+@ab109b76 Alors on ira le chercher.
+@fc553924 Comme ça, tout simplement ?
+@3e8b4423 Nous avons déjà traversé le feu pour une Cloche, Professeure. Nous pouvons traverser la neige.
+@db5f3f20 ... Ha. Mon ancienne maîtresse parlait comme ça. Avant d'abandonner.
+@66d110cf Je dirai au garde de la porte de vous laisser passer. Le Col du Glacier est à l'est de la ville.
+@57ae99a4 Reçu 2 Méga Toniques et un Anneau givre.
+@568e143e Oh, et Izzy ? Ton arbalète tient avec du fil de pêche. Prends ça avant que je m'évanouisse.
+@23bc892a Reçu un Fusil à arc !
+@2f3a1707 Col du Glacier
+@b1938a13 Ce rocher vient de se lever.
+@be6e7800 Un ancien gardien du col, taillé dans le glacier lui-même. Quelque chose l'a remonté.
+@c53d64e2 De quelque part dans la glace monte un hymne lent, chanté par personne.
+@c53e49e4 Le Caveau est juste devant. Avançons. Le froid entre quand on s'arrête.
+@0f53600c Caveau mécanique
+@e7885702 Un moteur façonne-marée. Des engrenages grands comme des maisons, qui tournent encore après une éternité.
+@3615efe4 Et qui chantent. Écoutez les tuyaux. C'est le même hymne que dans le col.
+@815f91c4 Le journal de Vesper est ouvert, là où vous l'avez laissé.
+@0bf527d4 Coincé dans un engrenage gelé : un journal de cuir. Le nom à l'intérieur : « Vesper, fondeuse de cloches de Rimehaven ».
+@ccd4b1e8 « Hiver 1628. La Cloche a faibli une nuit. Une seule nuit. Le froid a traversé les murs. »
+@5413fe08 « Lysa dormait. Elle avait toujours froid, ma fille. Au matin, elle était si calme. »
+@f6357048 « Hiver 1629. J'ai appris à marcher dans l'Écho. Chaque ère que je visite est pareille : on bâtit des Cloches, on retient son souffle, on attend. »
+@00eebe1a « Personne ne demande jamais ce qui arrive quand le souffle s'épuise. Je l'ai vu. C'est cette ville. C'est ma fille. »
+@1cacda93 « Mieux vaut que la marée se retire doucement, partout, d'un coup. Personne laissé dans le froid. Plus jamais. »
+@c65dc571 ... Elle a perdu son enfant à cause du froid. Et elle a décidé que personne ne devrait avoir à s'accrocher.
+@06adaf9a Elle n'a pas tort de dire que ça fait mal. Elle a tort sur ce qu'il faut en faire.
+@37e68989 On montrera ça à Ilse. Elle mérite de savoir ce qui est arrivé à sa maîtresse.
+@a734a967 Au cœur du moteur, bercée dans le laiton, une sphère de lumière tourne lentement : le Cœur de cloche.
+@70f59277 Vous avez pris le Cœur de cloche.
+@8efa3414 Et tout le moteur vient de s'arrêter. Oh. Oh, ça, c'est un mauvais bruit.
+@82d78400 Quelque chose bouge au-dessus de nous. Quelque chose d'immense. Vers la ville.
+@a9469bea Le Chœur sait qu'on l'a. Retour à Rimehaven, vite !
+@2ae2497b Vous avez réussi ! Vous avez vraiment... c'est le vrai ? Donnez-le-moi, DONNEZ !
+@577f3df0 Ilse. Avant ça. Tu devrais lire ceci.
+@c5cf4303 Ilse lit le journal de Vesper. Longtemps, elle ne dit rien.
+@d4ecff1d ... Lysa. Elle ne me l'a jamais dit. Vingt ans, et jamais elle ne m'a dit pourquoi elle était partie.
+@08ea955f Elle m'a tout appris. Comment accorder une Cloche. Comment garder une ville au chaud. Et puis elle est partie dans la neige.
+@4c6423bb Bon. Elle m'a assez bien appris pour finir le travail sans elle.
+@c9d8e237 Garde de givre
+@55eef019 Professeure ! Quelque chose escalade le Beffroi ! Une chose de glace et de fer !
+@d7999e7f Le Colosse de givre. Son ancien projet. Elle jurait l'avoir démonté.
+@8e330f0e J'installe le Cœur de cloche. Vous trois, tenez cette chose loin de ma Cloche. La tour vous est ouverte !
+@38c2ecc6 CHAPITRE 4
+@4b707771 La Marée du Néant
+@7db3ab4a Ilse installe le Cœur de cloche en bas. On doit juste tenir cette plateforme !
+@eee22d8d Un géant gelé se hisse par-dessus le parapet : une machine de guerre de fer et de givre, qui chante l'hymne du Chœur par sa chaudière.
+@08276130 Il vise la Cloche !
+@614f46d4 Pas tant qu'on est là !
+@a630e417 Le Colosse bascule par-dessus le parapet et se fracasse sur la glace, tout en bas.
+@096103df Le Cœur de cloche est en place ! Reculez. Elle a dormi longtemps.
+@7a405b4b La Cloche de givre sonne. La fêlure sur son flanc s'illumine, et se referme.
+@d961a6ab Écoutez-la... Comme l'été. Comme dans les histoires.
+@4d00bff7 Comme l'été. Oui. Je la faisais chanter comme ça, autrefois.
+@7e1b6196 Maîtresse Vesper...
+@cb776ea3 Bonjour, Ilse. Tu as grandi. Tu as réparé ma Cloche. Je savais que tu le ferais. Tu as toujours été trop têtue pour laisser les choses finir.
+@a733a160 J'ai lu votre journal. Au sujet de Lysa.
+@7a3b0819 Alors tu comprends.
+@d780f506 Non. Je ne comprends pas. Vous avez laissé geler toute une ville pour que personne ne gèle. Ce n'est pas de la pitié. C'est du chagrin avec un plan.
+@46a8382b Vesper. Chaque Cloche qu'on a sauvée, des gens se sont battus pour elle. Kael. Ilse. Mamie. Vous ne pouvez pas décider pour eux tous.
+@9baa0458 Quelqu'un le doit. La Marée du Néant est patiente, gardien. Derrière chaque Cloche que tu répares, elle attend. À la fin, tout ce que tu aimes finit dans le froid.
+@5888b2ba J'irai là où naît la marée et je la laisserai se retirer. D'un coup. Doucement. Et plus personne ne sera laissé derrière, jamais.
+@5186cbc6 Ne me suivez pas. Je vous en prie.
+@9e15f6e3 La boussole... elle ne pointe nulle part. Elle pointe DEDANS.
+@6163d06b Dans le Néant. Hors du temps. Elle est partie à la source.
+@236ab05d Alors suivez-la. La Cloche de givre seule ne peut pas ouvrir le chemin. Les Cloches se parlent. Il vous faut une autre voix.
+@a1505256 ... La lampe de Mamie. Le phare dans la baie. La Cloche-lanterne.
+@04cf9fda Gelée depuis quatre cents ans. Mais une Cloche se souvient. Faites sonner la mienne, et voyez qui répond.
+@4982512b De l'autre côté de la baie gelée, au sommet d'un phare enseveli sous la glace, une lumière vacille. Une fois. Deux fois. Et tient bon.
+@43671fd9 Elle répond.
+@3976b410 Alors allez-y. Ramenez ma maîtresse, si vous pouvez. Et si vous ne pouvez pas... arrêtez-la.
+@9e0bd52d La Cloche de givre  -  terminé
+
+# src/content/story/ch4.rs
+@84b306c7 ... Il n'y a pas de ciel. Pas de mer. Juste... ceci.
+@61d80d11 La boussole ne tourne pas. Elle ne pointe pas. Elle est juste... immobile. Comme une horloge arrêtée.
+@e67a56d6 Regardez là-bas. C'est un toit d'Old Mere. Et un escalier de phare. Des morceaux de partout.
+@a2433c28 Des instants que le Néant a dévorés. Ils dérivent ici quand plus rien ne les retient.
+@2ffb14e2 Le Néant  -  hors du temps
+@e00cfc3a C'est moi, ou ce sont... des gens ? Tout pâles. Qui marchent comme s'ils se rappelaient comment faire.
+@218642e2 Des échos. Ce qui reste de quelqu'un quand ses instants ont disparu.
+@3e8ac6fb Alors trouvons Vesper avant qu'il ne reste plus rien de personne.
+@ea52d42f Rivage du Néant
+@8f04682d Hors du temps
+@683aadec Astuce : les créatures du Néant sont faites d'ombre. La lumière les blesse : Frappe-lampe de Wren, Filet choc d'Izzy, techs d'Étincelle.
+@3b7d6ba4 Écho
+@c8caf85e ... c'était mardi ? J'allais dire quelque chose. Quelque chose d'important. Je l'ai sur le bout de la...
+@df316c50 J'avais un bateau. Bleu. Ou vert. Je le reconnaîtrais si je le voyais. Vous avez vu un bateau ?
+@85533e42 Écho d'un négociant
+@7eb88bff Je me souviens que je vendais des choses. Je continuerai jusqu'à ce que je me rappelle pourquoi.
+@8fff9ed9 Écho d'un forgeron
+@dcde845d Des armures de toutes les ères. Plus personne ici n'en a besoin.
+@7277bf3f Vas-y, mon petit gardien. Attention aux mouettes. ... Il n'y a pas de mouettes ici, n'est-ce pas.
+@dacba1e7 Mamie ?!
+@a03b63f6 Wren ? C'est toi ? C'est drôle. J'étais en train de tailler la mèche, et puis... tout est devenu silencieux.
+@8a83dc3b La lampe s'est éteinte, Wren. Six cents ans sans la Cloche, et la marée a pris la ville, puis elle a pris la lumière.
+@4ea80cdd Je sais. J'ai vu. Je vais arranger ça, Mamie.
+@fa81e8c3 Bien sûr que oui. Tu m'as fait une promesse, tu te souviens ? Si la cloche sonnait, tu rentrerais tout droit.
+@efe03592 ... J'essaie. Ça prend un peu de temps.
+@9bb4cb8f Ha ! Ton grand-père a mis onze ans à rentrer d'une seule partie de pêche. Tu t'en sors très bien.
+@471a8835 Écoute. La lampe n'a jamais été qu'une lampe. Ma mère me l'a dit. Elle chante, à sa façon. Comme une cloche faite de lumière.
+@79f8dc1b Quand tu arriveras là où tu vas, écoute-la. Je la garderai allumée aussi longtemps que je pourrai.
+@ea9966fe Wren... elle s'efface.
+@2cb583cc Rentre à la maison, Wren. Ramène tout le monde avec toi.
+@482db53b Reçu 2 Rosées d'aube. Elles sentent le thé de Mamie.
+@2119a1cc Salles de l'Écho
+@0a69395b Le chemin vers le haut est fermé. Il n'y a pas d'escalier, seulement... du silence.
+@63a2196f La grande salle au centre. Quelque chose appelle de là-bas.
+@4153c28b Quatre voix s'élèvent du silence, faibles et lointaines.
+@3fe96d6d ... Les Cloches se parlent entre elles. C'est ce que disait ma grand-mère.
+@c26d2e76 ... Non bénie, sa voix est creuse. Bénie, elle traverse toutes les ères.
+@019639bb ... Faites sonner la mienne, et voyez qui répond.
+@23f9f44f ... une cloche faite de lumière.
+@1ac12f2b Toutes les Cloches que nous avons touchées. Elles appellent toutes, en même temps.
+@62d33ca3 Wren, la boussole ! Elle brille. Tous les trois, on... bourdonne ?
+@6ac34bbe Braise. Marée. Lanterne. Givre. Et nous, de trois ères différentes, réunis au même endroit.
+@d7739c39 Alors répondons-leur. Ensemble.
+@6829ba34 Wren, Izzy et Sela ont appris la Tech triple « Marée des Ères » !
+@ebe23c06 Astuce : quand les jauges des trois héros sont pleines, choisissez Marée des Ères dans le menu Techs.
+@7d8024ca Quelque part au nord, un escalier de lumière se déploie dans les ténèbres.
+@076c4161 Flèche du Néant
+@a97bf134 Vous m'avez suivie. Même ici.
+@3423f97f Vous nous avez demandé de ne pas le faire. On n'est pas très doués pour obéir.
+@ee11eea8 Regardez-la. La Cloche de l'aube. Jamais coulée, jamais sonnée. Elle pend ici, au commencement de toute chose, attendant que chaque ère chante en même temps.
+@1d540ba7 Si elle ne sonne jamais, la Marée du Néant se retire. Partout. Plus de froid, plus d'attente, plus de pertes.
+@62bdece4 Plus rien du tout ! Ce n'est pas la paix, Vesper, c'est juste... le néant !
+@c0ed1661 Le néant ne fait pas mal.
+@47c48315 La pierre non plus. Mais je n'échangerais pas mon cœur contre elle.
+@dc401d9c ... Lysa disait ça. Qu'elle préférait avoir froid et être là, plutôt qu'avoir chaud et être partie.
+@3ab9e35e Je suis désolée. Je ne peux plus revenir en arrière. Je suis allée trop loin.
+@ec588320 Si vous voulez que la Cloche sonne... prenez-la-moi.
+@1e64c97f Hh... Vous vous battez comme des gens qui ont un endroit où aller.
+@fc159e5f C'est le cas. Et vous aussi. Ilse vous attend. Toute une ville vous attend.
+@5295a409 La lanterne de Vesper se fêle. Son glas silencieux cesse, et l'obscurité autour de la plateforme se met à bouger.
+@b82b7d01 Non... la lanterne la retenait. Je la retenais. La Marée, elle...
+@6683bf6f ... TANT D'INSTANTS...  TANT DE CLOCHES...  TOUS... À MOI...
+@649bb109 La Marée du Néant. Ce n'est pas une marée. C'est vivant. Et ça a faim.
+@70c200e7 Elle ne voulait pas plus de repos qu'un feu n'en veut. Je l'ai nourrie. Pendant vingt ans. Pardon. Pardon, vraiment.
+@486954a3 Tenez. La dernière lumière de ma lanterne. Prenez-la.
+@9bc2d349 Une douce lumière violette baigne le groupe. PV et PM entièrement restaurés.
+@9544d44c Alors aidez-nous à l'affamer. Izzy ! Sela ! Tout ce qu'on a !
+@abb76330 Toutes les poches ! Même les secrètes !
+@6df37734 La Marée du Néant se brise contre la plateforme et reflue en hurlant dans les ténèbres sous toute chose.
+@ccc7711f Elle recule. Elle ne restera pas partie. Elle ne part jamais. À moins que...
+@e904cf6b À moins que quelqu'un reste pour sonner la Cloche de l'aube. Chaque matin, dans chaque ère. Pour toujours.
+@ea9c7b2a Vesper...
+@f6d46ff5 J'ai passé vingt ans à vouloir arrêter le temps. Laissez-moi passer le reste à le faire sonner.
+@92b75ad9 Dites à Ilse... dites-lui que je suis fière d'elle. Et que ça sonne comme l'été.
+@827e7c98 Maintenant, écoutez. Vous tous. Écoutez les Cloches.
+@9c5274d9 Faites-la sonner, vous autres ! PLUS FORT !
+@57d715da La Cloche des Heures... enfin bénie.
+@e6e1d912 Allume la lampe, Wren.
+@17e9d2e3 Comme l'été...
+@34b5b8b7 Et pour la première fois depuis avant la première ère, la Cloche de l'aube sonne.
+@b0f68da2 La marée monte.
+@325874e0 La marée descend.
+@6de74dbd Et cette fois, elle ramène tout le monde à la maison.
+@fd33fb3c An 1206 - jour de fête
+@53b00aa0 ... Des mouettes. De vraies mouettes horribles et criardes. Je n'ai jamais été aussi heureuse d'entendre des mouettes.
+@4f01ffe8 La ville est là. Tout entière. Et le port plein de bateaux.
+@b2b05909 Wren ? Te voilà ! Toute la ville est au port depuis l'aube. Où diable étais-tu passé ?
+@0210533e Mamie !
+@a46b3f1e Ouf ! Qu'est-ce qui te prend ? Tu n'es parti que la matinée !
+@27a130b0 ... Ça m'a paru plus long.
+@03d4ccc0 Hm. Tu as l'air plus vieux. Plus grand. Plus triste autour des yeux, et plus heureux partout ailleurs.
+@9833428c La cloche a sonné, pas vrai ? Là-bas dans la baie. Je l'ai entendue d'ici. Et la lampe a chanté en retour. Elle n'avait jamais fait ça.
+@53a7493a Je suis rentré tout droit, Mamie. Comme promis. J'ai juste... pris le chemin le plus long.
+@7518ca99 Eh bien. Tu es là. La promesse est tenue.
+@633ed8e3 Wren.
+@087aace8 Sur l'eau, une douce lumière bleue s'ouvre : l'Écho, qui attend.
+@5888233f Les Cloches me rappellent. Mon ère a besoin de sa prêtresse. L'Ordre, Old Mere, Thessaly... ils sont tous encore là grâce à nous.
+@be2de8d1 Tu pourrais rester ! On a de la tarte ! On a TELLEMENT de tartes, Sela.
+@1f9b72c8 Alors mangez-en une pour moi. À chaque jour de fête.
+@1974dbc2 On te reverra un jour ?
+@ebff44e1 Six cents ans, c'est long. Mais la marée se souvient. Et moi aussi.
+@ded2e05f Merci, à vous deux. D'être tombés du ciel dans mon temple. Surtout mouillés.
+@e973c2e2 ... Elle n'a pas pris de tarte.
+@918fb8e0 Viens. Le maire répète sûrement encore son discours.
+@e0397deb Oh, c'est sûr. Allez-y, tous les deux. Je garde la lampe allumée.
+@48b6652f Quelques semaines plus tard, dans les ruines du vieux Temple des Marées...
+@16b61ebe ... Wren découvre des mots gravés dans la pierre, adoucis par six cents ans :
+@ffe7e5ff « La marée se souvient. Moi aussi. »
+@e45ceefd - S.
+@331f8524 Vas-y, mon petit gardien. La fête n'attendra pas.
+
+# src/content/story/side.rs
+@7f1fa3ec Île du peuple des forges
+@c8f278a8 La Côte gelée
+@72428c6d Tout ce que nous avons parcouru à Saltmere... enseveli sous la neige.
+@acc8b62c La Mer du Néant
+@5b835fb8 Marchand ambulant
+@8da5c8aa Perdus dans Bois-Varech ? Moi aussi ! Depuis onze ans. Les affaires marchent du tonnerre. Personne d'autre ne vend par ici.
+@1897600e Une entrée de grotte scintillante de verre noir. À l'intérieur, quelque chose cliquette, comme mille petits marteaux.
+@14d7467c Aucune raison d'aller fouiner là-dedans. ... Pour l'instant.
+@9b6e3fb5 Hilde
+@ccb8fba4 Elle parle déjà d'y retourner chercher du verre. Je vais l'attacher à l'enclume.
+@d5b25df5 Vous l'avez ramenée. Vous avez vraiment ramené ma fille.
+@938a950d Je suis forgeronne, pas poète. Alors voilà : ce que j'ai de mieux, et toutes les marques de ma bourse.
+@7b87f3fa Reçu 2 Braises de vie et 1200 marques.
+@606db185 La Grotte de verre est au sud-est, sur la côte, après la rivière de lave. Je vous en prie, faites vite.
+@55d47dd3 Vous êtes les étrangers qui ont parlé à la Mère-Forge. Je vous en prie, j'ai besoin d'aide, et personne ici n'ose y aller.
+@4b773185 Ma fille Sigrun est partie à la Grotte de verre il y a deux jours pour ramasser de l'obsidienne pour sa première lame.
+@83c609e7 Elle n'est pas revenue. Les forgerons disent que la Grotte abrite une Matriarche. Une chose énorme. Une chose qui garde ce qu'elle attrape.
+@1d5e03da Vous voulez bien la chercher ?
+@de386cf4 Nous la retrouverons.
+@abadb16b La Grotte est au sud-est du village, sur la côte. Que le feu vous garde.
+@d8380fd4 ... Je comprends. Chacun a ses propres feux à entretenir.
+@e287bd43 Sigrun
+@ec9dc0a3 La Matriarche m'a emballée dans des fils de verre. Joli, en fait. Si on oublie les hurlements. Les miens.
+@a1cdae29 J'ai gardé un éclat de son dos. Quand je serai une vraie forgeronne, j'en ferai quelque chose qui en soit digne.
+@c2099516 Grotte de verre
+@458fe712 Chaque mur est un miroir. Chaque miroir me contient. Trop d'Izzy.
+@434bac84 Ohé ?! Il y a quelqu'un ? Ne touchez pas les fils, ils sonnent quand on les touche, et après ELLE arrive...
+@9ce31305 Trop tard. Derrière elle !
+@fdc4e753 Des pattes de verre se déplient dans le noir, l'une après l'autre après l'autre.
+@2c128550 Vous... vous l'avez brisée. Ce n'est plus que du verre.
+@f9b120a8 Ta mère nous envoie. Rentrons à la maison.
+@73afd4f5 Maman vous envoie ? Oh, je vais me faire tellement gronder.
+@b1fa9490 Ouais. Mais c'est le bon genre d'ennuis. Celui où des gens se sont inquiétés pour toi.
+@9c93ca62 Sigrun est partie en courant vers Cinderfall.
+@a0219864 Arne le souffleur
+@dde2f405 Vous avez tué le molosse de cendre ? Alors la route est ouverte ! Je vais enfin pouvoir ramener du charbon des Terres.
+@8d6a765e Douze jours à pomper ces soufflets. Je rêve en sifflements. Fouuu. Fouuu.
+@257762d1 Edda, poétesse des cendres
+@172e5c85 « La montagne rêve de feu, la mer rêve de sel, et nous rêvons de cloches. » ... Trop ? Je peaufine.
+@6030bddb Petite Tova
+@a03fab6d Sigrun est revenue ! Elle dit que vous avez combattu une ARAIGNÉE DE VERRE. Moi aussi je veux combattre une araignée de verre.
+@ae153f44 Sigrun m'a promis de me rapporter un caillou brillant de la Grotte. Ça fait une éternité qu'elle est partie.
+@4915c079 Vigie Ragna
+@7436224e D'ici, on voit toute la rivière de feu. Mon grand-père disait que la lave était bleue, avant. Je crois qu'il avait bu.
+@78a61a36 Il y a un coffre près du vieux poste de guet. Personne ne l'a ouvert depuis des années. Personne n'ose s'approcher si près de la lave.
+@a3345da2 La porte du phare est scellée par trente centimètres de glace. De quelque part tout là-haut vient un faible tapotement lent.
+@7d3e3026 La porte de Mamie. Je l'ai ouverte mille fois. Je ne peux pas l'ouvrir maintenant.
+@8eca301b Peut-être que quelqu'un à Rimehaven connaît un moyen d'entrer.
+@6fbaf15e Je l'ai vue hier soir. La vieille lampe sur la baie, allumée ! Pour la première fois de ma vie.
+@b510be5d Mon arrière-arrière-grand-mère aurait pleuré. Moi aussi, un peu.
+@bb05fea5 La clé ouvre la porte du phare, si vous la trouvez sous la glace. C'est sur la baie, à l'ouest de la ville.
+@d63844fa Et sa grand-mère avant elle était la fille d'un gardien de phare. Du vieux Saltmere, avant que la mer monte.
+@3c155319 Elle disait que la lampe était une Cloche, en quelque sorte. Une Cloche faite de lumière. Et que le gardien ne l'a jamais quittée, même quand la glace est venue.
+@e9207db4 ... La famille du gardien. Vous vous souvenez du nom ?
+@a1302b28 Halloway. Comme dans la vieille chanson. Pourquoi tu fais cette tête, petit ?
+@af1d7593 C'est mon nom.
+@9c9ceb96 ... Alors ceci est à toi. Elle se transmet depuis quatre cents ans, en attendant un Halloway.
+@0d80c04c La vieille Gerta donne à Wren une clé de fer, si froide qu'elle brûle.
+@f44b6ed0 Le phare est sur la baie gelée. Va voir ce qui garde encore la lampe.
+@c345e11d L'escalier que Mamie montait chaque soir. Gelé. Tap... tap... Quelque chose est encore là-haut.
+@cac5504c ... C'est toi ? La marée rentre-t-elle ? J'ai gardé la lampe... je l'ai gardée aussi longtemps que j'ai pu...
+@c6748f92 Wren. Wren, c'est un fantôme. Un fantôme qui tient une lanterne. Je vais hurler, poliment.
+@545852b6 C'est un gardien. Regarde le manteau. C'est le même ciré que porte Mamie.
+@80a2ba79 Non. Non... vous n'êtes pas la marée. Vous êtes encore des voleurs de l'ombre. Vous voulez éteindre ma lampe aussi.
+@6c5a5685 Attendez ! Nous ne vous voulons aucun mal !
+@d964ba1e Le Dernier Gardien
+@b26e94af PERSONNE NE TOUCHE À LA LAMPE !
+@75803cac ... Ah. Tu te bats comme un Halloway. Têtu. Tout en coudes.
+@2c5e2ce2 Je suis Wren Halloway. Le petit-fils d'Odile.
+@6cb9b45a D'Odile... Alors elle a eu un petit-fils, finalement. Bien. Bien.
+@563b101e Je suis si fatigué, petit. Quatre cents ans à tailler une mèche qui ne prend pas. Tu veux bien l'allumer ? Rien qu'une fois ?
+@c4425052 Wren fait une étincelle. La grande lampe prend, crachote... et flamboie.
+@f9015746 Voilà. Comme avant. Une cloche faite de lumière.
+@d27e9b45 Prends ma lanterne. Garde la lampe, gardien. À chaque ère.
+@5bc596e1 Le Dernier Gardien s'efface dans la lumière. Seule une lanterne reste sur les pierres givrées.
+@609ee153 Ça va. Il n'est plus seul. C'est tout ce qu'un gardien désire.
+@4f55174e Mak, chauffeur de chaudière
+@304893d8 Les tuyaux chantent ! Vous entendez ? La Cloche est revenue, et toute la ville a assez chaud pour se plaindre d'avoir trop chaud.
+@031cb96b Tous les tuyaux de la ville mènent au Beffroi. Quand la Cloche faiblit, les tuyaux refroidissent. Vous sentez ? Froid.
+@730ea1ba Veilleur Oda
+@c5c26f2d Vous avez vu la baie hier soir ? Le vieux phare, allumé ! Les gens disent que c'est un signe.
+@64631972 Quarante ans que je surveille la baie gelée. Rien ne bouge là-bas, à part le Chœur. Et la neige. Et moi, à force.
+@9bc7d6fa Maîtresse Lin
+@45badd3c J'apprends aux enfants l'ancien monde. La mer qui bougeait. Les mouettes. L'été.
+@3d8d9309 Ils croient que j'invente. Certains jours, je le crois aussi.
+@7c4e1559 Nilo
+@5e90b03d Le fantôme du phare est parti ! Mon grand frère dit que vous l'avez EXORCISÉ. Je sais pas ce que ça veut dire mais ça a l'air trop bien.
+@8620a521 Il y a un fantôme dans le vieux phare. Il tape sur la vitre la nuit. Tap. Tap. Mon frère dit qu'il attend quelqu'un.
+@0006d8b0 Bram, pêcheur sur glace
+@a8d37407 On perce la glace et on pêche ce qui nage encore sous le vieux Saltmere. Surtout des bottes.
+@d3898858 J'ai remonté une girouette, une fois. Une mouette. Je la garde au-dessus de ma porte, pour la chance.
+@f5f20d8f Jardin des souvenirs
+@cc5f1fd2 Des fleurs. Dans le Néant. ... Ce sont des instants. De petits instants heureux que le Néant n'a pas fini de dévorer.
+@ef1eb0e5 Les échos du rivage avaient perdu des morceaux d'eux-mêmes. Ils sont peut-être ici.
+@b55bd94a ... c'était mardi ? J'allais dire quelque chose. Quelque chose d'important. Un nom. Je l'ai sur le bout de la...
+@0802a03a Mardi. MARDI. C'était le nom de ma fille ! Mardi Marsh. Comment ai-je pu oublier... merci. Merci.
+@0c3af3e6 Bleu ! Il était bleu, avec une bande blanche, et je l'appelais la Folie de la Mouette. Je m'en souviens. Je me souviens de la mer.
+@da7a4c36 Il y avait une chanson que ma mère chantait. Trois notes. J'entends l'espace où elle se trouvait.
+@5ba2cc5a ... La, la, laa. C'est ça. C'est elle. Oh, je peux partir maintenant. Je peux enfin rentrer chez moi.
+@e45067f5 Non. Non non non. On t'a tué. Il y a six cents ans. Le mois dernier. Peu importe !
+@53b9386d Un écho. Le Néant se souvient de sa faim mieux que de toute autre chose.
+@94c41b5b Alors faisons-lui oublier.
+@2fda6e39 L'Écho de Gorrak se défait en lumière flottante. Quelque chose de lourd et d'ancien reste derrière.
+@861a0174 Un blason façonne-marée. Les premiers fondeurs de Cloches les portaient. Il est chaud.
+@2845f084 Wren tend l'instant perdu. Il s'échappe de ses mains comme un souffle tiède.
+@48a26f8c L'écho sourit, et disparaît. Quelque part, un instant se referme doucement, comme une porte.
+
+# src/content/data.rs
+@d7c1ee80 Physique
+@e3f63371 Marée
+@cb9dde0a Étincelle
+@d2c95de4 Braise
+@534f5a2a Ombre
+@9a8c1bbd Coup de gaffe
+@96277343 Un coup crochu qui mord profond.
+@3611fb4f Éclat-lanterne
+@0024b22c La lampe du phare brûle tous les ennemis.
+@1b3b7248 Ressac tournant
+@f84106d5 Large balayage autour d'un ennemi.
+@c8e92071 Second souffle
+@2a8c82d8 Rend vigueur et augmente la force.
+@ff2005ba Tir de rivet
+@78de1264 Un rivet qui ne rate jamais.
+@4ff9d62d Rafistolage
+@13a833bd Réparations express sur un allié.
+@161e3e83 Bombe flash
+@14db62b0 Explosion aveuglante, peut étourdir.
+@46542a81 Harpon chaîné
+@81a3eda9 Transperce les ennemis en ligne.
+@f1c5efbd Soin
+@e8caa168 Une eau apaisante soigne un allié.
+@49f80431 Contre-courant
+@ded9ffd1 Entraîne un ennemi dans les flots.
+@67d0142d Voile marin
+@3940dc0f Un voile d'eau protège le groupe.
+@44f0cba1 Déluge
+@c65b2b64 Une vague frappe tous les ennemis.
+@e7cf8e29 Réveil
+@bd7c6195 Réveille un allié tombé.
+@d857ec6b Frappe-lampe
+@0292ecc0 Coup de lanterne. L'Ombre le hait.
+@1e20dc61 Fend-marée
+@fa4a897d Une charge à travers une ligne d'ennemis.
+@5ab7f6ed Cri du gardien
+@9a1e1d37 Augmente la force de tout le groupe.
+@96fd88c4 Rayon du phare
+@77e9c65e Une lumière aveuglante sur tous.
+@0b8c754f Thermite
+@6d3b6eaa Charge chauffée à blanc. Fait fondre.
+@243d9d0b Surrégime
+@356718e9 Remplit la jauge d'un allié.
+@549f12e6 Filet choc
+@75897010 Un filet crépitant qui peut étourdir.
+@c235017f Grosse Bertha
+@db94e42f Un obus énorme et très illégal.
+@a9b6dd30 Ressac
+@88f34f99 Un courant tourbillonnant.
+@a7c56cd7 Renouveau
+@5a67e4b0 Des eaux douces soignent le groupe.
+@36a75d3e Grâce d'Ondine
+@25420691 Ranime un allié avec tous ses PV.
+@ef18b8e9 Maelström
+@0264fdc7 La mer se dresse contre tous.
+@5ed333c9 Chute-grappin
+@4961211c Izzy harponne, Wren tombe d'en haut.
+@053437f7 Marée-phare
+@a6b7675f La lampe chevauche une vague.
+@442ddd0d Jet de vapeur
+@3b031e69 Bombe + marée : vapeur brûlante !
+@4fa25780 Lance-lampe
+@6e6837d5 L'arc d'Izzy suit la gaffe de Wren.
+@1afb0c5f Marée aurore
+@dc2e8095 Une vague de lumière boréale.
+@4fd96cef Canon geyser
+@e56c2f5c Mer sous pression, à bout portant.
+@f4acbe4d Marée des Ères
+@8a97404a Trois ères, une marée. Les Cloches répondent.
+@388aba02 Tonique
+@409184be Rend 60 PV.
+@ec2d65f2 Tonique+
+@11bef150 Rend 220 PV.
+@9374d02f Eau de lune
+@6168aef5 Rend 15 PM.
+@f62da50a Sel d'éveil
+@f3abf0f0 Ranime un allié tombé.
+@8d11380d Eau claire
+@1d63156b Soigne le poison.
+@ff1726ad Gâteau-mer
+@ab6aa5ee Rend 100 PV à tout le groupe.
+@3d36f8d6 Méga Tonique
+@b88a5876 Rend 600 PV.
+@1cf34dfc Eau marine
+@2f186cb4 Rend 45 PM.
+@715cc8ac Braise de vie
+@7ff1b40d Ranime un allié avec tous ses PV.
+@a412215b Gâteau de fête
+@d4242a1c Rend 450 PV à tout le groupe.
+@d09b3a8f Rosée d'aube
+@22575b0a Rend tous les PV et PM d'un allié.
+@6b5f3444 Gaffe
+@cdc742dd La fidèle gaffe du phare de Wren.
+@b84ecd81 Gaffe de fer
+@3803607d Une gaffe de renfloueur, en fer.
+@19c21321 Pique corail
+@950aad79 Légère, aiguisée, poussée, pas forgée.
+@8a69a5c6 Lance de verre
+@692f12e1 Antique lance de verre des marées.
+@c87b561b Arc à rivets
+@ebb374d3 L'arbalète maison d'Izzy.
+@2b694d32 Fusil-harpon
+@e9d98c83 À ressort et très bruyant.
+@47e8cd4b Lance-tempête
+@0b0e3cf0 Tire des carreaux chargés d'orage.
+@de534a67 Bâton flotté
+@9ff23789 Taillé dans le bois flotté du temple.
+@f456e907 Canne corail
+@0b5c743e Vibre à l'appel de la marée.
+@f81dbb05 Sceptre perle
+@0c936760 Relique de l'Ordre des Marées.
+@c32260cf Croc obsidienne
+@88e7bad4 Verre volcanique, tranchant.
+@8c2fcae0 Arbalète braise
+@f5d40aab Trois carreaux en un souffle.
+@6e0e2971 Canne-braise
+@f70ef834 Chaude au toucher. Toujours.
+@fc08849d Croc de verre
+@d54cdc61 Taillé dans le cristal de la Matriarche.
+@124cb535 Croc de givre
+@e7a29ecc Acier trempé dans la neige fondue.
+@84c9f92d Fusil à arc
+@7db55fca Modèle Marrow. Bourdonne, inquiétant.
+@3822f94f Bâton aurore
+@2137d6a4 Renferme un éclat d'aurore boréale.
+@c82bf844 Lance d'aube
+@4a5068a9 Forgée des échos des cinq Cloches.
+@9f05ee43 Brise-marée
+@2c294112 Chef-d'œuvre d'Izzy. Presque sûr.
+@1ecae012 Canne d'aube
+@32a992cb La première lueur après la plus longue nuit.
+@c7861fb2 Gilet de voile
+@c2d57807 Toile robuste, raidie par le sel.
+@64c98551 Manteau cuir
+@f693ec26 Cuir huilé, chaud et solide.
+@9106d82e Maille requin
+@4c4fe6af Ses écailles rugueuses dévient les lames.
+@8b86570a Robe des marées
+@de67fb88 Tissée de fils protecteurs.
+@31878dee Plaque scorie
+@d38e9d56 Plaques forgées sur du cuir.
+@7e5b0b64 Robe de braise
+@12537079 Ignifuge, en gros.
+@62df0f51 Maille fourrée
+@47b63a66 Maille doublée de fourrure d'ours blanc.
+@d6e1ce0d Manteau givre
+@dc2aea8d Manteau de fondeur, cousu de runes.
+@505e0138 Plaque d'écho
+@cdc27e37 Armure tirée du souvenir des ères.
+@988394c3 Trame d'aube
+@7f2edd72 Légère comme l'aube, dure comme la marée.
+@256c035d Coquille chance
+@12fd74cf Vitesse +1. Les vagues vous aiment.
+@a76d0129 Bandeau force
+@636187e9 Force +4.
+@782a5126 Pendentif marin
+@1977350e PV max +25, Déf.M +6.
+@74ec4adf Charme braise
+@78d6b450 Magie +7.
+@c96a3b8a Anneau forge
+@e3443c55 Force +8.
+@fb5040f9 Anneau givre
+@12bff84b Défense +7, Déf.M +7.
+@986521b3 Rouage vif
+@cba00559 Vitesse +2. Tic tac.
+@828e1e74 Blason héros
+@2998033a Force +10, Magie +10, PV +80.
+@c1cba94e Pierre soleil
+@7448a118 Force +6, Magie +6, Vitesse +1.
+@239b8865 Lanterne gardien
+@601a5cbe Lanterne Halloway. Tout augmente.
+@768835fb Blason ancien
+@458ca6a0 La marque des premiers fondeurs.
+@c1dc21d1 Instant perdu : un nom
+@41a340d5 Un instant oublié. Il murmure « Mardi ».
+@4f0f5898 Instant perdu : un bateau
+@cf8dcf45 Un petit bateau bleu dans un souvenir.
+@ae27de23 Instant perdu : un chant
+@ea003f04 Une berceuse de trois notes.
+@a946500f Cœur-de-feu
+@e555f532 Flamme vivante du Creuset. Elle ronronne.
+@22bb89d4 Cœur de cloche
+@d5dde25b Noyau de résonance d'un vieux moteur.
+@284f0e5d Journal de Vesper
+@089b1b02 Journal d'une fondeuse. La fin est gelée.
+@0498c189 Boussole marée
+@d797b587 Relique d'Izzy. Elle pointe vers... quand ?
+@e9fbcc80 Éclat de cloche
+@1cc5fffe Fragment de la Cloche engloutie. Il vibre.
+@9b910a08 Goéfaucon
+@9f278d47 Méduse
+@bf89762e Carapacier
+@d0cb87fc Moussard
+@8a255656 Épinot
+@f10c881d Acolyte noyé
+@5988bac6 Feu follet
+@128d362f Crabe récif
+@648aea02 Murène
+@4d10c23e Golem corail
+@101a4502 Frère Hask
+@1886656f Gorrak
+@e6bc6718 Pince de Gorrak
+@769abebc Escarbille
+@b55a1a85 Molosse cendré
+@6a649f45 Limace magma
+@e769eebc Golem obsidienne
+@b1347716 Lutin forge
+@81e6836e Ailardente
+@655151f3 Follet braise
+@1122fb7f Acolyte creux
+@3ed06ac6 Mâchebraise
+@12dd9d11 Pyraxis
+@8a99c539 Évent magma
+@30104287 Crocgivre
+@a75d0fdd Follet givre
+@286dec93 Scarabée gel
+@9eca5baf Sentinelle méca
+@0bd27fe9 Spectre neige
+@63f19dde Golem glacier
+@c9bd6808 Crabe givre
+@d75da678 Lutin givre
+@281f6365 Acolyte Chœur
+@c5ccc669 Vieux Garde-givre
+@9cd1f22f Colosse de givre
+@ec625c4a Bras piston
+@a3679d93 Ombre creuse
+@04001c21 Chevalier écho
+@9602cdc1 Raie-néant
+@7a029e69 Mange-temps
+@b3068b23 Spectre cloche
+@67013b04 Écho du récif
+@762ef321 Écho de la forge
+@f83b057d Écho des glaces
+@c1d7ce3d Écho des Noyés
+@3234554e Molosse écho
+@df903028 Matriarche verre
+@c177961d Écho de Gorrak
+@a1ae3103 Pince d'écho
+@019c4a3f Main du Néant
+
+# src/content/world.rs
+@0b644217 La Mouette et l'Ancre
+@727bfa7d Temple des Marées
+@cd2fd0dd Côte de Mere
+@bd728145 Maison de l'Ancienne
+@0cedc2ef Chapelle des Noyés
+@8f2a51a7 Saltmere ?
+@cbc9c998 Rivage d'Emberhold
+@aaec0081 Le Creuset
+@858beee2 Atelier Marrow
+@3623b3ad Beffroi de givre
+@7eb4e97f La Cloche de l'aube
+@63c5f5db Phare de Saltmere (gelé)
+
+# src/game/mod.rs
+@75a17ae6 {} marques trouvées !
+@367a47d4 Trouvé : {} x{} !
+@ef93d5a4 Trouvé : {} !
+@bda5b52f C'est vide.
+@e71b69ed La flamme bleue vacille doucement. Votre groupe est entièrement restauré.
+@1ff2061c Noter votre voyage ?
+@8ef7d9c9 La flamme vibre avec l'Écho. Voyager vers une autre ère ?
+@43202680 Reçu : {} x{}.
+@ce483430 Reçu : {}.
+@91b94274 {} rejoint le groupe !
+@8943df54 Vous n'avez pas assez de marques.
+@5a7e9e94 Tout le monde est reposé et en pleine forme !
+@b3a43630 Oui
+@61e6be1a Non
+
+# src/game/menus.rs
+@3a21ea8d LA MARÉE DES ÈRES
+@cbf62675 Cinq Cloches. Cinq ères. Une marée.
+@9aad9c31 Nouvelle partie
+@ab43d664 Continuer
+@353e0d45 Options
+@c7b3d356 Quitter
+@d09c1b1b Z/Enter : choisir   F2 : 4:3 / 16:9   F11 : plein écran
+@38bbf938 {A} : choisir   {B} : retour   Commandes dans Options
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Écran
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Musique
+@976b38a2 Effets
+@3d2aca78 Plein écran
+@60e47df0 Oui
+@0dc6b4aa Non
+@00d2e9d7 Boutons
+@f6f22637 Commandes
+@c2954bc2 Retour
+@27d1a714 Clavier
+@7f2c2a34 Bouger
+@467cdbfa Flèches / WASD
+@8d57e66a Courir
+@a61ee79c Maintenir Shift
+@cc82be94 Parler / OK
+@53325ef8 Z, Enter ou Space
+@8a841f9e Retour / Passer
+@b69df0f6 X, Esc ou Backspace
+@00c6075a Menu
+@faaa0968 C ou Tab
+@0f44fb78 Tactile
+@c32d12d5 Glisser sur le pad
+@91b16aeb Pousser le pad au bord
+@54d5ad8f B ou geste Retour
+@1ba8a031 Bouton en haut à droite
+@fac98c66 Carré
+@9a8b3048 Manette
+@da917b75 D-pad ou stick gauche
+@e3c791c6 Maintenir {}, {} ou gâchette
+@91bef62a {} ou Start
+@bbea3c38 Commandes - {title}
+@ddf49c5b Mauvais noms de boutons ? Options > Boutons
+@bab788e4 Clavier et manette fonctionnent.
+@e036382f Objets
+@c8b99ac6 Techs
+@e5847a33 Équiper
+@2edb7f18 Journal
+@4d2d5d68 Sauver
+@fe423d45 {} est K.O.
+@4d616a92 Les PV sont déjà au max.
+@7d5cb835 Les PM sont déjà au max.
+@9fcf6ee0 {} n'en a pas besoin.
+@431d2aab Personne n'est empoisonné.
+@699564df Impossible de l'utiliser maintenant.
+@b864133e {} utilisé.
+@a1b6e20c On ne sauvegarde qu'à une lanterne de sauvegarde.
+@919906a5 Nv {}
+@70eb52e5 PV
+@32dfb858 PM
+@dce2da08 Suivant
+@f87462d6 {} M
+@1fec9c8f Aucune tech. Continuez à vous battre !
+@b7c10361 Arme
+@84b84174 Armure
+@07df43f0 Charme
+@c749a5e6 Force
+@fcbb60f3 Défense
+@b960112c Magie
+@7306d169 Déf.M
+@0a6b8020 Vitesse
+@d216efbb PV max
+@8d2225c7 Retourner au titre ?
+@15a8e24c {} acheté.
+@7ca686c2 Pas assez de marques.
+@9a63c460 {} vendu pour {}.
+@cada780b Acheter
+@de897825 Vendre
+@34ce44a5 Sortir
+@76c4853b {} marques
+@29e04692 Votre voyage a été noté.
+@08547d14 Impossible d'écrire la sauvegarde !
+@03cac5a0 Sauvegarder la partie terminée ?
+@735c2d64 Noter le voyage
+@ff7c8a40 Reprendre le voyage
+@bd850b2f Fente {}
+@a0a17e72 - vide -
+@e3fce5b6 LA MARÉE VOUS EMPORTE
+@fd7c5241 Appuyez sur {A} pour revenir à la dernière sauvegarde
+@b85e6210 La Cloche engloutie
+@1beb3be5 Chapitre 1
+@18eb372c Chapitre 2
+@19eb38bf Chapitre 3
+@16eb3406 Chapitre 4
+@43214967 AVEC
+@471d2166 Wren Halloway
+@f40ba3f3 gardien du phare de Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 ingénieure, renfloueuse, otage (brièvement)
+@3ccd0dbd prêtresse de l'Ordre des Marées
+@ceb390e9 ET
+@6e1a9e69 Odile Halloway
+@9df304f5 qui garda la lampe allumée
+@6a23a342 Thessaly Marrow
+@b35ae384 ancienne d'Old Mere
+@d21d9023 dernier Façonne-marée du Sanctuaire
+@364d29a4 Kael, Mère-Forge
+@7adb6e68 qui coula la première Cloche
+@ea6926e1 Professeure Ilse Marrow
+@18eb2479 qui répara la dernière
+@d00bd375 fondeuse de Rimehaven, gardienne de l'aube
+@91666dc6 SANS OUBLIER
+@56bdc6af les Noyés
+@3b485e1b la Gueule
+@a5f709c1 le cœur de la montagne
+@1fdbbeb0 Le Colosse de givre
+@cb6522f1 la faim tapie sous le temps
+@83d54d75 Histoire, graphismes, musique et code
+@7f2e48ea réalisé avec Claude
+@db61155b Moteur
+@a5eff141 Rust + macroquad
+@196b8611 Merci d'avoir joué.
+@d7ba3549 FIN
+@dce19e8c Ère des Marées - an 606
+@bf8c516f Ère des Braises - an 88
+@11a0efd1 Ère du Givre - an 1650
+@32a41f5d Voyager par l'Écho
+@0e712989 (vous êtes ici)
+@26b0c3e5 Quêtes annexes
+@1bd58dec Aucune. Parlez aux gens !
+@c56efe78 {} (fini)
+
+# src/game/battle.rs
+@1fd1efbd Quand la jauge d'un héros est pleine, choisissez une action !
+@b0ad77f7 Piqué
+@72c4167e Dard
+@e8c97040 Carapace
+@f55863c3 Coup de langue
+@d27e14be Ronces
+@a6ca940c Sort saumâtre
+@e82b40fc Lueur-leurre
+@51116174 Écrasement
+@3753b764 Morsure venin
+@67bc8da6 Soin corail
+@9f79f94f Choc corail
+@07e3b813 Marée noire
+@074f7b7f Glas creux
+@e596d455 Noyade
+@8ba9331d Attaque
+@51e3eadb Gueule broyeuse
+@713dc5cb Repousse
+@a6964abe Béance
+@35001c2d Raz-de-marée
+@e9f55d56 Cri abyssal
+@4dea6e5c Étau
+@1114dd66 Pince
+@36347c9f Soin cristal
+@2647c7a7 Pluie d'éclats
+@94e6b6db Morsure verre
+@e59cf402 Sans-lumière
+@97c5eb67 Lanterne froide
+@441f2636 Deuil du gardien
+@a0704100 Brûlure vacillante
+@28357253 Hurlement
+@c7898c27 Croc cendré
+@6c3b7a34 Crachat magma
+@7b5c6bef Durcir
+@4f7bcffc Fracas obsidien
+@1b6bd184 Jet de feu
+@76d2b373 Pince-tenaille
+@a8f72480 Piqué brûlant
+@3cd347a2 Sort de cendre
+@749cb68d Rallumer
+@2534fcfe Souffle braise
+@0f5bd243 Masse de cendre
+@f69f41b5 Éruption
+@cf07a290 Ranimer l'évent
+@52d7bda8 Amasser chaleur
+@353c53e8 Vague de lave
+@98eba605 Spirale ardente
+@d1b88e5c Jet de flammes
+@33375bf5 Morsure gel
+@86cb074a Lueur glacée
+@b9dc5be8 Coup de corne
+@aa5ab36f Salve rouages
+@861c502a Frappe piston
+@f9dd05aa Blizzard
+@b1f0a1eb Regel
+@2975726f Choc glaciaire
+@168f2e67 Jet de glace
+@b90dc920 Sort de givre
+@fba87e2a Avalanche
+@c1a51162 Jet de vapeur
+@8678ec25 Surchauffe
+@f98241fa Canon givre
+@678728cf Broyeur piston
+@ce5b01fa Rayon gel
+@30430168 Poing piston
+@7415cc33 Fondu
+@2f8fdf28 Griffe d'ombre
+@e279b156 Garde
+@5e704178 Taille d'écho
+@25ab87b4 Météores
+@c95ec81a Dévore-instant
+@53dd3424 Complainte
+@dfd7cd97 Chœur de cloches
+@fbd1e545 Glas muet
+@eaef8188 Défaire
+@3735643a Lanterne creuse
+@0e3c6075 Effacer
+@f2b8c218 Étreinte
+@0b647182 Amasser l'ombre
+@345a51db Marée du rien
+@552b1964 Saisie
+@ea87109e Attraction
+@bb6fb86f Gorrak ouvre grand sa gueule...!
+@7b7d7cd9 Pyraxis aspire la chaleur du volcan...!
+@247f4b5e La chaudière du Colosse hurle...!
+@4f8ef4a5 La Marée du Néant se retire comme une vague...!
+@5d992b41 Étourdi
+@d3e4a64f Force +
+@dd2f6010 Hâte
+@a53718f2 {} PM
+@14c88e9c Soigné
+@7fa5ff5c Max
+@bc3e60d1 Poison
+@7dddc1e5 La pince de Gorrak repousse !
+@9ac114a3 Gelé
+@c12c6bda Temps perdu
+@b8da3ab8 Brûlure
+@af54d17d Défait
+@f8518708 Les bonus du groupe se défont !
+@b139a37b Une main sombre jaillit de la marée !
+@f885486c Un évent de magma se rallume !
+@ffd2cf7b Saignée
+@c0d3a123 La lumière froide de la lanterne avale tous les bonus !
+@7ce7fed4 Vesper fait sonner sa lanterne... le Chœur répond !
+@cf71b0f9 Raté
+@ccf948d8 Faible !
+@047eccb7 Résiste
+@b9ca97a2 Victoire !  {} XP   {} marques
+@844a7ebc Attendez que la jauge TEMPS d'un héros se remplisse...
+@a968a4a0 Attaque : frappe un ennemi
+@8288b2a3 Tech : une technique qui coûte des PM
+@f6e4a312 Objet : soigner ou aider
+@c9d290ce Fuir ce combat
+@a5978cb8 Héros suivant
+@385e46de Frapper cette cible
+@ba1c5c94 Utiliser
+@ae1cc414 Aucune tech apprise.
+@9b35c6bc Aucun objet.
+@df014c78 Fuite réussie !
+@a6d53f1f  PV
+@22befb24 TEMPS
+@24254d91 Tech
+@1f648006 Objet
+@600e3021 Fuir
+@eb64c2d0 B:suiv.
+@18923d26 X:suiv.
+@76084774 Tous les ennemis
+@df7dcd9a Tous les alliés
+@33d1948e {} sur {}
+@793c83b5 VICTOIRE
+@5ae235e7 Nv
+@204a9d0d Victoire !  420 XP   380 marques
+@ef8dbc4d Trouvé : Méga Tonique !
+@6dd5b625 Wren passe au Nv 21 !
+@435125df Sela apprend Grâce d'Ondine !
+
+# src/game/party.rs
+@674fe636 {} passe au niveau {} !
+@d0d3a155 {} apprend {} !
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Parler à Mamie Odile dans le phare.
+@f5c93355 Descendre la route de la falaise jusqu'à Saltmere et trouver Izzy à la fête.
+@6ac99112 Dire au maire Pell qu'Izzy est prête à remonter la Cloche.
+@77d3eed4 Suivre Sela jusqu'au village de pêcheurs d'Old Mere.
+@a9623f9d Rendre visite à l'Ancienne Thessaly, dans la grande maison à l'ouest d'Old Mere.
+@efa8a887 Chercher une trace d'Izzy dans Bois-Varech, à l'est d'Old Mere.
+@34b57d74 Suivre la piste piétinée vers l'est jusqu'aux Grottes du récif et sauver Izzy.
+@a51e5fdd Traverser les Grottes du récif jusqu'au Sanctuaire de la Cloche.
+@ff459fa4 Arrêter les Noyés dans la grande salle du Sanctuaire avant qu'ils n'utilisent la Cloche.
+@816c84ae Suivre la voix de la Cloche.
+@b74c8ebe Chapitre 1 : La Cloche engloutie
+@7a8d6ed9 Trouver le village à l'est, là où monte la fumée.
+@63fa2f53 Parler à la Mère-Forge Kael dans la halle de la forge de Cinderfall.
+@02844698 Prendre la route du nord de Cinderfall vers les Terres cendrées.
+@cee78f0f Descendre dans les Profondeurs de la Forge, à l'est des Terres, jusqu'au Creuset et prendre le Cœur-de-feu.
+@cb079a59 Parler à Kael au Creuset.
+@3ee4df5b Chapitre 2 : La Cloche de braise
+@6e211e2f Suivre la fumée vers l'est à travers la baie gelée.
+@4cb7cc0f Trouver qui fait tourner les chaudières de Rimehaven. Essayer le laboratoire.
+@c08480df Franchir le Col du Glacier, à l'est le long de la Côte gelée.
+@20d88a92 Chercher le Cœur de cloche dans le Caveau mécanique, au-delà du Col du Glacier.
+@d02bd77d Monter au Beffroi de Rimehaven et tenir le Colosse de givre loin de la Cloche.
+@00a5a373 Observer la baie gelée.
+@d1ffb97f Chapitre 3 : La Cloche de givre
+@3fec3683 Traverser la Mer du Néant et trouver un passage.
+@cfce3bf4 Répondre à l'appel de la grande salle, au cœur des Salles de l'Écho.
+@56067ff4 Gravir la Flèche du Néant, au nord des Salles de l'Écho, jusqu'à la Cloche de l'aube. Trouver Vesper.
+@f337d5ea La marée est calme. Votre histoire est terminée.
+@80c2024e Chapitre 4 : La Marée du Néant
+@0bd0c4c5 Sigrun, la fille de Hilde, est entrée dans la Grotte de verre, au sud-est de Cinderfall. La retrouver.
+@45dcf23a Sigrun est sauve. Prévenir Hilde à Cinderfall.
+@ecbf8f84 Sigrun est rentrée chez sa mère.
+@94335cd3 La fille de la forgeronne
+@727d4990 Apporter la clé de fer de la vieille Gerta au phare sur la baie gelée et voir qui garde la lampe.
+@560c79cc La vieille lampe brûle de nouveau sur la baie gelée.
+@e14f41f2 La lampe du gardien
+@c4f86e1c Tous les échos du Rivage du Néant sont rentrés chez eux.
+@8fab1611 Les échos du Rivage du Néant ont perdu des morceaux d'eux-mêmes. Le Jardin des souvenirs garde les instants perdus. ({}/3 rendus)
+@72031537 Les échos du Rivage du Néant ont perdu des morceaux d'eux-mêmes. Les instants ont peut-être dérivé non loin. ({}/3 rendus)
+@96625cfe Instants perdus
+@31fd5d61 Quelque chose d'ancien et d'affamé remue au fond du Jardin des souvenirs.
+@91096c34 Le souvenir de la Gueule dans le Néant s'est effacé.
+@415ef4d5 Écho de la Gueule
+
+# src/game/hints.rs
+@96d3996f Parler
+@538b10e9 Ouvrir
+@6ae989b7 Repos
+@b1d12b48 Examiner
+@f9bd04e7 Shift
+@1ec4e792 Maintenir en marchant pour courir
+@be5aff4a Pad
+@267e0f90 Poussez plus loin pour courir
+@f62956df Menu - Journal : prochain objectif
+
+# src/game/unlock.rs
+@213e90fa Réessayer
+@2c3d6fce Plus tard
+@9c799975 Débloquer
+@a3235014 Restaurer l'achat
+@c6364c4f Votre achat attend encore le paiement.
+@921afd3e Vérification de vos achats...
+@fd18b61b Merci !
+@99db4274 Les chapitres 2, 3 et 4 sont débloqués.
+@782592f1 La marée vous emporte plus loin...
+@e8798d2e L'AVENTURE CONTINUE
+@f32a4d46 Le chapitre 1 était gratuit. Un seul achat débloque la suite de l'histoire :
+@b912d1d6 Achat unique. Sans pub, sans abonnement.
+@6a231aeb Vos sauvegardes sont conservées.
+@9ec41963 Débloquer le jeu complet  {}
+@41dabba7 Débloquer le jeu complet
+@a089e184 Google Play n'est pas disponible. Installez le jeu depuis Google Play pour le débloquer.
+@f2b752ab Achat en attente : les chapitres se débloquent dès que le paiement est validé.
+@ca358793 Connexion à Google Play...
+
+# src/engine/input.rs
+@b663d53b Croix
+@812746a9 Rond
+@e58886a5 Triangle
+@3537541c les flèches (ou WASD)
+@cb59251a le pad à gauche
+@c2ee967a le D-pad ou le stick gauche
+@cd57e528 Maintenez Shift en marchant pour courir.
+@8f94bd53 Poussez le pad plus loin pour courir.
+@990e2608 Maintenez {} en marchant pour courir.
+@6b12ec1f C (ou Tab)
+@9b7d8c35 le bouton menu (en haut à droite)
+@e866661b {} (ou Start)
+@f05a5f01 Z (ou Enter)
+
+# src/app.rs
+@a41f39fd Accordage des cloches...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Achat annulé.
+@5ee009fa Google Play n'est pas disponible pour le moment.
+@2cfbf7aa La boutique n'est pas encore prête. Réessayez dans un instant.
+@9a73db9b Langue

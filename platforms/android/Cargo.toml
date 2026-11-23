@@ -1,0 +1,14 @@
+[package]
+name = "tide_of_eras_android"
+version = "1.0.0"
+edition = "2024"
+publish = false
+description = "Android shared-library wrapper for Tide of Eras (loaded by miniquad's Java activity)"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+tide_of_eras = { path = "../.." }
+macroquad = { version = "0.4", features = ["audio"] }

@@ -1,0 +1,1372 @@
+# src/content/story/ch1.rs
+@222891c6 Sommigen zeggen dat de tijd een rivier is.
+@c0d5a4de In Saltmere weten ze wel beter.
+@c5e31bf1 De tijd is een getij. Hij komt op. Hij gaat terug.
+@97cf0006 En zo nu en dan sleurt hij iets terug uit de diepte.
+@263a0589 Jaar 1206
+@a1e17479 Het Tijdperk der Lantaarns
+@ed9ce6aa Odile
+@dbb76984 Wren! Opstaan, hup! Het hele dorp staat al sinds zonsopgang bij de haven.
+@13e9e467 Vandaag halen ze de oude klok uit de baai. Zeshonderd jaar heeft ze daar beneden geslapen.
+@d8399ebe En als je het mij vraagt, had ze geen haast om wakker te worden.
+@f1fd9d5f Wren
+@c88371eb Ga jij niet mee, oma?
+@0be7d43f Iemand moet op de lamp letten. Tegen de schemer komt er mist. Ik voel het in mijn knieën.
+@2934ee73 Neem je bootshaak mee. De meeuwen op de Klifweg zijn dit seizoen zo gemeen als belastinginners.
+@ab0dd12e En Wren...
+@043a4016 Als die klok luidt, kom je meteen naar huis. Beloof het me.
+@859ec4c1 ...Waarom zou een klok op de bodem van de zee luiden?
+@e25e86d5 Oud bijgeloof van vuurtorenwachters. Doe je oma een plezier. Ga nu maar, voor Izzy Marrow hem zonder jou ophaalt.
+@3dd92165 Is Izzy terug?
+@537aff29 Terug uit de hoofdstad, met een hoofd vol tandwielen en een machine zo groot als een walvis. Ga zelf maar kijken.
+@8567fdca Vuurtoren Saltmere
+@36eb58d8 Jaar 1206 - Het Tijdperk der Lantaarns
+@3a9477a5 Tip: Loop met {MOVE}. {RUN}
+@3a3c76b4 Tip: Kijk naar een persoon, kist of bord en druk op {OK} om te praten, te openen of te kijken. Met {B} ga je terug.
+@844b18f1 Tip: {MENU} opent het menu: voorwerpen, techs, uitrusting en opslaan. Het Dagboek toont altijd waar je heen moet.
+@0176ee49 Pas op voor de meeuwen. En kom naar huis als die klok luidt, hoor je?
+@1cdf2580 Zie je dat blauwe vlammetje bij de deur? Dat is een bewaarlantaarn. Oud Getijsmeden-werk.
+@4b4485ef Raak hem aan en het getij zal je onthouden. Mijn moeder zwoer erbij. Het knapt je ook op.
+@63748724 Tip: Kijk naar een bewaarlantaarn en druk op {A} om te rusten en je reis vast te leggen. Sla vaak op!
+@755d20f2 Logboeken van de wachters, tientallen jaren oud. Eén ligt open:
+@23e84de0 “Jaar 1180. Vreemde lichten boven de baai. De Klok gehoord, luidend onder water. Voor de derde keer dit decennium.”
+@5c9cecc4 “De ouden zeggen dat ze luidt wanneer de tijd dun wordt.”
+@f01b780b Trap naar de lampkamer. Oma wil niemand boven hebben terwijl ze de pit bijknipt.
+@26b29c8a Je bed. Nog warm. Verleidelijk.
+@7cf8e96b Een krat lampolie en reservepitten.
+@94ccbe3d Regenwater. Oma houdt vol dat je er betere thee van zet.
+@a0fdff90 VUURTOREN SALTMERE. Houd de lamp brandend, houd de schepen heel. -- Wachters Halloway, sinds 1101
+@f6a38631 Klifweg
+@6a9a58ca Monsters zwerven in het volle zicht. Raak er een aan en het gevecht begint precies waar je staat.
+@e2b1aec5 Je kunt ze ontwijken, maar een beetje ervaring heeft nog geen vuurtorenwachter kwaad gedaan.
+@f3cc27f6 Tip: Gewond? Gebruik een Tonicum via het menu ({MENU}), of rust bij een bewaarlantaarn of in een herberg.
+@4113cc22 Saltmere
+@5251b4f2 Feest van de Berging
+@1bb5b73b Izzy
+@8ae820ea Ga de burgemeester zeggen dat we klaar zijn. Hij oefent zijn toespraak al sinds dageraad. Zelfs de meeuwen zijn vertrokken.
+@845c8c62 En sla gerust wat in op de markt. Ik kan niet garanderen dat dit niet ontploft.
+@6cccab35 Wren Halloway! Laat oma Odile je eindelijk van die rots af?
+@1531ed4c Izzy! Dus jij haalt de klok boven?
+@65f4fe0a Bovenhalen, catalogiseren, en als de burgemeester even niet kijkt, een stukje houden. Bergingsrecht, Wren. Het is bijna poëzie.
+@adbc1350 Twee jaar op de Ingenieursacademie en nog mocht ik niet aan de grote kranen komen. Dus heb ik er zelf een gebouwd.
+@770c6ead Oh! Kijk eens. Onze duikers vonden dit, vastgeklemd in de kroon van de klok.
+@cf3e8db1 Izzy houdt een koperen kompas omhoog, gegraveerd met golven. De naald trilt en draait dan langzaam.
+@75b112ef Hij wijst niet naar het noorden. Hij wijst nergens naar dat ik kan meten. Hij draait elke keer dat het getij keert.
+@4b66be02 Oma zegt dat de klok luidt als ‘de tijd dun wordt’.
+@6fb545f7 Je oma zegt ook dat meeuwen belastinginners zijn. ...Daar heeft ze trouwens gelijk in.
+@4411c6fa Hoe dan ook! Zeg de burgemeester dat we klaar zijn wanneer hij dat is. Het beste uitzicht heb je hier bij de reling.
+@a1be38e2 Burgemeester Pell
+@d275bba5 Jonge Halloway! Is juffrouw Marrow zover? Zullen we aan de Berging beginnen?
+@f3b32ab5 Neem de tijd, neem de tijd. De geschiedenis wacht wel. Waarschijnlijk.
+@f087b726 Ah, de kleinzoon van de wachter! We beginnen zodra juffrouw Marrow zegt dat haar apparaat klaar is. Wil je het haar even vragen?
+@3705c85d Dunmore
+@bf12694b Baas? Izzy staat bij de lier. Raak niets aan dat sist. Of tikt. Of gloeit.
+@695b61f5 Koopman
+@e3caf00b Tonica voor het feest! Niets helpt zo goed tegen zonnebrand als een goed tonicum.
+@fdad8130 Smid
+@c1047da6 Klingen, jassen, amuletten. Een wachtershaak houdt daarbuiten niet alles tegen.
+@68da0e9d Tobin
+@a8e5d9be Wren! Is het waar dat de klok behekst is? Als je haar hoort luiden, word je naar de bodem van de zee gestuurd!
+@c173d986 Mira
+@92f496f9 Tobin liegt. Als je de klok hoort luiden, word je naar het BEGIN van de zee gestuurd. Dat is veel erger.
+@b1be3784 Marta
+@45970adf Prachtige dag ervoor! Al doen de meeuwen raar. Vanochtend vlogen ze allemaal landinwaarts.
+@f83326df Oude Fen
+@5becb963 Mijn grootvader zei altijd dat de Getijsmeden die klok maakten om de zee tegen te houden.
+@cc2b99f8 De zee tegenhouden! Ha. Niemand houdt de zee tegen, jongen. Je leert alleen waar je moet staan.
+@d18e660e Wachter
+@b2b85fc8 Het feest is op de pier. Pas op voor de kabels. De machine van dat bergingsmeisje staat strakker dan een vioolsnaar.
+@3081c4e9 Zeeman
+@68b759b3 Die klok luidt al de hele week in mijn dromen. Bong. Bong. Mijn vrouw zegt dat ik nu in mijn slaap praat.
+@8e14d220 Visser
+@751c1730 Zeshonderd jaar onder water en geen enkele zeepok op haar. Onnatuurlijk, zeg ik. De vis bijt ook niet.
+@dd157d6e Dorpeling
+@1d06fe62 Hier heb ik mijn hele leven op gewacht! Nou ja. Sinds dinsdag. Toen hoorde ik ervan.
+@fb51e124 Dorpsvrouw
+@d6e302cd Ze zeggen dat de Getijsmeden het getij zelf konden buigen. Ik zou al blij zijn als ik mijn huur kon buigen.
+@eba1b973 Op slot. Iedereen is bij de kade.
+@17080147 MARROW BERGING B.V. -- “Is het gezonken, dan vinden wij het.” De deur zit op de grendel.
+@7244f573 De dorpsput. Iemand heeft er een feestmunt in gegooid, voor geluk.
+@717ab9fa Waard
+@64f8f46b Welkom in De Meeuw & Anker! Een bed kost 10 marken. Even rusten?
+@11032977 Kom gerust nog eens terug, lieverd.
+@f1286b0c Bootsman Kell
+@bcc9f48d Dat Marrow-meisje heeft die lier opgetuigd met stoomzuigers. Stoom! In mijn tijd trokken we met onze rug en klaagden we als heren.
+@ae98e661 Stamgast
+@e8ffc930 Als de klok vervloekt is, blijf ik hier zitten tot het voorbij is. Puur uit voorzorg. Nog een cider, graag.
+@84c68478 ...au. Izzy...?
+@9b6c83b9 De Echo ging open... en het getij gaf een jongen terug.
+@b0be874b De voorspelling sprak van ‘een licht uit de diepte’. Jij bent... vooral nat.
+@55e72df9 Waar ben ik? Waar is de haven? Waar is Izzy?
+@e1897cde Sela
+@cba5e3bc Rustig aan. Ik ben Sela, hoedster van dit heiligdom, priesteres van de Getijdenorde.
+@dfd5c455 Je viel uit de Echo van de Klok, het waterlicht dat opengaat wanneer de grote Klok zingt.
+@b7ede430 De klok... Ze luidde. Izzy werd erin getrokken en ik sprong haar achterna.
+@ddfa81f9 De Klok der Uren? De Getijsmeden hangen haar vannacht op in het Heiligdom op de Muilrots.
+@6dfe8945 Haar stem moet het Holle Tij op afstand houden. Een heel tijdperk lang, zegt men.
+@abfb5796 Ophangen? Maar die klok ligt al zeshonderd jaar op de bodem van de baai.
+@9309ca75 ...Zeshonderd jaar. Je spreekt over de Klok alsof ze al verloren is.
+@77b4df06 Dan kom je niet van ‘waar’. Je komt van ‘wanneer’.
+@7d551a5c Jaar 606
+@4d47a075 Het Tijdperk der Getijden
+@d0393aad Izzy had een kompas. Het gloeide vlak voordat de klok luidde.
+@79539c98 Als zij met jou door de Echo viel, kan het getij haar overal langs deze kust hebben neergezet.
+@db171a41 De vissers van Oud-Mere zien alles wat aanspoelt. Kom. Ik breng je erheen.
+@22540e41 Tip: Sela beheerst Getijmagie. Als de meters van twee helden vol zijn, kunnen ze samen een Duotech ontketenen.
+@a2063f8e Kelpwoud. Daar gaat niemand zonder goede reden heen. Laten we eerst in Oud-Mere rondvragen.
+@102dd10d Het getij bedekt de grotingang. Misschien is er een andere weg naar binnen via het Kelpwoud.
+@061fb7b1 Oud-Mere
+@8a8b0722 Een vissersdorp
+@98fd6e5d Priesteres Sela! Het getij zij dank dat u er bent!
+@63765cc4 Bij dageraad is er een vreemd meisje op het rif aangespoeld. Rare broek, glazen ogen op haar voorhoofd, en ze schreeuwde iets over ‘bergingsrecht’.
+@cc18382a Izzy! Waar is ze?
+@5affcbfb De Verdronkenen hebben haar meegenomen. Gewaden, maskers van bot. Ze sleepten haar naar het oosten, door het Kelpwoud naar de Rifgrotten.
+@05389a8c De Verdronkenen... de sekte van broeder Hask. Ze aanbidden het Holle Tij, de honger onder de tijd.
+@18cffa8d Als zij haar hebben meegenomen, willen ze iets wat ze bij zich draagt.
+@dc4e62e6 Het kompas.
+@e51c4024 Oudste Thessaly weet misschien meer. Zij woont in het grote huis aan de westkant.
+@2cb49422 En op de markt kunnen we ons uitrusten. Het Kelpwoud is geen plek voor feestkleren.
+@ca1998bf Naar het oosten door het Kelpwoud, dan de Rifgrotten. De Verdronkenen nestelen daar al sinds de maan rood werd.
+@dcdcfae3 Dorpeling
+@419498d5 De Getijsmeden varen vannacht naar de Muilrots om de Klok op te hangen. Mijn hele familie gaat vanaf de kliffen kijken.
+@41385add Weefster
+@796aae8c Vreemde tijden. Het getij kwam vanochtend twee keer op. Twee keer! En het bracht blijkbaar JOU mee.
+@ba477146 Pip
+@a1161e82 Kom jij uit de lucht? Mama zegt dat alleen luchtmensen zulke schoenen hebben.
+@2e275c03 Acoliet Nev
+@43b19184 Zuster Sela! U hebt een gast meegebracht. En hij is... doorweekt. Door de Echo geraakt?
+@e44accb9 Wees voorzichtig in het Kelpwoud. De dwaallichtjes daar lokken reizigers van het pad met hun lichtjes.
+@eb32d35f Oude Corrin
+@3d4ad169 Gorrak? Bah. Een verhaaltje om kinderen van de Muilrots weg te houden. Een beest zo groot als een heuvel, onder de zee? Onzin.
+@49c2e7d1 Handelaar
+@9357e1a2 Kelpkoekjes, zalven, maanwater. Vers uit de getijdenpoelen!
+@77fb91f8 Koraalsmid
+@7ccfc2cf Koraalklingen, gekweekt in het warme ondiepe water. Lichter dan ijzer, twee keer zo gemeen.
+@895c62a2 Een deur van gevlochten riet. Binnen zingt iemand voor een baby.
+@d0d1b656 Een stenen put met golven erin gekerfd. Over eeuwen staat hij er nog. Jij hebt er water uit geput.
+@c90cd49f Rollen met getijdenkaarten, sterrenkaarten en iets met het opschrift “Klokken: vijf tijdperken, vijf stemmen.”
+@e957afda Thessaly
+@9c85898a Zo. Een jongen van morgen, in mijn huis, druipend op mijn vloer. Zitten, zitten.
+@ffb747de Ik ben Thessaly Marrow, oudste van Oud-Mere. Sela heeft me verteld wat je bent. Ik geloof haar. Ik heb vreemdere getijden gezien.
+@55b244e9 ...Marrow? Mijn vriendin heet Izzy Marrow.
+@d5bcd617 Zo! Dan moet ze maar slim en koppig zijn, anders is ze geen Marrow van mij.
+@ed8dbae7 Luister goed. Onder alles ligt het Holle Tij, een honger die de momenten tussen de momenten opeet.
+@a34cdcc7 De Getijsmeden smeedden de Klok der Uren om het terug te zingen. Elke slag duwt het Holle een generatie lang terug.
+@b034dfc9 De Verdronkenen voeden het liever. En ze dienen een beest genaamd Gorrak, de Muil, dat onder de Muilrots slaapt.
+@40ccff33 Als ze het kompas van je vriendin hebben, vrees ik dat het een sleutel van de Getijsmeden is. Sleutels openen dingen. Sommige moeten dicht blijven.
+@7c4398b2 Neem deze mee. En rust hier wanneer je maar wilt. Familie van familie betaalt niet.
+@427f6e8f Wil je even rusten?
+@1b273cf8 Ga dan snel. Het getij wacht op niemand.
+@4758e7ec Kelpwoud
+@20a7e65a Half begraven in het mos ligt een koperen moersleutel. In het handvat staat gegraveerd: I.M.
+@93e90382 Die is van Izzy. Ze zou haar gereedschap nooit achterlaten. Niet vrijwillig.
+@d9cc7719 Het vertrapte pad loopt verder naar het oosten. Veel voeten, allemaal gehaast. We zijn dichtbij.
+@8edcb665 Rifgrotten
+@678e3a4a Mmf! Mmmf mmf! (Vertaling: haal me hier UIT!)
+@4bf35238 Hask
+@ea86cc7f ...en toen de Echo openging, zond de Holle ons een geschenk. Een sleutel uit de verdronken toekomst.
+@37c1b963 Het is een KOMPAS. En het is VAN MIJ. Bergingsrecht!
+@e5f97c35 Jouw rechten zijn met jouw eeuw verdronken, kind.
+@b90f3dee Izzy!
+@03b5961d Wren?! Ben jij er ook doorheen gevallen? ...En wie is die gloeiende dame?
+@af59fe10 Broeder Hask. De Orde verstootte je omdat je een man aan de heiligdomsvijver voerde.
+@2aefce51 Ik voerde het Tij, priesteres. Zoals alles uiteindelijk gevoerd zal worden.
+@7d224a17 Vannacht hangen de Getijsmeden hun dierbare Klok op. Ze denken dat haar stem het Holle Tij voor altijd zal tegenhouden.
+@7c5432d4 Dwazen. Een muur leert de honger alleen geduld.
+@99145dce Gorrak roert zich onder de Muilrots, en dit sleuteltje zal hem helemaal wekken. Maar eerst...
+@df532ccc Wat een lange weg heb je afgelegd om te verdrinken.
+@e120e573 Hhh... Sterk. Sterker dan de Orde verdient...
+@1fab3209 Maakt niet uit. De sleutel is van mij. En de Muil heeft HONGER!
+@06b9d671 Hask en zijn acolieten duiken het zwarte water in en zijn verdwenen.
+@a68761df Ergens in het oosten schuurt steen over steen. Er is een doorgang opengegaan.
+@ac58a81c Wren! Je bent me echt achternagekomen. Door een gat in de TIJD.
+@855593b8 Oma liet me beloven naar huis te komen als de klok luidde. Zonder jou kon ik moeilijk naar huis.
+@4b89ecdc Wat lief. Dom, maar lief.
+@8fbe3bdf Hij heeft mijn kompas. Dat ding is de enige reden dat we hierheen zijn getrokken. Het is ons kaartje naar huis. Daar verwed ik mijn lier om.
+@57d445f5 Hask vlucht naar de Muilrots, naar het Klokkenheiligdom. Deze grotten lopen onder de zee erheen.
+@e29d2341 Wacht. Als Gorrak de klok breekt voordat ze hangt...
+@aa55574e ...dan zinkt ze. En ligt ze zeshonderd jaar op de bodem van de baai tot een heel getalenteerde ingenieur haar ophaalt.
+@0777ead4 Oh. Oh, dat is niet goed.
+@26256c20 Dan houden we hem tegen. Ik ben Sela, van de Getijdenorde.
+@af495237 Izzy Marrow. Ingenieur, berger, sinds kort gijzelaar. Aangenaam.
+@aa1a888b Tip: Enterval, Bakentij en Stoomstoot zijn Duotechs. Leer de juiste losse techs en ze verschijnen in het Tech-menu.
+@ccd1f89f Klokkenheiligdom
+@08e51bbd Muilrots
+@072dafff Meester Orin
+@697f9faf Laat me je nog één keer verzorgen. Meer kunnen deze oude handen niet meer.
+@fa78ae4d HP en MP van de groep zijn hersteld.
+@cc81ffdb Reizigers... voorzichtig. De Verdronkenen kwamen via de zeetunnels naar boven.
+@efb22b37 De Klok hangt, maar ze is nog niet ingewijd. Ongezegend is haar stem hol. Ze kan... misbruikt worden.
+@3f63aa94 Mijn broeders vluchtten toen het water begon te koken. Ik ben Orin, de laatste Getijsmid van het Heiligdom.
+@bdda4cb9 Hebt u de klok GEMAAKT? Het gieten, de legering, de resonantiekamers... Ik heb zoveel vragen.
+@8e6814f3 Stel ze als we dit overleven. Kom, laat me je wonden verzorgen.
+@f185d6b2 Hoor mij, Holle! De Klok der Uren hangt ongezegend. Haar stem is zo leeg als jij!
+@a8c40de0 Hask! Stop!
+@cadbbfff Te laat, lantaarnjongen. Luister...
+@c2cfb28c RIJS, Muil van de diepte! Rijs en VREET!
+@c3363817 Ja... JA! Neem de Klok! Neem de-- wacht-- nee, niet MIJ--
+@5de59318 Heeft het hem nou... opgegeten?
+@21318b0e Gorrak verslindt alles. Straks neemt hij de Klok, tenzij we hem hier tegenhouden!
+@a19912b5 Gorrak spartelt in zijn doodsstrijd en slaat tegen het klokkengestel...
+@35ff150f Nee... de Klok!
+@6c500b0f Ze zinkt...
+@727d2840 De baai in. Precies waar we haar vonden.
+@bebb95fa Dus we hebben niets veranderd. We hebben het alleen zien gebeuren.
+@b6763a05 Luister. Horen jullie het? Haar stem... luidt nog steeds, onder water.
+@816e7c3f Op de natte stenen waar Hask stond, glinstert iets.
+@139bfa65 Mijn kompas! Hij draait als een gek!
+@bbae0c0f De Echo gaat open. De laatste stem van de Klok. Ze brengt jullie naar huis.
+@9b1349d9 Kom met ons mee, Sela. De Verdronkenen zijn er nog, en je hebt gezien wat--
+@69c2b291 Mijn plaats is hier, bij de Orde, bij...
+@b019a960 ...Hij trekt mij ook mee!
+@658e3d6c Het getij gaat terug...
+@e356fd82 Jaar 1206?
+@742cbf75 We zijn terug. Dat is de haven. Die pier herken ik overal.
+@f7b8f4ee Waar is de rest dan? Waar is het dorp?
+@4151ebc9 Het water is over alles heen gestegen...
+@5ca277cf De klok. Ze heeft nooit boven Saltmere geluid, niet één keer. Zeshonderd jaar zonder, en het getij kwam gewoon... op.
+@c6b80243 De vuurtoren. Oma's lamp... die is donker.
+@d684a8b7 Oma...
+@7676695e Wren. De Klok der Uren was niet de enige.
+@a9cc6ab4 De Getijsmeden smeedden vijf Klokken, voor vijf tijdperken. Als er één zweeg, luiden de andere misschien nog. Ergens. Ergenswanneer.
+@c06a7c4a De kompasnaald beweegt. Hij wijst... naar beneden? Nee...
+@3d068484 Terug.
+@a76d1792 Dan gaan we daarheen.
+@3dc2f4a5 HOOFDSTUK 1
+@361cb82c De Verdronken Klok  -  voltooid
+@eecd6fae Je reis kan worden vastgelegd voordat het getij je verder voert.
+@42f3ffe6 Hoofdstuk 2 wacht op je. Als je je reis hebt vastgelegd, kies dan Doorgaan in het titelscherm om het verhaal hier op te pakken.
+@3ac2efec HOOFDSTUK 2
+@73d08070 De Gloedklok
+@2cad52b7 Het kompas wijst terug. Verder terug dan ze zich ooit hadden kunnen voorstellen.
+@8e65571d Uitstekend! Iedereen op zijn plaats!
+@ac8b3de0 Burgers van Saltmere! Zes eeuwen geleden zonk de Verdronken Klok in deze wateren.
+@0b49bc94 Vandaag komt ze, dankzij Marrow Berging, eindelijk thuis!
+@5766a2a7 Oké, oké, de lier is heet! Iedereen weg bij de kabels!
+@77f0220c Ooooooh!
+@de4f9c7a Ha! Moet je haar zien! Geen spatje roest. Dunmore, zet de rem vast en--
+@19e24a11 ...Hè. Het kompas. Het gloeit.
+@7014dea0 Luidde... luidde ze nou net? Uit zichzelf?
+@65ef0ef3 Izzy! Weg van de rand!
+@71051e5f Dat lukt niet! Ze trekt aan het kompas! Ze trekt aan MIJ!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Au. Au. Ik heb zand op plekken waar geen zand hoort. Zwart zand. Waarom is het zand zwart?
+@914f9266 En warm. De grond is warm, Izzy.
+@05f82346 Kijk naar de lucht. Dat zijn geen wolken. Dat is rook.
+@6151ffe1 Het kompas draait niet meer. Hij wijst... naar de berg. En hij zoemt. Kan een kompas zoemen?
+@1db03a34 Jaar 88
+@ff1f3ed0 Het Tijdperk der Gloed
+@a522a643 Achtentachtig. De oudste rollen van de Getijdenorde reiken nauwelijks zo ver. Dit is de tijd waarin de eerste Klokken werden gemaakt.
+@1801d3ca Dan is iemand ergens op dit eiland er een aan het maken.
+@b5a4e8ea Vijf Klokken. Vijf tijdperken. Vijf muren tegen het getij...
+@002c28fc Vraag je je nooit af wat ze buitenhouden? Of wat ze binnenhouden?
+@a02d4e4c Wie is daar?
+@4de67434 Vesper
+@6be554f4 Slechts een luisteraar. Je draagt een Echo bij je, kleine wachter. Ik hoor hem van hieruit in je luiden.
+@51ef8d7b Ga naar huis. Wat je hier ook denkt te herstellen, het was nooit aan jou om het te herstellen.
+@41e67f10 ...Oké, dus we doen weer aan onheilspellende vreemdelingen. Geweldig. Echt iets voor ons.
+@71549840 Haar lantaarn maakte geen geluid toen hij luidde. Ik voelde het in mijn tanden.
+@099adbc1 In het oosten komt rook uit een dorp. Laten we mensen zoeken die niet in het niets verdwijnen.
+@e70f55d9 Emberhold
+@e3d9e1f4 Jaar 88 - Het Tijdperk der Gloed
+@01fb2015 Tip: Gloedwezens trekken zich niets aan van vuur, maar haten het getij. Sela's Getijmagie helpt je hier verder.
+@a0e74f61 Cinderfall
+@c9d02449 Dorp van het Smidsvolk
+@65f1119a Moet je die schoorstenen zien. Elk huis hier is een smidse. Ik geloof dat ik verliefd ben.
+@a3d1696f Ze kijken allemaal naar de grote hal bovenaan de straat.
+@f251f575 Smidswacht
+@8714ea2e De weg naar de Asvlakte is dicht. Sinds de grijze vrouw kwam, zijn de honden daar dol geworden.
+@66cb1bfb Als je iets met de berg te maken hebt, spreek dan eerst de Smidsmoeder.
+@de1e4049 Stuurt de Smidsmoeder je? Ga dan, en moge het vuur je behoeden. Pas op voor de honden.
+@9fd480d0 Niemand gaat naar het noorden zonder het woord van de Smidsmoeder.
+@731c8808 Brann
+@3e775980 Kom jij uit de zee? Mama zegt dat er niets goeds uit de zee komt. Behalve vis. En jij misschien.
+@a3d6390a Oude Haard
+@15dafdcf Tachtig winters houd ik de vuren van dit dorp brandend. Nooit heb ik de berg zo boos gezien.
+@22ad6cef De Smidsmoeder wil de Grote Klok gieten in de Smeltkroes. Sommigen zeggen dat de berg zijn hart niet wil afstaan.
+@813ddd3f Smeedster Dagny
+@32164e6c Vorig voorjaar goten we onze eerste klok. Ze barstte. De Smidsmoeder zegt dat deze duizend jaar zal zingen.
+@fd75a0ec Smeedster Ulla
+@53fe057d Een klok om het duister terug te zingen? Ik wil gewoon dat ze af is, zodat ik kan slapen. Twaalf dagen voeden we die oven al.
+@d558a5a3 De deur voelt warm aan. Binnen hamert iemand in een vast ritme.
+@0daea41e Geen water: de put zit vol trage, gloeiende sintels. De vuren van het dorp worden ermee aangestoken.
+@ab73eecf Ulla's zus
+@9f6e137d Zalf voor brandwonden en drankjes tegen de hitte. Kopen of alleen zweten?
+@8f7ba624 Smid Torvi
+@f1adf760 Obsidiaan randen, vuurvast weefsel. De eigen ontwerpen van de Smidsmoeder.
+@3f782193 Haardhoeder
+@21c966a6 Rusten bij de haard? Twintig marken en ik houd de sintels de hele nacht warm.
+@42e8b461 Zoals je wilt.
+@20a1b00b Smidshal
+@cae07c2a Smeder Halm
+@9b849208 De grote mal staat beneden in de Smeltkroes, onder de berg. Zonder hartvuur kunnen we niet gieten.
+@c25a9489 Een groot aambeeld, getekend door duizend hamerslagen. Nog warm.
+@ac9735b0 Kael
+@113dd3a4 De Smeltkroes ligt onder de berg, voorbij de Asvlakte en de Smidsdiepten. Breng het hartvuur terug.
+@7940db2e En rust hier voordat je gaat. Een moede arm zwaait een scheve hamer.
+@7672f6b6 Ga dan. De berg wacht niet.
+@ebdce637 Vreemdelingen. In mijn hal. In... is dat een jas met zeven zakken?
+@08628c5f Negen. Twee zijn geheim.
+@aab3156d Ha! Die bevalt me. Ik ben Kael, Smidsmoeder van Cinderfall. Zeg het snel. Ik ben druk bezig de wereld te redden.
+@8d53181a De Klok. Je giet een Klok om het Holle Tij tegen te houden.
+@3f317819 ...Weinigen kennen die naam. Nog minder spreken hem hardop uit. Wie heeft jullie gestuurd?
+@24df5069 Niemand, Smidsmoeder. We komen uit de tijdperken die uw Klok zal beschermen. Een van die Klokken is al gevallen.
+@75f88634 ...Jullie komen van later.
+@59faaeb4 Saltmere. Twaalfhonderd jaar van nu. Een Klok zonk, en de zee verzwolg alles.
+@2ec368ec Hm. En ik dacht dat míjn week slecht ging.
+@6c60395c Luister. Een Klok is brons en tin en zeezout, ja. Maar haar stem komt van hartvuur: levende vlam uit de diepe smidse, de Smeltkroes.
+@378393f9 Drie dagen geleden kwam er een grijze vrouw de berg af. Sindsdien kookt de Smeltkroes en jagen de honden van de Vlakte op iedereen op de weg.
+@47266f81 Grijze jas, zilver haar, droevige ogen, een lantaarn die luidt zonder geluid?
+@8652ceb7 ...Dus jullie hebben Vesper ontmoet.
+@e1315455 Ze kwam naar mijn hal. Vroeg me heel beleefd de Klok niet af te maken. Zei dat het Holle ‘slechts rust’ was. Ik heb haar eruit gegooid. Toen werd de berg wakker.
+@d3f8cd74 Mijn mensen kunnen niet vechten tegen wat daar beneden is. Als jullie zo ver zijn gekomen om een Klok te redden... red dan deze.
+@35f7f760 We brengen je het hartvuur.
+@b69c5df4 Goed. De noordweg staat voor jullie open. En hier, uit mijn eigen smidse.
+@27215bdd 3 Hi-Tonica en een Gloedamulet ontvangen.
+@dae6045b Asvlakte
+@1a90ac09 Dat is geen hond. Dat is de nachtmerrie van een hond.
+@de2479c3 Sintels als ogen... het heeft iets te eten gekregen. Iets hols.
+@54e651a5 Een zwakke, geluidloze klank hangt in de rook. De kop van het beest draait ernaartoe, en dan naar jou.
+@e3264ccd Het... valt tot as uiteen. Alsof het nooit heeft geleefd.
+@abed9131 Ze heeft het gevormd uit de woede van de berg. Vesper kijkt niet alleen toe. Ze vecht tegen ons.
+@7a76a1ba De Smidsdiepten liggen in het oosten. Laten we gaan voordat ze een grotere maakt.
+@be6a5ef2 Smidsdiepten
+@3bcd8ee1 Rivieren van lava. Bruggen van steen. Nul leuningen. Heel authentiek.
+@3bc2f17f HOOFDSTUK 3
+@91ab0017 De Vorstklok
+@94e44783 Hoor haar zingen! Duizend jaar, zei ik. Daar houd ik haar aan.
+@1efab43b Jullie kwamen toch. Natuurlijk. Wachters komen altijd.
+@fb09df1e Ga weg bij de mal, Vesper.
+@3f459f84 Weet je wat een Klok doet, Wren Halloway? Ze houdt een golf in de lucht. Voor altijd. Ze laat hem nooit vallen.
+@e4308cbd Elk tijdperk dat je redt, is een ingehouden adem. Ik heb gezien waar de adem opraakt. Het is koud, en het duurt lang, en het is heel eenzaam.
+@ae588644 Waarom laat je de mensen van die tijdperken dan niet zelf kiezen?
+@990910f7 Omdat ze altijd kiezen voor nog één dag. En nog één. En dan bevriezen ze in het donker, nog steeds kiezend.
+@72875ce0 Het spijt me. Echt waar. Maar de berg houdt zijn hart.
+@3834e1d9 Er komt iets uit de lava omhoog! Iets GROOTS!
+@e4b18849 Pyraxis, de wyrm van de berg. De oude liederen zeggen dat hij onder elke smidse ter wereld slaapt.
+@4c161631 Laten we hem dan weer in slaap brengen!
+@c60804c3 Pyraxis zakt met een lange, sidderende zucht terug in de lava. Waar hij viel, gloeit het meer witgoud.
+@54e8c176 Hartvuur... de wyrm hield het vast.
+@01ca916b Je hebt het Hartvuur verzameld. Het spint als een kat van zonsopgang.
+@a5ec815d We voelden in het dorp hoe de berg stil werd. Het is jullie gelukt, jullie gekke, geweldige vreemdelingen!
+@71bf73f0 En nu. Iedereen naar de mal! Hartvuur erin! Blaasbalgen! BLAASBALGEN!
+@9999d542 De Gloedklok. De eerste van vijf. Hoor je haar? Ze luidt niet. Ze BRULT.
+@c6f77565 Wren! Het kompas! Hij zwaait rond en rond, en nu... wijst hij vooruit. Ver vooruit.
+@dd867072 Voorbij jouw tijd? Voorbij 1206?
+@ac83b82d Veel verder. Wat daar ook is, het roept luider dan wat dan ook.
+@40feeee0 Ga dan maar. Klokken praten met elkaar, zei mijn grootmoeder altijd. Misschien kan de onze de jouwe helpen.
+@a66c3a83 En als je die grijze vrouw weer ziet...
+@6e306a3b Zeg haar dat het smidsvolk van Cinderfall niet aan rust doet. Wij nemen pauze.
+@cf1247da Kael drukte Wren 1500 marken in de hand. ‘Voor onderweg. Waar het ook heen gaat.’
+@341972a8 De stem van de Klok opent de Echo. Dat is onze weg verder.
+@de8fdcd2 Dank je, Smidsmoeder.
+@8525f341 JIJ bedankt, wachter. Ga nu, voordat ik jullie allemaal aan het werk zet.
+@18e0ba0c De Gloedklok  -  voltooid
+
+# src/content/story/ch3.rs
+@bb324d54 K-k-koud! Oké! Van vulkaan naar gletsjer! Niemand heeft me voor de gletsjer gewaarschuwd!
+@d480d6b5 We staan op de zee. Ze is keihard bevroren, zo ver ik kan kijken.
+@f08f9c6e ...Izzy. Kijk naar het ijs. Onder je voeten.
+@cf0527fb Dat is een dak. Dat zijn daken. Dat is de windwijzer van De Meeuw & Anker.
+@a4e71ea5 En dat is de vuurtoren. Oma's vuurtoren. Vastgevroren in de baai.
+@fef560be Jaar 1650
+@a4d59e52 Het Tijdperk der Vorst
+@ed421645 Saltmere. Vierhonderd jaar na de vloed. De zee kwam op... en toen bevroor ze.
+@6d056bb4 Dit gebeurt er als we falen. Toch? Hier gaat de tijdlijn naartoe.
+@3427a5a6 Dan falen we niet.
+@2c8447e6 Achter de baai stijgt rook op, in het oosten. Hier woont nog iemand.
+@6f58add1 Het kompas wijst ook die kant op. En hij trilt. Alsof hij bang is.
+@0c299abb Bevroren Baai
+@7f8f2a00 Jaar 1650 - Het Tijdperk der Vorst
+@ddf014fd Tip: Vorstwezens vrezen vuur. Izzy's Thermiet en Flitsbom smelten een pad vrij.
+@f172d7ed Vuurtoren Saltmere, tot aan de galerij in ijs gevangen. De grote lamp bovenin is donker.
+@6ea3b22b Oma zei altijd dat de lamp ouder was dan de toren. Ouder dan wat dan ook.
+@336bf314 Onder het ijs een raam. Erachter een keukentafel, nog gedekt voor het avondeten, vierhonderd jaar geleden.
+@1b19d7ee Rimehaven
+@b41a875b Laatste stad aan de Bevroren Zee
+@5bf15317 Stoompijpen! Ketels! Hier snapt iemand overdrukventielen. Ik moet bijna huilen.
+@9da1b9e6 De toren in het midden... daar hangt een Klok. Ik voel het. Ze klinkt moe.
+@b8198c4f Poortwacht
+@a95662ba De Gletsjerpas is op bevel van de Professor gesloten. De automaten van het Koor jagen in de pas. Geen uitzonderingen.
+@dadb705f Torenwacht
+@f630e41c De Klokkentoren is alleen voor Klokkengieters. En we hebben al twintig jaar geen echte Klokkengieter meer.
+@0a2c6c99 De Professor staat voor jullie in. De Gletsjerpas ligt in het oosten. Blijf daar in beweging; de kou kruipt erin als je stilstaat.
+@1587dc43 De oostpoort is dicht. Praat met Professor Marrow in de werkplaats als je buiten iets te doen hebt.
+@a16c4425 Hoor je dat gekreun? Dat is de Vorstklok. Dwars door het midden gebarsten. Elke winter zingt ze iets zachter.
+@d7479eed Pim
+@5703d30a Ik heb de zon nog nooit anders dan grijs gezien. Opa zegt dat hij vroeger geel was. Ik denk dat hij het verzint.
+@d0ee6afe Kolenman Ivo
+@a3a0a562 De Klok houdt de diepe kou buiten de stad. Als ze stopt... tja. Kijk maar naar de baai.
+@b7168723 Naaister Rue
+@e0bab1f4 Het Rijpkoor. Machines die zingend uit de sneeuw komen lopen. Ze stelen klokkolen. Wie stuurt er nou machines om kolen te stelen?
+@816c3593 Oude Gerta
+@b859d438 Mijn grootmoeder vertelde over een vrouw die de Klok kon laten zingen als de zomer. Een Klokkengieter. Vesper heette ze.
+@273424ff Op een winter liep ze de sneeuw in en kwam nooit meer terug. Sindsdien sterft de Klok langzaam.
+@744dd082 Een zware deur, met vilt afgezet tegen de tocht. Binnen zingt een gezin om warm te blijven.
+@b225b457 Proviandier
+@852410e2 Warme tonica, getijwater, feestcake. We hebben geen feesten meer, maar het recept heeft het overleefd.
+@06997622 Wapensmid
+@1044fb14 Bontmail en Marrow-boogbuksen. Ontwerpen van de Professor. Prijzig, maar bevriezen ook.
+@4936febe De Ketelherberg: een bed bij de pijpen, 40 marken. De warmste kamer van de stad.
+@5f877734 Niet bevriezen daarbuiten, hè.
+@cfab53f4 Een zoemende machine van koper en vorstglas. Op een label staat: NIET AANRAKEN (DAT BETEKENT JIJ, PIM).
+@659c3fb3 Teksten van Klokkengieters, met de hand overgeschreven. Op één rug staat: ‘Getijsmeden-machines en hun harten, door I. Marrow, naar V.’
+@cca098fc Ilse
+@f5a607cd Het Klokhart zit erin. Naar de Klokkentoren! Ik wil haar horen zingen voordat ik het geloof.
+@3119dd6a Het Uurwerkgewelf ligt voorbij de Gletsjerpas. Het Klokhart zit in de oude machine in het midden.
+@2b1cc5fd Eerst even rusten? Mijn pijpen zijn warm en mijn bank bijt maar een beetje.
+@81b54008 Ga dan! En pas op voor het Koor.
+@5e3963fc Deur dicht! Warmte! Kostbare, kostbare warmte! ...Wie zijn jullie drieën? Jullie zijn gekleed voor de lente.
+@86f3daf3 Eh. Hoi. Ik ben Izzy. Dat is Wren, dat is Sela. We zijn... reizigers.
+@e562d90f Professor Ilse Marrow. Ingenieur van Rimehaven, hoedster van de ketels, en de reden dat deze stad nog niet is dichtgevroren.
+@9d1d2a33 Marrow?! Zoals in Marrow Berging? Zoals in Saltmere?
+@abd0a2b7 Zoals in: mijn familie heeft de halve stad van pijpen voorzien. Onze stichter haalde iets uit de oude baai, zo gaan de familieverhalen.
+@4e3f6418 ...Dat was ik. Dat was letterlijk vorige week. Voor mij.
+@5dbc80ef ...Hm. Leg uit.
+@29acebbf Izzy legt het uit. Ilse luistert zonder te onderbreken, terwijl haar koperen vingers op de tafel tikken.
+@4d723cc5 Tijdreizen. Echo-lopen. Vijf Klokken. Prima. Ik heb het Koor uit een sneeuwstorm zien lopen. Ik geloof alles twee keer.
+@cc794aa1 Dit is mijn probleem. De Vorstklok is gebarsten. Haar Klokhart, de kern die haar laat zingen, is opgebrand.
+@a41b2dca Er zit er nog een in de oude Getijsmeden-machine onder de gletsjer. Het Uurwerkgewelf. Niemand die erheen ging, is teruggekomen. Het Koor bewaakt het.
+@ab109b76 Dan halen we het.
+@fc553924 Zomaar?
+@3e8b4423 We zijn al door vuur gelopen voor een Klok, Professor. Door sneeuw kunnen we ook.
+@db5f3f20 ...Ha. Zo praatte mijn oude lerares ook. Voordat ze het opgaf.
+@66d110cf Ik zeg de poortwacht dat hij jullie doorlaat. De Gletsjerpas ligt ten oosten van de stad.
+@57ae99a4 2 Megatonica en een Vorstring ontvangen.
+@568e143e Oh, en Izzy? Je kruisboog wordt bij elkaar gehouden door visdraad. Neem dit, voordat ik flauwval.
+@23bc892a Boogbuks ontvangen!
+@2f3a1707 Gletsjerpas
+@b1938a13 Dat rotsblok stond net op.
+@be6e7800 Een oude hoeder van de pas, uit de gletsjer zelf gehouwen. Iets heeft hem weer opgewonden.
+@c53d64e2 Ergens diep in het ijs klinkt een trage hymne, door niemand gezongen.
+@c53e49e4 Het Gewelf is vlak voor ons. Blijf bewegen. De kou kruipt erin als je stilstaat.
+@0f53600c Uurwerkgewelf
+@e7885702 Een Getijsmeden-machine. Tandwielen zo groot als huizen, en alles draait nog na wie weet hoe lang.
+@3615efe4 En het zingt. Luister naar de pijpen. Het is dezelfde hymne die we in de pas hoorden.
+@815f91c4 Vespers dagboek ligt open waar je het liet liggen.
+@0bf527d4 Vastgeklemd in een bevroren tandwiel: een leren dagboek. De naam erin is ‘Vesper, Klokkengieter van Rimehaven’.
+@ccd4b1e8 “Winter van 1628. De Klok haperde één nacht. Eén nacht. De kou kwam door de muren.”
+@5413fe08 “Lysa sliep. Ze had het altijd koud, mijn meisje. ’s Ochtends was ze zo stil.”
+@f6357048 “Winter van 1629. Ik heb geleerd de Echo te bewandelen. Elk tijdperk dat ik bezoek is hetzelfde: ze bouwen Klokken, ze houden hun adem in, ze wachten.”
+@00eebe1a “Niemand vraagt ooit wat er gebeurt als de adem opraakt. Ik heb het gezien. Het is deze stad. Het is mijn dochter.”
+@1cacda93 “Beter dat het getij zachtjes terugtrekt, overal, allemaal tegelijk. Niemand achtergelaten in de kou. Nooit meer.”
+@c65dc571 ...Ze verloor haar kind aan de kou. En besloot dat niemand zich nog hoeft vast te houden.
+@06adaf9a Ze heeft gelijk dat het pijn doet. Ze heeft ongelijk over wat ze ermee moet.
+@37e68989 We laten dit aan Ilse zien. Ze verdient te weten wat er met haar lerares is gebeurd.
+@a734a967 In het hart van de machine, gewiegd in koper, draait langzaam een bol van licht: het Klokhart.
+@70f59277 Je hebt het Klokhart genomen.
+@8efa3414 En de hele machine stopte gewoon. Oh. Oh, dat is een slecht geluid.
+@82d78400 Er beweegt iets boven ons. Iets enorms. Op weg naar de stad.
+@a9469bea Het Koor weet dat we het hebben. Terug naar Rimehaven, nu!
+@2ae2497b Het is jullie gelukt! Jullie hebben echt... is dat de echte? Geef hier, geef HIER!
+@577f3df0 Ilse. Eerst nog dit. Je moet dit lezen.
+@c5cf4303 Ilse leest Vespers dagboek. Lange tijd zegt ze niets.
+@d4ecff1d ...Lysa. Ze heeft het me nooit verteld. Twintig jaar, en ze heeft nooit verteld waarom ze wegging.
+@08ea955f Ze leerde me alles. Hoe je een Klok stemt. Hoe je een stad warm houdt. En toen liep ze de sneeuw in.
+@4c6423bb Nou. Ze heeft me goed genoeg opgeleid om het zonder haar af te maken.
+@c9d8e237 Rijpwacht
+@55eef019 Professor! Er klimt iets tegen de Klokkentoren op! Iets van ijs en ijzer!
+@d7999e7f De Rijpkolos. Haar oude project. Ze zwoer dat ze hem had gesloopt.
+@8e330f0e Ik zet het Klokhart erin. Jullie drieën houden dat ding bij mijn Klok weg. De toren staat voor jullie open!
+@38c2ecc6 HOOFDSTUK 4
+@4b707771 Het Holle Tij
+@7db3ab4a Ilse zet beneden het Klokhart erin. We moeten alleen dit platform houden!
+@eee22d8d Een bevroren reus hijst zich over de borstwering: een oorlogsmachine van ijzer en rijp die de hymne van het Koor door haar ketel zingt.
+@08276130 Hij gaat op de Klok af!
+@614f46d4 Niet zolang wij hier staan!
+@a630e417 De Kolos kantelt terug over de borstwering en spat ver beneden uiteen op het ijs.
+@096103df Het Klokhart zit erin! Achteruit. Ze heeft lang geslapen.
+@7a405b4b De Vorstklok luidt. De barst langs haar flank gloeit op, en sluit zich.
+@d961a6ab Hoor haar... Als de zomer. Precies zoals in de verhalen.
+@4d00bff7 Als de zomer. Ja. Zo liet ik haar vroeger zingen.
+@7e1b6196 Meester Vesper...
+@cb776ea3 Hallo, Ilse. Je bent groot geworden. Je hebt mijn Klok gerepareerd. Ik wist dat je dat zou doen. Je was altijd te koppig om dingen te laten eindigen.
+@a733a160 Ik heb je dagboek gelezen. Over Lysa.
+@7a3b0819 Dan begrijp je het.
+@d780f506 Nee. Ik begrijp het niet. Je liet een hele stad bevriezen zodat niemand zou bevriezen. Dat is geen genade. Dat is verdriet met een plan.
+@46a8382b Vesper. Voor elke Klok die we hebben gered, hebben mensen gevochten. Kael. Ilse. Oma. Je kunt niet voor hen allemaal beslissen.
+@9baa0458 Iemand moet het doen. Het Holle Tij is geduldig, wachter. Achter elke Klok die je herstelt, wacht het. Uiteindelijk eindigt alles waar je van houdt in de kou.
+@5888b2ba Ik ga naar waar het getij begint en laat het terugtrekken. Allemaal tegelijk. Zachtjes. En niemand wordt ooit nog achtergelaten.
+@5186cbc6 Volg me niet. Alsjeblieft.
+@9e15f6e3 Het kompas... hij wijst nergens heen. Hij wijst DAAR IN.
+@6163d06b Het Holle in. Buiten de tijd. Ze is naar de bron gegaan.
+@236ab05d Ga haar dan achterna. De Vorstklok alleen kan de weg niet openen. Klokken praten met elkaar. Jullie hebben nog een stem nodig.
+@a1505256 ...Oma's lamp. De vuurtoren in de baai. De Lantaarnklok.
+@04cf9fda Vierhonderd jaar bevroren. Maar een Klok vergeet niet. Luid de mijne, en kijk wie er antwoordt.
+@4982512b Aan de overkant van de bevroren baai, boven in een vuurtoren begraven in ijs, flakkert een licht. Eén keer. Twee keer. En blijft branden.
+@43671fd9 Ze antwoordt.
+@3976b410 Ga dan. Breng mijn lerares naar huis, als het kan. En als het niet kan... houd haar tegen.
+@9e0bd52d De Vorstklok  -  voltooid
+
+# src/content/story/ch4.rs
+@84b306c7 ...Er is geen lucht. Geen zee. Alleen... dit.
+@61d80d11 Het kompas draait niet. Het wijst niet. Hij staat gewoon... stil. Als een stilgevallen klok.
+@e67a56d6 Kijk daar. Dat is een dak uit Oud-Mere. En een vuurtorentrap. Stukjes van overal.
+@a2433c28 Momenten die het Holle heeft opgegeten. Ze drijven hierheen als er niets meer is om ze vast te houden.
+@2ffb14e2 Het Holle  -  buiten de tijd
+@e00cfc3a Ligt het aan mij, of zijn dat... mensen? Bleke. Ze lopen alsof ze zich proberen te herinneren hoe het moet.
+@218642e2 Echo's. Wat er van iemand overblijft als zijn momenten weg zijn.
+@3e8ac6fb Laten we Vesper dan vinden voordat er van niemand nog iets over is.
+@ea52d42f Holle Kust
+@8f04682d Buiten de tijd
+@683aadec Tip: Holle wezens zijn van schaduw gemaakt. Licht doet ze pijn: Wrens Lampslag, Izzy's Schoknet, Vonk-techs.
+@3b7d6ba4 Echo
+@c8caf85e ...was het dinsdag? Ik wilde iets zeggen. Iets belangrijks. Het ligt op het puntje van mijn...
+@df316c50 Ik had een boot. Blauw. Of groen. Ik zou hem herkennen als ik hem zag. Heb jij een boot gezien?
+@85533e42 Echo van een handelaar
+@7eb88bff Ik weet nog dat ik dingen verkocht. Ik blijf het doen tot ik weet waarom.
+@8fff9ed9 Echo van een smid
+@dcde845d Harnassen uit elk tijdperk. Niemand hier heeft ze nog nodig.
+@7277bf3f Ga maar, lampjongen. Pas op voor de meeuwen. ...Er zijn hier geen meeuwen, hè.
+@dacba1e7 Oma?!
+@a03b63f6 Wren? Ben jij dat? Gek. Ik was net de pit aan het bijknippen, en toen... werd alles stil.
+@8a83dc3b De lamp ging uit, Wren. Zeshonderd jaar zonder de Klok, en het getij nam het dorp, en toen nam het het licht.
+@4ea80cdd Ik weet het. Ik heb het gezien. Ik ga het rechtzetten, oma.
+@fa81e8c3 Natuurlijk ga je dat. Je hebt het me beloofd, weet je nog? Als de klok luidde, zou je meteen naar huis komen.
+@efe03592 ...Ik doe mijn best. Het duurt even.
+@9bb4cb8f Ha! Je grootvader deed elf jaar over het thuiskomen van één visreis. Je doet het prima.
+@471a8835 Luister. De lamp was nooit zomaar een lamp. Mijn moeder vertelde het me. Hij zingt, op zijn manier. Als een klok van licht.
+@79f8dc1b Als je daar bent waar je heen gaat, luister er dan naar. Ik houd hem brandend zolang ik kan.
+@ea9966fe Wren... ze vervaagt.
+@2cb583cc Ga naar huis, Wren. Neem iedereen mee.
+@482db53b 2 Dageraaddauw ontvangen. Het ruikt naar oma's thee.
+@2119a1cc Echozalen
+@0a69395b De weg omhoog is dicht. Er is geen trap, alleen... stilte.
+@63a2196f De grote zaal in het midden. Daar roept iets.
+@4153c28b Vier stemmen klinken uit de stilte, zwak en ver weg.
+@3fe96d6d ...Klokken praten met elkaar. Dat zei mijn grootmoeder altijd.
+@c26d2e76 ...Ongezegend is haar stem hol. Gezegend draagt ze door alle tijdperken heen.
+@019639bb ...Luid de mijne, en kijk wie er antwoordt.
+@23f9f44f ...een klok van licht.
+@1ac12f2b Elke Klok die we hebben aangeraakt. Ze roepen allemaal, allemaal tegelijk.
+@62d33ca3 Wren, het kompas! Hij gloeit. We zijn alle drie aan het... zoemen?
+@6ac34bbe Gloed. Getij. Lantaarn. Vorst. En wij, uit drie verschillende tijdperken, op één plek.
+@d7739c39 Laten we ze dan antwoorden. Samen.
+@6829ba34 Wren, Izzy en Sela leerden de Triotech “Getij der Tijden”!
+@ebe23c06 Tip: als de meters van alle drie de helden vol zijn, kies je Getij der Tijden in het Tech-menu.
+@7d8024ca Ergens in het noorden ontvouwt zich een trap van licht in het donker.
+@076c4161 Holle Spits
+@a97bf134 Jullie zijn me gevolgd. Zelfs hierheen.
+@3423f97f Je vroeg ons het niet te doen. We zijn niet zo goed in luisteren.
+@ee11eea8 Kijk ernaar. De Dageraadsklok. Nooit gegoten, nooit geluid. Ze hangt hier aan het begin van alles en wacht tot elk tijdperk tegelijk zingt.
+@1d540ba7 Als ze nooit luidt, trekt het Holle Tij terug. Overal. Geen kou meer, geen wachten meer, geen verlies meer.
+@62bdece4 Geen wat dan ook meer! Dat is geen vrede, Vesper, dat is gewoon... niets!
+@c0ed1661 Niets doet geen pijn.
+@47c48315 Steen ook niet. Maar ik zou mijn hart er niet voor willen ruilen.
+@dc401d9c ...Dat zei Lysa ook altijd. Dat ze liever koud en hier was dan warm en weg.
+@3ab9e35e Het spijt me. Ik kan nu niet meer terug. Ik ben te ver gegaan.
+@ec588320 Als je wilt dat de Klok luidt... neem haar dan van me af.
+@1e64c97f Hh... Jullie vechten als mensen die ergens moeten zijn.
+@fc159e5f Dat moeten we ook. En jij ook. Ilse wacht. Een hele stad wacht.
+@5295a409 Vespers lantaarn barst. Zijn stille slag stopt, en het donker rond het platform begint te bewegen.
+@b82b7d01 Nee... de lantaarn hield het tegen. Ik hield het tegen. Het Tij, het...
+@6683bf6f ...ZOVEEL MOMENTEN...  ZOVEEL KLOKKEN...  ALLEMAAL... VAN MIJ...
+@649bb109 Het Holle Tij. Helemaal geen getij. Het leeft. Het heeft honger.
+@70c200e7 Het wilde net zo min rust als een vuur rust wil. Ik heb het gevoed. Twintig jaar lang. Het spijt me. Het spijt me zo.
+@486954a3 Hier. Het laatste licht in mijn lantaarn. Neem het.
+@9bc2d349 Een zacht violet licht spoelt over de groep. HP en MP volledig hersteld.
+@9544d44c Help ons dan het uit te hongeren. Izzy! Sela! Alles wat we hebben!
+@abb76330 Elke zak! Zelfs de geheime!
+@6df37734 Het Holle Tij breekt tegen het platform en trekt zich huilend terug in het donker onder alles.
+@ccc7711f Het trekt zich terug. Het blijft niet weg. Dat doet het nooit. Tenzij...
+@e904cf6b Tenzij iemand blijft om de Dageraadsklok te luiden. Elke ochtend, in elk tijdperk. Voor altijd.
+@ea9c7b2a Vesper...
+@f6d46ff5 Ik heb twintig jaar geprobeerd de tijd te beëindigen. Laat me de rest ervan de tijd bijhouden.
+@92b75ad9 Zeg Ilse... zeg haar dat ik trots op haar ben. En dat het klinkt als de zomer.
+@827e7c98 Luister nu. Allemaal. Luister naar de Klokken.
+@9c5274d9 Luid haar, jullie daar! HARDER!
+@57d715da De Klok der Uren... eindelijk gezegend.
+@e6e1d912 Steek de lamp aan, Wren.
+@17e9d2e3 Als de zomer...
+@34b5b8b7 En voor het eerst sinds vóór het eerste tijdperk luidt de Dageraadsklok.
+@b0f68da2 Het getij komt op.
+@325874e0 Het getij gaat terug.
+@6de74dbd En deze keer brengt het iedereen naar huis.
+@fd33fb3c Jaar 1206 - feestdag
+@53b00aa0 ...Meeuwen. Echte, afschuwelijke, krijsende meeuwen. Ik ben nog nooit zo blij geweest om meeuwen te horen.
+@4f01ffe8 Het dorp is er. Helemaal. En de haven vol boten.
+@b2b05909 Wren? Daar ben je! Het hele dorp staat al sinds zonsopgang bij de haven. Waar was jij in vredesnaam?
+@0210533e Oma!
+@a46b3f1e Oef! Wat krijgen we nou? Je bent maar een ochtendje weg geweest!
+@27a130b0 ...Het voelde langer.
+@03d4ccc0 Hm. Je ziet er ouder uit. Langer. Droeviger rond de ogen, en overal verder gelukkiger.
+@9833428c De klok heeft geluid, hè? Daar in de baai. Ik hoorde het helemaal hierboven. En de lamp zong terug. Dat heeft hij nog nooit gedaan.
+@53a7493a Ik kwam meteen naar huis, oma. Zoals ik had beloofd. Het was alleen... de lange weg.
+@7518ca99 Nou. Je bent er. Daarmee is de belofte gehouden.
+@633ed8e3 Wren.
+@087aace8 Op het water gaat een zacht blauw licht open: de Echo, wachtend.
+@5888233f De Klokken roepen me terug. Mijn tijdperk heeft zijn priesteres nodig. De Orde, Oud-Mere, Thessaly... ze zijn er allemaal nog dankzij ons.
+@be2de8d1 Je kunt blijven! We hebben taart! We hebben ZOVEEL taarten, Sela.
+@1f9b72c8 Eet er dan een voor mij. Elke feestdag.
+@1974dbc2 Zien we je ooit nog terug?
+@ebff44e1 Zeshonderd jaar is lang. Maar het getij vergeet niet. En ik ook niet.
+@ded2e05f Dank jullie wel, allebei. Dat jullie uit de lucht in mijn heiligdom vielen. Vooral nat.
+@e973c2e2 ...Ze heeft geen taart meegenomen.
+@918fb8e0 Kom. De burgemeester oefent vast nog steeds zijn toespraak.
+@e0397deb Oh, zeker. Ga maar, jullie twee. Ik houd de lamp brandend.
+@48b6652f Enkele weken later, in de ruïnes van het oude Getijdenheiligdom...
+@16b61ebe ...vindt Wren woorden in de steen gekerfd, zacht gesleten door zeshonderd jaar:
+@ffe7e5ff “Het getij vergeet niet. Ik ook niet.”
+@e45ceefd - S.
+@331f8524 Ga maar, lampjongen. Het feest wacht niet.
+
+# src/content/story/side.rs
+@7f1fa3ec Eiland van het Smidsvolk
+@c8f278a8 De Bevroren Kust
+@72428c6d Alles waar we in Saltmere overheen liepen... begraven onder de sneeuw.
+@acc8b62c De Holle Zee
+@5b835fb8 Rondtrekkende handelaar
+@8da5c8aa Verdwaald in het Kelpwoud? Ik ook! Al elf jaar. De zaken gaan uitstekend. Niemand anders verkoopt hier iets.
+@1897600e Een grotingang, glinsterend van zwart glas. Binnen klikt iets, als duizend piepkleine hamertjes.
+@14d7467c Geen reden om daar rond te neuzen. ...Nog niet.
+@9b6e3fb5 Hilde
+@ccb8fba4 Ze heeft het nu al over teruggaan voor meer glas. Ik bind haar vast aan het aambeeld.
+@d5b25df5 Jullie hebben haar thuisgebracht. Jullie hebben mijn meisje echt thuisgebracht.
+@938a950d Ik ben een smeedster, geen dichter. Dus hier: het beste wat ik heb, en elke mark in mijn beurs.
+@7b87f3fa 2 Levensgloeden en 1200 marken ontvangen.
+@606db185 De Glasgrot ligt in het zuidoosten, aan de kust voorbij de lavarivier. Schiet alsjeblieft op.
+@55d47dd3 Jullie zijn de vreemdelingen die met de Smidsmoeder hebben gesproken. Alsjeblieft, ik heb hulp nodig, en niemand hier wil gaan.
+@4b773185 Mijn dochter Sigrun ging twee dagen geleden naar de Glasgrot om obsidiaan te halen voor haar eerste kling.
+@83c609e7 Ze is niet teruggekomen. De smeden zeggen dat er in de Grot een Matriarch huist. Iets groots. Iets dat houdt wat het vangt.
+@1d5e03da Willen jullie haar zoeken?
+@de386cf4 We vinden haar.
+@abadb16b De Grot ligt ten zuidoosten van het dorp, aan de kust. Moge het vuur jullie behoeden.
+@d8380fd4 ...Ik begrijp het. Iedereen heeft zijn eigen vuren te hoeden.
+@e287bd43 Sigrun
+@ec9dc0a3 De Matriarch spon me in in draden van glas. Best mooi eigenlijk. Als je het gegil negeert. Van mij.
+@a1cdae29 Ik heb een scherf van haar rug gehouden. Als ik een echte smid ben, maak ik er iets van dat het waard is.
+@c2099516 Glasgrot
+@458fe712 Elke muur is een spiegel. In elke spiegel sta ik. Te veel Izzy's.
+@434bac84 Hallo?! Is daar iemand? Raak de draden niet aan, ze klinken als je ze aanraakt, en dan komt ZIJ...
+@9ce31305 Te laat. Achter haar!
+@fdc4e753 Glazen poten ontvouwen zich uit het donker, de een na de ander na de ander.
+@2c128550 Jullie... jullie hebben haar gebroken. Ze is nu gewoon glas.
+@f9b120a8 Je moeder heeft ons gestuurd. Kom, we brengen je naar huis.
+@73afd4f5 Heeft mama jullie gestuurd? Oh, ik zit zo diep in de problemen.
+@b1fa9490 Ja. Maar het is het goede soort problemen. Het soort waarbij mensen zich zorgen om je maakten.
+@9c93ca62 Sigrun rende vooruit naar Cinderfall.
+@a0219864 Blaasbalgman Arne
+@dde2f405 Hebben jullie de ashond verslagen? Dan is de weg open! Eindelijk kan ik weer kolen uit de Vlakte halen.
+@8d6a765e Twaalf dagen pomp ik deze blaasbalgen. Ik droom in gesis. Woesj. Woesj.
+@257762d1 Asdichteres Edda
+@172e5c85 ‘De berg droomt in vuur, de zee droomt in zout, en wij dromen in klokken.’ ...Te veel? Ik schaaf er nog aan.
+@6030bddb Kleine Tova
+@a03fab6d Sigrun is terug! Ze zegt dat jullie tegen een GLAZEN SPIN hebben gevochten. Ik wil ook tegen een glazen spin vechten.
+@ae153f44 Sigrun beloofde een glimmende steen voor me mee te nemen uit de Grot. Ze is al eeuwen weg.
+@4915c079 Uitkijk Ragna
+@7436224e Van hieruit zie je de hele rivier van vuur. Mijn grootvader zei dat de lava vroeger blauw was. Ik denk dat hij dronken was.
+@78a61a36 Beneden bij de oude uitkijkpost staat een kist. Al jaren heeft niemand hem geopend. Niemand durft zo dicht bij de lava te komen.
+@a3345da2 De deur van de vuurtoren is afgesloten door een voet dik ijs. Ergens hoog boven klinkt een zwak, traag getik.
+@7d3e3026 Oma's deur. Ik heb hem duizend keer geopend. Nu krijg ik hem niet open.
+@8eca301b Misschien weet iemand in Rimehaven een manier om binnen te komen.
+@6fbaf15e Ik zag het gisternacht. De oude lamp op de baai, brandend! Voor het eerst in mijn leven.
+@b510be5d Mijn betovergrootmoeder zou gehuild hebben. Ik ook, een beetje.
+@bb05fea5 De sleutel past op de vuurtorendeur, als je hem onder het ijs kunt vinden. Hij staat op de baai, ten westen van de stad.
+@d63844fa En haar grootmoeder vóór haar was het meisje van een vuurtorenwachter. Uit het oude Saltmere, voordat de zee kwam.
+@3c155319 Ze zei dat de lamp een soort Klok was. Een Klok van licht. En dat de wachter hem nooit verliet, zelfs niet toen het ijs kwam.
+@e9207db4 ...De familie van de wachter. Weet je de naam nog?
+@a1302b28 Halloway. Zoals in het oude lied. Waarom kijk je zo, jongen?
+@af1d7593 Zo heet ik.
+@9c9ceb96 ...Dan is dit van jou. Het is vierhonderd jaar doorgegeven, wachtend op een Halloway.
+@0d80c04c Oude Gerta gaf Wren een ijzeren sleutel, zo koud dat hij brandde.
+@f44b6ed0 De vuurtoren staat op de bevroren baai. Ga kijken wat de lamp nog brandend houdt.
+@c345e11d De trap die oma elke nacht beklom. Keihard bevroren. Tik... tik... Daar boven is nog iets.
+@cac5504c ...Ben jij het? Komt het getij naar huis? Ik heb de lamp... ik heb hem zo lang mogelijk brandend gehouden...
+@c6748f92 Wren. Wren, het is een geest. Het is een geest met een lantaarn. Ik ga gillen, beleefd.
+@545852b6 Het is een wachter. Kijk naar de jas. Dezelfde oliejas die oma draagt.
+@80a2ba79 Nee. Nee... jullie zijn het getij niet. Jullie zijn nog meer dieven van het donker. Jullie willen mijn lamp ook doven.
+@6c5a5685 Wacht! We willen je geen kwaad doen!
+@d964ba1e De Laatste Wachter
+@b26e94af NIEMAND RAAKT DE LAMP AAN!
+@75803cac ...Ah. Je vecht als een Halloway. Koppig. Een en al ellebogen.
+@2c5e2ce2 Ik ben Wren Halloway. De kleinzoon van Odile.
+@6cb9b45a Van Odile... Dan kreeg ze toch nog een kleinzoon. Goed. Goed.
+@563b101e Ik ben zo moe, jongen. Vierhonderd jaar een pit bijknippen die niet wilde vatten. Wil jij hem aansteken? Eén keer maar?
+@c4425052 Wren slaat een vonk. De grote lamp vat vlam, sputtert... en laait op.
+@f9015746 Zo. Zoals vroeger. Een klok van licht.
+@d27e9b45 Neem mijn lantaarn. Hoed de lamp, wachter. In elk tijdperk.
+@5bc596e1 De Laatste Wachter vervaagt in het licht. Alleen een lantaarn blijft achter op de berijpte stenen.
+@609ee153 Het gaat wel. Hij is niet meer alleen. Meer wil een wachter niet.
+@4f55174e Ketelstoker Mak
+@304893d8 De pijpen zingen! Hoor je dat? De Klok is terug, en de hele stad is warm genoeg om te klagen dat het te warm is.
+@031cb96b Elke pijp in de stad loopt naar de Klokkentoren. Als de Klok verzwakt, worden de pijpen koud. Voel je dat? Koud.
+@730ea1ba Nachtwaker Oda
+@c5c26f2d Heb je gisternacht de baai gezien? De oude vuurtoren, brandend! De mensen noemen het een teken.
+@64631972 Veertig jaar bewaak ik de bevroren baai. Daar beweegt niets behalve het Koor. En de sneeuw. En ik, uiteindelijk.
+@9bc7d6fa Juf Lin
+@45badd3c Ik leer de kinderen over de oude wereld. De zee die bewoog. Meeuwen. Zomer.
+@3d8d9309 Ze denken dat ik het verzin. Soms denk ik dat zelf ook.
+@7c4e1559 Nilo
+@5e90b03d De vuurtorengeest is weg! Mijn grote broer zegt dat jullie hem hebben UITGEDREVEN. Ik weet niet wat dat betekent, maar het klinkt stoer.
+@8620a521 Er spookt een geest in de oude vuurtoren. 's Nachts tikt hij op het glas. Tik. Tik. Mijn broer zegt dat hij op iemand wacht.
+@0006d8b0 IJsvisser Bram
+@a8d37407 We hakken gaten in het ijs en vissen op wat er nog zwemt onder het oude Saltmere. Meestal laarzen.
+@d3898858 Ik heb eens een windwijzer opgehaald. Een meeuw. Die hangt nu boven mijn deur, voor geluk.
+@f5f20d8f Herinneringstuin
+@cc5f1fd2 Bloemen. In het Holle. ...Dit zijn momenten. Kleine, gelukkige momenten die het Holle nog niet helemaal heeft opgegeten.
+@ef1eb0e5 De echo's op de kust misten stukjes van zichzelf. Misschien zijn die hier.
+@b55bd94a ...was het dinsdag? Ik wilde iets zeggen. Iets belangrijks. Een naam. Het ligt op het puntje van mijn...
+@0802a03a Dinsdag. DINSDAG. Zo heette mijn dochter! Dinsdag Marsh. Hoe kon ik het vergeten... dank je. Dank je wel.
+@0c3af3e6 Blauw! Ze was blauw, met een witte streep, en ik noemde haar de Meeuwendwaasheid. Ik weet het weer. Ik herinner me de zee.
+@da7a4c36 Er was een liedje dat mijn moeder zong. Drie noten. Ik hoor de lege plek waar het zat.
+@5ba2cc5a ...La, la, laa. Dat is het. Dat is zij. Oh, ik kan nu gaan. Eindelijk kan ik naar huis.
+@e45067f5 Nee. Nee nee nee. We hebben jou verslagen. Zeshonderd jaar geleden. Vorige maand. Wanneer dan ook!
+@53b9386d Een echo. Het Holle herinnert zich zijn honger beter dan wat dan ook.
+@94c41b5b Laten we het dan laten vergeten.
+@2fda6e39 De Echo van Gorrak rafelt uiteen tot zwevend licht. Er blijft iets zwaars en ouds in achter.
+@861a0174 Een embleem van de Getijsmeden. De eerste Klokkenmakers droegen deze. Het is warm.
+@2845f084 Wren houdt het verloren moment omhoog. Het drijft uit zijn handen als een warme adem.
+@48a26f8c De echo glimlacht en is verdwenen. Ergens sluit een moment zich zachtjes, als een deur.
+
+# src/content/data.rs
+@d7c1ee80 Fysiek
+@e3f63371 Getij
+@cb9dde0a Vonk
+@d2c95de4 Gloed
+@534f5a2a Schaduw
+@9a8c1bbd Haakslag
+@96277343 Een haakslag die diep bijt.
+@3611fb4f Lantaarnflits
+@0024b22c Vuurtorenlicht schroeit alle vijanden.
+@1b3b7248 Stromingszwaai
+@f84106d5 Een brede draaizwaai rond een vijand.
+@c8e92071 Tweede adem
+@2a8c82d8 Herstelt kracht en verhoogt Kracht.
+@ff2005ba Boutschot
+@78de1264 Een klinkbout die nooit mist.
+@4ff9d62d Lapset
+@13a833bd Snelle veldreparatie voor een bondgenoot.
+@161e3e83 Flitsbom
+@14db62b0 Verblindende knal, kan verdoven.
+@46542a81 Kettingharpoen
+@81a3eda9 Doorboort alle vijanden op een rij.
+@f1c5efbd Heling
+@e8caa168 Kalmerend water heelt een bondgenoot.
+@49f80431 Onderstroom
+@ded9ffd1 Sleurt een vijand in verpletterend water.
+@67d0142d Getijsluier
+@3940dc0f Een sluier van water beschermt de groep.
+@44f0cba1 Zondvloed
+@c65b2b64 Een beukende golf raakt alle vijanden.
+@e7cf8e29 Wekken
+@bd7c6195 Wekt een gevallen bondgenoot.
+@d857ec6b Lampslag
+@0292ecc0 Lantaarnslag. Schaduwwezens haten het.
+@1e20dc61 Getijbreker
+@fa4a897d Stormstoot door een rij vijanden.
+@5ab7f6ed Wachtersroep
+@9a1e1d37 Verhoogt de Kracht van de hele groep.
+@96fd88c4 Vuurtorenstraal
+@77e9c65e Verblindend licht raakt alle vijanden.
+@0b8c754f Thermiet
+@6d3b6eaa Witgloeiende lading. Smelt ijs.
+@243d9d0b Overklok
+@356718e9 Vult direct de meter van een bondgenoot.
+@549f12e6 Schoknet
+@75897010 Knetterend net, kan iedereen verdoven.
+@c235017f Dikke Bertha
+@db94e42f Eén enorme, zeer illegale granaat.
+@a9b6dd30 Stroming
+@88f34f99 Een kolkende stroming rond een vijand.
+@a7c56cd7 Getijherstel
+@5a67e4b0 Zacht water heelt de hele groep.
+@36a75d3e Undines gunst
+@25420691 Herstelt een gevallen bondgenoot volledig.
+@ef18b8e9 Maalstroom
+@0264fdc7 De zee zelf rijst op tegen alle vijanden.
+@5ed333c9 Enterval
+@4961211c Izzy entert, Wren valt van boven.
+@053437f7 Bakentij
+@a6b7675f Lamplicht op een glanzende golf.
+@442ddd0d Stoomstoot
+@3b031e69 Bom plus getij: kokende stoom!
+@4fa25780 Lamplans
+@6e6837d5 Izzy's boogdraad volgt Wrens haak.
+@1afb0c5f Poollichttij
+@dc2e8095 Een golf van licht als de noordelijke hemel.
+@4fd96cef Geiserkanon
+@e56c2f5c Zeewater onder druk, van dichtbij.
+@f4acbe4d Getij der Tijden
+@8a97404a Drie tijdperken, één getij. Elke Klok antwoordt.
+@388aba02 Tonicum
+@409184be Herstelt 60 HP.
+@ec2d65f2 Hi-Tonicum
+@11bef150 Herstelt 220 HP.
+@9374d02f Maanwater
+@6168aef5 Herstelt 15 MP.
+@f62da50a Wekzout
+@f3abf0f0 Wekt een gevallen bondgenoot.
+@8d11380d Helderwater
+@1d63156b Geneest vergif.
+@ff1726ad Getijkoek
+@ab6aa5ee Herstelt 100 HP van de hele groep.
+@3d36f8d6 Megatonicum
+@b88a5876 Herstelt 600 HP.
+@1cf34dfc Getijwater
+@2f186cb4 Herstelt 45 MP.
+@715cc8ac Levensgloed
+@7ff1b40d Wekt een bondgenoot met volle HP.
+@a412215b Feestcake
+@d4242a1c Herstelt 450 HP van de hele groep.
+@d09b3a8f Dageraaddauw
+@22575b0a Herstelt HP en MP van één bondgenoot.
+@6b5f3444 Bootshaak
+@cdc742dd Wrens trouwe vuurtorenhaak.
+@b84ecd81 IJzeren gaffel
+@3803607d De ijzeren gaffel van een berger.
+@19c21321 Koraalpiek
+@950aad79 Licht, scherp, gekweekt, niet gesmeed.
+@8a69a5c6 Getijglasspeer
+@692f12e1 Oude glazen speer van de Getijsmeden.
+@c87b561b Klinkboog
+@ebb374d3 Izzy's zelfgemaakte kruisboog.
+@2b694d32 Harpoengeweer
+@e9d98c83 Met veer geladen en erg luid.
+@47e8cd4b Stormwerper
+@0b0e3cf0 Vuurt stormgeladen bouten af.
+@de534a67 Drijfhoutstaf
+@9ff23789 Gesneden uit drijfhout van het heiligdom.
+@f456e907 Koraalstaf
+@0b5c743e Zoemt met de trek van het getij.
+@f81dbb05 Parelscepter
+@0c936760 Relikwie van de Getijdenorde.
+@c32260cf Obsidiaanhaak
+@88e7bad4 Vulkaanglas, scherp als een belofte.
+@8c2fcae0 Gloedrepeteer
+@f5d40aab Smidsgestemd, drie bouten per ademtocht.
+@6e0e2971 Gloedstaf
+@f70ef834 Warm om aan te raken. Altijd.
+@fc08849d Glassnedehaak
+@d54cdc61 Gesneden uit het kristal van de Matriarch.
+@124cb535 Vorstbrandhaak
+@e7a29ecc Staal uit Rimehaven, gehard in smeltwater.
+@84c9f92d Boogbuks
+@7db55fca Een Marrow-ontwerp. Zoemt onheilspellend.
+@3822f94f Poollichtstaf
+@2137d6a4 Bevat een sprankje noorderlicht.
+@c82bf844 Dageraadlans
+@4a5068a9 Gesmeed uit de echo's van vijf Klokken.
+@9f05ee43 Getijbreekster
+@2c294112 Izzy's meesterwerk. Grotendeels veilig.
+@1ecae012 Morgensterstaf
+@32a992cb Het eerste licht na de langste nacht.
+@c7861fb2 Zeildoekvest
+@c2d57807 Stevig, zoutstijf canvas.
+@64c98551 Leren jas
+@f693ec26 Geolied leer, warm en taai.
+@9106d82e Haaienhuidmail
+@4c4fe6af Ruwe schubben weren klingen af.
+@8b86570a Getijsmedenmantel
+@de67fb88 Geweven met afweerdraden.
+@31878dee Slakkenpantser
+@d38e9d56 Gesmede platen over leer.
+@7e5b0b64 Gloedweefmantel
+@12537079 Vuurvast, grotendeels.
+@62df0f51 Bontmail
+@47b63a66 Maliën gevoerd met ijsberenbont.
+@d6e1ce0d Rijpjas
+@dc2aea8d Klokkengietersjas, met runen gestikt.
+@505e0138 Echopantser
+@cdc27e37 Harnas herinnerd uit elk tijdperk.
+@988394c3 Dageraadweefsel
+@7f2edd72 Licht als de ochtend, taai als het getij.
+@256c035d Gelukschelp
+@12fd74cf Snelheid +1. De golven zijn je gunstig.
+@a76d0129 Krachtband
+@636187e9 Kracht +4.
+@782a5126 Zeeglashanger
+@1977350e Max HP +25, M.Afw +6.
+@74ec4adf Gloedamulet
+@78d6b450 Magie +7.
+@c96a3b8a Smidsring
+@e3443c55 Kracht +8.
+@fb5040f9 Vorstring
+@12bff84b Afweer +7, M.Afw +7.
+@986521b3 Snelheidsrad
+@cba00559 Snelheid +2. Tik tak.
+@828e1e74 Heldenembleem
+@2998033a Kracht +10, Magie +10, HP +80.
+@c1cba94e Zonnesteen
+@7448a118 Kracht +6, Magie +6, Snelheid +1.
+@239b8865 Wachterslantaarn
+@601a5cbe Een Halloway-lantaarn. Alles omhoog.
+@768835fb Getijsmedenembleem
+@458ca6a0 Het teken van de eerste Klokkenmakers.
+@c1dc21d1 Verloren moment: een naam
+@41a340d5 Een vergeten warm moment. Het fluistert ‘Dinsdag’.
+@4f0f5898 Verloren moment: een boot
+@cf8dcf45 Een blauw bootje, dobberend in een herinnering.
+@ae27de23 Verloren moment: een lied
+@ea003f04 Een slaapliedje van drie noten.
+@a946500f Hartvuur
+@e555f532 Levende vlam uit de Smeltkroes. Het spint.
+@22bb89d4 Klokhart
+@d5dde25b De resonantiekern van een oude Getijsmeden-machine.
+@284f0e5d Vespers dagboek
+@089b1b02 Dagboek van een Klokkengieter. De laatste bladzijden zijn dichtgevroren.
+@0498c189 Getijkompas
+@d797b587 Izzy's geborgen relikwie. De naald wijst naar... wanneer?
+@e9fbcc80 Klokscherf
+@1cc5fffe Een scherf van de Verdronken Klok. Hij zoemt.
+@9b910a08 Meeuwhavik
+@9f278d47 Getijkwal
+@bf89762e Schelprug
+@d0cb87fc Mosrug
+@8a255656 Doorntje
+@f10c881d Verdronken acoliet
+@5988bac6 Lantaarnlichtje
+@128d362f Rifkrab
+@648aea02 Stekelaal
+@4d10c23e Koraalgolem
+@101a4502 Broeder Hask
+@1886656f Gorrak
+@e6bc6718 Gorraks klauw
+@769abebc Sintelling
+@b55a1a85 Ashond
+@6a649f45 Magmaslak
+@e769eebc Obsidiaangolem
+@b1347716 Smidsduiveltje
+@81e6836e Schroeivleugel
+@655151f3 Gloedlichtje
+@1122fb7f Holle acoliet
+@3ed06ac6 Sintelkaak
+@12dd9d11 Pyraxis
+@8a99c539 Magmaspleet
+@30104287 Vorsttand
+@a75d0fdd Rijplichtje
+@286dec93 IJskever
+@9eca5baf Uurwerkwacht
+@0bd27fe9 Sneeuwgeest
+@63f19dde Gletsjergolem
+@c9bd6808 Rijpkrab
+@d75da678 Rijpduiveltje
+@281f6365 Koor-acoliet
+@c5ccc669 Oude Vorsthoeder
+@9cd1f22f Rijpkolos
+@ec625c4a Zuigerarm
+@a3679d93 Holle schaduw
+@04001c21 Echoridder
+@9602cdc1 Leegterog
+@7a029e69 Tijdvreter
+@b3068b23 Klokgeest
+@67013b04 Echo van het Rif
+@762ef321 Echo van de Smidse
+@f83b057d Echo van het IJs
+@c1d7ce3d Echo der Verdronkenen
+@3234554e Echohond
+@df903028 Glazen Matriarch
+@c177961d Echo van Gorrak
+@a1ae3103 Echoklauw
+@019c4a3f Holle hand
+
+# src/content/world.rs
+@0b644217 Herberg De Meeuw & Anker
+@727bfa7d Getijdenheiligdom
+@cd2fd0dd Kust van Mere
+@bd728145 Huis van de Oudste
+@0cedc2ef Verdronken Kapel
+@8f2a51a7 Saltmere?
+@cbc9c998 Kust van Emberhold
+@aaec0081 De Smeltkroes
+@858beee2 Werkplaats Marrow
+@3623b3ad Vorstklokkentoren
+@7eb4e97f De Dageraadsklok
+@63c5f5db Vuurtoren Saltmere (bevroren)
+
+
+# src/game/mod.rs
+@75a17ae6 {} Marken gevonden!
+@367a47d4 {} x{} gevonden!
+@ef93d5a4 {} gevonden!
+@bda5b52f Leeg.
+@e71b69ed De blauwe vlam flakkert warm. Je groep is volledig hersteld.
+@1ff2061c Je reis vastleggen?
+@8ef7d9c9 De vlam zoemt mee met de Echo. Naar een ander tijdperk reizen?
+@43202680 {} x{} ontvangen.
+@ce483430 {} ontvangen.
+@91b94274 {} sluit zich aan bij de groep!
+@8943df54 Je hebt niet genoeg Marken.
+@5a7e9e94 Iedereen voelt zich uitgerust en hersteld!
+@b3a43630 Ja
+@61e6be1a Nee
+
+# src/game/menus.rs
+@3a21ea8d TIDE OF ERAS
+@cbf62675 Vijf Klokken. Vijf Tijdperken. Eén Getij.
+@9aad9c31 Nieuw spel
+@ab43d664 Doorgaan
+@353e0d45 Opties
+@c7b3d356 Afsluiten
+@d09c1b1b Z/Enter: kiezen   F2: 4:3 / 16:9   F11: volledig scherm
+@38bbf938 {A}: kiezen   {B}: terug   Besturing in Opties
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Scherm
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Muziek
+@976b38a2 Effecten
+@3d2aca78 Volledig scherm
+@60e47df0 Aan
+@0dc6b4aa Uit
+@00d2e9d7 Padknoppen
+@f6f22637 Besturing
+@c2954bc2 Terug
+@27d1a714 Toetsenbord
+@7f2c2a34 Lopen
+@467cdbfa Pijltjestoetsen / WASD
+@8d57e66a Rennen
+@a61ee79c Houd Shift in
+@cc82be94 Praten / OK
+@53325ef8 Z, Enter of Space
+@8a841f9e Terug / Overslaan
+@b69df0f6 X, Esc of Backspace
+@00c6075a Menu
+@faaa0968 C of Tab
+@0f44fb78 Aanraken
+@c32d12d5 Schuif over het pad
+@91b16aeb Duw het pad tot de rand
+@54d5ad8f B of het terug-gebaar
+@1ba8a031 Knop rechtsboven
+@fac98c66 Vierkant
+@9a8b3048 Gamepad
+@da917b75 D-pad of linkerstick
+@e3c791c6 Houd {}, {} of een schouderknop in
+@91bef62a {} of Start
+@bbea3c38 Besturing - {title}
+@ddf49c5b Verkeerde knopnamen? Opties > Padknoppen
+@bab788e4 Toetsenbord en gamepad werken allebei.
+@e036382f Spullen
+@c8b99ac6 Techs
+@e5847a33 Uitrusten
+@2edb7f18 Dagboek
+@4d2d5d68 Opslaan
+@fe423d45 {} is K.O.
+@4d616a92 HP is al vol.
+@7d5cb835 MP is al vol.
+@9fcf6ee0 {} heeft dat niet nodig.
+@431d2aab Hier is niemand vergiftigd.
+@699564df Dat kan nu niet.
+@b864133e {} gebruikt.
+@a1b6e20c Je kunt alleen opslaan bij een bewaarlantaarn.
+@919906a5 Lv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Volgende
+@f87462d6 {} M
+@1fec9c8f Nog geen techs. Blijf vechten!
+@b7c10361 Wapen
+@84b84174 Harnas
+@07df43f0 Amulet
+@c749a5e6 Kracht
+@fcbb60f3 Afweer
+@b960112c Magie
+@7306d169 M.Afw
+@0a6b8020 Snelheid
+@d216efbb Max HP
+@8d2225c7 Terug naar titelscherm?
+@15a8e24c {} gekocht.
+@7ca686c2 Niet genoeg Marken.
+@9a63c460 {} verkocht voor {}.
+@cada780b Kopen
+@de897825 Verkopen
+@34ce44a5 Weg
+@76c4853b {} Marken
+@29e04692 Je reis is vastgelegd.
+@08547d14 Kon het opslagbestand niet schrijven!
+@03cac5a0 Je voltooide spel opslaan?
+@735c2d64 Reis opslaan
+@ff7c8a40 Reis voortzetten
+@bd850b2f Plek {}
+@a0a17e72 - leeg -
+@e3fce5b6 HET GETIJ NEEMT JE MEE
+@fd7c5241 Druk op {A} om terug te gaan naar je laatste opslag
+@b85e6210 De Verdronken Klok
+@1beb3be5 Hoofdstuk 1
+@18eb372c Hoofdstuk 2
+@19eb38bf Hoofdstuk 3
+@16eb3406 Hoofdstuk 4
+@43214967 MET
+@471d2166 Wren Halloway
+@f40ba3f3 wachter van Vuurtoren Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 ingenieur, berger, gijzelaar (even)
+@3ccd0dbd priesteres van de Getijdenorde
+@ceb390e9 EN VERDER
+@6e1a9e69 Odile Halloway
+@9df304f5 die de lamp brandende hield
+@6a23a342 Thessaly Marrow
+@b35ae384 oudste van Oud-Mere
+@d21d9023 laatste Getijsmid van het Heiligdom
+@364d29a4 Smidsmoeder Kael
+@7adb6e68 die de eerste Klok goot
+@ea6926e1 Professor Ilse Marrow
+@18eb2479 die de laatste herstelde
+@d00bd375 Klokkengieter van Rimehaven, hoedster van de Dageraad
+@91666dc6 EN
+@56bdc6af de Verdronkenen
+@3b485e1b de Muil
+@a5f709c1 het hart van de berg
+@1fdbbeb0 De Rijpkolos
+@cb6522f1 de honger onder de tijd
+@83d54d75 Verhaal, beeld, muziek & code
+@7f2e48ea gemaakt met Claude
+@db61155b Engine
+@a5eff141 Rust + macroquad
+@196b8611 Bedankt voor het spelen.
+@d7ba3549 EINDE
+@dce19e8c Tijdperk der Getijden - jaar 606
+@bf8c516f Tijdperk der Gloed - jaar 88
+@11a0efd1 Tijdperk der Vorst - jaar 1650
+@32a41f5d Reis met de Echo
+@0e712989 (je bent hier)
+@26b0c3e5 Zijmissies
+@1bd58dec Nog geen. Praat met mensen!
+@c56efe78 {} (klaar)
+
+# src/game/battle.rs
+@1fd1efbd Als de meter van een held vol is, kies een commando!
+@b0ad77f7 Duikvlucht
+@72c4167e Steek
+@e8c97040 Schildpantser
+@f55863c3 Tongzweep
+@d27e14be Doornenstoot
+@a6ca940c Pekelvloek
+@e82b40fc Lokgloed
+@51116174 Verpletteren
+@3753b764 Gifbeet
+@67bc8da6 Koraalherstel
+@9f79f94f Koraalslag
+@07e3b813 Duister Tij
+@074f7b7f Holle Slag
+@e596d455 Verdrinken
+@8ba9331d Aanval
+@51e3eadb Muilbeet
+@713dc5cb Aangroeien
+@a6964abe Gapen
+@35001c2d Vloedgolf
+@e9f55d56 Afgrondgebrul
+@4dea6e5c Klemmen
+@1114dd66 Knijpen
+@36347c9f Kristalherstel
+@2647c7a7 Scherfregen
+@94e6b6db Glasbeet
+@e59cf402 Lichtloos
+@97c5eb67 Koude Lantaarn
+@441f2636 Wachtersverdriet
+@a0704100 Flakkerbrand
+@28357253 Huilen
+@c7898c27 Astand
+@6c3b7a34 Magmaspuug
+@7b5c6bef Verharden
+@4f7bcffc Obsidiaanslag
+@1b6bd184 Vuurworp
+@76d2b373 Tangkneep
+@a8f72480 Schroeiduik
+@3cd347a2 Asvloek
+@749cb68d Heraanwakkeren
+@2534fcfe Gloedadem
+@0f5bd243 Sintelmoker
+@f69f41b5 Uitbarsting
+@cf07a290 Schoorsteenvuur
+@52d7bda8 Hitte verzamelen
+@353c53e8 Lavagolf
+@98eba605 Gesmolten Kronkel
+@d1b88e5c Vuurspuit
+@33375bf5 Vorstbeet
+@86cb074a Kille Gloed
+@b9dc5be8 Hoornstoot
+@aa5ab36f Tandwielsalvo
+@861c502a Zuigerslag
+@f9dd05aa Sneeuwjacht
+@b1f0a1eb Herbevriezen
+@2975726f Gletsjerslag
+@168f2e67 IJsworp
+@b90dc920 Vorstvloek
+@fba87e2a Lawine
+@c1a51162 Stoomklep
+@8678ec25 Oververhitten
+@f98241fa Vorstkanon
+@678728cf Zuigerpers
+@ce5b01fa Vriesstraal
+@30430168 Zuigervuist
+@7415cc33 Vervagen
+@2f8fdf28 Schaduwklauw
+@e279b156 Verdedigen
+@5e704178 Echosplijter
+@25ab87b4 Sterrenval
+@c95ec81a Moment verslinden
+@53dd3424 Klaagzang
+@dfd7cd97 Klokkenkoor
+@fbd1e545 Stille Slag
+@eaef8188 Ontrafelen
+@3735643a Holle Lantaarn
+@0e3c6075 Uitwissen
+@f2b8c218 Reiken
+@0b647182 Duisterzuiging
+@345a51db Getij van Niets
+@552b1964 Grijpen
+@ea87109e Trekken
+@bb6fb86f Gorrak spert zijn muil wijd open...!
+@7b7d7cd9 Pyraxis zuigt de hitte van de vulkaan in zich op...!
+@247f4b5e De ketel van de Kolos gilt...!
+@4f8ef4a5 Het Holle Tij trekt zich terug als een golf...!
+@5d992b41 Verdoofd
+@d3e4a64f Kracht+
+@dd2f6010 Haast
+@a53718f2 {} MP
+@14c88e9c Genezen
+@7fa5ff5c Vol
+@bc3e60d1 Gif
+@7dddc1e5 Gorrak laat een klauw aangroeien!
+@9ac114a3 Bevroren
+@c12c6bda Tijd kwijt
+@b8da3ab8 Brand
+@af54d17d Ontrafeld
+@f8518708 De zegeningen van de groep vallen uiteen!
+@b139a37b Een duistere hand reikt uit het tij!
+@f885486c Een magmaschoorsteen laait weer op!
+@ffd2cf7b Bloeding
+@c0d3a123 Het koude licht van de lantaarn verslindt elke zegening!
+@7ce7fed4 Vesper luidt haar lantaarn... het Koor antwoordt!
+@cf71b0f9 Mis
+@ccf948d8 Zwak!
+@047eccb7 Resistent
+@b9ca97a2 Zege!  {} XP   {} Marken
+@844a7ebc Wacht tot de TIJD-meter van een held vol is...
+@a968a4a0 Aanval: raak één vijand
+@8288b2a3 Tech: vaardigheid die MP kost
+@f6e4a312 Spul: genezen of helpen
+@c9d290ce Vlucht uit dit gevecht
+@a5978cb8 Volgende held
+@385e46de Val dit doelwit aan
+@ba1c5c94 Gebruik
+@ae1cc414 Nog geen techs geleerd.
+@9b35c6bc Geen spullen.
+@df014c78 Ontsnapt!
+@a6d53f1f  HP
+@22befb24 TIJD
+@24254d91 Tech
+@1f648006 Spul
+@600e3021 Vlucht
+@eb64c2d0 B:volgende
+@18923d26 X:volgende
+@76084774 Alle vijanden
+@df7dcd9a Alle bondgenoten
+@33d1948e {} van {}
+@793c83b5 ZEGE
+@5ae235e7 Lv
+@204a9d0d Zege!  420 XP   380 Marken
+@ef8dbc4d Megatonicum gevonden!
+@6dd5b625 Wren bereikt Lv 21!
+@435125df Sela leert Undines gunst!
+
+# src/game/party.rs
+@674fe636 {} bereikt niveau {}!
+@d0d3a155 {} leert {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Praat met oma Odile in de vuurtoren.
+@f5c93355 Neem de Klifweg naar Saltmere en zoek Izzy op het feest.
+@6ac99112 Vertel burgemeester Pell dat Izzy klaar is om de Klok te lichten.
+@77d3eed4 Volg Sela naar het vissersdorp Oud-Mere.
+@a9623f9d Bezoek oudste Thessaly in het grote huis aan de westkant van Oud-Mere.
+@efa8a887 Doorzoek het Kelpwoud, ten oosten van Oud-Mere, naar een spoor van Izzy.
+@34b57d74 Volg het vertrapte pad naar het oosten de Rifgrotten in en red Izzy.
+@a51e5fdd Trek door de Rifgrotten verder naar het Klokkenheiligdom.
+@ff459fa4 Houd de Verdronkenen tegen in de grote zaal van het Heiligdom, voordat ze de Klok gebruiken.
+@816c84ae Volg de stem van de Klok.
+@b74c8ebe Hoofdstuk 1: De Verdronken Klok
+@7a8d6ed9 Zoek het dorp in het oosten, waar de rook opstijgt.
+@63fa2f53 Spreek met Smidsmoeder Kael in de smidshal van Cinderfall.
+@02844698 Neem de noordweg uit Cinderfall naar de Asvlakte.
+@cee78f0f Daal via de Smidsdiepten, ten oosten van de Asvlakte, af naar de Smeltkroes en haal het Hartvuur.
+@cb079a59 Spreek met Kael in de Smeltkroes.
+@3ee4df5b Hoofdstuk 2: De Gloedklok
+@6e211e2f Volg de rook naar het oosten over de bevroren baai.
+@4cb7cc0f Zoek wie de ketels van Rimehaven draaiende houdt. Probeer het laboratorium.
+@c08480df Steek de Gletsjerpas over, oostwaarts langs de Bevroren Kust.
+@20d88a92 Doorzoek het Uurwerkgewelf voorbij de Gletsjerpas naar het Klokhart.
+@d02bd77d Beklim de Klokkentoren van Rimehaven en houd de Rijpkolos weg van de Klok.
+@00a5a373 Houd de bevroren baai in de gaten.
+@d1ffb97f Hoofdstuk 3: De Vorstklok
+@3fec3683 Steek de Holle Zee over en vind een weg verder.
+@cfce3bf4 Beantwoord de roep uit de grote zaal in het hart van de Echozalen.
+@56067ff4 Beklim de Holle Spits, ten noorden van de Echozalen, naar de Dageraadsklok. Vind Vesper.
+@f337d5ea Het tij is kalm. Je verhaal is voltooid.
+@80c2024e Hoofdstuk 4: Het Holle Tij
+@0bd0c4c5 Hildes dochter Sigrun is de Glasgrot in gegaan, ten zuidoosten van Cinderfall. Vind haar.
+@45dcf23a Sigrun is veilig. Vertel het Hilde in Cinderfall.
+@ecbf8f84 Sigrun is weer thuis bij haar moeder.
+@94335cd3 De dochter van de smid
+@727d4990 Breng de ijzeren sleutel van Oude Gerta naar de vuurtoren in de bevroren baai en zie wat de lamp nog hoedt.
+@560c79cc De oude lamp brandt weer boven de bevroren baai.
+@e14f41f2 De lamp van de wachter
+@c4f86e1c Elke echo op de Holle Kust is naar huis gegaan.
+@8fab1611 De echo's op de Holle Kust missen stukjes van zichzelf. De Herinneringstuin bewaart verloren momenten. ({}/3 teruggebracht)
+@72031537 De echo's op de Holle Kust missen stukjes van zichzelf. Misschien zijn de momenten ergens in de buurt beland. ({}/3 teruggebracht)
+@96625cfe Verloren momenten
+@31fd5d61 Aan het eind van de Herinneringstuin roert zich iets ouds en hongerigs.
+@91096c34 De herinnering van het Holle aan de Muil is verdwenen.
+@415ef4d5 Echo van de Muil
+
+# src/game/hints.rs
+@96d3996f Praten
+@538b10e9 Openen
+@6ae989b7 Rusten
+@b1d12b48 Bekijken
+@f9bd04e7 Shift
+@1ec4e792 Houd in tijdens lopen om te rennen
+@be5aff4a Pad
+@267e0f90 Duw verder om te rennen
+@f62956df Menu - Dagboek: je volgende doel
+
+# src/game/unlock.rs
+@213e90fa Opnieuw
+@2c3d6fce Niet nu
+@9c799975 Ontgrendelen
+@a3235014 Aankoop herstellen
+@c6364c4f Je aankoop wacht nog op betaling.
+@921afd3e Aankopen controleren...
+@fd18b61b Bedankt!
+@99db4274 Hoofdstuk 2, 3 en 4 zijn ontgrendeld.
+@782592f1 Het tij draagt je verder...
+@e8798d2e HET AVONTUUR GAAT VERDER
+@f32a4d46 Hoofdstuk 1 was gratis. Eén aankoop ontgrendelt de rest van het verhaal:
+@b912d1d6 Eenmalige aankoop. Geen advertenties, geen abonnementen.
+@6a231aeb Je opgeslagen spellen blijven behouden.
+@9ec41963 Volledige game ontgrendelen  {}
+@41dabba7 Volledige game ontgrendelen
+@a089e184 Google Play is niet beschikbaar. Installeer de game via Google Play om te ontgrendelen.
+@f2b752ab Aankoop in behandeling: de hoofdstukken worden ontgrendeld zodra de betaling rond is.
+@ca358793 Verbinden met Google Play...
+
+# src/engine/input.rs
+@b663d53b Kruis
+@812746a9 Cirkel
+@e58886a5 Driehoek
+@3537541c de pijltjestoetsen (of WASD)
+@cb59251a het pad links
+@c2ee967a de D-pad of linkerstick
+@cd57e528 Houd Shift ingedrukt tijdens het lopen om te rennen.
+@8f94bd53 Duw het pad verder naar buiten om te rennen.
+@990e2608 Houd {} ingedrukt tijdens het lopen om te rennen.
+@6b12ec1f C (of Tab)
+@9b7d8c35 de menuknop (rechtsboven)
+@e866661b {} (of Start)
+@f05a5f01 Z (of Enter)
+
+# src/app.rs
+@a41f39fd De klokken worden gestemd...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Aankoop geannuleerd.
+@5ee009fa Google Play is nu niet beschikbaar.
+@2cfbf7aa De winkel is nog niet klaar. Probeer het zo meteen opnieuw.
+@9a73db9b Taal

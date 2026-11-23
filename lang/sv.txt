@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Somliga säger att tiden är en flod.
+@c0d5a4de I Saltmere vet de bättre.
+@c5e31bf1 Tiden är tidvatten. Den kommer in. Den drar sig ut.
+@97cf0006 Och då och då släpar den med sig något upp ur djupet.
+@263a0589 År 1206
+@a1e17479 Lyktornas tidsålder
+@ed9ce6aa Odile
+@dbb76984 Wren! Upp, upp! Hela stan har varit nere vid hamnen sedan soluppgången.
+@13e9e467 I dag hissar de upp den gamla klockan ur viken. Sexhundra år har den sovit där nere.
+@d8399ebe Och om du frågar mig hade den ingen brådska att vakna.
+@f1fd9d5f Wren
+@c88371eb Följer du inte med, farmor?
+@0be7d43f Någon måste sköta lampan. Dimman kommer i skymningen. Jag känner det i knäna.
+@2934ee73 Ta med båtshaken. Måsarna på Klippvägen har varit elaka som skatteindrivare i år.
+@ab0dd12e Och Wren...
+@043a4016 Om den där klockan ringer kommer du raka vägen hem. Lova mig det.
+@859ec4c1 ...Varför skulle en klocka på havets botten ringa?
+@e25e86d5 Gammal fyrvaktarvidskepelse. Gör din farmor till viljes. Spring nu, innan Izzy Marrow hissar upp den utan dig.
+@3dd92165 Är Izzy tillbaka?
+@537aff29 Tillbaka från huvudstaden med huvudet fullt av kugghjul och en maskin stor som en val. Gå och se själv.
+@8567fdca Saltmere fyr
+@36eb58d8 År 1206 - Lyktornas tidsålder
+@3a9477a5 Tips: Gå med {MOVE}. {RUN}
+@3a3c76b4 Tips: Vänd dig mot en person, kista eller skylt och tryck {OK} för att prata, öppna eller titta. {B} backar.
+@844b18f1 Tips: {MENU} öppnar menyn: föremål, tekniker, utrustning och sparande. Dagboken visar alltid vart du ska härnäst.
+@0176ee49 Akta dig för måsarna. Och kom hem om klockan ringer, hör du det?
+@1cdf2580 Ser du den lilla blå lågan vid dörren? Det är en sparlykta. Gammalt flodsmedshantverk.
+@4b4485ef Rör vid den så minns tidvattnet dig. Min mor svor vid dem. Den piggar upp kroppen också.
+@63748724 Tips: Vänd dig mot en sparlykta och tryck {A} för att vila och spara din resa. Spara ofta!
+@755d20f2 Fyrvaktarens loggböcker, årtionden av dem. En ligger uppslagen:
+@23e84de0 ”År 1180. Konstiga ljus över viken. Klockan hördes ringa under vattnet. Tredje gången detta årtionde.”
+@5c9cecc4 ”De gamla säger att den ringer när tiden blir tunn.”
+@f01b780b Trappan till lamprummet. Farmor vill inte ha någon där uppe medan hon klipper veken.
+@26b29c8a Din säng. Fortfarande varm. Frestande.
+@7cf8e96b En låda med lampolja och reservvekar.
+@94ccbe3d Regnvatten. Farmor envisas med att det ger godare te.
+@a0fdff90 SALTMERE FYR. Håll lampan tänd, håll skeppen hela. -- Fyrvaktarna Halloway, sedan 1101
+@f6a38631 Klippvägen
+@6a9a58ca Monster strövar fritt i öppen dag. Rör vid ett så börjar striden precis där du står.
+@e2b1aec5 Undvik dem om du vill, men lite erfarenhet har aldrig skadat en fyrvaktare.
+@f3cc27f6 Tips: Skadad? Använd ett Tonikum från menyn ({MENU}), eller vila vid en sparlykta eller ett värdshus.
+@4113cc22 Saltmere
+@5251b4f2 Upphissningsfesten
+@1bb5b73b Izzy
+@8ae820ea Gå och säg till borgmästaren att vi är redo. Han har övat på sitt tal sedan gryningen. Till och med måsarna har flytt.
+@845c8c62 Och fyll på förråden på torget om du vill. Jag kan inte lova att det här inte exploderar.
+@6cccab35 Wren Halloway! Har farmor Odile äntligen släppt ut dig från klippan?
+@1531ed4c Izzy! Så det är du som hissar upp klockan?
+@65f4fe0a Hissar upp den, katalogiserar den, och om borgmästaren blinkar, behåller en liten bit. Bärgningsrätt, Wren. Det är rena poesin.
+@adbc1350 Två år på Ingenjörshögskolan och de lät mig ändå inte röra de stora kranarna. Så jag byggde en egen.
+@770c6ead Åh! Titta här. Våra dykare hittade den här fastkilad i klockans krona.
+@cf3e8db1 Izzy håller upp en kompass av mässing, graverad med vågor. Nålen darrar och vrider sig sedan sakta.
+@75b112ef Den pekar inte mot norr. Den pekar inte mot något jag kan mäta. Den snurrar varje gång tidvattnet vänder.
+@4b66be02 Farmor säger att klockan ringer när ”tiden blir tunn”.
+@6fb545f7 Din farmor säger också att måsarna är skatteindrivare. ...Där har hon faktiskt rätt.
+@4411c6fa Hur som helst! Säg till borgmästaren att vi är redo när han är det. Bästa utsikten är här vid relingen.
+@a1be38e2 Borgmästare Pell
+@d275bba5 Unge Halloway! Är fröken Marrow redo? Ska vi börja upphissningen?
+@f3b32ab5 Ta den tid du behöver. Historien kan vänta. Förmodligen.
+@f087b726 Ah, fyrvaktarens sonson! Vi börjar så snart fröken Marrow säger att hennes apparat är klar. Var snäll och fråga henne, vill du?
+@3705c85d Dunmore
+@bf12694b Chefen? Izzy är vid vinschen. Rör inget som väser. Eller tickar. Eller lyser.
+@695b61f5 Köpman
+@e3caf00b Tonikum till festen! Inget botar solbränna som ett gott tonikum.
+@fdad8130 Smed
+@c1047da6 Klingor, rockar, amuletter. En fyrvaktares båtshake stoppar inte allt där ute.
+@68da0e9d Tobin
+@a8e5d9be Wren! Är det sant att klockan spökar? Hör man den ringa blir man skickad till havets botten!
+@c173d986 Mira
+@92f496f9 Tobin ljuger. Hör man klockan ringa blir man skickad till havets BÖRJAN. Det är mycket värre.
+@b1be3784 Marta
+@45970adf Härlig dag för det! Fast måsarna beter sig konstigt. Varenda en flög inåt land i morse.
+@f83326df Gamle Fen
+@5becb963 Min farfar brukade säga att flodsmederna gjorde den där klockan för att hålla tillbaka havet.
+@cc2b99f8 Hålla tillbaka havet! Ha. Ingen håller tillbaka havet, pojk. Man lär sig bara var man ska stå.
+@d18e660e Vakt
+@b2b85fc8 Festen är på piren. Akta kablarna. Bärgartjejens maskin är spänd hårdare än en fiolsträng.
+@3081c4e9 Sjöman
+@68b759b3 Den där klockan har ringt i mina drömmar hela veckan. Bong. Bong. Frugan säger att jag pratar i sömnen nu.
+@8e14d220 Fiskare
+@751c1730 Sexhundra år under vattnet och inte en enda havstulpan på henne. Onaturligt, säger jag. Fisken nappar inte heller.
+@dd157d6e Stadsbo
+@1d06fe62 Jag har väntat hela mitt liv på det här! Nåja. Sedan i tisdags. Då hörde jag talas om det.
+@fb51e124 Stadsbo
+@d6e302cd De säger att flodsmederna kunde böja själva tidvattnet. Jag skulle nöja mig med att böja hyran.
+@eba1b973 Det är låst. Alla är nere vid kajen.
+@17080147 MARROWS BÄRGNING AB -- ”Har det sjunkit, så hittar vi det.” Dörren är reglad.
+@7244f573 Stadens brunn. Någon har kastat i ett festmynt för lyckans skull.
+@717ab9fa Värdshusvärd
+@64f8f46b Välkommen till Måsen & Ankaret! En säng kostar 10 mark. Vill du vila en stund?
+@11032977 Välkommen tillbaka när du vill, kära du.
+@f1286b0c Båtsman Kell
+@bcc9f48d Marrowflickan riggade vinschen med ångkolvar. Ånga! På min tid halade vi med ryggen och klagade som gentlemän.
+@ae98e661 Gäst
+@e8ffc930 Är klockan förbannad stannar jag här tills det är över. Rent försiktighetsmått. En cider till, tack.
+@84c68478 ...usch. Izzy...?
+@9b6c83b9 Ekot öppnades... och tidvattnet gav ifrån sig en pojke.
+@b0be874b Spådomen talade om ”ett ljus ur djupet”. Du är... mest fuktig.
+@55e72df9 Var är jag? Var är hamnen? Var är Izzy?
+@e1897cde Sela
+@cba5e3bc Sakta i backarna. Jag är Sela, väktare av denna helgedom, prästinna i Flodorden.
+@dfd5c455 Du föll ut ur Klockans eko, vattenljuset som öppnas när den stora Klockan sjunger.
+@b7ede430 Klockan... Den ringde. Izzy drogs in, och jag hoppade efter henne.
+@ddfa81f9 Timmarnas klocka? Flodsmederna hänger upp den i Helgedomen på Gapklippan i natt.
+@6dfe8945 Dess röst ska hålla Tomhetsfloden stången. I en hel tidsålder, sägs det.
+@abfb5796 Hänger upp den? Men den klockan har legat på vikens botten i sexhundra år.
+@9309ca75 ...Sexhundra år. Du talar om Klockan som något redan förlorat.
+@77b4df06 Då kommer du inte från ett ”var”. Du kommer från ett ”när”.
+@7d551a5c År 606
+@4d47a075 Flodernas tidsålder
+@d0393aad Izzy hade en kompass. Den lyste precis innan klockan ringde.
+@79539c98 Om hon föll genom Ekot med dig kan tidvattnet ha satt ner henne var som helst längs kusten.
+@db171a41 Fiskarna i Gamla Mere ser allt som flyter i land. Kom. Jag tar dig dit.
+@22540e41 Tips: Sela kan flodmagi. När två hjältars mätare är fulla kan de släppa lös en Dubbelteknik tillsammans.
+@a2063f8e Tångskogen. Ingen går in där utan goda skäl. Låt oss fråga i Gamla Mere först.
+@102dd10d Tidvattnet täcker grottmynningen. Kanske finns det en annan väg in genom Tångskogen.
+@061fb7b1 Gamla Mere
+@8a8b0722 En fiskeby
+@98fd6e5d Prästinnan Sela! Tack och lov för tidvattnet att du är här!
+@63765cc4 En konstig flicka flöt i land på revet i gryningen. Underliga byxor, glasögon i pannan, och hon skrek om ”bärgningsrätt”.
+@cc18382a Izzy! Var är hon?
+@5affcbfb De Drunknade tog henne. Folk i kåpor med masker av ben. De släpade henne österut, genom Tångskogen mot Revgrottorna.
+@05389a8c De Drunknade... Broder Hasks sekt. De dyrkar Tomhetsfloden, hungern under tiden.
+@18cffa8d Om de tog henne vill de ha något hon bär på.
+@dc4e62e6 Kompassen.
+@e51c4024 Den äldre Thessaly kanske vet mer. Hennes är det stora huset i väster.
+@2cb49422 Och på torget kan vi utrusta oss. Tångskogen är ingen plats för festkläder.
+@ca1998bf Österut genom Tångskogen, sedan Revgrottorna. De Drunknade har bott där sedan månen blev röd.
+@dcdcfae3 Bybo
+@419498d5 Flodsmederna seglar ut till Gapklippan i natt för att hänga upp Klockan. Hela min familj ska titta från klipporna.
+@41385add Vävare
+@796aae8c Konstiga tider. Tidvattnet kom in två gånger i morse. Två gånger! Och det hade tydligen med sig DIG.
+@ba477146 Pip
+@a1161e82 Kommer du från himlen? Mamma säger att bara himmelsfolk har sådana skor.
+@2e275c03 Akolyt Nev
+@43b19184 Syster Sela! Du har tagit med en gäst. Och han är... genomblöt. Ekorörd?
+@e44accb9 Var försiktig i Tångskogen. Irrblossen där lockar vandrare från stigen med sina små ljus.
+@eb32d35f Gamle Corrin
+@3d4ad169 Gorrak? Asch. En saga för att hålla barnen borta från Gapklippan. Ett odjur stort som en kulle, som bor under havet? Struntprat.
+@49c2e7d1 Handlare
+@9357e1a2 Tångkakor, salvor, månvatten. Färskt från tidvattenpölarna!
+@77fb91f8 Korallsmed
+@7ccfc2cf Korallklingor odlade i det varma grundvattnet. Lättare än järn, dubbelt så elaka.
+@895c62a2 En dörr av flätad vass. Där inne sjunger någon för en bebis.
+@d0d1b656 En stenbrunn huggen med vågor. Om flera hundra år står den kvar. Du har hämtat vatten ur den.
+@c90cd49f Rullar med tidvattenkartor, stjärnkartor och något märkt ”Klockor: Fem tidsåldrar, fem röster”.
+@e957afda Thessaly
+@9c85898a Så. En pojke från i morgon, som står i mitt hus och droppar på mitt golv. Sitt, sitt.
+@ffb747de Jag är Thessaly Marrow, den äldsta i Gamla Mere. Sela berättade vad du är. Jag tror henne. Jag har sett konstigare tidvatten.
+@55b244e9 ...Marrow? Min vän heter Izzy Marrow.
+@d5bcd617 Jaså! Då får hon allt vara klok och envis, annars är hon ingen Marrow av mitt blod.
+@ed8dbae7 Lyssna noga. Under allting ligger Tomhetsfloden, en hunger som äter ögonblicken mellan ögonblicken.
+@a34cdcc7 Flodsmederna smidde Timmarnas klocka för att sjunga tillbaka den. Varje slag trycker ner Tomheten i en generation.
+@b034dfc9 De Drunknade vill hellre mata den. Och de tjänar ett odjur som heter Gorrak, Gapet, som sover under Gapklippan.
+@40ccff33 Om de har din väns kompass fruktar jag att den är en flodsmedsnyckel. Nycklar öppnar saker. Somligt borde förbli stängt.
+@7c4398b2 Ta de här. Och vila här när du behöver. Gratis för släkt till släkt.
+@427f6e8f Vill du vila en stund?
+@1b273cf8 Gå då, och gå fort. Tidvattnet väntar inte på någon.
+@4758e7ec Tångskogen
+@20a7e65a En skiftnyckel av mässing ligger halvt begravd i mossan. Handtaget är graverat: I.M.
+@93e90382 Den är Izzys. Hon skulle aldrig lämna sina verktyg. Inte frivilligt.
+@d9cc7719 Den nedtrampade stigen fortsätter österut. Många fötter, alla i brådska. Vi är nära.
+@8edcb665 Revgrottorna
+@678e3a4a Mmf! Mmmf mmf! (Översättning: få UT mig härifrån!)
+@4bf35238 Hask
+@ea86cc7f ...och när Ekot öppnades skickade den Tomme oss en gåva. En nyckel från den drunknade framtiden.
+@37c1b963 Det är en KOMPASS. Och den är MIN. Bärgningsrätt!
+@e5f97c35 Dina rättigheter drunknade med ditt århundrade, barn.
+@b90f3dee Izzy!
+@03b5961d Wren?! Föll du också igenom? ...Och vem är den lysande damen?
+@af59fe10 Broder Hask. Orden stötte ut dig för att du matade helgedomens bassäng med en människa.
+@2aefce51 Jag matade Floden, prästinna. Som allting ska matas, till slut.
+@7d224a17 I natt hänger flodsmederna upp sin dyrbara Klocka. De tror att dess röst ska hålla Tomhetsfloden borta för evigt.
+@7c5432d4 Dårar. En mur lär bara hungern tålamod.
+@99145dce Gorrak rör sig under Gapklippan, och den här lilla nyckeln ska väcka honom helt. Men först...
+@df532ccc Du har vandrat en så lång väg bara för att drunkna.
+@e120e573 Hhh... Stark. Starkare än Orden förtjänar...
+@1fab3209 Spelar ingen roll. Nyckeln är min. Och Gapet är HUNGRIGT!
+@06b9d671 Hask och hans akolyter kastar sig ner i det svarta vattnet och är borta.
+@a68761df Någonstans i öster gnisslar sten mot sten. En gång har öppnats.
+@ac58a81c Wren! Du kom faktiskt efter mig. Genom ett hål i TIDEN.
+@855593b8 Farmor fick mig att lova att komma hem om klockan ringde. Kunde ju inte gärna gå hem utan dig.
+@4b89ecdc Vad gulligt. Dumt, men gulligt.
+@8fbe3bdf Han tog min kompass. Den är enda anledningen till att vi drogs hit. Den är vår biljett hem. Jag satsar min vinsch på det.
+@57d445f5 Hask flyr till Gapklippan, till Klockhelgedomen. De här grottorna leder under havet dit.
+@e29d2341 Vänta. Om Gorrak förstör klockan innan den hängs upp...
+@aa55574e ...då sjunker den. Och ligger på vikens botten i sexhundra år tills en mycket begåvad ingenjör hissar upp den.
+@0777ead4 Åh. Åh, det är inte bra.
+@26256c20 Då stoppar vi honom. Jag är Sela, av Flodorden.
+@af495237 Izzy Marrow. Ingenjör, bärgare, nyligen gisslan. Angenämt.
+@aa1a888b Tips: Änterfall, Fyrflod och Ångstöt är Dubbeltekniker. Lär er rätt enkeltekniker så dyker de upp i Teknikmenyn.
+@ccd1f89f Klockhelgedomen
+@08e51bbd Gapklippan
+@072dafff Mäster Orin
+@697f9faf Låt mig vårda er en gång till. Det är allt dessa gamla händer klarar nu.
+@fa78ae4d Gruppens HP och MP återställdes.
+@cc81ffdb Resenärer... var försiktiga. De Drunknade kom upp genom havstunnlarna.
+@efb22b37 Klockan hänger, men den är ännu inte invigd. Ovigd är dess röst ihålig. Den kan... missbrukas.
+@3f63aa94 Mina bröder flydde när vattnet började koka. Jag är Orin, Helgedomens siste flodsmed.
+@bdda4cb9 Har du GJORT klockan? Gjutningen, legeringen, resonanskamrarna... Jag har så många frågor.
+@8e6814f3 Ställ dem när vi har överlevt. Kom, låt mig vårda era sår.
+@f185d6b2 Hör mig, du Tomme! Timmarnas klocka hänger ovigd. Dess röst är lika tom som du!
+@a8c40de0 Hask! Sluta!
+@cadbbfff För sent, lyktpojke. Lyssna...
+@c2cfb28c RES DIG, djupets Gap! Res dig och FROSSA!
+@c3363817 Ja... JA! Ta Klockan! Ta-- vänta-- nej, inte MIG--
+@5de59318 Åt den... just upp honom?
+@21318b0e Gorrak slukar allt. Sedan tar den Klockan, om vi inte stoppar den här!
+@a19912b5 Gorrak vrider sig i dödskramp och kraschar mot klockställningen...
+@35ff150f Nej... Klockan!
+@6c500b0f Den sjunker...
+@727d2840 Ner i viken. Precis där vi hittade den.
+@bebb95fa Så vi ändrade ingenting. Vi bara såg på medan det hände.
+@b6763a05 Lyssna. Hör ni? Dess röst... ringer fortfarande, under vattnet.
+@816e7c3f Något glimmar på de våta stenarna där Hask stod.
+@139bfa65 Min kompass! Den snurrar som en tok!
+@bbae0c0f Ekot öppnas. Klockans sista röst. Den bär er hem.
+@9b1349d9 Följ med oss, Sela. De Drunknade är kvar där ute, och du har sett vad--
+@69c2b291 Min plats är här, hos Orden, hos...
+@b019a960 ...Det drar i mig också!
+@658e3d6c Tidvattnet drar sig ut...
+@e356fd82 År 1206?
+@742cbf75 Vi är tillbaka. Det där är hamnen. Den piren skulle jag känna igen var som helst.
+@f7b8f4ee Var är resten då? Var är stan?
+@4151ebc9 Vattnet har stigit över allting...
+@5ca277cf Klockan. Den ringde aldrig över Saltmere, inte en enda gång. Sexhundra år utan den, och tidvattnet bara... kom in.
+@c6b80243 Fyren. Farmors lampa... den är släckt.
+@d684a8b7 Farmor...
+@7676695e Wren. Timmarnas klocka var inte den enda.
+@a9cc6ab4 Flodsmederna smidde fem Klockor, för fem tidsåldrar. Om en tystnade kan de andra fortfarande ringa. Någonstans. Någongång.
+@c06a7c4a Kompassnålen rör sig. Den pekar... nedåt? Nej...
+@3d068484 Bakåt.
+@a76d1792 Då är det dit vi ska.
+@3dc2f4a5 KAPITEL 1
+@361cb82c Den drunknade klockan  -  avklarad
+@eecd6fae Din resa kan sparas innan tidvattnet bär dig vidare.
+@42f3ffe6 Kapitel 2 väntar. Om du sparade din resa, välj Fortsätt på titelskärmen för att ta upp berättelsen precis här.
+@3ac2efec KAPITEL 2
+@73d08070 Glödklockan
+@2cad52b7 Kompassen pekar bakåt. Längre bakåt än någon av dem någonsin kunnat föreställa sig.
+@8e65571d Utmärkt! Intag era platser!
+@ac8b3de0 Medborgare i Saltmere! För sex sekler sedan sjönk Den drunknade klockan i just dessa vatten.
+@0b49bc94 I dag, tack vare Marrows Bärgning AB, kommer hon hem!
+@5766a2a7 Okej, okej, vinschen är varm! Alla backar undan från kablarna!
+@77f0220c Ooooooh!
+@de4f9c7a Ha! Titta på henne! Inte en rostfläck. Dunmore, lås bromsen och--
+@19e24a11 ...Hm. Kompassen. Den lyser.
+@7014dea0 Ringde... ringde den nyss? Av sig själv?
+@65ef0ef3 Izzy! Gå bort från kanten!
+@71051e5f Jag kan inte! Den drar i kompassen! Den drar i MIG!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Aj. Aj. Jag har sand på ställen där sand inte borde vara. Svart sand. Varför är sanden svart?
+@914f9266 Och varm. Marken är varm, Izzy.
+@05f82346 Titta på himlen. Det där är inga moln. Det är rök.
+@6151ffe1 Kompassen har slutat snurra. Den pekar... mot berget. Och nynnar. Kan en kompass nynna?
+@1db03a34 År 88
+@ff1f3ed0 Glödens tidsålder
+@a522a643 Åttioåtta. Flodordens äldsta skriftrullar når knappt så här långt. Det var nu de första Klockorna gjordes.
+@1801d3ca Då håller någon på den här ön på att göra en.
+@b5a4e8ea Fem Klockor. Fem tidsåldrar. Fem murar mot tidvattnet...
+@002c28fc Undrar ni aldrig vad de håller ute? Eller vad de håller inne?
+@a02d4e4c Vem där?
+@4de67434 Vesper
+@6be554f4 Bara en som lyssnar. Du bär på ett Eko, lille väktare. Jag hör det ringa i dig härifrån.
+@51ef8d7b Åk hem. Vad du än tror att du kan laga här, så var det aldrig ditt att laga.
+@41e67f10 ...Okej, så vi kör på olycksbådande främlingar igen. Toppen. Älskar det för oss.
+@71549840 Hennes lykta gav inget ljud när den ringde. Jag kände det i tänderna.
+@099adbc1 Det kommer rök från en by i öster. Vi letar upp folk som inte försvinner.
+@e70f55d9 Emberhold
+@e3d9e1f4 År 88 - Glödens tidsålder
+@01fb2015 Tips: Glödvarelser biter inte på eld men hatar tidvatten. Selas flodmagi tar er långt här.
+@a0e74f61 Cinderfall
+@c9d02449 Smidesfolkets by
+@65f1119a Titta på skorstenarna. Varje hus här är en smedja. Jag tror jag är kär.
+@a3d1696f Alla tittar mot den stora hallen högst upp på gatan.
+@f251f575 Smidesvakt
+@8714ea2e Vägen till Askvidderna är stängd. Sedan den grå kvinnan kom har hundarna där ute blivit galna.
+@66cb1bfb Har du ärenden till berget får du tala med Smidesmodern först.
+@de1e4049 Skickade Smidesmodern dig? Gå då, och må elden bevara dig. Akta dig för hundarna.
+@9fd480d0 Ingen går norrut utan Smidesmoderns ord.
+@731c8808 Brann
+@3e775980 Kommer du från havet? Mamma säger att inget gott kommer från havet. Utom fisk. Och du, kanske.
+@a3d6390a Gamle Härd
+@15dafdcf Åttio vintrar har jag skött byns eldar. Aldrig har jag sett berget så argt.
+@22ad6cef Smidesmodern tänker gjuta den Stora Klockan vid Degeln. Somliga säger att berget inte vill ge upp sitt hjärta.
+@813ddd3f Smidare Dagny
+@32164e6c Vi göt vår första klocka i våras. Den sprack. Smidesmodern säger att den här ska sjunga i tusen år.
+@fd75a0ec Smidare Ulla
+@53fe057d En klocka som sjunger tillbaka mörkret? Jag vill bara att den blir klar så jag får sova. Tolv dagar har vi matat den där ugnen.
+@d558a5a3 Dörren är varm att röra vid. Någon där inne hamrar i takt.
+@0daea41e Inte vatten: brunnen är full av långsamma, glödande kol. Byns eldar tänds från den.
+@ab73eecf Ullas syster
+@9f6e137d Salvor mot brännskador och drycker mot värmen. Köper du, eller bara svettas du?
+@8f7ba624 Smed Torvi
+@f1adf760 Eggar av obsidian, eldfast väv. Smidesmoderns egna ritningar.
+@3f782193 Härdvaktare
+@21c966a6 Vila vid härden? Tjugo mark så håller jag glöden vid liv hela natten.
+@42e8b461 Som du vill.
+@20a1b00b Smideshallen
+@cae07c2a Smidare Halm
+@9b849208 Den stora formen står nere vid Degeln, under berget. Vi kan inte gjuta utan hjärteld.
+@c25a9489 Ett stort städ, ärrat av tusen hammarslag. Fortfarande varmt.
+@ac9735b0 Kael
+@113dd3a4 Degeln ligger under berget, bortom Askvidderna och Smidesdjupen. Hämta hjärtelden.
+@7940db2e Och vila här innan ni går. En trött arm svingar en sned hammare.
+@7672f6b6 Gå då. Berget väntar inte.
+@ebdce637 Främlingar. I min hall. Klädda i... är det där en rock med sju fickor?
+@08628c5f Nio. Två är hemliga.
+@aab3156d Ha! Henne gillar jag. Jag är Kael, Smidesmor i Cinderfall. Fatta er kort. Jag är upptagen med att rädda världen.
+@8d53181a Klockan. Ni gjuter en Klocka för att hålla tillbaka Tomhetsfloden.
+@3f317819 ...Få känner till det namnet. Färre säger det högt. Vem skickade er?
+@24df5069 Ingen, Smidesmor. Vi kommer från de tidsåldrar som er Klocka ska skydda. En av de Klockorna har redan fallit.
+@75f88634 ...Ni kommer från efteråt.
+@59faaeb4 Saltmere. Tolvhundra år härifrån. En Klocka sjönk, och havet slukade allt.
+@2ec368ec Hm. Och jag som trodde att min vecka gick dåligt.
+@6c60395c Lyssna. En Klocka är brons och tenn och havssalt, ja. Men rösten kommer från hjärteld: levande låga från den djupa smedjan, Degeln.
+@378393f9 För tre dagar sedan kom en grå kvinna ner från berget. Sedan dess har Degeln kokat, och Viddernas hundar jagar alla på vägen.
+@47266f81 Grå rock, silverhår, sorgsna ögon, en lykta som ringer utan ljud?
+@8652ceb7 ...Så ni har träffat Vesper.
+@e1315455 Hon kom till min hall. Bad mig, mycket artigt, att inte fullborda Klockan. Sa att Tomheten ”bara är vila”. Jag kastade ut henne. Sedan vaknade berget.
+@d3f8cd74 Mitt folk kan inte slåss mot det som finns där nere. Om ni kom hela den här vägen för att rädda en Klocka... rädda den här.
+@35f7f760 Vi hämtar hjärtelden åt dig.
+@b69c5df4 Bra. Norra vägen står öppen för er. Och här, från min egen smedja.
+@27215bdd Fick 3 Supertonikum och en Glödamulett.
+@dae6045b Askvidderna
+@1a90ac09 Det där är ingen hund. Det är en hunds mardröm.
+@de2479c3 Glöd i ögonen... den har fått något att äta. Något ihåligt.
+@54e651a5 En svag, ljudlös klang hänger i röken. Odjurets huvud vänds mot den, sedan mot dig.
+@e3264ccd Den... blir till aska. Som om den aldrig levat alls.
+@abed9131 Hon formade den av bergets vrede. Vesper ser inte bara på. Hon kämpar emot oss.
+@7a76a1ba Smidesdjupen ligger österut. Vi går innan hon gör en större.
+@be6a5ef2 Smidesdjupen
+@3bcd8ee1 Floder av lava. Broar av sten. Noll räcken. Mycket autentiskt.
+@3bc2f17f KAPITEL 3
+@91ab0017 Frostklockan
+@94e44783 Hör henne sjunga! Tusen år, sa jag. Det ska jag hålla henne till.
+@1efab43b Ni kom ändå. Förstås. Väktare kommer alltid.
+@fb09df1e Gå bort från formen, Vesper.
+@3f459f84 Vet du vad en Klocka gör, Wren Halloway? Den håller en våg i luften. För evigt. Den låter den aldrig falla.
+@e4308cbd Varje tidsålder du räddar är ett återhållet andetag. Jag har sett var andetaget tar slut. Det är kallt, och det är långt, och det är mycket ensamt.
+@ae588644 Varför inte låta folket i de tidsåldrarna välja själva?
+@990910f7 För att de alltid väljer en dag till. Och en till. Och sedan fryser de i mörkret, medan de fortfarande väljer.
+@72875ce0 Jag är ledsen. Det är jag verkligen. Men berget får behålla sitt hjärta.
+@3834e1d9 Något stiger upp ur lavan! Något STORT!
+@e4b18849 Pyraxis, bergets lindorm. De gamla sångerna säger att den sover under varje smedja i världen.
+@4c161631 Då söver vi den igen!
+@c60804c3 Pyraxis sjunker tillbaka ner i lavan med en lång, skälvande suck. Där den föll glöder sjön vitguld.
+@54e8c176 Hjärteld... lindormen höll i den.
+@01ca916b Du samlade upp Hjärtelden. Den spinner som en katt gjord av soluppgång.
+@a5ec815d Vi kände berget tystna ända från byn. Ni gjorde det, era galna, underbara främlingar!
+@71bf73f0 Nu. Alla till formen! In med hjärtelden! Blåsbälgarna! BLÅSBÄLGARNA!
+@9999d542 Glödklockan. Den första av fem. Hör ni henne? Hon ringer inte. Hon RYTER.
+@c6f77565 Wren! Kompassen! Den svänger runt och runt, och nu... pekar den framåt. Långt framåt.
+@dd867072 Bortom din tid? Bortom 1206?
+@ac83b82d Långt bortom. Vad som än finns där, så ropar det högre än allt annat.
+@40feeee0 Gå då. Klockor pratar med varandra, brukade min farmor säga. Kanske kan vår hjälpa er.
+@a66c3a83 Och om ni ser den grå kvinnan igen...
+@6e306a3b Säg till henne att smidesfolket i Cinderfall inte vilar. Vi tar rast.
+@cf1247da Kael tryckte 1500 mark i Wrens hand. ”För vägen. Vart den än går.”
+@341972a8 Klockans röst öppnar Ekot. Det är vår väg vidare.
+@de8fdcd2 Tack, Smidesmor.
+@8525f341 Tack själv, väktare. Gå nu, innan jag sätter er alla i arbete.
+@18e0ba0c Glödklockan  -  avklarad
+
+# src/content/story/ch3.rs
+@bb324d54 K-k-kallt! Okej! Från vulkan till glaciär! Ingen varnade mig för glaciären!
+@d480d6b5 Vi står på havet. Det är bottenfruset, så långt jag kan se.
+@f08f9c6e ...Izzy. Titta på isen. Under dina fötter.
+@cf0527fb Det där är ett tak. Det där är tak. Det där är Måsen & Ankarets vindflöjel.
+@a4e71ea5 Och där är fyren. Farmors fyr. Infrusen i viken.
+@fef560be År 1650
+@a4d59e52 Frostens tidsålder
+@ed421645 Saltmere. Fyrahundra år efter floden. Havet kom in... och sedan frös det.
+@6d056bb4 Det här är vad som händer om vi misslyckas. Eller hur? Det är hit tidslinjen leder.
+@3427a5a6 Då misslyckas vi inte.
+@2c8447e6 Det stiger rök bortom viken, i öster. Någon bor fortfarande här.
+@6f58add1 Kompassen pekar ditåt också. Och den skakar. Som om den vore rädd.
+@0c299abb Frusna viken
+@7f8f2a00 År 1650 - Frostens tidsålder
+@ddf014fd Tips: Frostvarelser fruktar eld. Izzys Termit och Blixtbomb smälter fram en väg.
+@f172d7ed Saltmere fyr, inkapslad i is upp till galleriet. Den stora lampan i toppen är släckt.
+@6ea3b22b Farmor sa alltid att lampan var äldre än tornet. Äldre än allting.
+@336bf314 Under isen, ett fönster. Bakom det ett köksbord som fortfarande är dukat till kvällsmat, sedan fyrahundra år.
+@1b19d7ee Rimehaven
+@b41a875b Det frusna havets sista stad
+@5bf15317 Ångrör! Pannor! Någon här begriper sig på tryckventiler. Jag kanske gråter.
+@9da1b9e6 Tornet i mitten... det finns en Klocka där uppe. Jag känner den. Den låter trött.
+@b8198c4f Portvakt
+@a95662ba Glaciärpasset är stängt på Professorns order. Körens automater jagar i passet. Inga undantag.
+@dadb705f Tornvakt
+@f630e41c Klocktornet är bara för klockmästare. Och vi har inte haft en riktig klockmästare på tjugo år.
+@0a2c6c99 Professorn gick i god för er. Glaciärpasset ligger österut. Stanna inte där ute; kylan kryper in när man stannar.
+@1587dc43 Östra porten är stängd. Tala med Professor Marrow i verkstaden om ni har ärenden utanför.
+@a16c4425 Hör ni stönandet? Det är Frostklockan. Spräckt rakt igenom. Varje vinter sjunger den lite tystare.
+@d7479eed Pim
+@5703d30a Jag har aldrig sett solen annat än grå. Morfar säger att den var gul förr. Jag tror han hittar på.
+@d0ee6afe Kolbärare Ivo
+@a3a0a562 Klockan hindrar den djupa kylan från att nå staden. När den tystnar... ja. Titta på viken.
+@b7168723 Sömmerska Rue
+@e0bab1f4 Rimfrostkören. Maskiner som kliver ut ur snön och sjunger psalmer. De stjäl klockkol. Vem skickar maskiner för att stjäla kol?
+@816c3593 Gamla Gerta
+@b859d438 Min mormor brukade berätta om en kvinna som kunde få Klockan att sjunga som sommaren. En klockmästare. Vesper hette hon.
+@273424ff En vinter gick hon ut i snön och kom aldrig tillbaka. Klockan har hållit på att dö sedan dess.
+@744dd082 En tung dörr, kantad med filt mot draget. En familj sjunger där inne för att hålla värmen.
+@b225b457 Proviantör
+@852410e2 Varmt tonikum, flodvatten, festkakor. Vi har inga fester längre, men receptet överlevde.
+@06997622 Rustmästare
+@1044fb14 Pälsbrynjor och Marrows gnistgevär. Professorns ritningar. Dyrt, men det är frysa ihjäl också.
+@4936febe Värdshuset Pannrummet: säng vid rören, 40 mark. Stadens varmaste rum.
+@5f877734 Frys nu inte ihjäl där ute.
+@cfab53f4 En surrande motor av mässing och frostglas. En lapp säger: RÖR EJ (DET GÄLLER DIG, PIM).
+@659c3fb3 Klockmästartexter, kopierade för hand. En rygg lyder: ”Flodsmedsmaskiner och deras hjärtan, av I. Marrow, efter V.”
+@cca098fc Ilse
+@f5a607cd Klockhjärtat är på plats. Upp i Klocktornet! Jag vill höra henne sjunga innan jag tror det.
+@3119dd6a Urverksvalvet ligger bortom Glaciärpasset. Klockhjärtat sitter i den gamla maskinen i mitten.
+@2b1cc5fd Vila innan ni går? Mina rör är varma och min soffa bits bara lite.
+@81b54008 Gå då! Och se upp för Kören.
+@5e3963fc Stäng dörren! Värmen! Dyrbara, dyrbara värme! ...Vilka är ni tre? Ni är klädda för vår.
+@86f3daf3 Öh. Hej. Jag är Izzy. Det där är Wren, det där är Sela. Vi är... resenärer.
+@e562d90f Professor Ilse Marrow. Rimehavens ingenjör, pannornas väktare, och anledningen till att staden inte har frusit till is.
+@9d1d2a33 Marrow?! Som i Marrows Bärgning? Som i Saltmere?
+@abd0a2b7 Som i att min släkt byggde halva rörsystemet i den här staden. Vår stamfar hissade upp något ur den gamla viken, säger släktsägnerna.
+@4e3f6418 ...Det var jag. Det var bokstavligen förra veckan. För mig.
+@5dbc80ef ...Hm. Förklara.
+@29acebbf Izzy förklarar. Ilse lyssnar utan att avbryta, med mässingsfingrarna trummande mot bordet.
+@4d723cc5 Tidsresor. Ekovandring. Fem Klockor. Visst. Jag har sett Kören kliva ut ur en snöstorm. Jag tror på vad som helst två gånger.
+@cc794aa1 Här är mitt problem. Frostklockan är spräckt. Dess klockhjärta, kärnan som håller den sjungande, är utbränt.
+@a41b2dca Det finns ett till i den gamla flodsmedsmaskinen under glaciären. Urverksvalvet. Ingen som gett sig av efter det har kommit tillbaka. Kören vaktar det.
+@ab109b76 Då hämtar vi det.
+@fc553924 Bara sådär?
+@3e8b4423 Vi har redan gått genom eld för en Klocka, Professor. Vi kan gå genom snö.
+@db5f3f20 ...Ha. Min gamla lärare brukade prata så. Innan hon gav upp.
+@66d110cf Jag säger åt portvakten att släppa igenom er. Glaciärpasset ligger öster om staden.
+@57ae99a4 Fick 2 Megatonikum och en Frostring.
+@568e143e Åh, och Izzy? Ditt armborst hålls ihop med fiskelina. Ta det här innan jag svimmar.
+@23bc892a Fick ett Gnistgevär!
+@2f3a1707 Glaciärpasset
+@b1938a13 Det där stenblocket reste sig nyss.
+@be6e7800 En gammal väktare av passet, huggen ur själva glaciären. Något har dragit upp den igen.
+@c53d64e2 Någonstans inifrån isen hörs en långsam psalm, sjungen av ingen.
+@c53e49e4 Valvet ligger strax framför oss. Fortsätt röra er. Kylan kryper in när man stannar.
+@0f53600c Urverksvalvet
+@e7885702 En flodsmedsmaskin. Kugghjul stora som hus, och allt snurrar fortfarande efter vem vet hur länge.
+@3615efe4 Och sjunger. Lyssna på rören. Det är samma psalm som vi hörde i passet.
+@815f91c4 Vespers dagbok ligger uppslagen där du lämnade den.
+@0bf527d4 Fastkilad i ett fruset kugghjul: en dagbok i läder. Namnet inuti är ”Vesper, klockmästare i Rimehaven”.
+@ccd4b1e8 ”Vintern 1628. Klockan svek en enda natt. En natt. Kylan trängde genom väggarna.”
+@5413fe08 ”Lysa sov. Hon frös alltid, min flicka. På morgonen var hon så tyst.”
+@f6357048 ”Vintern 1629. Jag har lärt mig att vandra i Ekot. Varje tidsålder jag besöker är densamma: de bygger Klockor, de håller andan, de väntar.”
+@00eebe1a ”Ingen frågar någonsin vad som händer när andan tar slut. Jag har sett det. Det är den här staden. Det är min dotter.”
+@1cacda93 ”Hellre att tidvattnet drar sig ut stilla, överallt, på en gång. Ingen lämnad kvar i kylan. Aldrig mer.”
+@c65dc571 ...Hon förlorade sitt barn till kylan. Och bestämde att ingen skulle behöva fortsätta hålla fast.
+@06adaf9a Hon har rätt i att det gör ont. Hon har fel om vad man ska göra med det.
+@37e68989 Vi visar det här för Ilse. Hon förtjänar att få veta vad som hände med hennes lärare.
+@a734a967 I maskinens hjärta, vaggad i mässing, snurrar ett ljusklot långsamt: Klockhjärtat.
+@70f59277 Du tog Klockhjärtat.
+@8efa3414 Och hela maskinen stannade bara. Åh. Åh, det där är ett dåligt ljud.
+@82d78400 Något rör sig ovanför oss. Något enormt. På väg mot staden.
+@a9469bea Kören vet att vi har det. Tillbaka till Rimehaven, nu!
+@2ae2497b Ni klarade det! Ni faktiskt... är det det äkta? Hit med det, HIT med det!
+@577f3df0 Ilse. Innan dess. Du borde läsa det här.
+@c5cf4303 Ilse läser Vespers dagbok. Länge säger hon ingenting.
+@d4ecff1d ...Lysa. Hon berättade aldrig. Tjugo år, och hon berättade aldrig varför hon gick.
+@08ea955f Hon lärde mig allt. Hur man stämmer en Klocka. Hur man håller en stad varm. Och sedan gick hon ut i snön.
+@4c6423bb Nåväl. Hon lärde mig tillräckligt för att slutföra jobbet utan henne.
+@c9d8e237 Rimvakt
+@55eef019 Professorn! Något klättrar uppför Klocktornet! Något gjort av is och järn!
+@d7999e7f Rimfrostkolossen. Hennes gamla projekt. Hon svor att hon skrotat den.
+@8e330f0e Jag sätter in Klockhjärtat. Ni tre, håll den där saken borta från min Klocka. Tornet står öppet för er!
+@38c2ecc6 KAPITEL 4
+@4b707771 Tomhetsfloden
+@7db3ab4a Ilse sätter in Klockhjärtat där nere. Vi måste bara hålla den här plattformen!
+@eee22d8d En frusen jätte hivar sig över bröstvärnet: en krigsmaskin av järn och rimfrost som sjunger Körens psalm genom sin ångpanna.
+@08276130 Den går mot Klockan!
+@614f46d4 Inte så länge vi står här!
+@a630e417 Kolossen faller baklänges över bröstvärnet och krossas mot isen långt där nere.
+@096103df Klockhjärtat är i! Backa. Hon har sovit länge.
+@7a405b4b Frostklockan ringer. Sprickan längs sidan glöder, och sluts.
+@d961a6ab Lyssna på henne... Som sommaren. Precis som i berättelserna.
+@4d00bff7 Som sommaren. Ja. Jag brukade få henne att sjunga så.
+@7e1b6196 Mäster Vesper...
+@cb776ea3 Hej, Ilse. Du har vuxit upp. Du lagade min Klocka. Jag visste att du skulle. Du var alltid för envis för att låta saker ta slut.
+@a733a160 Jag läste din dagbok. Om Lysa.
+@7a3b0819 Då förstår du.
+@d780f506 Nej. Det gör jag inte. Du lät en hel stad frysa så att ingen skulle frysa. Det är inte barmhärtighet. Det är sorg med en plan.
+@46a8382b Vesper. Varje Klocka vi har räddat har människor kämpat för. Kael. Ilse. Farmor. Du kan inte bestämma åt dem alla.
+@9baa0458 Någon måste. Tomhetsfloden är tålmodig, väktare. Bakom varje Klocka du lagar väntar den. Till slut slutar allt du älskar i kylan.
+@5888b2ba Jag ska gå dit där tidvattnet börjar och låta det dra sig ut. På en gång. Stilla. Och ingen ska någonsin mer lämnas kvar.
+@5186cbc6 Följ inte efter mig. Snälla.
+@9e15f6e3 Kompassen... den pekar inte någonstans. Den pekar IN i det där.
+@6163d06b In i Tomheten. Utanför tiden. Hon har gått till källan.
+@236ab05d Följ efter henne då. Frostklockan ensam kan inte öppna vägen. Klockor pratar med varandra. Ni behöver en röst till.
+@a1505256 ...Farmors lampa. Fyren i viken. Lyktklockan.
+@04cf9fda Frusen i fyrahundra år. Men en Klocka minns. Ring i min, och se vem som svarar.
+@4982512b Över den frusna viken, högst upp i en fyr begravd i is, fladdrar ett ljus. En gång. Två. Och lyser kvar.
+@43671fd9 Hon svarar.
+@3976b410 Gå då. För hem min lärare om ni kan. Och om ni inte kan... stoppa henne.
+@9e0bd52d Frostklockan  -  avklarad
+
+# src/content/story/ch4.rs
+@84b306c7 ...Det finns ingen himmel. Inget hav. Bara... det här.
+@61d80d11 Kompassen snurrar inte. Den pekar inte. Den är bara... stilla. Som en klocka som stannat.
+@e67a56d6 Titta där borta. Det är ett tak från Gamla Mere. Och en fyrtrappa. Bitar från överallt.
+@a2433c28 Ögonblick som Tomheten har ätit. De driver hit när det inte finns något kvar som håller dem.
+@2ffb14e2 Tomheten  -  utanför tiden
+@e00cfc3a Är det bara jag, eller är det där... människor? Bleka. Som går som om de försöker minnas hur man gör.
+@218642e2 Ekon. Det som finns kvar av någon när deras ögonblick är borta.
+@3e8ac6fb Då hittar vi Vesper innan det inte finns något kvar av någon.
+@ea52d42f Tomhetsstranden
+@8f04682d Utanför tiden
+@683aadec Tips: Tomhetsvarelser är gjorda av skugga. Ljus skadar dem: Wrens Lampslag, Izzys Chocknät, gnisttekniker.
+@3b7d6ba4 Eko
+@c8caf85e ...var det tisdag? Jag skulle säga något. Något viktigt. Det ligger på tungan...
+@df316c50 Jag hade en båt. Blå. Eller grön. Jag skulle känna igen den om jag såg den. Har du sett en båt?
+@85533e42 Eko av en handlare
+@7eb88bff Jag minns att jag sålde saker. Jag fortsätter tills jag minns varför.
+@8fff9ed9 Eko av en smed
+@dcde845d Rustningar från alla tidsåldrar. Ingen här behöver dem längre.
+@7277bf3f Spring nu, lyktpojk. Akta dig för måsarna. ...Det finns inga måsar här, va?
+@dacba1e7 Farmor?!
+@a03b63f6 Wren? Är det du? Konstigt. Jag höll just på att klippa veken, och sedan... blev allt tyst.
+@8a83dc3b Lampan slocknade, Wren. Sexhundra år utan Klockan, och tidvattnet tog stan, och sedan tog det ljuset.
+@4ea80cdd Jag vet. Jag såg. Jag ska ställa det till rätta, farmor.
+@fa81e8c3 Det vet jag väl. Du gav mig ett löfte, minns du? Om klockan ringde skulle du komma raka vägen hem.
+@efe03592 ...Jag försöker. Det tar lite tid.
+@9bb4cb8f Ha! Din farfar tog elva år på sig att komma hem från en enda fisketur. Du klarar dig bra.
+@471a8835 Lyssna. Lampan var aldrig bara en lampa. Min mor berättade det. Den sjunger, på sitt sätt. Som en klocka gjord av ljus.
+@79f8dc1b När du kommer dit du ska, lyssna efter den. Jag håller den tänd så länge jag orkar.
+@ea9966fe Wren... hon bleknar bort.
+@2cb583cc Gå hem, Wren. Ta med dig alla.
+@482db53b Fick 2 Gryningsdagg. De doftar som farmors te.
+@2119a1cc Ekosalarna
+@0a69395b Vägen upp är stängd. Det finns ingen trappa, bara... tystnad.
+@63a2196f Den stora salen i mitten. Något ropar därifrån.
+@4153c28b Fyra röster klingar ur tystnaden, svaga och långt borta.
+@3fe96d6d ...Klockor pratar med varandra. Det brukade min farmor säga.
+@c26d2e76 ...Ovigd är dess röst ihålig. Invigd bär den genom alla tidsåldrar.
+@019639bb ...Ring i min, och se vem som svarar.
+@23f9f44f ...en klocka gjord av ljus.
+@1ac12f2b Varje Klocka vi har rört vid. Alla ropar, allihop på en gång.
+@62d33ca3 Wren, kompassen! Den lyser. Alla vi tre... nynnar?
+@6ac34bbe Glöd. Flod. Lykta. Frost. Och vi, från tre olika tidsåldrar, på samma plats.
+@d7739c39 Då svarar vi dem. Tillsammans.
+@6829ba34 Wren, Izzy och Sela lärde sig Trippeltekniken ”Tidevarvens flod”!
+@ebe23c06 Tips: när alla tre hjältarnas mätare är fulla, välj Tidevarvens flod i Teknikmenyn.
+@7d8024ca Någonstans i norr vecklar en trappa av ljus ut sig i mörkret.
+@076c4161 Tomhetsspiran
+@a97bf134 Ni följde efter mig. Till och med hit.
+@3423f97f Du bad oss låta bli. Vi är inte så bra på att lyda.
+@ee11eea8 Se på den. Gryningsklockan. Aldrig gjuten, aldrig ringd. Den hänger här vid allts början och väntar på att varje tidsålder ska sjunga på en gång.
+@1d540ba7 Om den aldrig ringer drar sig Tomhetsfloden ut. Överallt. Ingen mer kyla, inget mer väntande, inga fler förluster.
+@62bdece4 Inget mer någonting! Det är inte frid, Vesper, det är bara... ingenting!
+@c0ed1661 Ingenting gör inte ont.
+@47c48315 Inte sten heller. Men jag skulle inte byta mitt hjärta mot en.
+@dc401d9c ...Så brukade Lysa säga. Att hon hellre var kall och här än varm och borta.
+@3ab9e35e Förlåt. Jag kan inte vända nu. Jag har kommit för långt.
+@ec588320 Om ni vill att Klockan ska ringa... ta den ifrån mig.
+@1e64c97f Hh... Ni slåss som folk som har någonstans att vara.
+@fc159e5f Det har vi. Och det har du också. Ilse väntar. En hel stad väntar.
+@5295a409 Vespers lykta spricker. Dess tysta klang upphör, och mörkret runt plattformen börjar röra sig.
+@b82b7d01 Nej... lyktan höll den tillbaka. Jag höll den. Floden, den...
+@6683bf6f ...SÅ MÅNGA ÖGONBLICK...  SÅ MÅNGA KLOCKOR...  ALLA... MINA...
+@649bb109 Tomhetsfloden. Inte alls ett tidvatten. Den lever. Den är hungrig.
+@70c200e7 Den ville inte vila mer än en eld vill vila. Jag matade den. I tjugo år. Förlåt. Förlåt mig.
+@486954a3 Här. Det sista ljuset i min lykta. Ta det.
+@9bc2d349 Ett mjukt violett ljus sköljer över gruppen. HP och MP helt återställda.
+@9544d44c Hjälp oss att svälta den, då. Izzy! Sela! Allt vi har!
+@abb76330 Varenda ficka! Till och med de hemliga!
+@6df37734 Tomhetsfloden bryts mot plattformen och drar sig ylande tillbaka ner i mörkret under allting.
+@ccc7711f Den drar sig tillbaka. Den håller sig inte borta. Det gör den aldrig. Om inte...
+@e904cf6b Om inte någon stannar och ringer i Gryningsklockan. Varje morgon, i varje tidsålder. För evigt.
+@ea9c7b2a Vesper...
+@f6d46ff5 Jag har ägnat tjugo år åt att försöka göra slut på tiden. Låt mig ägna resten åt att hålla tiden i stället.
+@92b75ad9 Säg till Ilse... säg att jag är stolt över henne. Och att det låter som sommaren.
+@827e7c98 Lyssna nu. Allihop. Lyssna på Klockorna.
+@9c5274d9 Ring i henne, ni! HÖGRE!
+@57d715da Timmarnas klocka... invigd till slut.
+@e6e1d912 Tänd lampan, Wren.
+@17e9d2e3 Som sommaren...
+@34b5b8b7 Och för första gången sedan före den första tidsåldern ringer Gryningsklockan.
+@b0f68da2 Tidvattnet kommer in.
+@325874e0 Tidvattnet drar sig ut.
+@6de74dbd Och den här gången bär det alla hem.
+@fd33fb3c År 1206 - festdagen
+@53b00aa0 ...Måsar. Riktiga, hemska, skrikande måsar. Jag har aldrig varit så glad att höra måsar.
+@4f01ffe8 Stan finns där. Hela stan. Och hamnen full av båtar.
+@b2b05909 Wren? Där är du ju! Hela stan har varit vid hamnen sedan soluppgången. Var i hela friden har du hållit hus?
+@0210533e Farmor!
+@a46b3f1e Oj! Vad är nu det här? Du har ju bara varit borta en förmiddag!
+@27a130b0 ...Det kändes längre.
+@03d4ccc0 Hm. Du ser äldre ut. Längre. Sorgsnare kring ögonen, och gladare överallt annars.
+@9833428c Klockan ringde, eller hur? Där ute i viken. Jag hörde det ända hit upp. Och lampan sjöng tillbaka. Det har den aldrig gjort förut.
+@53a7493a Jag kom raka vägen hem, farmor. Som jag lovade. Det blev bara... en lång omväg.
+@7518ca99 Nåja. Du är här. Då är löftet hållet.
+@633ed8e3 Wren.
+@087aace8 Ute på vattnet öppnas ett mjukt blått ljus: Ekot, som väntar.
+@5888233f Klockorna kallar mig tillbaka. Min tid behöver sin prästinna. Orden, Gamla Mere, Thessaly... de finns alla kvar tack vare oss.
+@be2de8d1 Du kan stanna! Vi har paj! Vi har SÅ många pajer, Sela.
+@1f9b72c8 Ät en åt mig då. Varje festdag.
+@1974dbc2 Kommer vi någonsin att träffa dig igen?
+@ebff44e1 Sexhundra år är lång tid. Men tidvattnet minns. Och det gör jag också.
+@ded2e05f Tack, båda två. För att ni föll från himlen in i min helgedom. Mest fuktiga.
+@e973c2e2 ...Hon tog ingen paj.
+@918fb8e0 Kom nu. Borgmästaren övar säkert fortfarande på sitt tal.
+@e0397deb Åh, det gör han. Gå nu, båda två. Jag håller lampan tänd.
+@48b6652f Några veckor senare, i ruinerna av den gamla Flodhelgedomen...
+@16b61ebe ...hittar Wren ord inristade i stenen, nötta mjuka av sexhundra år:
+@ffe7e5ff ”Tidvattnet minns. Det gör jag också.”
+@e45ceefd - S.
+@331f8524 Spring nu, lyktpojk. Festen väntar inte.
+
+# src/content/story/side.rs
+@7f1fa3ec Smidesfolkets ö
+@c8f278a8 Den frusna kusten
+@72428c6d Allt vi gick över i Saltmere... begravt under snö.
+@acc8b62c Tomhetshavet
+@5b835fb8 Vandrande handlare
+@8da5c8aa Vilse i Tångskogen? Jag med! I elva år. Affärerna går lysande. Ingen annan säljer något här ute.
+@1897600e En grottmynning som glittrar av svart glas. Något där inne klickar, som tusen små hammare.
+@14d7467c Ingen anledning att börja rota där inne. ...Än.
+@9b6e3fb5 Hilde
+@ccb8fba4 Hon pratar redan om att gå tillbaka efter mer glas. Jag tänker binda fast henne vid städet.
+@d5b25df5 Ni förde hem henne. Ni förde faktiskt hem min flicka.
+@938a950d Jag är smidare, ingen poet. Så här: det bästa jag har, och varenda mark i min börs.
+@7b87f3fa Fick 2 Livsglöd och 1200 mark.
+@606db185 Glasgrottan ligger i sydost, vid kusten bortom lavafloden. Skynda er, snälla.
+@55d47dd3 Ni är främlingarna som talade med Smidesmodern. Snälla, jag behöver hjälp, och ingen här vågar gå.
+@4b773185 Min dotter Sigrun gick till Glasgrottan för två dagar sedan för att samla obsidian till sin första klinga.
+@83c609e7 Hon kom aldrig tillbaka. Smidarna säger att Grottan har en Matriark. Något stort. Något som behåller det det fångar.
+@1d5e03da Vill ni leta efter henne?
+@de386cf4 Vi hittar henne.
+@abadb16b Grottan ligger sydost om byn, vid kusten. Må elden bevara er.
+@d8380fd4 ...Jag förstår. Alla har sina egna eldar att sköta.
+@e287bd43 Sigrun
+@ec9dc0a3 Matriarken spann in mig i trådar av glas. Ganska vackert, faktiskt. Om man bortser från skrikandet. Mitt.
+@a1cdae29 Jag sparade en skärva från hennes rygg. När jag är en riktig smed ska jag göra något som är värdigt den.
+@c2099516 Glasgrottan
+@458fe712 Varje vägg är en spegel. Varje spegel har mig i sig. För många Izzy.
+@434bac84 Hallå?! Är det någon där? Rör inte trådarna, de klingar när man rör dem, och sedan kommer HON...
+@9ce31305 För sent. Bakom henne!
+@fdc4e753 Ben av glas vecklar ut sig ur mörkret, det ena efter det andra efter det andra.
+@2c128550 Ni... ni krossade henne. Hon är bara glas nu.
+@f9b120a8 Din mamma skickade oss. Nu går vi hem.
+@73afd4f5 Skickade mamma er? Åh, nu är jag illa ute.
+@b1fa9490 Japp. Men det är den bra sortens illa ute. Den sorten där folk var oroliga för en.
+@9c93ca62 Sigrun sprang i förväg till Cinderfall.
+@a0219864 Bälgtramparen Arne
+@dde2f405 Dödade ni askhunden? Då är vägen öppen! Äntligen kan jag hämta kol från Vidderna igen.
+@8d6a765e Tolv dagar har jag pumpat de här bälgarna. Jag drömmer i väsningar. Fuuu. Fuuu.
+@257762d1 Askpoeten Edda
+@172e5c85 ”Berget drömmer i eld, havet drömmer i salt, och vi drömmer i klockor.” ...För mycket? Jag finslipar den.
+@6030bddb Lilla Tova
+@a03fab6d Sigrun är tillbaka! Hon säger att ni slogs mot en GLASSPINDEL. Jag vill också slåss mot en glasspindel.
+@ae153f44 Sigrun lovade att ta med en blank sten från Grottan till mig. Hon har varit borta i evigheter.
+@4915c079 Utkiken Ragna
+@7436224e Härifrån ser man hela eldfloden. Min farfar sa att lavan flöt blå förr i tiden. Jag tror han var full.
+@78a61a36 Det står en kista nere vid den gamla utkiksposten. Ingen har öppnat den på flera år. Ingen vågar gå så nära lavan.
+@a3345da2 Fyrens dörr är förseglad av en fot tjock is. Någonstans högt ovanför hörs ett svagt, långsamt knackande.
+@7d3e3026 Farmors dörr. Jag har öppnat den tusen gånger. Nu kan jag inte öppna den.
+@8eca301b Kanske vet någon i Rimehaven en väg in.
+@6fbaf15e Jag såg den i natt. Den gamla lampan på viken, tänd! För första gången i mitt liv.
+@b510be5d Min farfars farmor skulle ha gråtit. Det gjorde jag också, lite grann.
+@bb05fea5 Nyckeln passar fyrens dörr, om du hittar den under isen. Den står på viken, väster om staden.
+@d63844fa Och hennes mormor före henne var en fyrvaktares flicka. Från gamla Saltmere, innan havet kom in.
+@3c155319 Hon sa att lampan var en Klocka, på sitt sätt. En Klocka gjord av ljus. Och att fyrvaktaren aldrig lämnade den, inte ens när isen kom.
+@e9207db4 ...Fyrvaktarens familj. Minns du namnet?
+@a1302b28 Halloway. Som i den gamla visan. Varför ser du ut sådär, pojk?
+@af1d7593 Det är mitt namn.
+@9c9ceb96 ...Då är det här ditt. Det har gått i arv i fyrahundra år och väntat på en Halloway.
+@0d80c04c Gamla Gerta gav Wren en järnnyckel, så kall att den bränns.
+@f44b6ed0 Fyren står ute på den frusna viken. Gå och se vad som fortfarande sköter lampan.
+@c345e11d Trappan som farmor klättrade uppför varje kväll. Bottenfrusen. Knack... knack... Något finns fortfarande där uppe.
+@cac5504c ...Är det du? Kommer tidvattnet hem? Jag skötte lampan... jag skötte den så länge jag kunde...
+@c6748f92 Wren. Wren, det är ett spöke. Ett spöke som håller i en lykta. Jag tänker skrika, artigt.
+@545852b6 Det är en fyrvaktare. Titta på rocken. Det är samma oljerock som farmor har.
+@80a2ba79 Nej. Nej... ni är inte tidvattnet. Ni är fler tjuvar från mörkret. Ni vill släcka min lampa också.
+@6c5a5685 Vänta! Vi vill inte skada dig!
+@d964ba1e Den siste fyrvaktaren
+@b26e94af INGEN RÖR LAMPAN!
+@75803cac ...Ah. Du slåss som en Halloway. Envis. Bara armbågar.
+@2c5e2ce2 Jag är Wren Halloway. Odiles sonson.
+@6cb9b45a Odiles... Då fick hon en sonson ändå. Bra. Bra.
+@563b101e Jag är så trött, pojk. Fyrahundra år av att klippa en veke som inte ville fatta eld. Vill du tända den? Bara en gång?
+@c4425052 Wren tänder en låga. Den stora lampan fattar, fräser... och flammar upp.
+@f9015746 Så. Som det var förr. En klocka gjord av ljus.
+@d27e9b45 Ta min lykta. Sköt lampan, fyrvaktare. I varje tidsålder.
+@5bc596e1 Den siste fyrvaktaren bleknar bort i ljuset. Bara en lykta finns kvar på de frostiga stenarna.
+@609ee153 Jag mår bra. Han är inte ensam längre. Det är allt en fyrvaktare någonsin önskar.
+@4f55174e Pannskötare Mak
+@304893d8 Rören sjunger! Hör ni? Klockan är tillbaka, och hela stan är varm nog att klaga på att det är för varmt.
+@031cb96b Varje rör i staden leder till Klocktornet. När Klockan försvagas kallnar rören. Känn här. Kallt.
+@730ea1ba Väktare Oda
+@c5c26f2d Såg ni viken i natt? Den gamla fyren, tänd! Folk kallar det ett tecken.
+@64631972 I fyrtio år har jag vaktat den frusna viken. Inget rör sig där ute utom Kören. Och snön. Och jag, till slut.
+@9bc7d6fa Lärarinnan Lin
+@45badd3c Jag lär barnen om den gamla världen. Havet som rörde sig. Måsar. Sommar.
+@3d8d9309 De tror att jag hittar på. Vissa dagar tror jag det själv.
+@7c4e1559 Nilo
+@5e90b03d Fyrspöket är borta! Min storebror säger att ni DRIVIT UT det. Jag vet inte vad det betyder men det låter coolt.
+@8620a521 Det spökar i den gamla fyren. Det knackar på glaset om nätterna. Knack. Knack. Min bror säger att det väntar på någon.
+@0006d8b0 Isfiskare Bram
+@a8d37407 Vi hugger hål i isen och fiskar efter det som fortfarande simmar under gamla Saltmere. Mest stövlar.
+@d3898858 Drog upp en vindflöjel en gång. En mås. Jag har den över dörren för lyckans skull.
+@f5f20d8f Minnesträdgården
+@cc5f1fd2 Blommor. I Tomheten. ...Det här är ögonblick. Små, lyckliga ögonblick som Tomheten inte har ätit upp än.
+@ef1eb0e5 Ekona på stranden saknade bitar av sig själva. Kanske finns de här.
+@b55bd94a ...var det tisdag? Jag skulle säga något. Något viktigt. Ett namn. Det ligger på tungan...
+@0802a03a Tisdag. TISDAG. Så hette min dotter! Tisdag Marsh. Hur kunde jag glömma... tack. Tack.
+@0c3af3e6 Blå! Den var blå, med en vit rand, och jag kallade henne Måsens Dårskap. Nu minns jag. Jag minns havet.
+@da7a4c36 Det fanns en sång som min mor sjöng. Tre toner. Jag kan höra tomrummet där den fanns.
+@5ba2cc5a ...La, la, laa. Där är den. Där är hon. Åh, nu kan jag gå. Äntligen kan jag gå hem.
+@e45067f5 Nej. Nej nej nej. Vi dödade dig. För sexhundra år sedan. Förra månaden. När det nu var!
+@53b9386d Ett eko. Tomheten minns sin hunger bättre än något annat.
+@94c41b5b Då får vi den att glömma.
+@2fda6e39 Gorraks eko löses upp i drivande ljus. Något tungt och gammalt lämnas kvar i det.
+@861a0174 Ett flodsmedsemblem. De första klockmakarna bar sådana. Det är varmt.
+@2845f084 Wren håller fram det förlorade ögonblicket. Det driver ur hans händer som en varm andedräkt.
+@48a26f8c Ekot ler, och är borta. Någonstans sluts ett ögonblick stilla, som en dörr.
+
+# src/content/data.rs
+@d7c1ee80 Fysisk
+@e3f63371 Flod
+@cb9dde0a Gnista
+@d2c95de4 Glöd
+@534f5a2a Skugga
+@9a8c1bbd Hakslag
+@96277343 Ett krokslag som biter djupt.
+@3611fb4f Lyktbloss
+@0024b22c Fyrljus som bränner alla fiender.
+@1b3b7248 Strömsvep
+@f84106d5 Ett brett virvlande svep runt en fiende.
+@c8e92071 Andra andning
+@2a8c82d8 Ger ny kraft och höjer styrkan.
+@ff2005ba Nitskott
+@78de1264 En nitbult som aldrig missar.
+@4ff9d62d Lagningskit
+@13a833bd Snabb fältlagning av en vän.
+@161e3e83 Blixtbomb
+@14db62b0 Bländande smäll som kan bedöva.
+@46542a81 Kedjeharpun
+@81a3eda9 Genomborrar alla fiender i en rad.
+@f1c5efbd Läk
+@e8caa168 Lugnande vatten läker en vän.
+@49f80431 Underström
+@ded9ffd1 Drar ner en fiende i krossande vatten.
+@67d0142d Flodslöja
+@3940dc0f En slöja av vatten skyddar gruppen.
+@44f0cba1 Syndaflod
+@c65b2b64 En brytande våg träffar alla fiender.
+@e7cf8e29 Väck
+@bd7c6195 Väcker en fallen vän.
+@d857ec6b Lampslag
+@0292ecc0 Ett lyktupplyst slag. Skuggor hatar det.
+@1e20dc61 Flodbrytare
+@fa4a897d En stormande stöt genom en rad fiender.
+@5ab7f6ed Väktarrop
+@9a1e1d37 Höjer hela gruppens styrka.
+@96fd88c4 Fyrstråle
+@77e9c65e Sveper alla fiender i bländande ljus.
+@0b8c754f Termit
+@6d3b6eaa En vitglödande laddning. Smälter frost.
+@243d9d0b Övervarv
+@356718e9 Fyller en väns mätare direkt.
+@549f12e6 Chocknät
+@75897010 Ett sprakande nät som kan bedöva alla.
+@c235017f Tjocka Berta
+@db94e42f En enorm, mycket olaglig granat.
+@a9b6dd30 Ström
+@88f34f99 En virvlande ström runt en fiende.
+@a7c56cd7 Flodförnyelse
+@5a67e4b0 Milda vatten läker hela gruppen.
+@36a75d3e Undines nåd
+@25420691 Återställer en fallen vän helt.
+@ef18b8e9 Malström
+@0264fdc7 Havet självt reser sig mot alla fiender.
+@5ed333c9 Änterfall
+@4961211c Izzy harpunerar, Wren faller uppifrån.
+@053437f7 Fyrflod
+@a6b7675f Lampljus rider på en skimrande våg.
+@442ddd0d Ångstöt
+@3b031e69 Bomb möter flod: skållande ånga!
+@4fa25780 Lamplans
+@6e6837d5 Izzys gnistlina följer Wrens tända krok.
+@1afb0c5f Norrskensflod
+@dc2e8095 En våg av ljus som norrskenet.
+@4fd96cef Gejserkanon
+@e56c2f5c Trycksatt hav, avfyrat på nära håll.
+@f4acbe4d Tidevarvens flod
+@8a97404a Tre tidsåldrar, en flod. Alla Klockor svarar.
+@388aba02 Tonikum
+@409184be Återställer 60 HP.
+@ec2d65f2 Supertonikum
+@11bef150 Återställer 220 HP.
+@9374d02f Månvatten
+@6168aef5 Återställer 15 MP.
+@f62da50a Väckarsalt
+@f3abf0f0 Återupplivar en fallen vän.
+@8d11380d Klarvatten
+@1d63156b Botar gift.
+@ff1726ad Flodkaka
+@ab6aa5ee Återställer 100 HP för hela gruppen.
+@3d36f8d6 Megatonikum
+@b88a5876 Återställer 600 HP.
+@1cf34dfc Flodvatten
+@2f186cb4 Återställer 45 MP.
+@715cc8ac Livsglöd
+@7ff1b40d Återupplivar en vän med full HP.
+@a412215b Festkaka
+@d4242a1c Återställer 450 HP för hela gruppen.
+@d09b3a8f Gryningsdagg
+@22575b0a Återställer en väns HP och MP helt.
+@6b5f3444 Båtshake
+@cdc742dd Wrens pålitliga fyrhake.
+@b84ecd81 Järnhake
+@3803607d En bärgares järnhake.
+@19c21321 Korallpik
+@950aad79 Lätt, vass, odlad och inte smidd.
+@8a69a5c6 Flodglasspjut
+@692f12e1 Uråldrigt glasspjut av flodsmeder.
+@c87b561b Nitbåge
+@ebb374d3 Izzys hemgjorda armborst.
+@2b694d32 Harpungevär
+@e9d98c83 Fjäderladdat och mycket högljutt.
+@47e8cd4b Stormkastare
+@0b0e3cf0 Skjuter stormladdade bultar.
+@de534a67 Drivvedsstav
+@9ff23789 Snidad av drivved från helgedomen.
+@f456e907 Korallspira
+@0b5c743e Surrar av tidvattnets drag.
+@f81dbb05 Pärlspira
+@0c936760 En relik från Flodorden.
+@c32260cf Obsidianhake
+@88e7bad4 Vulkanglas, vasst som ett löfte.
+@8c2fcae0 Glödrepeter
+@f5d40aab Smidesstämd, tre bultar per andetag.
+@6e0e2971 Glödspira
+@f70ef834 Varm att röra vid. Alltid.
+@fc08849d Glaseggshake
+@d54cdc61 Skuren ur Matriarkens egen kristall.
+@124cb535 Frostbrandshake
+@e7a29ecc Rimehavenstål, härdat i smältvatten.
+@84c9f92d Gnistgevär
+@7db55fca En Marrowkonstruktion. Surrar olycksbådande.
+@3822f94f Norrskensstav
+@2137d6a4 Rymmer en flisa av norrskenet.
+@c82bf844 Gryningslans
+@4a5068a9 Smidd av alla fem Klockornas ekon.
+@9f05ee43 Flodkrossaren
+@2c294112 Izzys mästerverk. Mestadels säkert.
+@1ecae012 Morgonstjärnespira
+@32a992cb Första ljuset efter den längsta natten.
+@c7861fb2 Segelduksväst
+@c2d57807 Tålig, saltstyv segelduk.
+@64c98551 Läderrock
+@f693ec26 Oljat läder, varmt och segt.
+@9106d82e Hajskinnsbrynja
+@4c4fe6af Sträva fjäll vänder klingor.
+@8b86570a Flodsmedskåpa
+@de67fb88 Vävd med skyddstrådar.
+@31878dee Slaggpansar
+@d38e9d56 Smideshamrade plåtar över läder.
+@7e5b0b64 Glödvävskåpa
+@12537079 Eldfast, för det mesta.
+@62df0f51 Pälsbrynja
+@47b63a66 Brynja fodrad med isbjörnspäls.
+@d6e1ce0d Rimfrostrock
+@dc2aea8d Klockmästarens rock, runsydd.
+@505e0138 Ekopansar
+@cdc27e37 Rustning ihågkommen från alla tider.
+@988394c3 Gryningsväv
+@7f2edd72 Lätt som morgonen, seg som floden.
+@256c035d Lyckosnäcka
+@12fd74cf Fart +1. Vågorna gynnar dig.
+@a76d0129 Kraftband
+@636187e9 Styrka +4.
+@782a5126 Havsglashänge
+@1977350e Max HP +25, M.För +6.
+@74ec4adf Glödamulett
+@78d6b450 Magi +7.
+@c96a3b8a Smidesring
+@e3443c55 Styrka +8.
+@fb5040f9 Frostring
+@12bff84b Försvar +7, M.För +7.
+@986521b3 Fartkugge
+@cba00559 Fart +2. Tick tack.
+@828e1e74 Hjältens vapen
+@2998033a Styrka +10, Magi +10, HP +80.
+@c1cba94e Solsten
+@7448a118 Styrka +6, Magi +6, Fart +1.
+@239b8865 Väktarens lykta
+@601a5cbe En Hallowaylykta. Alla värden upp.
+@768835fb Flodsmedsemblem
+@458ca6a0 De första klockmakarnas märke.
+@c1dc21d1 Förlorat ögonblick: ett namn
+@41a340d5 Ett varmt minne någon glömt. Det viskar ”tisdag”.
+@4f0f5898 Förlorat ögonblick: en båt
+@cf8dcf45 En liten blå båt som guppar i ett minne.
+@ae27de23 Förlorat ögonblick: en sång
+@ea003f04 En vaggvisa, tre toner lång.
+@a946500f Hjärteld
+@e555f532 Levande låga från Degeln. Den spinner.
+@22bb89d4 Klockhjärta
+@d5dde25b Resonanskärnan i en gammal flodsmedsmaskin.
+@284f0e5d Vespers dagbok
+@089b1b02 En klockmästares dagbok. De sista sidorna är fastfrusna.
+@0498c189 Flodkompass
+@d797b587 Izzys bärgade relik. Nålen pekar mot... när?
+@e9fbcc80 Klockskärva
+@1cc5fffe En bit av Den drunknade klockan. Den surrar.
+@9b910a08 Måshök
+@9f278d47 Flodmanet
+@bf89762e Skalrygg
+@d0cb87fc Mossrygg
+@8a255656 Törnling
+@f10c881d Drunknad akolyt
+@5988bac6 Lyktirrbloss
+@128d362f Revkrabba
+@648aea02 Taggål
+@4d10c23e Korallgolem
+@101a4502 Broder Hask
+@1886656f Gorrak
+@e6bc6718 Gorraks klo
+@769abebc Askling
+@b55a1a85 Askhund
+@6a649f45 Magmasnigel
+@e769eebc Obsidiangolem
+@b1347716 Smidesimp
+@81e6836e Svedvinge
+@655151f3 Glödirrbloss
+@1122fb7f Tomhetsakolyt
+@3ed06ac6 Askkäft
+@12dd9d11 Pyraxis
+@8a99c539 Magmaventil
+@30104287 Frosthugg
+@a75d0fdd Rimirrbloss
+@286dec93 Isbagge
+@9eca5baf Urverksvakt
+@0bd27fe9 Snövålnad
+@63f19dde Glaciärgolem
+@c9bd6808 Rimkrabba
+@d75da678 Rimimp
+@281f6365 Körakolyt
+@c5ccc669 Gamle frostväktaren
+@9cd1f22f Rimfrostkolossen
+@ec625c4a Kolvarm
+@a3679d93 Tomhetsskugga
+@04001c21 Ekoriddare
+@9602cdc1 Tomrocka
+@7a029e69 Tidsätare
+@b3068b23 Klockvålnad
+@67013b04 Revets eko
+@762ef321 Smedjans eko
+@f83b057d Isens eko
+@c1d7ce3d De drunknades eko
+@3234554e Ekohund
+@df903028 Glasmatriarken
+@c177961d Gorraks eko
+@a1ae3103 Ekoklo
+@019c4a3f Tomhetens hand
+
+# src/content/world.rs
+@0b644217 Värdshuset Måsen & Ankaret
+@727bfa7d Flodkallarens helgedom
+@cd2fd0dd Meres kust
+@bd728145 Den äldstes hus
+@0cedc2ef Drunknade kapellet
+@8f2a51a7 Saltmere?
+@cbc9c998 Emberholds strand
+@aaec0081 Degeln
+@858beee2 Marrows verkstad
+@3623b3ad Frostklocktornet
+@7eb4e97f Gryningsklockan
+@63c5f5db Saltmere fyr (frusen)
+
+# src/game/mod.rs
+@75a17ae6 Hittade {} mark!
+@367a47d4 Hittade {} x{}!
+@ef93d5a4 Hittade {}!
+@bda5b52f Den är tom.
+@e71b69ed Den blå lågan fladdrar varmt. Gruppen är helt återställd.
+@1ff2061c Spara din resa?
+@8ef7d9c9 Lågan surrar av Ekot. Rida på det till en annan tidsålder?
+@43202680 Fick {} x{}.
+@ce483430 Fick {}.
+@91b94274 {} anslöt till gruppen!
+@8943df54 Du har inte tillräckligt med mark.
+@5a7e9e94 Alla känner sig utvilade och återställda!
+@b3a43630 Ja
+@61e6be1a Nej
+
+# src/game/menus.rs
+@3a21ea8d TIDE OF ERAS
+@cbf62675 Fem Klockor. Fem tidsåldrar. En flod.
+@9aad9c31 Nytt spel
+@ab43d664 Fortsätt
+@353e0d45 Inställningar
+@c7b3d356 Avsluta
+@d09c1b1b Z/Enter: välj   F2: 4:3 / 16:9   F11: helskärm
+@38bbf938 {A}: välj   {B}: tillbaka   Kontroller i Inställningar
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Skärm
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Musik
+@976b38a2 Ljudeffekter
+@3d2aca78 Helskärm
+@60e47df0 På
+@0dc6b4aa Av
+@00d2e9d7 Knappnamn
+@f6f22637 Kontroller
+@c2954bc2 Tillbaka
+@27d1a714 Tangentbord
+@7f2c2a34 Gå
+@467cdbfa Piltangenter / WASD
+@8d57e66a Spring
+@a61ee79c Håll Shift
+@cc82be94 Prata / OK
+@53325ef8 Z, Enter eller Space
+@8a841f9e Bakåt / Hoppa
+@b69df0f6 X, Esc eller Backspace
+@00c6075a Meny
+@faaa0968 C eller Tab
+@0f44fb78 Pekskärm
+@c32d12d5 Dra på plattan
+@91b16aeb Tryck plattan mot kanten
+@54d5ad8f B eller bakåtgesten
+@1ba8a031 Knappen uppe till höger
+@fac98c66 Fyrkant
+@9a8b3048 Handkontroll
+@da917b75 D-pad eller vänster spak
+@e3c791c6 Håll {}, {} eller en axelknapp
+@91bef62a {} eller Start
+@bbea3c38 Kontroller - {title}
+@ddf49c5b Fel knappnamn? Inställningar > Knappnamn
+@bab788e4 Både tangentbord och handkontroll fungerar.
+@e036382f Föremål
+@c8b99ac6 Tekniker
+@e5847a33 Utrustning
+@2edb7f18 Dagbok
+@4d2d5d68 Spara
+@fe423d45 {} har fallit.
+@4d616a92 HP är redan fullt.
+@7d5cb835 MP är redan fullt.
+@9fcf6ee0 {} behöver inte det.
+@431d2aab Ingen är förgiftad här ute.
+@699564df Det kan inte användas nu.
+@b864133e Använde {}.
+@a1b6e20c Du kan bara spara vid en sparlykta.
+@919906a5 Nv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Nästa
+@f87462d6 {} M
+@1fec9c8f Inga tekniker än. Fortsätt kämpa!
+@b7c10361 Vapen
+@84b84174 Rustning
+@07df43f0 Amulett
+@c749a5e6 Styrka
+@fcbb60f3 Försvar
+@b960112c Magi
+@7306d169 M.För
+@0a6b8020 Fart
+@d216efbb Max HP
+@8d2225c7 Till titelskärmen?
+@15a8e24c Köpte {}.
+@7ca686c2 Inte tillräckligt med mark.
+@9a63c460 Sålde {} för {}.
+@cada780b Köp
+@de897825 Sälj
+@34ce44a5 Lämna
+@76c4853b {} mark
+@29e04692 Din resa har sparats.
+@08547d14 Kunde inte skriva sparfilen!
+@03cac5a0 Spara ditt klarade spel?
+@735c2d64 Spara resan
+@ff7c8a40 Fortsätt resan
+@bd850b2f Plats {}
+@a0a17e72 - tom -
+@e3fce5b6 TIDVATTNET TAR DIG
+@fd7c5241 Tryck {A} för att återgå till senaste sparning
+@b85e6210 Den drunknade klockan
+@1beb3be5 Kapitel 1
+@18eb372c Kapitel 2
+@19eb38bf Kapitel 3
+@16eb3406 Kapitel 4
+@43214967 MEDVERKANDE
+@471d2166 Wren Halloway
+@f40ba3f3 fyrvaktare på Saltmere fyr
+@fd620a45 Izzy Marrow
+@71e422c0 ingenjör, bärgare, gisslan (en kort stund)
+@3ccd0dbd prästinna i Flodorden
+@ceb390e9 MED
+@6e1a9e69 Odile Halloway
+@9df304f5 som höll lampan tänd
+@6a23a342 Thessaly Marrow
+@b35ae384 den äldsta i Gamla Mere
+@d21d9023 Helgedomens siste flodsmed
+@364d29a4 Smidesmor Kael
+@7adb6e68 som göt den första Klockan
+@ea6926e1 Professor Ilse Marrow
+@18eb2479 som lagade den sista
+@d00bd375 Rimehavens klockmästare, gryningens väktare
+@91666dc6 SAMT
+@56bdc6af de Drunknade
+@3b485e1b Gapet
+@a5f709c1 bergets hjärta
+@1fdbbeb0 Rimfrostkolossen
+@cb6522f1 hungern under tiden
+@83d54d75 Berättelse, grafik, musik & kod
+@7f2e48ea gjort med Claude
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Tack för att du spelade.
+@d7ba3549 SLUT
+@dce19e8c Flodernas tidsålder - år 606
+@bf8c516f Glödens tidsålder - år 88
+@11a0efd1 Frostens tidsålder - år 1650
+@32a41f5d Rid på Ekot
+@0e712989 (du är här)
+@26b0c3e5 Sidouppdrag
+@1bd58dec Inga än. Prata med folk!
+@c56efe78 {} (klart)
+
+# src/game/battle.rs
+@1fd1efbd När en hjältes mätare är full, välj ett kommando!
+@b0ad77f7 Störtdyk
+@72c4167e Stick
+@e8c97040 Skalskydd
+@f55863c3 Tungsnärt
+@d27e14be Törnsprängning
+@a6ca940c Saltbann
+@e82b40fc Lockljus
+@51116174 Kross
+@3753b764 Giftbett
+@67bc8da6 Korallägning
+@9f79f94f Korallsmäll
+@07e3b813 Mörk flod
+@074f7b7f Tomhetsklang
+@e596d455 Dränk
+@8ba9331d Attack
+@51e3eadb Gapkross
+@713dc5cb Återväx
+@a6964abe Gap
+@35001c2d Flodvåg
+@e9f55d56 Avgrundsvrål
+@4dea6e5c Kläm
+@1114dd66 Klo
+@36347c9f Kristalläkning
+@2647c7a7 Skärvregn
+@94e6b6db Glasbett
+@e59cf402 Ljuslös
+@97c5eb67 Kall lykta
+@441f2636 Väktarens sorg
+@a0704100 Flämtbränna
+@28357253 Yl
+@c7898c27 Askhugg
+@6c3b7a34 Magmaspott
+@7b5c6bef Härda
+@4f7bcffc Obsidiankross
+@1b6bd184 Eldkast
+@76d2b373 Tångnyp
+@a8f72480 Brännande dyk
+@3cd347a2 Askbann
+@749cb68d Återtänd
+@2534fcfe Glödandedräkt
+@0f5bd243 Askklubba
+@f69f41b5 Utbrott
+@cf07a290 Återtänd ventil
+@52d7bda8 Samla hetta
+@353c53e8 Lavavåg
+@98eba605 Smält slinga
+@d1b88e5c Eldpelare
+@33375bf5 Frostbett
+@86cb074a Kylglöd
+@b9dc5be8 Hornstöt
+@aa5ab36f Kuggsalva
+@861c502a Kolvslag
+@f9dd05aa Vitstorm
+@b1f0a1eb Återfrys
+@2975726f Glaciärsmäll
+@168f2e67 Iskast
+@b90dc920 Frostbann
+@fba87e2a Lavin
+@c1a51162 Ångventil
+@8678ec25 Överhettning
+@f98241fa Frostkanon
+@678728cf Kolvkross
+@ce5b01fa Frysstråle
+@30430168 Kolvslag
+@7415cc33 Blekna
+@2f8fdf28 Skuggklo
+@e279b156 Garde
+@5e704178 Ekohugg
+@25ab87b4 Stjärnfall
+@c95ec81a Sluka stund
+@53dd3424 Klagosång
+@dfd7cd97 Klockkör
+@fbd1e545 Tyst klang
+@eaef8188 Nysta upp
+@3735643a Tom lykta
+@0e3c6075 Radera
+@f2b8c218 Sträck ut
+@0b647182 Samla mörker
+@345a51db Intets flod
+@552b1964 Grepp
+@ea87109e Drag
+@bb6fb86f Gorrak spärrar upp sitt gap...!
+@7b7d7cd9 Pyraxis drar vulkanens hetta in i sig...!
+@247f4b5e Kolossens ångpanna skriker...!
+@4f8ef4a5 Tomhetsfloden drar sig tillbaka som en våg...!
+@5d992b41 Bedövad
+@d3e4a64f Styrka upp
+@dd2f6010 Snabbhet
+@a53718f2 {} MP
+@14c88e9c Botad
+@7fa5ff5c Full
+@bc3e60d1 Gift
+@7dddc1e5 Gorrak får en ny klo!
+@9ac114a3 Frusen
+@c12c6bda Tid förlorad
+@b8da3ab8 Bränd
+@af54d17d Upplöst
+@f8518708 Gruppens välsignelser löses upp!
+@b139a37b En mörk hand sträcker sig ur floden!
+@f885486c En magmaventil flammar upp igen!
+@ffd2cf7b Blödning
+@c0d3a123 Lyktans kalla ljus slukar varje välsignelse!
+@7ce7fed4 Vesper ringer i sin lykta... Kören svarar!
+@cf71b0f9 Miss
+@ccf948d8 Svag punkt!
+@047eccb7 Tålig
+@b9ca97a2 Seger!  {} XP   {} mark
+@844a7ebc Vänta tills en hjältes TID-mätare är full...
+@a968a4a0 Attack: slå en fiende
+@8288b2a3 Teknik: en förmåga som kostar MP
+@f6e4a312 Föremål: läk eller hjälp
+@c9d290ce Fly från striden
+@a5978cb8 Nästa hjälte
+@385e46de Anfall detta mål
+@ba1c5c94 Använd
+@ae1cc414 Inga tekniker inlärda än.
+@9b35c6bc Inga föremål.
+@df014c78 Kom undan!
+@a6d53f1f  HP
+@22befb24 TID
+@24254d91 Teknik
+@1f648006 Föremål
+@600e3021 Fly
+@eb64c2d0 B:nästa
+@18923d26 X:nästa
+@76084774 Alla fiender
+@df7dcd9a Alla vänner
+@33d1948e {} av {}
+@793c83b5 SEGER
+@5ae235e7 Nv
+@204a9d0d Seger!  420 XP   380 mark
+@ef8dbc4d Hittade Megatonikum!
+@6dd5b625 Wren nådde Nv 21!
+@435125df Sela lärde sig Undines nåd!
+
+# src/game/party.rs
+@674fe636 {} nådde nivå {}!
+@d0d3a155 {} lärde sig {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Prata med farmor Odile i fyren.
+@f5c93355 Ta Klippvägen ner till Saltmere och leta upp Izzy på festen.
+@6ac99112 Säg till borgmästare Pell att Izzy är redo att hissa upp Klockan.
+@77d3eed4 Följ Sela till fiskebyn Gamla Mere.
+@a9623f9d Besök den äldre Thessaly i det stora huset på västra sidan av Gamla Mere.
+@efa8a887 Sök igenom Tångskogen, öster om Gamla Mere, efter spår av Izzy.
+@34b57d74 Följ den nedtrampade stigen österut in i Revgrottorna och rädda Izzy.
+@a51e5fdd Ta dig vidare genom Revgrottorna till Klockhelgedomen.
+@ff459fa4 Stoppa de Drunknade i Helgedomens stora sal innan de använder Klockan.
+@816c84ae Följ Klockans röst.
+@b74c8ebe Kapitel 1: Den drunknade klockan
+@7a8d6ed9 Hitta byn i öster, där röken stiger.
+@63fa2f53 Tala med Smidesmor Kael i Cinderfalls smideshall.
+@02844698 Ta norra vägen ut från Cinderfall till Askvidderna.
+@cee78f0f Gå ner genom Smidesdjupen, öster om Vidderna, till Degeln och hämta Hjärtelden.
+@cb079a59 Tala med Kael i Degeln.
+@3ee4df5b Kapitel 2: Glödklockan
+@6e211e2f Följ röken österut över den frusna viken.
+@4cb7cc0f Hitta den som håller Rimehavens ångpannor igång. Prova verkstaden.
+@c08480df Ta dig över Glaciärpasset, österut längs Den frusna kusten.
+@20d88a92 Sök efter Klockhjärtat i Urverksvalvet bortom Glaciärpasset.
+@d02bd77d Klättra upp i Rimehavens Klocktorn och håll Rimfrostkolossen borta från Klockan.
+@00a5a373 Håll utkik över den frusna viken.
+@d1ffb97f Kapitel 3: Frostklockan
+@3fec3683 Korsa Tomhetshavet och hitta en väg vidare.
+@cfce3bf4 Besvara ropet från den stora salen mitt i Ekosalarna.
+@56067ff4 Klättra upp i Tomhetsspiran, norr om Ekosalarna, till Gryningsklockan. Hitta Vesper.
+@f337d5ea Tidvattnet är lugnt. Din berättelse är fullbordad.
+@80c2024e Kapitel 4: Tomhetsfloden
+@0bd0c4c5 Hildes dotter Sigrun gick in i Glasgrottan, sydost om Cinderfall. Hitta henne.
+@45dcf23a Sigrun är i säkerhet. Berätta för Hilde i Cinderfall.
+@ecbf8f84 Sigrun är hemma hos sin mor.
+@94335cd3 Smidarens dotter
+@727d4990 Ta Gamla Gertas järnnyckel till fyren ute på den frusna viken och se vad som sköter lampan.
+@560c79cc Den gamla lampan lyser åter över den frusna viken.
+@e14f41f2 Fyrvaktarens lampa
+@c4f86e1c Alla ekon på Tomhetsstranden har gått hem.
+@8fab1611 Ekona på Tomhetsstranden har förlorat bitar av sig själva. Minnesträdgården rymmer förlorade ögonblick. ({}/3 återlämnade)
+@72031537 Ekona på Tomhetsstranden har förlorat bitar av sig själva. Kanske har ögonblicken drivit någonstans i närheten. ({}/3 återlämnade)
+@96625cfe Förlorade ögonblick
+@31fd5d61 Något gammalt och hungrigt rör sig längst bort i Minnesträdgården.
+@91096c34 Tomhetens minne av Gapet är borta.
+@415ef4d5 Gapets eko
+
+# src/game/hints.rs
+@96d3996f Prata
+@538b10e9 Öppna
+@6ae989b7 Vila
+@b1d12b48 Undersök
+@f9bd04e7 Shift
+@1ec4e792 Håll in när du går för att springa
+@be5aff4a Platta
+@267e0f90 Tryck längre ut för att springa
+@f62956df Meny - Dagbok: ditt nästa mål
+
+# src/game/unlock.rs
+@213e90fa Försök igen
+@2c3d6fce Inte nu
+@9c799975 Lås upp
+@a3235014 Återställ köp
+@c6364c4f Ditt köp väntar fortfarande på betalning.
+@921afd3e Kontrollerar dina köp...
+@fd18b61b Tack!
+@99db4274 Kapitel 2, 3 och 4 är upplåsta.
+@782592f1 Tidvattnet bär dig vidare...
+@e8798d2e ÄVENTYRET FORTSÄTTER
+@f32a4d46 Kapitel 1 var gratis. Ett enda köp låser upp resten av berättelsen:
+@b912d1d6 Engångsköp. Ingen reklam, inga prenumerationer.
+@6a231aeb Dina sparningar följer med.
+@9ec41963 Lås upp hela spelet  {}
+@41dabba7 Lås upp hela spelet
+@a089e184 Google Play är inte tillgängligt. Installera spelet från Google Play för att låsa upp.
+@f2b752ab Köpet väntar: kapitlen låses upp så snart betalningen är klar.
+@ca358793 Ansluter till Google Play...
+
+# src/engine/input.rs
+@b663d53b Kryss
+@812746a9 Cirkel
+@e58886a5 Triangel
+@3537541c piltangenterna (eller WASD)
+@cb59251a plattan till vänster
+@c2ee967a D-pad eller vänster spak
+@cd57e528 Håll Shift medan du går för att springa.
+@8f94bd53 Tryck plattan längre ut för att springa.
+@990e2608 Håll {} medan du går för att springa.
+@6b12ec1f C (eller Tab)
+@9b7d8c35 menyknappen (uppe till höger)
+@e866661b {} (eller Start)
+@f05a5f01 Z (eller Enter)
+
+# src/app.rs
+@a41f39fd Stämmer klockorna...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Köpet avbröts.
+@5ee009fa Google Play är inte tillgängligt just nu.
+@2cfbf7aa Butiken är inte redo än. Försök igen om en stund.
+@9a73db9b Språk

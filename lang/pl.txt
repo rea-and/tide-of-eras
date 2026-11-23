@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Niektórzy mówią, że czas jest rzeką.
+@c0d5a4de W Saltmere wiedzą lepiej.
+@c5e31bf1 Czas jest przypływem. Nadchodzi. Odchodzi.
+@97cf0006 A od czasu do czasu wyciąga coś z głębin.
+@263a0589 Rok 1206
+@a1e17479 Era Latarni
+@ed9ce6aa Odile
+@dbb76984 Wren! Wstawaj, wstawaj! Całe miasto siedzi w porcie od wschodu słońca.
+@13e9e467 Dziś wyciągają z zatoki stary dzwon. Sześćset lat tam przespał.
+@d8399ebe I jak dla mnie, wcale mu się nie spieszyło do pobudki.
+@f1fd9d5f Wren
+@c88371eb Nie idziesz, babciu?
+@0be7d43f Ktoś musi pilnować lampy. Pod wieczór przyjdzie mgła. Czuję ją w kolanach.
+@2934ee73 Weź bosak. Mewy na drodze na klifie są w tym roku wredne jak poborcy podatkowi.
+@ab0dd12e I, Wren...
+@043a4016 Jeśli ten dzwon zadzwoni, wracasz prosto do domu. Obiecaj mi.
+@859ec4c1 ...Niby czemu dzwon z dna morza miałby dzwonić?
+@e25e86d5 Stary przesąd latarników. Zrób przyjemność babci. A teraz zmykaj, zanim Izzy Marrow wyciągnie go bez ciebie.
+@3dd92165 Izzy wróciła?
+@537aff29 Wróciła ze stolicy z głową pełną zębatek i maszyną wielką jak wieloryb. Idź, sam zobacz.
+@8567fdca Latarnia Saltmere
+@36eb58d8 Rok 1206 - Era Latarni
+@3a9477a5 Wskazówka: chodzisz za pomocą: {MOVE}. {RUN}
+@3a3c76b4 Wskazówka: stań przodem do osoby, skrzyni lub tabliczki i naciśnij {OK}, by rozmawiać, otworzyć lub obejrzeć. {B} cofa.
+@844b18f1 Wskazówka: {MENU} otwiera menu: przedmioty, techniki, ekwipunek i zapis. Dziennik zawsze podpowiada, dokąd iść dalej.
+@0176ee49 Uważaj na mewy. I wracaj do domu, jeśli ten dzwon zadzwoni, słyszysz?
+@1cdf2580 Widzisz ten mały niebieski płomyk przy drzwiach? To latarnia zapisu. Stara robota Pływotwórców.
+@4b4485ef Dotknij jej, a przypływ cię zapamięta. Moja matka na nie przysięgała. I ciało też wzmacnia.
+@63748724 Wskazówka: stań przy latarni zapisu i naciśnij {A}, by odpocząć i zapisać podróż. Zapisuj często!
+@755d20f2 Dzienniki latarników, z całych dziesięcioleci. Jeden leży otwarty:
+@23e84de0 \"Rok 1180. Dziwne światła nad zatoką. Słychać było Dzwon bijący pod wodą. Trzeci raz w tej dekadzie.\"
+@5c9cecc4 \"Starzy mówią, że dzwoni, gdy czas robi się cienki.\"
+@f01b780b Schody do pokoju lampy. Babcia nie lubi, gdy ktoś tam wchodzi, kiedy przycina knot.
+@26b29c8a Twoje łóżko. Jeszcze ciepłe. Kuszące.
+@7cf8e96b Skrzynia z olejem do lampy i zapasowymi knotami.
+@94ccbe3d Deszczówka. Babcia twierdzi, że robi się z niej lepszą herbatę.
+@a0fdff90 LATARNIA SALTMERE. Lampa płonie, statki całe. -- Latarnicy Halloway, od 1101
+@f6a38631 Droga na Klifie
+@6a9a58ca Potwory krążą na widoku. Dotknij jednego, a walka zacznie się tam, gdzie stoisz.
+@e2b1aec5 Możesz ich unikać, ale odrobina doświadczenia jeszcze żadnemu latarnikowi nie zaszkodziła.
+@f3cc27f6 Wskazówka: ranny? Użyj Toniku z menu ({MENU}) albo odpocznij przy latarni zapisu lub w gospodzie.
+@4113cc22 Saltmere
+@5251b4f2 Święto Wydobycia
+@1bb5b73b Izzy
+@8ae820ea Idź powiedz burmistrzowi, że jesteśmy gotowi. Ćwiczy przemowę od świtu. Nawet mewy odleciały.
+@845c8c62 I zrób zakupy na targu, jeśli chcesz. Nie gwarantuję, że to nie wybuchnie.
+@6cccab35 Wren Halloway! Babcia Odile w końcu wypuściła cię ze skały?
+@1531ed4c Izzy! To ty wyciągasz dzwon?
+@65f4fe0a Wyciągam, kataloguję, a jak burmistrz mrugnie, to zatrzymam sobie kawałeczek. Prawo znalazcy, Wren. To niemal poezja.
+@adbc1350 Dwa lata w Kolegium Inżynierów i dalej nie dali mi tknąć dużych dźwigów. To zbudowałam własny.
+@770c6ead O! Popatrz na to. Nasi nurkowie znaleźli to wciśnięte w koronę dzwonu.
+@cf3e8db1 Izzy unosi mosiężny kompas zdobiony falami. Igła drży, a potem powoli się obraca.
+@75b112ef Nie wskazuje północy. Nie wskazuje niczego, co da się zmierzyć. Kręci się za każdym razem, gdy zmienia się pływ.
+@4b66be02 Babcia mówi, że dzwon dzwoni, gdy „czas robi się cienki”.
+@6fb545f7 Twoja babcia mówi też, że mewy to poborcy podatkowi. ...Właściwie w tym akurat ma rację.
+@4411c6fa W każdym razie! Powiedz burmistrzowi, że jesteśmy gotowi, kiedy tylko zechce. Najlepszy widok jest tu, przy barierce.
+@a1be38e2 Burmistrz Pell
+@d275bba5 Młody Halloway! Czy panna Marrow gotowa? Zaczynamy Wydobycie?
+@f3b32ab5 Spokojnie, spokojnie. Historia poczeka. Chyba.
+@f087b726 Ach, wnuk latarniczki! Zaczniemy, gdy tylko panna Marrow powie, że jej wynalazek jest gotowy. Zapytaj ją, dobrze?
+@3705c85d Dunmore
+@bf12694b Szukasz szefowej? Izzy jest przy wyciągarce. Nie dotykaj niczego, co syczy. Albo tyka. Albo świeci.
+@695b61f5 Kupiec
+@e3caf00b Toniki na święto! Nic tak nie leczy oparzeń słonecznych jak dobry tonik.
+@fdad8130 Kowal
+@c1047da6 Ostrza, płaszcze, amulety. Bosak latarnika nie zatrzyma wszystkiego, co tam czyha.
+@68da0e9d Tobin
+@a8e5d9be Wren! To prawda, że w dzwonie straszy? Jak usłyszysz, że dzwoni, to cię zabiera na dno morza!
+@c173d986 Mira
+@92f496f9 Tobin kłamie. Jak usłyszysz dzwon, to cię zabiera na POCZĄTEK morza. To o wiele gorzej.
+@b1be3784 Marta
+@45970adf Piękny dzień na to! Choć mewy dziwnie się zachowują. Wszystkie co do jednej poleciały rano w głąb lądu.
+@f83326df Stary Fen
+@5becb963 Mój dziadek mawiał, że Pływotwórcy zrobili ten dzwon, żeby powstrzymać morze.
+@cc2b99f8 Powstrzymać morze! Ha. Nikt nie powstrzyma morza, chłopcze. Trzeba tylko wiedzieć, gdzie stanąć.
+@d18e660e Strażnik
+@b2b85fc8 Święto jest na molo. Uważaj na liny. Maszyna tej dziewczyny od wraków jest napięta jak struna skrzypiec.
+@3081c4e9 Żeglarz
+@68b759b3 Ten dzwon bije mi w snach cały tydzień. Bum. Bum. Żona mówi, że teraz gadam przez sen.
+@8e14d220 Rybak
+@751c1730 Sześćset lat pod wodą i ani jednego pąkla. Nienaturalne, mówię wam. I ryby nie biorą.
+@dd157d6e Mieszczanin
+@1d06fe62 Czekałem na to całe życie! No. Od wtorku. Wtedy się o tym dowiedziałem.
+@fb51e124 Mieszczanka
+@d6e302cd Mówią, że Pływotwórcy umieli naginać sam przypływ. Mnie by wystarczyło nagięcie czynszu.
+@eba1b973 Zamknięte. Wszyscy są w porcie.
+@17080147 KOMPANIA RATOWNICZA MARROW -- \"Jeśli zatonęło, znajdziemy.\" Drzwi są zaryglowane.
+@7244f573 Miejska studnia. Ktoś wrzucił do niej świąteczną monetę na szczęście.
+@717ab9fa Karczmarz
+@64f8f46b Witaj w gospodzie Pod Mewą i Kotwicą! Łóżko kosztuje 10 marek. Odpoczniesz?
+@11032977 Wpadaj, kiedy chcesz, kochaneczku.
+@f1286b0c Bosman Kell
+@bcc9f48d Ta mała Marrow podpięła wyciągarkę pod tłoki parowe. Parowe! Za moich czasów ciągnęło się plecami i narzekało jak dżentelmen.
+@ae98e661 Gość
+@e8ffc930 Jeśli dzwon jest przeklęty, siedzę tu, aż będzie po wszystkim. Czysto zapobiegawczo. Jeszcze jeden cydr, proszę.
+@84c68478 ...uch. Izzy...?
+@9b6c83b9 Echo się otwarło... i przypływ oddał chłopca.
+@b0be874b Przepowiednia mówiła o „świetle z głębin”. Ty jesteś... głównie mokry.
+@55e72df9 Gdzie ja jestem? Gdzie port? Gdzie Izzy?
+@e1897cde Sela
+@cba5e3bc Spokojnie. Jestem Sela, strażniczka tej świątyni, kapłanka Zakonu Przypływu.
+@dfd5c455 Wypadłeś z Echa Dzwonu, wodnego światła, które się otwiera, gdy wielki Dzwon śpiewa.
+@b7ede430 Dzwon... Zadzwonił. Wciągnęło Izzy, a ja skoczyłem za nią.
+@ddfa81f9 Dzwon Godzin? Pływotwórcy zawieszają go dziś w nocy w Sanktuarium na Skale Paszczy.
+@6dfe8945 Jego głos ma trzymać Przypływ Pustki z dala. Przez całą erę, jak mówią.
+@abfb5796 Zawieszają? Przecież ten dzwon leży na dnie zatoki od sześciuset lat.
+@9309ca75 ...Sześćset lat. Mówisz o Dzwonie jak o czymś już utraconym.
+@77b4df06 Zatem nie jesteś z „gdzie”. Jesteś z „kiedy”.
+@7d551a5c Rok 606
+@4d47a075 Era Pływów
+@d0393aad Izzy miała kompas. Zaświecił tuż przed tym, jak dzwon zadzwonił.
+@79539c98 Jeśli przeszła przez Echo razem z tobą, przypływ mógł ją wyrzucić gdziekolwiek na tym wybrzeżu.
+@db171a41 Rybacy ze Starego Mere widzą wszystko, co morze wyrzuci na brzeg. Chodź. Zaprowadzę cię.
+@22540e41 Wskazówka: Sela zna magię Przypływu. Gdy wskaźniki dwóch bohaterów są pełne, mogą razem użyć Techniki Podwójnej.
+@a2063f8e Las Wodorostów. Nikt tam nie wchodzi bez powodu. Najpierw popytajmy w Starym Mere.
+@102dd10d Przypływ zakrywa wejście do jaskini. Może jest inna droga, przez Las Wodorostów.
+@061fb7b1 Stare Mere
+@8a8b0722 Wioska rybacka
+@98fd6e5d Kapłanko Selo! Dzięki pływom, że jesteś!
+@63765cc4 O świcie na rafę wyrzuciło dziwną dziewczynę. Dziwne portki, szklane oczy na czole, krzyczała coś o „prawie znalazcy”.
+@cc18382a Izzy! Gdzie ona jest?
+@5affcbfb Zabrali ją Utopieni. Ludzie w szatach i maskach z kości. Zawlekli ją na wschód, przez Las Wodorostów, do Jaskiń Rafy.
+@05389a8c Utopieni... Kult brata Haska. Czczą Przypływ Pustki, głód, który czai się pod czasem.
+@18cffa8d Skoro ją zabrali, chcą czegoś, co ma przy sobie.
+@dc4e62e6 Kompasu.
+@e51c4024 Starsza Thessaly może wiedzieć więcej. Jej dom to ten duży na zachodzie.
+@2cb49422 A na targu się wyposażymy. Las Wodorostów to nie miejsce na odświętne ubranie.
+@ca1998bf Na wschód przez Las Wodorostów, potem Jaskinie Rafy. Utopieni gnieżdżą się tam, odkąd księżyc zrobił się czerwony.
+@dcdcfae3 Wieśniak
+@419498d5 Pływotwórcy płyną dziś na Skałę Paszczy zawiesić Dzwon. Cała moja rodzina będzie patrzeć z klifów.
+@41385add Tkaczka
+@796aae8c Dziwne czasy. Przypływ przyszedł dziś rano dwa razy. Dwa! I najwyraźniej przyniósł CIEBIE.
+@ba477146 Pip
+@a1161e82 Jesteś z nieba? Mama mówi, że tylko ludzie z nieba mają takie buty.
+@2e275c03 Akolita Nev
+@43b19184 Siostro Selo! Przyprowadziłaś gościa. A on jest... przemoczony. Dotknięty Echem?
+@e44accb9 Uważajcie w Lesie Wodorostów. Błędne ogniki zwabiają tam podróżnych ze ścieżki swoimi światełkami.
+@eb32d35f Stary Corrin
+@3d4ad169 Gorrak? Phi. Bajka, żeby dzieci nie łaziły na Skałę Paszczy. Bestia wielka jak góra, mieszkająca pod morzem? Bzdura.
+@49c2e7d1 Handlarka
+@9357e1a2 Placki z wodorostów, maści, woda księżycowa. Prosto z pływowych sadzawek!
+@77fb91f8 Kowal koralu
+@7ccfc2cf Koralowe ostrza hodowane w ciepłych płyciznach. Lżejsze od żelaza, dwa razy bardziej wredne.
+@895c62a2 Drzwi z plecionej trzciny. W środku ktoś śpiewa dziecku.
+@d0d1b656 Kamienna studnia rzeźbiona w fale. Za stulecia wciąż tu będzie. Czerpałeś z niej wodę.
+@c90cd49f Zwoje map pływów, map gwiazd i coś z napisem \"Dzwony: pięć er, pięć głosów.\"
+@e957afda Thessaly
+@9c85898a No proszę. Chłopiec z jutra stoi w moim domu i kapie mi na podłogę. Siadaj, siadaj.
+@ffb747de Jestem Thessaly Marrow, starsza Starego Mere. Sela powiedziała mi, kim jesteś. Wierzę jej. Widziałam dziwniejsze przypływy.
+@55b244e9 ...Marrow? Moja przyjaciółka nazywa się Izzy Marrow.
+@d5bcd617 Doprawdy! To niech lepiej będzie sprytna i uparta, bo inaczej żadna z niej Marrow.
+@ed8dbae7 Słuchaj uważnie. Pod wszystkim leży Przypływ Pustki, głód, który pożera chwile między chwilami.
+@a34cdcc7 Pływotwórcy wykuli Dzwon Godzin, by go odśpiewać z powrotem. Każde uderzenie spycha Pustkę w dół na pokolenie.
+@b034dfc9 Utopieni woleliby go nakarmić. I służą bestii zwanej Gorrak, Paszczą, która śpi pod Skałą Paszczy.
+@40ccff33 Jeśli mają kompas twojej przyjaciółki, obawiam się, że to klucz Pływotwórców. Klucze otwierają różne rzeczy. Niektóre powinny zostać zamknięte.
+@7c4398b2 Weź to. I odpoczywaj tu, kiedy zechcesz. Za darmo dla krewnych krewnych.
+@427f6e8f Odpoczniesz chwilę?
+@1b273cf8 To idź szybko. Przypływ na nikogo nie czeka.
+@4758e7ec Las Wodorostów
+@20a7e65a W mchu leży na wpół zakopany mosiężny klucz francuski. Na rękojeści wygrawerowano: I.M.
+@93e90382 To Izzy. Nigdy nie zostawiłaby narzędzi. Nie z własnej woli.
+@d9cc7719 Wydeptana ścieżka biegnie dalej na wschód. Wiele stóp, wszystkie w pośpiechu. Jesteśmy blisko.
+@8edcb665 Jaskinie Rafy
+@678e3a4a Mmf! Mmmf mmf! (Tłumaczenie: wyciągnijcie mnie STĄD!)
+@4bf35238 Hask
+@ea86cc7f ...a gdy Echo się otwarło, Ten z Pustki zesłał nam dar. Klucz z utopionej przyszłości.
+@37c1b963 To KOMPAS. I jest MÓJ. Prawo znalazcy!
+@e5f97c35 Twoje prawa utonęły razem z twoim stuleciem, dziecko.
+@b90f3dee Izzy!
+@03b5961d Wren?! Ty też wpadłeś? ...A kim jest ta świecąca pani?
+@af59fe10 Brat Hask. Zakon cię wygnał za to, że nakarmiłeś człowiekiem świątynną sadzawkę.
+@2aefce51 Nakarmiłem Przypływ, kapłanko. Jak w końcu wszystko zostanie nakarmione.
+@7d224a17 Dziś w nocy Pływotwórcy zawieszą swój drogocenny Dzwon. Myślą, że jego głos na zawsze powstrzyma Przypływ Pustki.
+@7c5432d4 Głupcy. Mur uczy głód jedynie cierpliwości.
+@99145dce Gorrak porusza się pod Skałą Paszczy, a ten mały klucz obudzi go w pełni. Ale najpierw...
+@df532ccc Przeszliście taki kawał drogi, żeby utonąć.
+@e120e573 Hhh... Silni. Silniejsi, niż Zakon na to zasługuje...
+@1fab3209 Nieważne. Klucz jest mój. A Paszcza jest GŁODNA!
+@06b9d671 Hask i jego akolici skaczą w czarną wodę i znikają.
+@a68761df Gdzieś na wschodzie kamień zgrzyta o kamień. Otworzyło się przejście.
+@ac58a81c Wren! Naprawdę przyszedłeś po mnie. Przez dziurę w CZASIE.
+@855593b8 Babcia kazała mi obiecać, że wrócę do domu, jeśli dzwon zadzwoni. Trudno wracać bez ciebie.
+@4b89ecdc To słodkie. Głupie, ale słodkie.
+@8fbe3bdf Zabrał mój kompas. Tylko przez niego tu trafiliśmy. To nasz bilet do domu. Dałabym za to moją wyciągarkę.
+@57d445f5 Hask ucieka na Skałę Paszczy, do Sanktuarium Dzwonu. Te jaskinie prowadzą tam pod morzem.
+@e29d2341 Czekaj. Jeśli Gorrak rozbije dzwon, zanim go zawieszą...
+@aa55574e ...to zatonie. I przeleży na dnie zatoki sześćset lat, aż wyciągnie go pewna bardzo utalentowana inżynierka.
+@0777ead4 Oj. Oj, to niedobrze.
+@26256c20 Więc go powstrzymamy. Jestem Sela, z Zakonu Przypływu.
+@af495237 Izzy Marrow. Inżynierka, ratowniczka wraków, od niedawna zakładniczka. Miło mi.
+@aa1a888b Wskazówka: Hak z Góry, Pływ Latarni i Wybuch Pary to Techniki Podwójne. Naucz się właściwych technik, a pojawią się w menu Technik.
+@ccd1f89f Sanktuarium Dzwonu
+@08e51bbd Skała Paszczy
+@072dafff Mistrz Orin
+@697f9faf Pozwólcie, że jeszcze raz was opatrzę. Tylko tyle te stare ręce jeszcze potrafią.
+@fa78ae4d HP i MP drużyny zostały przywrócone.
+@cc81ffdb Wędrowcy... ostrożnie. Utopieni przyszli morskimi tunelami.
+@efb22b37 Dzwon wisi, ale nie został jeszcze poświęcony. Niepobłogosławiony ma pusty głos. Można go... wykorzystać.
+@3f63aa94 Moi bracia uciekli, gdy woda zaczęła wrzeć. Jestem Orin, ostatni Pływotwórca Sanktuarium.
+@bdda4cb9 To ty ZROBIŁEŚ ten dzwon? Odlew, stop, komory rezonansowe... Mam tyle pytań.
+@8e6814f3 Zadasz je, gdy przeżyjemy. Chodź, opatrzę wasze rany.
+@f185d6b2 Usłysz mnie, Ty z Pustki! Dzwon Godzin wisi niepobłogosławiony. Jego głos jest pusty jak ty!
+@a8c40de0 Hask! Przestań!
+@cadbbfff Za późno, latarniczku. Słuchaj...
+@c2cfb28c POWSTAŃ, Paszczo z głębin! Powstań i UCZTUJ!
+@c3363817 Tak... TAK! Bierz Dzwon! Bierz-- chwila-- nie, nie MNIE--
+@5de59318 Czy to go właśnie... zjadło?
+@21318b0e Gorrak pożera wszystko. Następny będzie Dzwon, jeśli go tu nie powstrzymamy!
+@a19912b5 Gorrak miota się w agonii i wpada na rusztowanie dzwonu...
+@35ff150f Nie... Dzwon!
+@6c500b0f Tonie...
+@727d2840 W zatoce. Dokładnie tam, gdzie go znaleźliśmy.
+@bebb95fa Czyli niczego nie zmieniliśmy. Tylko patrzyliśmy, jak to się dzieje.
+@b6763a05 Słuchajcie. Słyszycie? Jego głos... wciąż dzwoni pod wodą.
+@816e7c3f Na mokrych kamieniach, tam gdzie stał Hask, coś połyskuje.
+@139bfa65 Mój kompas! Kręci się jak szalony!
+@bbae0c0f Echo się otwiera. Ostatni głos Dzwonu. Zaniesie was do domu.
+@9b1349d9 Chodź z nami, Selo. Utopieni wciąż tam są, a widziałaś, co--
+@69c2b291 Moje miejsce jest tutaj, z Zakonem, z...
+@b019a960 ...Mnie też wciąga!
+@658e3d6c Przypływ odchodzi...
+@e356fd82 Rok 1206?
+@742cbf75 Wróciliśmy. To port. To molo poznałabym wszędzie.
+@f7b8f4ee To gdzie jest reszta? Gdzie miasto?
+@4151ebc9 Woda zalała wszystko...
+@5ca277cf Dzwon. Ani razu nie zadzwonił nad Saltmere. Sześćset lat bez niego i przypływ po prostu... przyszedł.
+@c6b80243 Latarnia. Lampa babci... jest ciemna.
+@d684a8b7 Babciu...
+@7676695e Wren. Dzwon Godzin nie był jedyny.
+@a9cc6ab4 Pływotwórcy wykuli pięć Dzwonów, na pięć er. Jeśli jeden zamilkł, inne mogą wciąż dzwonić. Gdzieś. Kiedyś.
+@c06a7c4a Igła kompasu się rusza. Wskazuje... w dół? Nie...
+@3d068484 Wstecz.
+@a76d1792 To tam idziemy.
+@3dc2f4a5 ROZDZIAŁ 1
+@361cb82c Zatopiony Dzwon  -  ukończono
+@eecd6fae Możesz zapisać podróż, zanim przypływ poniesie cię dalej.
+@42f3ffe6 Rozdział 2 będzie czekał. Jeśli zapisałeś podróż, wybierz Kontynuuj na ekranie tytułowym, by wrócić do historii w tym miejscu.
+@3ac2efec ROZDZIAŁ 2
+@73d08070 Dzwon Żaru
+@2cad52b7 Kompas wskazuje wstecz. Dalej wstecz, niż ktokolwiek z nich mógł sobie wyobrazić.
+@8e65571d Wspaniale! Wszyscy na miejsca!
+@ac8b3de0 Obywatele Saltmere! Sześć stuleci temu Zatopiony Dzwon zatonął w tych oto wodach.
+@0b49bc94 Dziś, dzięki Kompanii Ratowniczej Marrow, wraca do domu!
+@5766a2a7 Dobra, dobra, wyciągarka rozgrzana! Wszyscy odsunąć się od lin!
+@77f0220c Uuuuuuu!
+@de4f9c7a Ha! Patrzcie na niego! Ani śladu rdzy. Dunmore, zablokuj hamulec i--
+@19e24a11 ...Hm. Kompas. Świeci.
+@7014dea0 Czy... czy on właśnie zadzwonił? Sam z siebie?
+@65ef0ef3 Izzy! Odsuń się od krawędzi!
+@71051e5f Nie mogę! Ciągnie kompas! Ciągnie MNIE!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Au. Au. Mam piasek w miejscach, gdzie piasku być nie powinno. Czarny piasek. Czemu piasek jest czarny?
+@914f9266 I ciepły. Ziemia jest ciepła, Izzy.
+@05f82346 Spójrzcie na niebo. To nie chmury. To dym.
+@6151ffe1 Kompas przestał się kręcić. Wskazuje... na górę. I brzęczy. Czy kompas może brzęczeć?
+@1db03a34 Rok 88
+@ff1f3ed0 Era Żaru
+@a522a643 Osiemdziesiąty ósmy. Najstarsze zwoje Zakonu ledwie sięgają tak daleko. To wtedy powstały pierwsze Dzwony.
+@1801d3ca Czyli gdzieś na tej wyspie ktoś właśnie jakiś robi.
+@b5a4e8ea Pięć Dzwonów. Pięć er. Pięć murów przeciw przypływowi...
+@002c28fc Nie zastanawiacie się nigdy, co trzymają na zewnątrz? Albo co trzymają w środku?
+@a02d4e4c Kto tam?
+@4de67434 Vesper
+@6be554f4 Tylko słuchaczka. Nosisz w sobie Echo, mały latarniku. Słyszę, jak w tobie dzwoni, nawet stąd.
+@51ef8d7b Wracaj do domu. Cokolwiek myślisz, że możesz tu naprawić, nigdy nie było twoje do naprawiania.
+@41e67f10 ...Dobra, znowu mamy złowieszczych nieznajomych. Super. Uwielbiam.
+@71549840 Jej latarnia nie wydała dźwięku, kiedy zadzwoniła. Poczułam to w zębach.
+@099adbc1 Na wschodzie unosi się dym z wioski. Poszukajmy ludzi, którzy nie znikają.
+@e70f55d9 Emberhold
+@e3d9e1f4 Rok 88 - Era Żaru
+@01fb2015 Wskazówka: stwory żaru nic sobie nie robią z ognia, ale nienawidzą przypływu. Magia Przypływu Seli tu się przyda.
+@a0e74f61 Cinderfall
+@c9d02449 Wioska Ludu Kuźni
+@65f1119a Popatrzcie na te kominy. Każdy dom to kuźnia. Chyba się zakochałam.
+@a3d1696f Wszyscy patrzą na wielką halę na końcu ulicy.
+@f251f575 Strażnik kuźni
+@8714ea2e Droga na Popielne Pustkowia zamknięta. Odkąd przyszła szara kobieta, ogary tam powariowały.
+@66cb1bfb Jeśli macie sprawę do góry, najpierw pomówcie z Matką Kuźni.
+@de1e4049 Matka Kuźni was przysyła? To idźcie, niech ogień was strzeże. Uważajcie na ogary.
+@9fd480d0 Nikt nie idzie na północ bez słowa Matki Kuźni.
+@731c8808 Brann
+@3e775980 Jesteście z morza? Mama mówi, że z morza nie przychodzi nic dobrego. Oprócz ryb. I może was.
+@a3d6390a Stary Ogniarz
+@15dafdcf Osiemdziesiąt zim pilnuję ognisk tej wioski. Nigdy nie widziałem góry tak rozgniewanej.
+@22ad6cef Matka Kuźni chce odlać Wielki Dzwon w Tyglu. Niektórzy mówią, że góra nie chce oddać swojego serca.
+@813ddd3f Kuźniczka Dagny
+@32164e6c Pierwszy dzwon odlałyśmy zeszłej wiosny. Pękł. Matka Kuźni mówi, że ten będzie śpiewał tysiąc lat.
+@fd75a0ec Kuźniczka Ulla
+@53fe057d Dzwon, który odśpiewa ciemność? Chcę tylko, żeby był gotowy, to się wyśpię. Od dwunastu dni karmimy ten piec.
+@d558a5a3 Drzwi są ciepłe w dotyku. Ktoś w środku miarowo kuje.
+@0daea41e To nie woda: studnia pełna jest powolnych, żarzących się węgielków. To od niej zapala się ogniska w wiosce.
+@ab73eecf Siostra Ulli
+@9f6e137d Maści na oparzenia i napary na upał. Kupujecie czy tylko się pocicie?
+@8f7ba624 Kowal Torvi
+@f1adf760 Obsydianowe ostrza, ognioodporna tkanina. Projekty samej Matki Kuźni.
+@3f782193 Strażniczka ogniska
+@21c966a6 Odpoczynek przy palenisku? Dwadzieścia marek i całą noc będę pilnować żaru.
+@42e8b461 Jak chcecie.
+@20a1b00b Hala Kuźni
+@cae07c2a Kuźnik Halm
+@9b849208 Wielka forma jest w Tyglu, pod górą. Bez Ognia Serca nie możemy odlewać.
+@c25a9489 Wielkie kowadło, poznaczone tysiącem uderzeń młota. Wciąż ciepłe.
+@ac9735b0 Kael
+@113dd3a4 Tygiel leży pod górą, za Popielnymi Pustkowiami i Głębinami Kuźni. Przynieście Ogień Serca.
+@7940db2e I odpocznijcie tu przed drogą. Zmęczone ramię krzywo uderza młotem.
+@7672f6b6 To idźcie. Góra nie będzie czekać.
+@ebdce637 Obcy. W mojej hali. W... czy to płaszcz z siedmioma kieszeniami?
+@08628c5f Dziewięcioma. Dwie są tajne.
+@aab3156d Ha! Lubię ją. Jestem Kael, Matka Kuźni z Cinderfall. Mówcie szybko. Jestem zajęta ratowaniem świata.
+@8d53181a Dzwon. Odlewasz Dzwon, który ma powstrzymać Przypływ Pustki.
+@3f317819 ...Mało kto zna tę nazwę. Jeszcze mniej wymawia ją na głos. Kto was przysłał?
+@24df5069 Nikt, Matko Kuźni. Przybywamy z er, które twój Dzwon będzie chronić. Jeden z tych Dzwonów już upadł.
+@75f88634 ...Jesteście z potem.
+@59faaeb4 Saltmere. Tysiąc dwieście lat od teraz. Dzwon zatonął, a morze pochłonęło wszystko.
+@2ec368ec Hm. A ja myślałam, że to ja mam kiepski tydzień.
+@6c60395c Słuchajcie. Dzwon to brąz, cyna i sól morska, owszem. Ale głos daje mu Ogień Serca: żywy płomień z głębokiej kuźni, z Tygla.
+@378393f9 Trzy dni temu z góry zeszła szara kobieta. Od tamtej pory Tygiel wrze, a ogary z Pustkowi polują na każdego na drodze.
+@47266f81 Szary płaszcz, srebrne włosy, smutne oczy, latarnia, która dzwoni bez dźwięku?
+@8652ceb7 ...Czyli poznaliście Vesper.
+@e1315455 Przyszła do mojej hali. Poprosiła bardzo uprzejmie, żebym nie kończyła Dzwonu. Powiedziała, że Pustka to „tylko odpoczynek”. Wyrzuciłam ją. Wtedy góra się obudziła.
+@d3f8cd74 Moi ludzie nie pokonają tego, co tam siedzi. Jeśli przeszliście taki szmat drogi, żeby ratować Dzwon... ratujcie ten.
+@35f7f760 Przyniesiemy ci Ogień Serca.
+@b69c5df4 Dobrze. Północna droga stoi przed wami otworem. I masz, z mojej własnej kuźni.
+@27215bdd Otrzymano 3 Toniki+ i Amulet Żaru.
+@dae6045b Popielne Pustkowia
+@1a90ac09 To nie jest ogar. To koszmar ogara.
+@de2479c3 Żar zamiast oczu... ktoś go czymś nakarmił. Czymś pustym.
+@54e651a5 W dymie wisi słaby, bezgłośny dźwięk dzwonka. Głowa bestii obraca się w jego stronę, a potem w twoją.
+@e3264ccd On... rozsypuje się w popiół. Jakby nigdy nie żył.
+@abed9131 Ulepiła go z gniewu góry. Vesper nie tylko patrzy. Walczy z nami.
+@7a76a1ba Głębiny Kuźni są na wschodzie. Chodźmy, zanim zrobi większego.
+@be6a5ef2 Głębiny Kuźni
+@3bcd8ee1 Rzeki lawy. Mosty ze skały. Zero barierek. Bardzo autentyczne.
+@3bc2f17f ROZDZIAŁ 3
+@91ab0017 Dzwon Mrozu
+@94e44783 Słuchajcie, jak śpiewa! Tysiąc lat, mówiłam. Trzymam ją za słowo.
+@1efab43b A jednak przyszliście. Oczywiście. Latarnicy zawsze przychodzą.
+@fb09df1e Odejdź od formy, Vesper.
+@3f459f84 Wiesz, co robi Dzwon, Wrenie Halloway? Trzyma falę w powietrzu. Na zawsze. Nigdy nie pozwala jej opaść.
+@e4308cbd Każda era, którą ratujesz, to wstrzymany oddech. Widziałam, gdzie oddech się kończy. Tam jest zimno, długo i bardzo samotnie.
+@ae588644 To czemu nie pozwolić ludziom tych er wybrać?
+@990910f7 Bo zawsze wybierają jeszcze jeden dzień. I jeszcze jeden. A potem zamarzają w ciemności, wciąż wybierając.
+@72875ce0 Przykro mi. Naprawdę. Ale góra zatrzyma swoje serce.
+@3834e1d9 Coś wychodzi z lawy! Coś WIELKIEGO!
+@e4b18849 Pyraxis, smok góry. Stare pieśni mówią, że śpi pod każdą kuźnią na świecie.
+@4c161631 To uśpijmy go z powrotem!
+@c60804c3 Pyraxis zanurza się w lawie z długim, drżącym westchnieniem. Tam, gdzie upadł, jezioro jarzy się biało-złoto.
+@54e8c176 Ogień Serca... smok go trzymał.
+@01ca916b Zebrano Ogień Serca. Mruczy jak kot zrobiony ze wschodu słońca.
+@a5ec815d Poczuliśmy we wsi, jak góra cichnie. Udało wam się, szaleni, cudowni obcy!
+@71bf73f0 A teraz. Wszyscy do formy! Ogień Serca do środka! Miechy! MIECHY!
+@9999d542 Dzwon Żaru. Pierwszy z pięciu. Słyszycie? Ona nie dzwoni. Ona RYCZY.
+@c6f77565 Wren! Kompas! Kręci się w kółko, a teraz... wskazuje naprzód. Daleko naprzód.
+@dd867072 Za twoją erę? Za rok 1206?
+@ac83b82d Dużo dalej. Cokolwiek tam jest, woła głośniej niż wszystko inne.
+@40feeee0 To idźcie. Dzwony ze sobą rozmawiają, mawiała moja babka. Może nasz pomoże waszemu.
+@a66c3a83 A jeśli znów spotkacie tę szarą kobietę...
+@6e306a3b Powiedzcie jej, że lud kuźni z Cinderfall nie odpoczywa. My robimy przerwy.
+@cf1247da Kael wcisnęła Wrenowi do ręki 1500 marek. „Na drogę. Dokądkolwiek prowadzi.”
+@341972a8 Głos Dzwonu otwiera Echo. To nasza droga dalej.
+@de8fdcd2 Dziękuję, Matko Kuźni.
+@8525f341 To ja dziękuję, latarniku. A teraz idźcie, zanim zagonię was do roboty.
+@18e0ba0c Dzwon Żaru  -  ukończono
+
+# src/content/story/ch3.rs
+@bb324d54 Z-z-zimno! Dobra! Z wulkanu na lodowiec! Nikt mnie nie ostrzegł przed lodowcem!
+@d480d6b5 Stoimy na morzu. Zamarzło na kość, jak okiem sięgnąć.
+@f08f9c6e ...Izzy. Spójrz na lód. Pod twoimi stopami.
+@cf0527fb To dach. To są dachy. To wiatrowskaz z gospody Pod Mewą i Kotwicą.
+@a4e71ea5 A to latarnia. Latarnia babci. Wmarznięta w zatokę.
+@fef560be Rok 1650
+@a4d59e52 Era Mrozu
+@ed421645 Saltmere. Czterysta lat po powodzi. Morze przyszło... a potem zamarzło.
+@6d056bb4 To się stanie, jeśli zawiedziemy. Prawda? Tu prowadzi ta linia czasu.
+@3427a5a6 To nie zawiedziemy.
+@2c8447e6 Za zatoką, na wschodzie, unosi się dym. Ktoś tu jeszcze żyje.
+@6f58add1 Kompas też wskazuje w tę stronę. I drży. Jakby się bał.
+@0c299abb Zamarznięta Zatoka
+@7f8f2a00 Rok 1650 - Era Mrozu
+@ddf014fd Wskazówka: stwory mrozu boją się ognia. Termit i Bomba Błyskowa Izzy wytopią drogę.
+@f172d7ed Latarnia Saltmere, zamknięta w lodzie aż po galerię. Wielka lampa na szczycie jest ciemna.
+@6ea3b22b Babcia zawsze mówiła, że lampa jest starsza niż wieża. Starsza niż wszystko.
+@336bf314 Pod lodem okno. Za nim kuchenny stół, wciąż nakryty do kolacji sprzed czterystu lat.
+@1b19d7ee Rimehaven
+@b41a875b Ostatnie miasto Zamarzniętego Morza
+@5bf15317 Rury parowe! Kotły! Ktoś tu rozumie zawory ciśnieniowe. Chyba się popłaczę.
+@9da1b9e6 Wieża pośrodku... tam jest Dzwon. Czuję go. Brzmi na zmęczony.
+@b8198c4f Strażnik bramy
+@a95662ba Przełęcz Lodowca zamknięta z rozkazu Profesor. Automaty Chóru polują na przełęczy. Bez wyjątków.
+@dadb705f Strażnik wieży
+@f630e41c Dzwonnica jest tylko dla ludwisarzy. A prawdziwego ludwisarza nie mamy od dwudziestu lat.
+@0a2c6c99 Profesor za was ręczy. Przełęcz Lodowca jest na wschodzie. Nie zatrzymujcie się tam; zimno wchodzi, kiedy stoisz.
+@1587dc43 Wschodnia brama zamknięta. Jak macie sprawę na zewnątrz, pomówcie z profesor Marrow w warsztacie.
+@a16c4425 Słyszycie to jęczenie? To Dzwon Mrozu. Pęknięty przez środek. Co zimę śpiewa trochę ciszej.
+@d7479eed Pim
+@5703d30a Nigdy nie widziałem słońca innego niż szare. Dziadek mówi, że kiedyś było żółte. Chyba zmyśla.
+@d0ee6afe Węglarz Ivo
+@a3a0a562 Dzwon nie dopuszcza głębokiego zimna do miasta. Kiedy przestanie... no. Popatrzcie na zatokę.
+@b7168723 Szwaczka Rue
+@e0bab1f4 Chór Szronu. Maszyny, które wychodzą ze śniegu, śpiewając hymny. Kradną węgiel dzwonny. Kto wysyła maszyny po węgiel?
+@816c3593 Stara Gerta
+@b859d438 Moja babka opowiadała o kobiecie, która umiała sprawić, że Dzwon śpiewał jak lato. Ludwisarka. Miała na imię Vesper.
+@273424ff Pewnej zimy wyszła w śnieg i nigdy nie wróciła. Od tamtej pory Dzwon umiera.
+@744dd082 Ciężkie drzwi, obite filcem przed przeciągiem. W środku rodzina śpiewa, żeby się ogrzać.
+@b225b457 Zaopatrzeniowiec
+@852410e2 Gorące toniki, woda pływów, ciasta świąteczne. Świąt już nie mamy, ale przepis przetrwał.
+@06997622 Płatnerz
+@1044fb14 Futrokolczugi i łukowe karabiny Marrow. Projekty Profesor. Drogie, ale zamarzanie też kosztuje.
+@4936febe Gospoda przy Kotłach: łóżko przy rurach, 40 marek. Najcieplejszy pokój w mieście.
+@5f877734 Tylko nie zamarznijcie tam.
+@cfab53f4 Buczący silnik z mosiądzu i szronoszkła. Napis: NIE DOTYKAĆ (TO DO CIEBIE, PIM).
+@659c3fb3 Teksty ludwisarzy, przepisywane ręcznie. Na jednym grzbiecie: „Silniki Pływotwórców i ich serca, I. Marrow, za V.”
+@cca098fc Ilse
+@f5a607cd Serce Dzwonu na miejscu. Na Dzwonnicę! Muszę usłyszeć, jak śpiewa, żeby w to uwierzyć.
+@3119dd6a Mechaniczna Krypta leży za Przełęczą Lodowca. Serce Dzwonu tkwi w starym silniku w jej środku.
+@2b1cc5fd Odpoczniecie przed drogą? Rury mam ciepłe, a kanapa gryzie tylko troszkę.
+@81b54008 To idźcie! I uważajcie na Chór.
+@5e3963fc Zamknij drzwi! Ciepło! Cenne, cenne ciepło! ...Kim wy jesteście? Ubraliście się na wiosnę.
+@86f3daf3 Eee. Cześć. Jestem Izzy. To Wren, a to Sela. Jesteśmy... podróżnikami.
+@e562d90f Profesor Ilse Marrow. Inżynierka Rimehaven, opiekunka kotłów i powód, dla którego to miasto jeszcze nie zamarzło na kamień.
+@9d1d2a33 Marrow?! Jak Kompania Ratownicza Marrow? Jak w Saltmere?
+@abd0a2b7 Jak w: moja rodzina zbudowała połowę rur w tym mieście. Nasza założycielka wyciągnęła coś ze starej zatoki, tak przynajmniej głoszą rodzinne opowieści.
+@4e3f6418 ...To byłam ja. To było dosłownie w zeszłym tygodniu. Dla mnie.
+@5dbc80ef ...Hm. Wyjaśnij.
+@29acebbf Izzy wyjaśnia. Ilse słucha bez przerywania, stukając mosiężnymi palcami w stół.
+@4d723cc5 Podróże w czasie. Chodzenie Echem. Pięć Dzwonów. Dobrze. Widziałam Chór wychodzący z zamieci. Uwierzę we wszystko dwa razy.
+@cc794aa1 Oto mój problem. Dzwon Mrozu jest pęknięty. Jego Serce Dzwonu, rdzeń, dzięki któremu śpiewa, jest wypalone.
+@a41b2dca Jest jeszcze jedno w starym silniku Pływotwórców pod lodowcem. W Mechanicznej Krypcie. Nikt, kto po nie poszedł, nie wrócił. Chór go strzeże.
+@ab109b76 To my je zdobędziemy.
+@fc553924 Tak po prostu?
+@3e8b4423 Szliśmy już przez ogień dla Dzwonu, pani profesor. Przejdziemy i przez śnieg.
+@db5f3f20 ...Ha. Moja dawna nauczycielka tak mówiła. Zanim się poddała.
+@66d110cf Powiem strażnikowi bramy, żeby was przepuścił. Przełęcz Lodowca jest na wschód od miasta.
+@57ae99a4 Otrzymano 2 Megatoniki i Pierścień Mrozu.
+@568e143e A, i Izzy? Twoja kusza trzyma się na żyłce wędkarskiej. Weź to, zanim zemdleję.
+@23bc892a Otrzymano Karabin Łukowy!
+@2f3a1707 Przełęcz Lodowca
+@b1938a13 Ten głaz właśnie wstał.
+@be6e7800 Dawny strażnik przełęczy, wyrzeźbiony z samego lodowca. Ktoś go znów nakręcił.
+@c53d64e2 Gdzieś z wnętrza lodu dobiega powolny hymn, którego nikt nie śpiewa.
+@c53e49e4 Krypta jest tuż przed nami. Nie stójcie. Zimno wchodzi, kiedy stoisz.
+@0f53600c Mechaniczna Krypta
+@e7885702 Silnik Pływotwórców. Zębatki wielkie jak domy i wszystko wciąż się kręci, po nie wiadomo ilu latach.
+@3615efe4 I śpiewa. Posłuchajcie rur. To ten sam hymn, który słyszeliśmy na przełęczy.
+@815f91c4 Dziennik Vesper leży otwarty tam, gdzie go zostawiliście.
+@0bf527d4 W zamarzniętej zębatce tkwi skórzany dziennik. W środku imię: „Vesper, ludwisarka z Rimehaven”.
+@ccd4b1e8 \"Zima 1628. Dzwon zachwiał się na jedną noc. Jedną noc. Zimno przeszło przez ściany.\"
+@5413fe08 \"Lysa spała. Zawsze było jej zimno, mojej dziewczynce. Rano była taka cicha.\"
+@f6357048 \"Zima 1629. Nauczyłam się chodzić Echem. Każda era, którą odwiedzam, jest taka sama: budują Dzwony, wstrzymują oddech, czekają.\"
+@00eebe1a \"Nikt nie pyta, co się stanie, gdy oddech się skończy. Ja to widziałam. To jest to miasto. To jest moja córka.\"
+@1cacda93 \"Lepiej, żeby przypływ odszedł łagodnie, wszędzie, naraz. Nikt nie zostanie w zimnie. Już nigdy.\"
+@c65dc571 ...Straciła dziecko przez zimno. I uznała, że nikt nie powinien musieć się dłużej trzymać.
+@06adaf9a Ma rację, że to boli. Myli się co do tego, co z tym zrobić.
+@37e68989 Pokażemy to Ilse. Zasługuje, żeby wiedzieć, co się stało z jej nauczycielką.
+@a734a967 W sercu silnika, w mosiężnej kołysce, powoli obraca się kula światła: Serce Dzwonu.
+@70f59277 Zabrano Serce Dzwonu.
+@8efa3414 I cały silnik właśnie stanął. Oj. Oj, to zły dźwięk.
+@82d78400 Coś rusza się nad nami. Coś ogromnego. Kieruje się na miasto.
+@a9469bea Chór wie, że je mamy. Wracamy do Rimehaven, już!
+@2ae2497b Udało się! Naprawdę... to prawdziwe? Dawajcie je, DAWAJCIE!
+@577f3df0 Ilse. Zanim to. Powinnaś to przeczytać.
+@c5cf4303 Ilse czyta dziennik Vesper. Długo nic nie mówi.
+@d4ecff1d ...Lysa. Nigdy mi nie powiedziała. Dwadzieścia lat i nigdy nie powiedziała, czemu odeszła.
+@08ea955f Nauczyła mnie wszystkiego. Jak stroić Dzwon. Jak ogrzać miasto. A potem wyszła w śnieg.
+@4c6423bb No cóż. Nauczyła mnie dość dobrze, żebym skończyła robotę bez niej.
+@c9d8e237 Strażnik Szronu
+@55eef019 Pani profesor! Coś wspina się na Dzwonnicę! Coś z lodu i żelaza!
+@d7999e7f Kolos Szronu. Jej stary projekt. Przysięgała, że go rozebrała.
+@8e330f0e Zamontuję Serce Dzwonu. Wy troje trzymajcie to coś z dala od mojego Dzwonu. Wieża stoi przed wami otworem!
+@38c2ecc6 ROZDZIAŁ 4
+@4b707771 Przypływ Pustki
+@7db3ab4a Ilse montuje na dole Serce Dzwonu. Musimy tylko utrzymać tę platformę!
+@eee22d8d Zamarznięty olbrzym przetacza się przez parapet: machina wojenna z żelaza i szronu, śpiewająca hymn Chóru przez swój kocioł.
+@08276130 Idzie na Dzwon!
+@614f46d4 Nie, dopóki my tu stoimy!
+@a630e417 Kolos przewraca się za parapet i roztrzaskuje o lód daleko w dole.
+@096103df Serce Dzwonu na miejscu! Odsunąć się. Długo spała.
+@7a405b4b Dzwon Mrozu bije. Pęknięcie na jego boku rozjarza się i zamyka.
+@d961a6ab Posłuchajcie jej... Jak lato. Zupełnie jak w opowieściach.
+@4d00bff7 Jak lato. Tak. Kiedyś sprawiałam, że tak śpiewała.
+@7e1b6196 Mistrzyni Vesper...
+@cb776ea3 Witaj, Ilse. Dorosłaś. Naprawiłaś mój Dzwon. Wiedziałam, że to zrobisz. Zawsze byłaś zbyt uparta, żeby pozwolić czemuś się skończyć.
+@a733a160 Przeczytałam twój dziennik. O Lysie.
+@7a3b0819 Więc rozumiesz.
+@d780f506 Nie. Nie rozumiem. Zostawiłaś całe miasto, żeby zamarzło, by nikt nigdy nie zamarzł. To nie litość. To żałoba z planem.
+@46a8382b Vesper. O każdy Dzwon, który uratowaliśmy, ludzie walczyli. Kael. Ilse. Babcia. Nie możesz decydować za nich wszystkich.
+@9baa0458 Ktoś musi. Przypływ Pustki jest cierpliwy, latarniku. Za każdym Dzwonem, który naprawisz, czeka. W końcu wszystko, co kochasz, kończy się w zimnie.
+@5888b2ba Pójdę tam, gdzie zaczyna się przypływ, i pozwolę mu odejść. Naraz. Łagodnie. I nikt już nigdy nie zostanie w tyle.
+@5186cbc6 Nie idźcie za mną. Proszę.
+@9e15f6e3 Kompas... nie wskazuje żadnego kierunku. Wskazuje W TO.
+@6163d06b W Pustkę. Poza czas. Poszła do źródła.
+@236ab05d To idźcie za nią. Sam Dzwon Mrozu nie otworzy drogi. Dzwony ze sobą rozmawiają. Potrzebujecie drugiego głosu.
+@a1505256 ...Lampa babci. Latarnia w zatoce. Dzwon Latarni.
+@04cf9fda Zamarznięta od czterystu lat. Ale Dzwon pamięta. Uderzcie w mój i zobaczcie, kto odpowie.
+@4982512b Po drugiej stronie zamarzniętej zatoki, na szczycie latarni zakopanej w lodzie, migocze światło. Raz. Drugi. I trwa.
+@43671fd9 Ona odpowiada.
+@3976b410 To idźcie. Przyprowadźcie moją nauczycielkę do domu, jeśli zdołacie. A jeśli nie... powstrzymajcie ją.
+@9e0bd52d Dzwon Mrozu  -  ukończono
+
+# src/content/story/ch4.rs
+@84b306c7 ...Nie ma nieba. Nie ma morza. Jest tylko... to.
+@61d80d11 Kompas się nie kręci. Nic nie wskazuje. Po prostu... stoi. Jak zatrzymany zegar.
+@e67a56d6 Spójrzcie tam. To dach ze Starego Mere. A to schody z latarni. Kawałki zewsząd.
+@a2433c28 Chwile, które Pustka pożarła. Dryfują tu, kiedy nic już ich nie trzyma.
+@2ffb14e2 Pustka  -  poza czasem
+@e00cfc3a Czy mi się wydaje, czy to... ludzie? Bladzi. Chodzą, jakby przypominali sobie, jak to się robi.
+@218642e2 Echa. To, co zostaje z kogoś, gdy jego chwile znikną.
+@3e8ac6fb To znajdźmy Vesper, zanim z nikogo nic nie zostanie.
+@ea52d42f Brzeg Pustki
+@8f04682d Poza czasem
+@683aadec Wskazówka: stwory Pustki są z cienia. Rani je światło: Cios Lampy Wrena, Sieć Rażąca Izzy, techniki Iskry.
+@3b7d6ba4 Echo
+@c8caf85e ...to był wtorek? Miałem coś powiedzieć. Coś ważnego. Mam to na końcu...
+@df316c50 Miałem łódź. Niebieską. Albo zieloną. Poznałbym ją, gdybym zobaczył. Widzieliście łódź?
+@85533e42 Echo handlarza
+@7eb88bff Pamiętam, że coś sprzedawałem. Będę to robił, dopóki nie przypomnę sobie po co.
+@8fff9ed9 Echo kowala
+@dcde845d Zbroje z każdej ery. Nikt ich tu już nie potrzebuje.
+@7277bf3f Idź, latarniczku. Uważaj na mewy. ...Tu nie ma mew, prawda?
+@dacba1e7 Babciu?!
+@a03b63f6 Wren? To ty? Zabawne. Właśnie przycinałam knot, a potem... wszystko ucichło.
+@8a83dc3b Lampa zgasła, Wren. Sześćset lat bez Dzwonu i przypływ zabrał miasto, a potem zabrał światło.
+@4ea80cdd Wiem. Widziałem. Naprawię to, babciu.
+@fa81e8c3 Oczywiście, że naprawisz. Obiecałeś mi, pamiętasz? Jeśli dzwon zadzwoni, wrócisz prosto do domu.
+@efe03592 ...Próbuję. Trochę to trwa.
+@9bb4cb8f Ha! Twój dziadek wracał jedenaście lat z jednego połowu. Dobrze ci idzie.
+@471a8835 Słuchaj. Lampa nigdy nie była tylko lampą. Matka mi mówiła. Ona śpiewa, na swój sposób. Jak dzwon ze światła.
+@79f8dc1b Kiedy dotrzesz tam, dokąd idziesz, nasłuchuj jej. Będę ją podtrzymywać, póki dam radę.
+@ea9966fe Wren... ona znika.
+@2cb583cc Wracaj do domu, Wren. Przyprowadź wszystkich ze sobą.
+@482db53b Otrzymano 2 Rosy Świtu. Pachną jak herbata babci.
+@2119a1cc Sale Echa
+@0a69395b Droga w górę jest zamknięta. Nie ma schodów, jest tylko... cisza.
+@63a2196f Wielka sala pośrodku. Coś stamtąd woła.
+@4153c28b Z ciszy dobiegają cztery głosy, słabe i odległe.
+@3fe96d6d ...Dzwony ze sobą rozmawiają. Tak mawiała moja babka.
+@c26d2e76 ...Niepobłogosławiony ma pusty głos. Pobłogosławiony niesie się przez wszystkie ery.
+@019639bb ...Uderzcie w mój i zobaczcie, kto odpowie.
+@23f9f44f ...dzwon ze światła.
+@1ac12f2b Każdy Dzwon, którego dotknęliśmy. Wszystkie wołają, naraz.
+@62d33ca3 Wren, kompas! Świeci. Wszyscy troje... brzęczymy?
+@6ac34bbe Żar. Pływ. Latarnia. Mróz. I my, z trzech różnych er, w jednym miejscu.
+@d7739c39 To im odpowiedzmy. Razem.
+@6829ba34 Wren, Izzy i Sela nauczyli się Techniki Potrójnej \"Przypływ Er\"!
+@ebe23c06 Wskazówka: gdy wskaźniki wszystkich trzech bohaterów są pełne, wybierz Przypływ Er z menu Technik.
+@7d8024ca Gdzieś na północy w ciemności rozwijają się schody ze światła.
+@076c4161 Iglica Pustki
+@a97bf134 Poszliście za mną. Nawet tutaj.
+@3423f97f Prosiłaś, żebyśmy tego nie robili. Nie najlepiej nam idzie słuchanie.
+@ee11eea8 Spójrzcie. Dzwon Świtu. Nigdy nieodlany, nigdy nieuderzony. Wisi tu, na początku wszystkiego, czekając, aż wszystkie ery zaśpiewają naraz.
+@1d540ba7 Jeśli nigdy nie zadzwoni, Przypływ Pustki odejdzie. Wszędzie. Koniec zimna, koniec czekania, koniec tracenia.
+@62bdece4 Koniec wszystkiego! To nie jest spokój, Vesper, to po prostu... nic!
+@c0ed1661 Nic nie boli.
+@47c48315 Kamień też nie. A jednak nie zamieniłabym na niego serca.
+@dc401d9c ...Lysa tak mówiła. Że wolałaby być zmarznięta i tutaj niż ciepła i nieobecna.
+@3ab9e35e Przykro mi. Nie mogę już zawrócić. Zaszłam za daleko.
+@ec588320 Jeśli chcecie, żeby Dzwon zadzwonił... odbierzcie mi go.
+@1e64c97f Hh... Walczycie jak ludzie, którzy mają dokąd wracać.
+@fc159e5f Mamy. I ty też masz. Ilse czeka. Całe miasto czeka.
+@5295a409 Latarnia Vesper pęka. Jej cichy dźwięk ustaje, a ciemność wokół platformy zaczyna się ruszać.
+@b82b7d01 Nie... latarnia go powstrzymywała. Ja go powstrzymywałam. Przypływ, on...
+@6683bf6f ...TYLE CHWIL...  TYLE DZWONÓW...  WSZYSTKIE... MOJE...
+@649bb109 Przypływ Pustki. To wcale nie przypływ. On żyje. Jest głodny.
+@70c200e7 Nie chciał odpoczynku, tak jak ogień nie chce odpoczynku. Karmiłam go. Przez dwadzieścia lat. Przepraszam. Tak bardzo przepraszam.
+@486954a3 Proszę. Ostatnie światło z mojej latarni. Weźcie je.
+@9bc2d349 Łagodne fioletowe światło spływa na drużynę. HP i MP w pełni przywrócone.
+@9544d44c To pomóż nam go zagłodzić. Izzy! Selo! Wszystko, co mamy!
+@abb76330 Każda kieszeń! Nawet te tajne!
+@6df37734 Przypływ Pustki rozbija się o platformę i cofa się z wyciem w ciemność pod wszystkim.
+@ccc7711f Cofa się. Nie zniknie na długo. Nigdy nie znika. Chyba że...
+@e904cf6b Chyba że ktoś zostanie, by bić w Dzwon Świtu. Każdego ranka, w każdej erze. Na zawsze.
+@ea9c7b2a Vesper...
+@f6d46ff5 Spędziłam dwadzieścia lat, próbując zakończyć czas. Pozwólcie mi resztę spędzić na odmierzaniu go.
+@92b75ad9 Powiedzcie Ilse... powiedzcie jej, że jestem z niej dumna. I że brzmi jak lato.
+@827e7c98 A teraz słuchajcie. Wszyscy. Słuchajcie Dzwonów.
+@9c5274d9 Bijcie w nią, ludzie! GŁOŚNIEJ!
+@57d715da Dzwon Godzin... wreszcie pobłogosławiony.
+@e6e1d912 Zapal lampę, Wren.
+@17e9d2e3 Jak lato...
+@34b5b8b7 I po raz pierwszy od czasów sprzed pierwszej ery Dzwon Świtu bije.
+@b0f68da2 Przypływ nadchodzi.
+@325874e0 Przypływ odchodzi.
+@6de74dbd I tym razem zabiera wszystkich do domu.
+@fd33fb3c Rok 1206 - dzień święta
+@53b00aa0 ...Mewy. Prawdziwe, okropne, wrzeszczące mewy. Nigdy nie byłam tak szczęśliwa, że słyszę mewy.
+@4f01ffe8 Miasto jest. Całe. I port pełen łodzi.
+@b2b05909 Wren? Tu jesteś! Całe miasto siedzi w porcie od wschodu słońca. Gdzieżeś ty się podziewał?
+@0210533e Babciu!
+@a46b3f1e Uff! A to co? Nie było cię tylko przez poranek!
+@27a130b0 ...Wydawało się, że dłużej.
+@03d4ccc0 Hm. Wyglądasz starzej. Wyższy. Smutniejszy w oczach, a szczęśliwszy cała resztą.
+@9833428c Dzwon zadzwonił, prawda? Tam, w zatoce. Słyszałam go aż tutaj. A lampa zaśpiewała w odpowiedzi. Nigdy wcześniej tego nie robiła.
+@53a7493a Wróciłem prosto do domu, babciu. Jak obiecałem. Tylko... okrężną drogą.
+@7518ca99 No cóż. Jesteś tu. Obietnica dotrzymana.
+@633ed8e3 Wren.
+@087aace8 Na wodzie otwiera się łagodne niebieskie światło: Echo, które czeka.
+@5888233f Dzwony wzywają mnie z powrotem. Moja era potrzebuje swojej kapłanki. Zakon, Stare Mere, Thessaly... wszyscy wciąż tam są dzięki nam.
+@be2de8d1 Możesz zostać! Mamy placek! Mamy TYLE placków, Selo.
+@1f9b72c8 To zjedzcie jeden za mnie. W każdy dzień święta.
+@1974dbc2 Czy jeszcze cię zobaczymy?
+@ebff44e1 Sześćset lat to długi czas. Ale przypływ pamięta. I ja też będę pamiętać.
+@ded2e05f Dziękuję wam obojgu. Za to, że spadliście z nieba do mojej świątyni. Głównie mokrzy.
+@e973c2e2 ...Nie wzięła placka.
+@918fb8e0 Chodź. Burmistrz pewnie dalej ćwiczy przemowę.
+@e0397deb O, ćwiczy. Idźcie, oboje. Ja zadbam, żeby lampa płonęła.
+@48b6652f Kilka tygodni później, w ruinach starej Świątyni Przypływu...
+@16b61ebe ...Wren znajduje słowa wyryte w kamieniu, wygładzone przez sześćset lat:
+@ffe7e5ff \"Przypływ pamięta. Ja też będę.\"
+@e45ceefd - S.
+@331f8524 Idź, latarniczku. Święto nie poczeka.
+
+# src/content/story/side.rs
+@7f1fa3ec Wyspa Ludu Kuźni
+@c8f278a8 Zamarznięte Wybrzeże
+@72428c6d Wszystko, po czym chodziliśmy w Saltmere... pogrzebane pod śniegiem.
+@acc8b62c Morze Pustki
+@5b835fb8 Wędrowny handlarz
+@8da5c8aa Zgubiliście się w Lesie Wodorostów? Ja też! Od jedenastu lat. Interes kwitnie. Nikt inny tu nie handluje.
+@1897600e Wejście do jaskini, połyskujące czarnym szkłem. W środku coś klika, jak tysiąc maleńkich młoteczków.
+@14d7467c Nie ma po co tam węszyć. ...Jeszcze.
+@9b6e3fb5 Hilde
+@ccb8fba4 Już gada, że wróci po więcej szkła. Przywiążę ją do kowadła.
+@d5b25df5 Przyprowadziliście ją. Naprawdę przyprowadziliście moją dziewczynkę do domu.
+@938a950d Jestem kuźniczką, nie poetką. Więc proszę: najlepsze, co mam, i każda marka z mojej sakiewki.
+@7b87f3fa Otrzymano 2 Żary Życia i 1200 marek.
+@606db185 Szklana Grota jest na południowym wschodzie, na wybrzeżu za rzeką lawy. Proszę, pospieszcie się.
+@55d47dd3 To wy jesteście tymi obcymi, którzy rozmawiali z Matką Kuźni. Proszę, potrzebuję pomocy, a nikt stąd nie pójdzie.
+@4b773185 Moja córka Sigrun poszła dwa dni temu do Szklanej Groty po obsydian na swoje pierwsze ostrze.
+@83c609e7 Nie wróciła. Kuźnicy mówią, że w Grocie mieszka Matrona. Coś wielkiego. Coś, co zatrzymuje to, co złapie.
+@1d5e03da Poszukacie jej?
+@de386cf4 Znajdziemy ją.
+@abadb16b Grota jest na południowy wschód od wioski, na wybrzeżu. Niech ogień was strzeże.
+@d8380fd4 ...Rozumiem. Każdy ma własne ognie do pilnowania.
+@e287bd43 Sigrun
+@ec9dc0a3 Matrona owinęła mnie szklanymi nićmi. Ładnie, właściwie. Jeśli pominąć krzyki. Moje.
+@a1cdae29 Zachowałam odłamek z jej grzbietu. Kiedy zostanę prawdziwą kowalką, zrobię z niego coś godnego.
+@c2099516 Szklana Grota
+@458fe712 Każda ściana to lustro. W każdym lustrze jestem ja. Za dużo Izzy.
+@434bac84 Halo?! Jest tam ktoś? Nie dotykajcie nici, dzwonią, jak się ich dotknie, a wtedy przychodzi ONA...
+@9ce31305 Za późno. Za nią!
+@fdc4e753 Z ciemności rozkładają się szklane nogi, jedna za drugą, za drugą.
+@2c128550 Wy... wyście ją rozbili. Teraz to już tylko szkło.
+@f9b120a8 Przysłała nas twoja mama. Odprowadzimy cię do domu.
+@73afd4f5 Mama was przysłała? Och, ale będę miała przechlapane.
+@b1fa9490 No. Ale to dobry rodzaj kłopotów. Taki, kiedy ktoś się o ciebie martwił.
+@9c93ca62 Sigrun pobiegła przodem do Cinderfall.
+@a0219864 Miechowy Arne
+@dde2f405 Zabiliście popielnego ogara? To droga otwarta! Wreszcie znów przywiozę węgiel z Pustkowi.
+@8d6a765e Dwanaście dni pompuję te miechy. Śnię syczeniem. Fiuu. Fiuu.
+@257762d1 Popielna Poetka Edda
+@172e5c85 „Góra śni w ogniu, morze śni w soli, a my śnimy w dzwonach.” ...Za dużo? Jeszcze nad tym pracuję.
+@6030bddb Mała Tova
+@a03fab6d Sigrun wróciła! Mówi, że walczyliście ze SZKLANYM PAJĄKIEM. Też chcę walczyć ze szklanym pająkiem.
+@ae153f44 Sigrun obiecała przynieść mi błyszczący kamyk z Groty. Nie ma jej od wieków.
+@4915c079 Zwiadowczyni Ragna
+@7436224e Stąd widać całą rzekę ognia. Dziadek mówił, że lawa płynęła kiedyś na niebiesko. Chyba był pijany.
+@78a61a36 Przy starym punkcie obserwacyjnym stoi skrzynia. Nikt jej nie otwierał od lat. Nikt nie ma odwagi podejść tak blisko lawy.
+@a3345da2 Drzwi latarni zamyka lód gruby na stopę. Gdzieś wysoko rozlega się słabe, powolne stukanie.
+@7d3e3026 Drzwi babci. Otwierałem je tysiąc razy. Teraz nie mogę.
+@8eca301b Może ktoś w Rimehaven zna sposób, żeby wejść.
+@6fbaf15e Widziałam to wczoraj w nocy. Stara lampa nad zatoką płonęła! Pierwszy raz w moim życiu.
+@b510be5d Moja praprababka by się popłakała. Ja też, trochę.
+@bb05fea5 Klucz pasuje do drzwi latarni, jeśli znajdziecie je pod lodem. Latarnia stoi w zatoce, na zachód od miasta.
+@d63844fa A jej babka przed nią była córką latarnika. Ze starego Saltmere, zanim przyszło morze.
+@3c155319 Mówiła, że lampa była swego rodzaju Dzwonem. Dzwonem ze światła. I że latarnik nigdy jej nie opuścił, nawet gdy przyszedł lód.
+@e9207db4 ...Rodzina latarnika. Pamięta pani nazwisko?
+@a1302b28 Halloway. Jak w starej piosence. Czemu masz taką minę, chłopcze?
+@af1d7593 Tak się nazywam.
+@9c9ceb96 ...To w takim razie to jest twoje. Przekazywano to od czterystu lat, czekając na kogoś z Hallowayów.
+@0d80c04c Stara Gerta dała Wrenowi żelazny klucz, tak zimny, że parzył.
+@f44b6ed0 Latarnia jest na zamarzniętej zatoce. Idź i zobacz, co wciąż pilnuje lampy.
+@c345e11d Schody, po których babcia wchodziła co noc. Zamarznięte na kamień. Stuk... stuk... Coś tam wciąż jest.
+@cac5504c ...To ty? Czy przypływ wraca do domu? Pilnowałem lampy... pilnowałem, jak długo mogłem...
+@c6748f92 Wren. Wren, to duch. Duch z latarnią. Zaraz zacznę krzyczeć, uprzejmie.
+@545852b6 To latarnik. Spójrz na płaszcz. Ten sam sztormiak, który nosi babcia.
+@80a2ba79 Nie. Nie... wy nie jesteście przypływem. Jesteście kolejnymi złodziejami ciemności. Też chcecie zgasić moją lampę.
+@6c5a5685 Czekaj! Nie chcemy cię skrzywdzić!
+@d964ba1e Ostatni Latarnik
+@b26e94af NIKT NIE TKNIE LAMPY!
+@75803cac ...Ach. Walczysz jak Halloway. Uparcie. Same łokcie.
+@2c5e2ce2 Jestem Wren Halloway. Wnuk Odile.
+@6cb9b45a Odile... A więc jednak miała wnuka. Dobrze. Dobrze.
+@563b101e Jestem taki zmęczony, chłopcze. Czterysta lat przycinania knota, który nie chciał się zająć. Zapalisz go? Tylko raz?
+@c4425052 Wren krzesze ogień. Wielka lampa łapie płomień, prycha... i rozbłyska.
+@f9015746 No proszę. Jak dawniej. Dzwon ze światła.
+@d27e9b45 Weź moją latarnię. Pilnuj lampy, latarniku. W każdej erze.
+@5bc596e1 Ostatni Latarnik rozpływa się w świetle. Na oszronionych kamieniach zostaje tylko latarnia.
+@609ee153 Nic mi nie jest. On już nie jest sam. Tylko tego latarnik kiedykolwiek chce.
+@4f55174e Palacz Mak
+@304893d8 Rury śpiewają! Słyszycie? Dzwon wrócił, a całe miasto jest na tyle ciepłe, żeby narzekać, że za ciepło.
+@031cb96b Każda rura w mieście biegnie do Dzwonnicy. Gdy Dzwon słabnie, rury stygną. Czujecie? Zimne.
+@730ea1ba Wartownik Oda
+@c5c26f2d Widzieliście wczoraj zatokę? Stara latarnia płonęła! Ludzie mówią, że to znak.
+@64631972 Czterdzieści lat obserwuję zamarzniętą zatokę. Nic się tam nie rusza oprócz Chóru. I śniegu. I mnie, od czasu do czasu.
+@9bc7d6fa Nauczycielka Lin
+@45badd3c Uczę dzieci o dawnym świecie. O morzu, które się ruszało. O mewach. O lecie.
+@3d8d9309 Myślą, że zmyślam. Czasem sama tak myślę.
+@7c4e1559 Nilo
+@5e90b03d Ducha z latarni już nie ma! Mój starszy brat mówi, że go EGZORCYZMOWALIŚCIE. Nie wiem, co to znaczy, ale brzmi super.
+@8620a521 W starej latarni straszy duch. W nocy stuka w szybę. Stuk. Stuk. Brat mówi, że na kogoś czeka.
+@0006d8b0 Rybak spod lodu Bram
+@a8d37407 Wycinamy przeręble i łowimy, co tam jeszcze pływa pod starym Saltmere. Głównie buty.
+@d3898858 Raz wyciągnąłem wiatrowskaz. Mewę. Wisi nad moimi drzwiami na szczęście.
+@f5f20d8f Ogród Pamięci
+@cc5f1fd2 Kwiaty. W Pustce. ...To chwile. Małe, szczęśliwe, których Pustka jeszcze nie dojadła.
+@ef1eb0e5 Echom na brzegu brakowało kawałków siebie. Może są tutaj.
+@b55bd94a ...to był wtorek? Miałem coś powiedzieć. Coś ważnego. Imię. Mam je na końcu...
+@0802a03a Wtorek. WTOREK. Tak miała na imię moja córka! Wtorka Marsh. Jak mogłem zapomnieć... dziękuję. Dziękuję.
+@0c3af3e6 Niebieska! Była niebieska, z białym pasem, i nazwałem ją Mewie Szaleństwo. Pamiętam. Pamiętam morze.
+@da7a4c36 Była piosenka, którą śpiewała mi matka. Trzy nuty. Słyszę puste miejsce, gdzie była.
+@5ba2cc5a ...La, la, laa. To ona. To jej głos. Och, mogę już iść. Mogę wreszcie wrócić do domu.
+@e45067f5 Nie. Nie nie nie. Zabiliśmy cię. Sześćset lat temu. W zeszłym miesiącu. Kiedykolwiek!
+@53b9386d Echo. Pustka pamięta swój głód lepiej niż cokolwiek.
+@94c41b5b To sprawmy, żeby zapomniała.
+@2fda6e39 Echo Gorraka rozplata się w dryfujące światło. Zostaje w nim coś ciężkiego i starego.
+@861a0174 Herb Pływotwórców. Nosili je pierwsi twórcy Dzwonów. Jest ciepły.
+@2845f084 Wren wyciąga dłoń z zagubioną chwilą. Odpływa z jego rąk jak ciepły oddech.
+@48a26f8c Echo uśmiecha się i znika. Gdzieś łagodnie zamyka się chwila, jak drzwi.
+
+# src/content/data.rs
+@d7c1ee80 Fizyczny
+@e3f63371 Pływ
+@cb9dde0a Iskra
+@d2c95de4 Żar
+@534f5a2a Cień
+@9a8c1bbd Cios Bosaka
+@96277343 Hakowy cios, który wgryza się głęboko.
+@3611fb4f Blask Latarni
+@0024b22c Światło latarni parzy wszystkich wrogów.
+@1b3b7248 Wir Prądu
+@f84106d5 Szeroki, wirujący zamach wokół wroga.
+@c8e92071 Drugi Oddech
+@2a8c82d8 Przywraca wigor i zwiększa siłę.
+@ff2005ba Strzał Nitem
+@78de1264 Nit, który nigdy nie chybia.
+@4ff9d62d Zestaw Napraw
+@13a833bd Szybkie naprawy polowe dla sojusznika.
+@161e3e83 Bomba Błyskowa
+@14db62b0 Oślepiający wybuch, może ogłuszyć.
+@46542a81 Harpun z Łańcuchem
+@81a3eda9 Przebija wszystkich wrogów w linii.
+@f1c5efbd Opatrunek
+@e8caa168 Kojąca woda leczy sojusznika.
+@49f80431 Prąd Wsteczny
+@ded9ffd1 Wciąga wroga w miażdżącą wodę.
+@67d0142d Wodny Welon
+@3940dc0f Welon wody osłania drużynę.
+@44f0cba1 Potop
+@c65b2b64 Rozbijająca się fala trafia wszystkich.
+@e7cf8e29 Pobudka
+@bd7c6195 Budzi poległego sojusznika.
+@d857ec6b Cios Lampy
+@0292ecc0 Cios w blasku latarni. Cienie go nie znoszą.
+@1e20dc61 Łamacz Fal
+@fa4a897d Szarża przez linię wrogów.
+@5ab7f6ed Zew Latarnika
+@9a1e1d37 Zwiększa siłę całej drużyny.
+@96fd88c4 Snop Latarni
+@77e9c65e Omiata wrogów oślepiającym światłem.
+@0b8c754f Termit
+@6d3b6eaa Rozżarzony ładunek. Topi lód.
+@243d9d0b Podkręcenie
+@356718e9 Natychmiast napełnia wskaźnik sojusznika.
+@549f12e6 Sieć Rażąca
+@75897010 Trzeszcząca sieć, może ogłuszyć wszystkich.
+@c235017f Gruba Berta
+@db94e42f Jeden ogromny, bardzo nielegalny pocisk.
+@a9b6dd30 Wir
+@88f34f99 Kotłujący się prąd wokół wroga.
+@a7c56cd7 Odnowa Pływu
+@5a67e4b0 Łagodne wody leczą całą drużynę.
+@36a75d3e Łaska Undyny
+@25420691 W pełni przywraca poległego sojusznika.
+@ef18b8e9 Wir Morski
+@0264fdc7 Samo morze powstaje przeciw wrogom.
+@5ed333c9 Hak z Góry
+@4961211c Izzy harpunuje, Wren spada z góry.
+@053437f7 Pływ Latarni
+@a6b7675f Światło latarni na lśniącej fali.
+@442ddd0d Wybuch Pary
+@3b031e69 Bomba plus fala: wrzątek!
+@4fa25780 Lanca Lampy
+@6e6837d5 Łuk Izzy biegnie po haku Wrena.
+@1afb0c5f Zorza Pływu
+@dc2e8095 Fala światła jak nocna zorza.
+@4fd96cef Działo Gejzer
+@e56c2f5c Morze pod ciśnieniem, z bliska.
+@f4acbe4d Przypływ Er
+@8a97404a Trzy ery, jeden pływ. Dzwony odpowiadają.
+@388aba02 Tonik
+@409184be Przywraca 60 HP.
+@ec2d65f2 Tonik+
+@11bef150 Przywraca 220 HP.
+@9374d02f Woda Księżyca
+@6168aef5 Przywraca 15 MP.
+@f62da50a Sól Ocucająca
+@f3abf0f0 Wskrzesza poległego sojusznika.
+@8d11380d Czysta Woda
+@1d63156b Leczy truciznę.
+@ff1726ad Ciastko Pływów
+@ab6aa5ee Przywraca 100 HP całej drużynie.
+@3d36f8d6 Megatonik
+@b88a5876 Przywraca 600 HP.
+@1cf34dfc Woda Pływów
+@2f186cb4 Przywraca 45 MP.
+@715cc8ac Żar Życia
+@7ff1b40d Wskrzesza z pełnym HP.
+@a412215b Ciasto Świąteczne
+@d4242a1c Przywraca 450 HP całej drużynie.
+@d09b3a8f Rosa Świtu
+@22575b0a W pełni przywraca HP i MP sojusznika.
+@6b5f3444 Bosak
+@cdc742dd Wierny bosak z latarni Wrena.
+@b84ecd81 Żelazny Hak
+@3803607d Żelazny hak ratownika wraków.
+@19c21321 Koralowa Pika
+@950aad79 Lekka, ostra, wyhodowana, nie kuta.
+@8a69a5c6 Włócznia Pływoszkła
+@692f12e1 Pradawna szklana włócznia Pływotwórców.
+@c87b561b Nitownica
+@ebb374d3 Domowej roboty kusza Izzy.
+@2b694d32 Harpunnica
+@e9d98c83 Na sprężynę i bardzo głośna.
+@47e8cd4b Miotacz Burz
+@0b0e3cf0 Strzela bełtami naładowanymi burzą.
+@de534a67 Laska z Dryfu
+@9ff23789 Z drewna wyrzuconego pod świątynię.
+@f456e907 Różdżka Koralu
+@0b5c743e Brzęczy w rytm pływów.
+@f81dbb05 Perłowe Berło
+@0c936760 Relikwia Zakonu Przypływu.
+@c32260cf Obsydianowy Hak
+@88e7bad4 Szkło wulkaniczne, ostre jak obietnica.
+@8c2fcae0 Żarowy Powtarzacz
+@f5d40aab Strojony w kuźni, trzy bełty na oddech.
+@6e0e2971 Różdżka Żaru
+@f70ef834 Ciepła w dotyku. Zawsze.
+@fc08849d Hak Szklanego Ostrza
+@d54cdc61 Wycięty z kryształu samej Matrony.
+@124cb535 Hak Mroźnej Stali
+@e7a29ecc Stal z Rimehaven, hartowana w śniegu.
+@84c9f92d Karabin Łukowy
+@7db55fca Projekt rodu Marrow. Złowrogo brzęczy.
+@3822f94f Laska Zorzy
+@2137d6a4 Kryje skrawek zorzy polarnej.
+@c82bf844 Lanca Świtu
+@4a5068a9 Wykuta z ech wszystkich pięciu Dzwonów.
+@9f05ee43 Łamacz Pływów
+@2c294112 Arcydzieło Izzy. W miarę bezpieczne.
+@1ecae012 Różdżka Jutrzenki
+@32a992cb Pierwsze światło po najdłuższej nocy.
+@c7861fb2 Kamizelka z Żagla
+@c2d57807 Mocne płótno, sztywne od soli.
+@64c98551 Skórzany Płaszcz
+@f693ec26 Natłuszczona skóra, ciepła i twarda.
+@9106d82e Kolczuga z Rekina
+@4c4fe6af Szorstkie łuski odbijają ostrza.
+@8b86570a Szata Pływotwórcy
+@de67fb88 Tkana nićmi ochronnymi.
+@31878dee Pancerz z Żużla
+@d38e9d56 Kute płyty na skórze.
+@7e5b0b64 Szata Żaru
+@12537079 Ognioodporna. Prawie.
+@62df0f51 Futrokolczuga
+@47b63a66 Kolczuga podbita futrem białego niedźwiedzia.
+@d6e1ce0d Płaszcz Szronu
+@dc2aea8d Płaszcz ludwisarza, szyty runami.
+@505e0138 Pancerz Echa
+@cdc27e37 Zbroja zapamiętana z każdej ery.
+@988394c3 Tkanina Świtu
+@7f2edd72 Lekka jak ranek, twarda jak pływ.
+@256c035d Szczęśliwa Muszla
+@12fd74cf Szybkość +1. Fale ci sprzyjają.
+@a76d0129 Opaska Siły
+@636187e9 Siła +4.
+@782a5126 Wisior z Morskiego Szkła
+@1977350e Maks. HP +25, Odp.M +6.
+@74ec4adf Amulet Żaru
+@78d6b450 Magia +7.
+@c96a3b8a Pierścień Kuźni
+@e3443c55 Siła +8.
+@fb5040f9 Pierścień Mrozu
+@12bff84b Obrona +7, Odp.M +7.
+@986521b3 Zębatka
+@cba00559 Szybkość +2. Tik-tak.
+@828e1e74 Herb Bohatera
+@2998033a Siła +10, Magia +10, HP +80.
+@c1cba94e Kamień Słońca
+@7448a118 Siła +6, Magia +6, Szybkość +1.
+@239b8865 Latarnia Latarnika
+@601a5cbe Latarnia Hallowayów. Wszystkie cechy w górę.
+@768835fb Herb Pływotwórców
+@458ca6a0 Znak pierwszych twórców Dzwonów.
+@c1dc21d1 Zagubiona chwila: imię
+@41a340d5 Ciepła chwila, którą ktoś zapomniał. Szepcze „wtorek”.
+@4f0f5898 Zagubiona chwila: łódź
+@cf8dcf45 Mała niebieska łódka kołysząca się we wspomnieniu.
+@ae27de23 Zagubiona chwila: piosenka
+@ea003f04 Kołysanka, trzy nuty długa.
+@a946500f Ogień Serca
+@e555f532 Żywy płomień z Tygla. Mruczy.
+@22bb89d4 Serce Dzwonu
+@d5dde25b Rdzeń rezonansowy starego silnika Pływotwórców.
+@284f0e5d Dziennik Vesper
+@089b1b02 Dziennik ludwisarki. Ostatnie strony zamarzły.
+@0498c189 Kompas Pływów
+@d797b587 Relikt wyłowiony przez Izzy. Igła wskazuje... kiedy?
+@e9fbcc80 Odłamek Dzwonu
+@1cc5fffe Fragment Zatopionego Dzwonu. Brzęczy.
+@9b910a08 Mewojastrząb
+@9f278d47 Pływomeduza
+@bf89762e Skorupiak
+@d0cb87fc Mchogrzbiet
+@8a255656 Cierniak
+@f10c881d Akolita Utopionych
+@5988bac6 Błędny Ognik
+@128d362f Krab Rafowy
+@648aea02 Kolcowęgorz
+@4d10c23e Koralowy Golem
+@101a4502 Brat Hask
+@1886656f Gorrak
+@e6bc6718 Szpon Gorraka
+@769abebc Popiołek
+@b55a1a85 Popielny Ogar
+@6a649f45 Ślimak Magmowy
+@e769eebc Obsydianowy Golem
+@b1347716 Chochlik Kuźni
+@81e6836e Żarskrzydł
+@655151f3 Ognik Żaru
+@1122fb7f Akolita Pustki
+@3ed06ac6 Żużloszczęk
+@12dd9d11 Pyraxis
+@8a99c539 Komin Magmy
+@30104287 Mroźny Kieł
+@a75d0fdd Ognik Szronu
+@286dec93 Lodowy Żuk
+@9eca5baf Mechaniczny Wartownik
+@0bd27fe9 Śnieżna Zjawa
+@63f19dde Golem Lodowca
+@c9bd6808 Krab Szronu
+@d75da678 Szronochochlik
+@281f6365 Akolita Chóru
+@c5ccc669 Stary Strażnik Mrozu
+@9cd1f22f Kolos Szronu
+@ec625c4a Ramię Tłokowe
+@a3679d93 Cień Pustki
+@04001c21 Rycerz Echa
+@9602cdc1 Mrokopłaszcz
+@7a029e69 Pożeracz Czasu
+@b3068b23 Zjawa Dzwonu
+@67013b04 Echo Rafy
+@762ef321 Echo Kuźni
+@f83b057d Echo Lodu
+@c1d7ce3d Echo Utopionych
+@3234554e Ogar Echa
+@df903028 Szklana Matrona
+@c177961d Echo Gorraka
+@a1ae3103 Szpon Echa
+@019c4a3f Ręka Pustki
+
+# src/content/world.rs
+@0b644217 Gospoda Pod Mewą i Kotwicą
+@727bfa7d Świątynia Pływów
+@cd2fd0dd Wybrzeże Mere
+@bd728145 Dom Starszej
+@0cedc2ef Kaplica Utopionych
+@8f2a51a7 Saltmere?
+@cbc9c998 Brzeg Emberhold
+@aaec0081 Tygiel
+@858beee2 Warsztat Marrow
+@3623b3ad Dzwonnica Mrozu
+@7eb4e97f Dzwon Świtu
+@63c5f5db Latarnia Saltmere (lód)
+
+# src/game/mod.rs
+@75a17ae6 Znaleziono marki: {}!
+@367a47d4 Znaleziono: {} x{}!
+@ef93d5a4 Znaleziono: {}!
+@bda5b52f Pusto.
+@e71b69ed Niebieski płomień migocze ciepło. Drużyna w pełni odnowiona.
+@1ff2061c Zapisać podróż?
+@8ef7d9c9 Płomień brzęczy Echem. Ruszyć nim do innej ery?
+@43202680 Otrzymano: {} x{}.
+@ce483430 Otrzymano: {}.
+@91b94274 {} dołącza do drużyny!
+@8943df54 Nie masz dość marek.
+@5a7e9e94 Wszyscy są wypoczęci i pełni sił!
+@b3a43630 Tak
+@61e6be1a Nie
+
+# src/game/menus.rs
+@3a21ea8d PRZYPŁYW ER
+@cbf62675 Pięć Dzwonów. Pięć er. Jeden przypływ.
+@9aad9c31 Nowa gra
+@ab43d664 Kontynuuj
+@353e0d45 Opcje
+@c7b3d356 Wyjdź
+@d09c1b1b Z/Enter: wybór   F2: 4:3 / 16:9   F11: pełny ekran
+@38bbf938 {A}: wybór   {B}: wstecz   Sterowanie w Opcjach
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Ekran
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Muzyka
+@976b38a2 Efekty
+@3d2aca78 Pełny ekran
+@60e47df0 Wł.
+@0dc6b4aa Wył.
+@00d2e9d7 Przyciski pada
+@f6f22637 Sterowanie
+@c2954bc2 Wstecz
+@27d1a714 Klawiatura
+@7f2c2a34 Ruch
+@467cdbfa Strzałki / WASD
+@8d57e66a Bieg
+@a61ee79c Trzymaj Shift
+@cc82be94 Rozmowa / OK
+@53325ef8 Z, Enter lub Space
+@8a841f9e Wstecz / Pomiń
+@b69df0f6 X, Esc lub Backspace
+@00c6075a Menu
+@faaa0968 C lub Tab
+@0f44fb78 Dotyk
+@c32d12d5 Przesuń po padzie
+@91b16aeb Pchnij pad do krawędzi
+@54d5ad8f B lub gest Wstecz
+@1ba8a031 Przycisk w prawym rogu
+@fac98c66 Kwadrat
+@9a8b3048 Pad
+@da917b75 D-pad lub lewa gałka
+@e3c791c6 Przytrzymaj {}, {} lub bumper
+@91bef62a {} lub Start
+@bbea3c38 Sterowanie - {title}
+@ddf49c5b Złe nazwy przycisków? Opcje > Przyciski pada
+@bab788e4 Działa klawiatura i pad.
+@e036382f Przedmioty
+@c8b99ac6 Techniki
+@e5847a33 Ekwipunek
+@2edb7f18 Dziennik
+@4d2d5d68 Zapis
+@fe423d45 {} pada.
+@4d616a92 HP już pełne.
+@7d5cb835 MP już pełne.
+@9fcf6ee0 {} tego nie potrzebuje.
+@431d2aab Nikt tu nie jest zatruty.
+@699564df Nie można tego teraz użyć.
+@b864133e Użyto: {}.
+@a1b6e20c Zapisać można tylko przy latarni zapisu.
+@919906a5 Poz. {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Dalej
+@f87462d6 {} M
+@1fec9c8f Brak technik. Walcz dalej!
+@b7c10361 Broń
+@84b84174 Zbroja
+@07df43f0 Amulet
+@c749a5e6 Siła
+@fcbb60f3 Obrona
+@b960112c Magia
+@7306d169 Odp.M
+@0a6b8020 Szybkość
+@d216efbb Maks. HP
+@8d2225c7 Wrócić do tytułu?
+@15a8e24c Kupiono: {}.
+@7ca686c2 Za mało marek.
+@9a63c460 Sprzedano: {} za {}.
+@cada780b Kup
+@de897825 Sprzedaj
+@34ce44a5 Wyjdź
+@76c4853b {} marek
+@29e04692 Podróż została zapisana.
+@08547d14 Nie udało się zapisać gry!
+@03cac5a0 Zapisać ukończoną grę?
+@735c2d64 Zapisz podróż
+@ff7c8a40 Kontynuuj podróż
+@bd850b2f Slot {}
+@a0a17e72 - pusty -
+@e3fce5b6 PRZYPŁYW CIĘ ZABIERA
+@fd7c5241 Naciśnij {A}, by wrócić do ostatniego zapisu
+@b85e6210 Zatopiony Dzwon
+@1beb3be5 Rozdział 1
+@18eb372c Rozdział 2
+@19eb38bf Rozdział 3
+@16eb3406 Rozdział 4
+@43214967 WYSTĄPILI
+@471d2166 Wren Halloway
+@f40ba3f3 latarnik z Latarni Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 inżynierka, ratowniczka, zakładniczka (na chwilę)
+@3ccd0dbd kapłanka Zakonu Przypływu
+@ceb390e9 ORAZ
+@6e1a9e69 Odile Halloway
+@9df304f5 która nie dała zgasnąć lampie
+@6a23a342 Thessaly Marrow
+@b35ae384 starsza Starego Mere
+@d21d9023 ostatni Pływotwórca Sanktuarium
+@364d29a4 Matka Kuźni Kael
+@7adb6e68 która odlała pierwszy Dzwon
+@ea6926e1 Profesor Ilse Marrow
+@18eb2479 która naprawiła ostatni
+@d00bd375 ludwisarka z Rimehaven, strażniczka Świtu
+@91666dc6 A TAKŻE
+@56bdc6af Utopieni
+@3b485e1b Paszcza
+@a5f709c1 serce góry
+@1fdbbeb0 Kolos Szronu
+@cb6522f1 głód pod czasem
+@83d54d75 Fabuła, grafika, muzyka i kod
+@7f2e48ea stworzone z Claude
+@db61155b Silnik
+@a5eff141 Rust + macroquad
+@196b8611 Dziękujemy za grę.
+@d7ba3549 KONIEC
+@dce19e8c Era Pływów - rok 606
+@bf8c516f Era Żaru - rok 88
+@11a0efd1 Era Mrozu - rok 1650
+@32a41f5d Rusz z Echem
+@0e712989 (jesteś tutaj)
+@26b0c3e5 Zadania poboczne
+@1bd58dec Brak. Rozmawiaj z ludźmi!
+@c56efe78 {} (wykonane)
+
+# src/game/battle.rs
+@1fd1efbd Gdy wskaźnik bohatera się zapełni, wybierz komendę!
+@b0ad77f7 Nurkowanie
+@72c4167e Żądło
+@e8c97040 Tarcza Skorupy
+@f55863c3 Bicz Języka
+@d27e14be Wybuch Cierni
+@a6ca940c Klątwa Solanki
+@e82b40fc Wabiący Blask
+@51116174 Zmiażdżenie
+@3753b764 Jadokęs
+@67bc8da6 Leczenie Koralem
+@9f79f94f Koralowy Cios
+@07e3b813 Mroczny Pływ
+@074f7b7f Pusty Dźwięk
+@e596d455 Utopienie
+@8ba9331d Atak
+@51e3eadb Zgniot Paszczy
+@713dc5cb Odrost
+@a6964abe Rozwarcie
+@35001c2d Fala Przypływu
+@e9f55d56 Ryk Otchłani
+@4dea6e5c Zacisk
+@1114dd66 Szczypce
+@36347c9f Leczenie Kryształem
+@2647c7a7 Deszcz Odłamków
+@94e6b6db Szklany Kęs
+@e59cf402 Bezświatło
+@97c5eb67 Zimna Latarnia
+@441f2636 Żal Latarnika
+@a0704100 Migotliwy Żar
+@28357253 Wycie
+@c7898c27 Popielny Kieł
+@6c3b7a34 Plucie Magmą
+@7b5c6bef Utwardzenie
+@4f7bcffc Obsydianowe Uderzenie
+@1b6bd184 Rzut Ogniem
+@76d2b373 Szczypnięcie
+@a8f72480 Palący Nurek
+@3cd347a2 Klątwa Popiołu
+@749cb68d Rozpalenie
+@2534fcfe Żarowy Oddech
+@0f5bd243 Żużlowy Młot
+@f69f41b5 Erupcja
+@cf07a290 Rozpalenie Komina
+@52d7bda8 Zbieranie Żaru
+@353c53e8 Fala Lawy
+@98eba605 Płynny Splot
+@d1b88e5c Słup Ognia
+@33375bf5 Mroźny Kęs
+@86cb074a Lodowy Blask
+@b9dc5be8 Taran Rogiem
+@aa5ab36f Salwa Zębatek
+@861c502a Cios Tłokiem
+@f9dd05aa Biała Zamieć
+@b1f0a1eb Zamrożenie
+@2975726f Lodowcowy Cios
+@168f2e67 Rzut Lodem
+@b90dc920 Klątwa Mrozu
+@fba87e2a Lawina
+@c1a51162 Upust Pary
+@8678ec25 Przegrzanie
+@f98241fa Działo Mrozu
+@678728cf Miażdżący Tłok
+@ce5b01fa Promień Mrozu
+@30430168 Tłokowy Cios
+@7415cc33 Zanik
+@2f8fdf28 Szpon Cienia
+@e279b156 Postawa Obronna
+@5e704178 Cięcie Echa
+@25ab87b4 Deszcz Gwiazd
+@c95ec81a Pożarcie Chwili
+@53dd3424 Tren
+@dfd7cd97 Chór Dzwonów
+@fbd1e545 Cichy Dźwięk
+@eaef8188 Rozplecenie
+@3735643a Pusta Latarnia
+@0e3c6075 Wymazanie
+@f2b8c218 Sięgnięcie
+@0b647182 Zbieranie Mroku
+@345a51db Przypływ Nicości
+@552b1964 Chwyt
+@ea87109e Przyciąganie
+@bb6fb86f Gorrak szeroko rozwiera paszczę...!
+@7b7d7cd9 Pyraxis wciąga w siebie żar wulkanu...!
+@247f4b5e Kocioł Kolosa wyje...!
+@4f8ef4a5 Przypływ Pustki cofa się jak fala...!
+@5d992b41 Ogłuszenie
+@d3e4a64f Siła+
+@dd2f6010 Pośpiech
+@a53718f2 {} MP
+@14c88e9c Wyleczono
+@7fa5ff5c Pełne
+@bc3e60d1 Trucizna
+@7dddc1e5 Gorrakowi odrasta szpon!
+@9ac114a3 Zamrożony
+@c12c6bda Stracony czas
+@b8da3ab8 Oparzenie
+@af54d17d Rozpleciony
+@f8518708 Błogosławieństwa drużyny się rozplatają!
+@b139a37b Z przypływu wyciąga się mroczna ręka!
+@f885486c Komin magmy znów buzuje!
+@ffd2cf7b Krwawienie
+@c0d3a123 Zimne światło latarni pochłania każde błogosławieństwo!
+@7ce7fed4 Vesper dzwoni latarnią... Chór odpowiada!
+@cf71b0f9 Pudło
+@ccf948d8 Słabość!
+@047eccb7 Odporność
+@b9ca97a2 Zwycięstwo!  {} PD   {} marek
+@844a7ebc Poczekaj, aż wskaźnik CZAS bohatera się zapełni...
+@a968a4a0 Atak: uderz jednego wroga
+@8288b2a3 Technika: umiejętność za MP
+@f6e4a312 Przedmiot: lecz lub pomóż
+@c9d290ce Uciekaj z tej walki
+@a5978cb8 Następny
+@385e46de Uderz ten cel
+@ba1c5c94 Użyj
+@ae1cc414 Brak poznanych technik.
+@9b35c6bc Brak rzeczy.
+@df014c78 Ucieczka!
+@a6d53f1f  HP
+@22befb24 CZAS
+@24254d91 Technika
+@1f648006 Przedmiot
+@600e3021 Ucieczka
+@eb64c2d0 B:dalej
+@18923d26 X:dalej
+@76084774 Wszyscy wrogowie
+@df7dcd9a Cała drużyna
+@33d1948e {} z {}
+@793c83b5 ZWYCIĘSTWO
+@5ae235e7 Poz.
+@204a9d0d Zwycięstwo!  420 PD   380 marek
+@ef8dbc4d Znaleziono: Megatonik!
+@6dd5b625 Wren osiąga Poz. 21!
+@435125df Sela poznaje Łaskę Undyny!
+
+# src/game/party.rs
+@674fe636 {} osiąga poziom {}!
+@d0d3a155 {} uczy się: {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Porozmawiaj z babcią Odile w latarni.
+@f5c93355 Zejdź Drogą na Klifie do Saltmere i znajdź Izzy na święcie.
+@6ac99112 Powiedz burmistrzowi Pellowi, że Izzy jest gotowa wyciągnąć Dzwon.
+@77d3eed4 Idź za Selą do wioski rybackiej Stare Mere.
+@a9623f9d Odwiedź starszą Thessaly w dużym domu w zachodniej części Starego Mere.
+@efa8a887 Przeszukaj Las Wodorostów na wschód od Starego Mere, szukając śladów Izzy.
+@34b57d74 Podążaj wydeptanym szlakiem na wschód do Jaskiń Rafy i uratuj Izzy.
+@a51e5fdd Przejdź przez Jaskinie Rafy do Sanktuarium Dzwonu.
+@ff459fa4 Powstrzymaj Utopionych w wielkiej sali Sanktuarium, zanim użyją Dzwonu.
+@816c84ae Podążaj za głosem Dzwonu.
+@b74c8ebe Rozdział 1: Zatopiony Dzwon
+@7a8d6ed9 Znajdź wioskę na wschodzie, nad którą unosi się dym.
+@63fa2f53 Pomów z Matką Kuźni Kael w Hali Kuźni w Cinderfall.
+@02844698 Wyjdź z Cinderfall północną drogą na Popielne Pustkowia.
+@cee78f0f Zejdź przez Głębiny Kuźni, na wschód od Pustkowi, do Tygla i zdobądź Ogień Serca.
+@cb079a59 Pomów z Kael w Tyglu.
+@3ee4df5b Rozdział 2: Dzwon Żaru
+@6e211e2f Idź za dymem na wschód przez zamarzniętą zatokę.
+@4cb7cc0f Znajdź osobę, która utrzymuje kotły Rimehaven. Zajrzyj do pracowni.
+@c08480df Przejdź Przełęcz Lodowca, na wschód wzdłuż Zamarzniętego Wybrzeża.
+@20d88a92 Przeszukaj Mechaniczną Kryptę za Przełęczą Lodowca w poszukiwaniu Serca Dzwonu.
+@d02bd77d Wejdź na Dzwonnicę w Rimehaven i nie dopuść Kolosa Szronu do Dzwonu.
+@00a5a373 Obserwuj zamarzniętą zatokę.
+@d1ffb97f Rozdział 3: Dzwon Mrozu
+@3fec3683 Przepłyń Morze Pustki i znajdź drogę dalej.
+@cfce3bf4 Odpowiedz na wezwanie z wielkiej sali w sercu Sal Echa.
+@56067ff4 Wespnij się na Iglicę Pustki, na północ od Sal Echa, do Dzwonu Świtu. Znajdź Vesper.
+@f337d5ea Przypływ jest spokojny. Twoja historia dobiegła końca.
+@80c2024e Rozdział 4: Przypływ Pustki
+@0bd0c4c5 Córka Hilde, Sigrun, poszła do Szklanej Groty na południowy wschód od Cinderfall. Znajdź ją.
+@45dcf23a Sigrun jest bezpieczna. Powiedz o tym Hilde w Cinderfall.
+@ecbf8f84 Sigrun jest w domu z matką.
+@94335cd3 Córka kuźniczki
+@727d4990 Zanieś żelazny klucz Starej Gerty do latarni na zamarzniętej zatoce i zobacz, kto pilnuje lampy.
+@560c79cc Stara lampa znów płonie nad zamarzniętą zatoką.
+@e14f41f2 Lampa latarnika
+@c4f86e1c Każde echo z Brzegu Pustki wróciło do domu.
+@8fab1611 Echa na Brzegu Pustki zgubiły kawałki siebie. Ogród Pamięci kryje zagubione chwile. (zwrócono {}/3)
+@72031537 Echa na Brzegu Pustki zgubiły kawałki siebie. Może te chwile dryfują gdzieś w pobliżu. (zwrócono {}/3)
+@96625cfe Zagubione chwile
+@31fd5d61 Na drugim końcu Ogrodu Pamięci porusza się coś starego i głodnego.
+@91096c34 Pamięć Pustki o Paszczy zniknęła.
+@415ef4d5 Echo Paszczy
+
+# src/game/hints.rs
+@96d3996f Mów
+@538b10e9 Otwórz
+@6ae989b7 Odpocznij
+@b1d12b48 Zbadaj
+@f9bd04e7 Shift
+@1ec4e792 Przytrzymaj podczas chodu, by biec
+@be5aff4a Pad
+@267e0f90 Pchnij dalej, by biec
+@f62956df Menu - Dziennik: twój następny cel
+
+# src/game/unlock.rs
+@213e90fa Ponów
+@2c3d6fce Nie teraz
+@9c799975 Odblokuj
+@a3235014 Przywróć zakup
+@c6364c4f Twój zakup wciąż czeka na płatność.
+@921afd3e Sprawdzanie zakupów...
+@fd18b61b Dziękujemy!
+@99db4274 Rozdziały 2, 3 i 4 są odblokowane.
+@782592f1 Przypływ niesie cię dalej...
+@e8798d2e PRZYGODA TRWA DALEJ
+@f32a4d46 Rozdział 1 był darmowy. Jeden zakup odblokowuje resztę historii:
+@b912d1d6 Jednorazowy zakup. Bez reklam, bez subskrypcji.
+@6a231aeb Twoje zapisy zostają.
+@9ec41963 Odblokuj pełną grę  {}
+@41dabba7 Odblokuj pełną grę
+@a089e184 Google Play jest niedostępne. Zainstaluj grę z Google Play, by ją odblokować.
+@f2b752ab Zakup w toku: rozdziały odblokują się, gdy tylko płatność zostanie zakończona.
+@ca358793 Łączenie z Google Play...
+
+# src/engine/input.rs
+@b663d53b Krzyżyk
+@812746a9 Kółko
+@e58886a5 Trójkąt
+@3537541c strzałek (lub WASD)
+@cb59251a pada po lewej
+@c2ee967a D-pada lub lewej gałki
+@cd57e528 Przytrzymaj Shift podczas chodu, by biec.
+@8f94bd53 Pchnij pad dalej, by biec.
+@990e2608 Przytrzymaj {} podczas chodu, by biec.
+@6b12ec1f C (lub Tab)
+@9b7d8c35 przycisk menu (prawy górny róg)
+@e866661b {} (lub Start)
+@f05a5f01 Z (lub Enter)
+
+# src/app.rs
+@a41f39fd Strojenie dzwonów...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Zakup anulowany.
+@5ee009fa Google Play jest teraz niedostępne.
+@2cfbf7aa Sklep nie jest jeszcze gotowy. Spróbuj ponownie za chwilę.
+@9a73db9b Język

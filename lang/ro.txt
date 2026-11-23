@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Unii spun că timpul e un râu.
+@c0d5a4de În Saltmere, oamenii știu mai bine.
+@c5e31bf1 Timpul e o maree. Vine. Pleacă.
+@97cf0006 Și din când în când, trage ceva înapoi din adânc.
+@263a0589 Anul 1206
+@a1e17479 Era Felinarelor
+@ed9ce6aa Odile
+@dbb76984 Wren! Sus, sus! Tot orașul e la port de la răsăritul soarelui.
+@13e9e467 Azi scot clopotul cel vechi din golf. Șase sute de ani a dormit acolo jos.
+@d8399ebe Și dacă mă întrebi pe mine, nu se grăbea deloc să se trezească.
+@f1fd9d5f Wren
+@c88371eb Tu nu vii, bunico?
+@0be7d43f Cineva trebuie să vegheze lampa. Spre seară vine ceața. O simt în genunchi.
+@2934ee73 Ia-ți căngile. Pescărușii de pe Drumul Falezei au fost răi ca perceptorii sezonul ăsta.
+@ab0dd12e Și, Wren...
+@043a4016 Dacă sună clopotul ăla, vii direct acasă. Promite-mi.
+@859ec4c1 ...De ce ar suna un clopot de pe fundul mării?
+@e25e86d5 Superstiție de paznic bătrân. Fă-i pe plac bunicii. Hai, du-te, până nu-l scoate Izzy Marrow fără tine.
+@3dd92165 Izzy s-a întors?
+@537aff29 S-a întors din capitală cu capul plin de rotițe și o mașinărie cât o balenă. Du-te și vezi singur.
+@8567fdca Farul Saltmere
+@36eb58d8 Anul 1206 - Era Felinarelor
+@3a9477a5 Sfat: Mergi cu {MOVE}. {RUN}
+@3a3c76b4 Sfat: Privește spre o persoană, un cufăr sau un panou și apasă {OK} ca să vorbești, să deschizi sau să te uiți. {B} te duce înapoi.
+@844b18f1 Sfat: {MENU} deschide meniul: obiecte, tehnici, echipament și salvare. Jurnalul arată mereu unde să mergi mai departe.
+@0176ee49 Ai grijă de pescăruși. Și vino acasă dacă sună clopotul, m-ai auzit?
+@1cdf2580 Vezi flacăra aia albastră de lângă ușă? E un felinar de salvare. Veche meșteșugărie a Meșterilor Mareei.
+@4b4485ef Atinge-l și mareea te va ține minte. Mama mea jura pe ele. Și te pune pe picioare.
+@63748724 Sfat: Privește spre un felinar de salvare și apasă {A} ca să te odihnești și să-ți înregistrezi călătoria. Salvează des!
+@755d20f2 Jurnalele de bord ale paznicilor, decenii întregi. Unul e lăsat deschis:
+@23e84de0 \"Anul 1180. Lumini ciudate deasupra golfului. Clopotul s-a auzit bătând sub apă. A treia oară în deceniul ăsta.\"
+@5c9cecc4 \"Bătrânii spun că sună când timpul se subțiază.\"
+@f01b780b Scara spre camera lămpii. Bunicii nu-i place să urce nimeni acolo cât îi taie fitilul.
+@26b29c8a Patul tău. Încă e cald. Tentant.
+@7cf8e96b O ladă cu ulei de lampă și fitiluri de rezervă.
+@94ccbe3d Apă de ploaie. Bunica susține că face ceaiul mai bun.
+@a0fdff90 FARUL SALTMERE. Lampa aprinsă, corăbiile întregi. -- Paznicii Halloway, din 1101
+@f6a38631 Drumul Falezei
+@6a9a58ca Monștrii umblă la vedere. Atinge unul și lupta începe chiar acolo unde stai.
+@e2b1aec5 Îi poți ocoli, dar puțină experiență n-a stricat niciodată unui paznic de far.
+@f3cc27f6 Sfat: Rănit? Folosește un Tonic din meniu ({MENU}) sau odihnește-te la un felinar de salvare ori la un han.
+@4113cc22 Saltmere
+@5251b4f2 Festivalul Ridicării
+@1bb5b73b Izzy
+@8ae820ea Du-te și spune-i primarului că suntem gata. Își repetă discursul din zori. Au plecat până și pescărușii.
+@845c8c62 Și fă-ți provizii de la piață, dacă vrei. Nu garantez că chestia asta n-o să explodeze.
+@6cccab35 Wren Halloway! Bunica Odile te-a lăsat în sfârșit să cobori de pe stâncă?
+@1531ed4c Izzy! Deci tu scoți clopotul?
+@65f4fe0a Îl scot, îl catalogez și, dacă primarul clipește, păstrez și o bucățică. Drept de recuperare, Wren. E practic poezie.
+@adbc1350 Doi ani la Colegiul Inginerilor și tot nu m-au lăsat să ating macaralele mari. Așa că mi-am construit una.
+@770c6ead Oh! Uite. Scafandrii noștri au găsit-o înțepenită în coroana clopotului.
+@cf3e8db1 Izzy ridică o busolă de alamă gravată cu valuri. Acul tremură, apoi se rotește încet.
+@75b112ef Nu arată nordul. Nu arată nimic din ce pot măsura eu. Se învârte de fiecare dată când se întoarce mareea.
+@4b66be02 Bunica zice că clopotul sună când „timpul se subțiază”.
+@6fb545f7 Bunica ta mai zice și că pescărușii sunt perceptori. ...De fapt, aici chiar are dreptate.
+@4411c6fa Oricum! Spune-i primarului că suntem gata când e și el. Cea mai bună priveliște e aici, la balustradă.
+@a1be38e2 Primarul Pell
+@d275bba5 Tinere Halloway! E gata domnișoara Marrow? Începem Ridicarea?
+@f3b32ab5 Nu te grăbi, nu te grăbi. Istoria poate să aștepte. Probabil.
+@f087b726 Ah, nepotul paznicului! Începem de îndată ce domnișoara Marrow zice că drăcovenia ei e gata. Te duci s-o întrebi, te rog?
+@3705c85d Dunmore
+@bf12694b Șefa? Izzy e la troliu. Nu atinge nimic care șuieră. Sau ticăie. Sau strălucește.
+@695b61f5 Negustor
+@e3caf00b Tonice pentru festival! Nimic nu vindecă o arsură de soare ca un tonic bun.
+@fdad8130 Fierar
+@c1047da6 Lame, haine, amulete. Cangea unui paznic nu oprește chiar orice de-acolo.
+@68da0e9d Tobin
+@a8e5d9be Wren! E adevărat că clopotul e bântuit? Dacă-l auzi sunând, ajungi pe fundul mării!
+@c173d986 Mira
+@92f496f9 Tobin minte. Dacă auzi clopotul sunând, ajungi la ÎNCEPUTUL mării. E mult mai rău.
+@b1be3784 Marta
+@45970adf Zi frumoasă pentru așa ceva! Deși pescărușii se poartă ciudat. Toți până la unul au zburat spre uscat azi-dimineață.
+@f83326df Bătrânul Fen
+@5becb963 Bunicul meu zicea că Meșterii Mareei au făcut clopotul ca să țină marea în loc.
+@cc2b99f8 Să țină marea în loc! Ha. Nimeni nu ține marea în loc, băiete. Doar înveți unde să stai.
+@d18e660e Strajă
+@b2b85fc8 Festivalul e pe debarcader. Atenție la cabluri. Mașinăria fetei ăleia de la recuperări e întinsă ca o coardă de vioară.
+@3081c4e9 Marinar
+@68b759b3 Clopotul ăla îmi sună în vise toată săptămâna. Bang. Bang. Nevasta zice că acum vorbesc în somn.
+@8e14d220 Pescar
+@751c1730 Șase sute de ani sub apă și nicio scoică pe el. Nefiresc, zic eu. Nici peștii nu mai trag.
+@dd157d6e Orășean
+@1d06fe62 Am așteptat asta toată viața! Mă rog. De marți. Atunci am aflat.
+@fb51e124 Orășeancă
+@d6e302cd Se zice că Meșterii Mareei puteau îndoi mareea însăși. Eu m-aș mulțumi să-mi îndoi chiria.
+@eba1b973 E încuiat. Toată lumea e jos, la docuri.
+@17080147 RECUPERĂRI MARROW -- \"Dacă s-a scufundat, noi îl găsim.\" Ușa e zăvorâtă.
+@7244f573 Fântâna orașului. Cineva a aruncat o monedă de festival, de noroc.
+@717ab9fa Hangiu
+@64f8f46b Bine ai venit la Pescărușul și Ancora! Un pat costă 10 mărci. Te odihnești puțin?
+@11032977 Mai treci pe la noi, dragule.
+@f1286b0c Nostromul Kell
+@bcc9f48d Fata Marrow a montat troliul cu pistoane cu abur. Abur! Pe vremea mea trăgeam cu spatele și ne plângeam ca niște domni.
+@ae98e661 Client
+@e8ffc930 Dacă clopotul e blestemat, stau aici până se termină. Pur și simplu din prudență. Încă un cidru, vă rog.
+@84c68478 ...au. Izzy...?
+@9b6c83b9 Ecoul s-a deschis... și mareea a dat înapoi un băiat.
+@b0be874b Profeția vorbea despre „o lumină din adânc”. Tu ești... mai mult ud.
+@55e72df9 Unde sunt? Unde e portul? Unde e Izzy?
+@e1897cde Sela
+@cba5e3bc Încet. Eu sunt Sela, păzitoarea acestui altar, preoteasă a Ordinului Mareei.
+@dfd5c455 Ai căzut din Ecoul Clopotului, lumina de apă ce se deschide când marele Clopot cântă.
+@b7ede430 Clopotul... A sunat. Izzy a fost trasă înăuntru și am sărit după ea.
+@ddfa81f9 Clopotul Orelor? Meșterii Mareei îl atârnă diseară în Sanctuarul de pe Stânca Fălcilor.
+@6dfe8945 Glasul lui trebuie să țină Mareea Vidului departe. O eră întreagă, se spune.
+@abfb5796 Îl atârnă? Dar clopotul ăla stă pe fundul golfului de șase sute de ani.
+@9309ca75 ...Șase sute de ani. Vorbești despre Clopot ca despre ceva deja pierdut.
+@77b4df06 Atunci nu ești de „undeva”. Ești de „cândva”.
+@7d551a5c Anul 606
+@4d47a075 Era Mareelor
+@d0393aad Izzy avea o busolă. A strălucit chiar înainte să sune clopotul.
+@79539c98 Dacă a căzut prin Ecou cu tine, mareea ar fi putut s-o lase oriunde pe coasta asta.
+@db171a41 Pescarii din Old Mere văd tot ce aduce marea la mal. Vino. Te duc acolo.
+@22540e41 Sfat: Sela știe magia Mareei. Când indicatoarele a doi eroi sunt pline, pot dezlănțui împreună o Tehnică duală.
+@a2063f8e Pădurea de Alge. Nimeni nu intră acolo fără un motiv bun. Să întrebăm întâi în Old Mere.
+@102dd10d Mareea acoperă gura peșterii. Poate există altă intrare prin Pădurea de Alge.
+@061fb7b1 Old Mere
+@8a8b0722 Un sat de pescari
+@98fd6e5d Preoteasă Sela! Slavă mareelor că ai venit!
+@63765cc4 O fată ciudată a fost aruncată pe recif în zori. Pantaloni ciudați, ochi de sticlă pe frunte, striga ceva despre „drept de recuperare”.
+@cc18382a Izzy! Unde e?
+@5affcbfb Au luat-o Înecații. Oameni în robe, cu măști de os. Au târât-o spre est, prin Pădurea de Alge, spre Peșterile Recifului.
+@05389a8c Înecații... Secta fratelui Hask. Venerează Mareea Vidului, foamea de sub timp.
+@18cffa8d Dacă au luat-o, vor ceva ce poartă ea.
+@dc4e62e6 Busola.
+@e51c4024 Bătrâna Thessaly ar putea ști mai multe. A ei e casa mare dinspre vest.
+@2cb49422 Iar piața ne poate echipa. Pădurea de Alge nu e loc pentru haine de festival.
+@ca1998bf Spre est prin Pădurea de Alge, apoi Peșterile Recifului. Înecații și-au făcut cuib acolo de când s-a înroșit luna.
+@dcdcfae3 Sătean
+@419498d5 Meșterii Mareei pleacă diseară spre Stânca Fălcilor să atârne Clopotul. Toată familia mea se uită de pe faleză.
+@41385add Țesătoare
+@796aae8c Vremuri ciudate. Mareea a venit de două ori azi-dimineață. De două ori! Și se pare că te-a adus pe TINE.
+@ba477146 Pip
+@a1161e82 Ești din cer? Mama zice că doar oamenii din cer au încălțări ca alea.
+@2e275c03 Acolitul Nev
+@43b19184 Soră Sela! Ai adus un oaspete. Și e... leoarcă. Atins de Ecou?
+@e44accb9 Ai grijă în Pădurea de Alge. Luminițele de acolo îi ademenesc pe călători de pe cărare.
+@eb32d35f Bătrânul Corrin
+@3d4ad169 Gorrak? Bah. O poveste ca să țină copiii departe de Stânca Fălcilor. O fiară cât un deal, trăind sub mare? Prostii.
+@49c2e7d1 Negustor
+@9357e1a2 Turte de alge, unguente, apă de lună. Proaspete din bălțile mareei!
+@77fb91f8 Fierar de corali
+@7ccfc2cf Lame de coral crescute în apele calde și mici. Mai ușoare ca fierul, de două ori mai rele.
+@895c62a2 O ușă din trestie împletită. Înăuntru, cineva îi cântă unui bebeluș.
+@d0d1b656 O fântână de piatră sculptată cu valuri. Peste secole, va fi tot aici. Ai scos apă din ea.
+@c90cd49f Suluri cu hărți ale mareelor, hărți ale stelelor și ceva intitulat \"Clopote: Cinci Ere, Cinci Glasuri.\"
+@e957afda Thessaly
+@9c85898a Așa deci. Un băiat de mâine, în casa mea, picurând pe podeaua mea. Stai jos, stai jos.
+@ffb747de Sunt Thessaly Marrow, bătrâna satului Old Mere. Sela mi-a spus ce ești. O cred. Am văzut maree și mai ciudate.
+@55b244e9 ...Marrow? Prietena mea se numește Izzy Marrow.
+@d5bcd617 Ia te uită! Atunci să fie isteață și încăpățânată, că altfel nu-i Marrow de-al meu.
+@ed8dbae7 Ascultă bine. Sub toate se află Mareea Vidului, o foame care înghite clipele dintre clipe.
+@a34cdcc7 Meșterii Mareei au făurit Clopotul Orelor ca s-o alunge cu cântec. Fiecare bătaie împinge Vidul în jos pentru o generație.
+@b034dfc9 Înecații ar vrea mai degrabă s-o hrănească. Și slujesc o fiară numită Gorrak, Fălcile, care doarme sub Stânca Fălcilor.
+@40ccff33 Dacă au busola prietenei tale, mă tem că e o cheie a Meșterilor Mareei. Cheile deschid lucruri. Unele ar trebui să rămână închise.
+@7c4398b2 Ia astea. Și odihnește-te aici oricând ai nevoie. Rudele rudelor nu plătesc.
+@427f6e8f Te odihnești puțin?
+@1b273cf8 Atunci du-te repede. Mareele nu așteaptă pe nimeni.
+@4758e7ec Pădurea de Alge
+@20a7e65a O cheie franceză de alamă zace pe jumătate îngropată în mușchi. Pe mâner e gravat: I.M.
+@93e90382 E a lui Izzy. Nu și-ar lăsa niciodată sculele. Nu de bunăvoie.
+@d9cc7719 Cărarea călcată continuă spre est. Multe picioare, toate grăbite. Suntem aproape.
+@8edcb665 Peșterile Recifului
+@678e3a4a Mmf! Mmmf mmf! (Traducere: scoateți-mă de AICI!)
+@4bf35238 Hask
+@ea86cc7f ...și când s-a deschis Ecoul, Cel Gol ne-a trimis un dar. O cheie din viitorul înecat.
+@37c1b963 E o BUSOLĂ. Și e a MEA. Drept de recuperare!
+@e5f97c35 Drepturile tale s-au înecat odată cu secolul tău, copilă.
+@b90f3dee Izzy!
+@03b5961d Wren?! Ai căzut și tu? ...Și cine e doamna care strălucește?
+@af59fe10 Frate Hask. Ordinul te-a alungat pentru că ai dat un om drept hrană bazinului altarului.
+@2aefce51 Am hrănit Mareea, preoteasă. Cum totul va fi hrănit, până la urmă.
+@7d224a17 Diseară Meșterii Mareei își atârnă prețiosul Clopot. Cred că glasul lui va ține Mareea Vidului departe pentru totdeauna.
+@7c5432d4 Proștii. Un zid doar învață foamea să aibă răbdare.
+@99145dce Gorrak se mișcă sub Stânca Fălcilor, iar cheița asta îl va trezi de tot. Dar mai întâi...
+@df532ccc Ați bătut atâta drum ca să vă înecați.
+@e120e573 Hhh... Puternici. Mai puternici decât merită Ordinul...
+@1fab3209 Nu contează. Cheia e a mea. Iar Fălcile sunt FLĂMÂNDE!
+@06b9d671 Hask și acoliții lui se aruncă în apa neagră și dispar.
+@a68761df Undeva spre est, piatra scrâșnește pe piatră. S-a deschis un pasaj.
+@ac58a81c Wren! Chiar ai venit după mine. Printr-o gaură în TIMP.
+@855593b8 Bunica m-a pus să promit că vin acasă dacă sună clopotul. Nu prea puteam veni acasă fără tine.
+@4b89ecdc Ce drăguț. Prostesc, dar drăguț.
+@8fbe3bdf Mi-a luat busola. Chestia aia e singurul motiv pentru care am ajuns aici. E biletul nostru spre casă. Îmi pun troliul la bătaie.
+@57d445f5 Hask fuge spre Stânca Fălcilor, la Sanctuarul Clopotului. Peșterile astea duc până acolo, pe sub mare.
+@e29d2341 Stai. Dacă Gorrak sparge clopotul înainte să fie atârnat...
+@aa55574e ...atunci se scufundă. Și stă pe fundul golfului șase sute de ani, până îl scoate o ingineră foarte talentată.
+@0777ead4 Oh. Oh, asta nu e bine.
+@26256c20 Atunci îl oprim. Sunt Sela, din Ordinul Mareei.
+@af495237 Izzy Marrow. Ingineră, recuperatoare, de curând ostatică. Încântată.
+@aa1a888b Sfat: Salt cu Cange, Maree-Far și Jet de Abur sunt Tehnici duale. Învață tehnicile simple potrivite și apar în meniul Tehnici.
+@ccd1f89f Sanctuarul Clopotului
+@08e51bbd Stânca Fălcilor
+@072dafff Maestrul Orin
+@697f9faf Lăsați-mă să vă îngrijesc încă o dată. E tot ce mai pot face mâinile astea bătrâne.
+@fa78ae4d HP și MP ale echipei au fost refăcute.
+@cc81ffdb Călători... aveți grijă. Înecații au urcat prin tunelurile de sub mare.
+@efb22b37 Clopotul e atârnat, dar încă nu e sfințit. Nebinecuvântat, glasul lui e gol. Poate fi... folosit.
+@3f63aa94 Frații mei au fugit când apa a început să fiarbă. Sunt Orin, ultimul Meșter al Mareei din Sanctuar.
+@bdda4cb9 TU ai FĂCUT clopotul? Turnarea, aliajul, camerele de rezonanță... Am atâtea întrebări.
+@8e6814f3 Puneți-le după ce scăpăm cu viață. Haideți, să vă îngrijesc rănile.
+@f185d6b2 Ascultă-mă, Cel Gol! Clopotul Orelor atârnă nebinecuvântat. Glasul lui e la fel de gol ca tine!
+@a8c40de0 Hask! Oprește-te!
+@cadbbfff Prea târziu, băiat cu felinar. Ascultă...
+@c2cfb28c RIDICĂ-TE, Fălci ale adâncului! Ridică-te și OSPĂTEAZĂ-TE!
+@c3363817 Da... DA! Ia Clopotul! Ia-- stai-- nu, nu pe MINE--
+@5de59318 L-a... mâncat?
+@21318b0e Gorrak devorează tot. Următorul e Clopotul, dacă nu-l oprim aici!
+@a19912b5 Gorrak se zbate în agonie și se izbește de cadrul clopotului...
+@35ff150f Nu... Clopotul!
+@6c500b0f Se scufundă...
+@727d2840 În golf. Exact unde l-am găsit.
+@bebb95fa Deci n-am schimbat nimic. Doar ne-am uitat cum se întâmplă.
+@b6763a05 Ascultați. Îl auziți? Glasul lui... sună încă, sub apă.
+@816e7c3f Ceva sclipește pe pietrele ude unde stătea Hask.
+@139bfa65 Busola mea! Se învârte ca nebuna!
+@bbae0c0f Ecoul se deschide. Ultimul glas al Clopotului. Vă va duce acasă.
+@9b1349d9 Vino cu noi, Sela. Înecații sunt încă pe-aici, și ai văzut ce--
+@69c2b291 Locul meu e aici, cu Ordinul, cu...
+@b019a960 ...Mă trage și pe mine!
+@658e3d6c Mareea se retrage...
+@e356fd82 Anul 1206?
+@742cbf75 Ne-am întors. Ăla e portul. Aș recunoaște debarcaderul ăla oriunde.
+@f7b8f4ee Atunci unde e restul? Unde e orașul?
+@4151ebc9 Apa s-a ridicat peste tot...
+@5ca277cf Clopotul. N-a sunat niciodată deasupra Saltmere, nici măcar o dată. Șase sute de ani fără el, și mareea pur și simplu... a venit.
+@c6b80243 Farul. Lampa bunicii... e stinsă.
+@d684a8b7 Bunico...
+@7676695e Wren. Clopotul Orelor nu era singurul.
+@a9cc6ab4 Meșterii Mareei au făurit cinci Clopote, pentru cinci ere. Dacă unul a amuțit, celelalte poate încă sună. Undeva. Cândva.
+@c06a7c4a Acul busolei se mișcă. Arată... în jos? Nu...
+@3d068484 Înapoi.
+@a76d1792 Atunci acolo mergem.
+@3dc2f4a5 CAPITOLUL 1
+@361cb82c Clopotul Înecat  -  încheiat
+@eecd6fae Îți poți înregistra călătoria înainte ca mareea să te poarte mai departe.
+@42f3ffe6 Capitolul 2 te așteaptă. Dacă ți-ai înregistrat călătoria, alege Continuă în ecranul de titlu ca să reiei povestea exact de aici.
+@3ac2efec CAPITOLUL 2
+@73d08070 Clopotul de Jar
+@2cad52b7 Busola arată înapoi. Mai departe în trecut decât și-au imaginat vreodată.
+@8e65571d Splendid! Toată lumea la locul ei!
+@ac8b3de0 Cetățeni din Saltmere! Acum șase secole, Clopotul Înecat s-a scufundat chiar în apele acestea.
+@0b49bc94 Astăzi, mulțumită Companiei de Recuperări Marrow, se întoarce acasă!
+@5766a2a7 Gata, gata, troliul e încins! Toată lumea departe de cabluri!
+@77f0220c Uaaaaaau!
+@de4f9c7a Ha! Ia uitați-vă la el! Nicio pată de rugină. Dunmore, blochează frâna și--
+@19e24a11 ...Hm. Busola. Strălucește.
+@7014dea0 A... a sunat? Singur?
+@65ef0ef3 Izzy! Fugi de pe margine!
+@71051e5f Nu pot! Trage de busolă! Mă trage pe MINE!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Au. Au. Am nisip în locuri unde nisipul n-are ce căuta. Nisip negru. De ce e nisipul negru?
+@914f9266 Și cald. Pământul e cald, Izzy.
+@05f82346 Uitați-vă la cer. Aia nu-i nor. E fum.
+@6151ffe1 Busola s-a oprit din învârtit. Arată... spre munte. Și bâzâie. Poate o busolă să bâzâie?
+@1db03a34 Anul 88
+@ff1f3ed0 Era Jarului
+@a522a643 Optzeci și opt. Cele mai vechi suluri ale Ordinului Mareei abia ajung până aici. Atunci au fost făcute primele Clopote.
+@1801d3ca Atunci undeva pe insula asta, cineva face unul.
+@b5a4e8ea Cinci Clopote. Cinci ere. Cinci ziduri împotriva mareei...
+@002c28fc Nu te întrebi niciodată ce țin afară? Sau ce țin înăuntru?
+@a02d4e4c Cine e acolo?
+@4de67434 Vesper
+@6be554f4 Doar cineva care ascultă. Porți un Ecou, micuțule paznic. Îl aud sunând în tine de aici.
+@51ef8d7b Du-te acasă. Orice crezi că poți repara aici, n-a fost niciodată al tău de reparat.
+@41e67f10 ...Bun, deci iar facem străini amenințători. Super. Exact ce ne trebuia.
+@71549840 Felinarul ei n-a scos niciun sunet când a sunat. L-am simțit în dinți.
+@099adbc1 Iese fum dintr-un sat spre est. Hai să găsim oameni care nu dispar.
+@e70f55d9 Emberhold
+@e3d9e1f4 Anul 88 - Era Jarului
+@01fb2015 Sfat: Creaturile de jar nu se sinchisesc de foc, dar urăsc mareea. Magia Mareei a Selei vă va purta aici.
+@a0e74f61 Cinderfall
+@c9d02449 Satul oamenilor forjei
+@65f1119a Ia uitați-vă la hornurile alea. Fiecare casă de aici e o forjă. Cred că m-am îndrăgostit.
+@a3d1696f Toți se uită la sala cea mare din capul străzii.
+@f251f575 Strajă a forjei
+@8714ea2e Drumul spre Pustiul de Cenușă e închis. De când a venit femeia cenușie, câinii de acolo au turbat.
+@66cb1bfb Dacă aveți treabă cu muntele, vorbiți întâi cu Mama Forjei.
+@de1e4049 V-a trimis Mama Forjei? Atunci mergeți, și focul să vă ocrotească. Atenție la câini.
+@9fd480d0 Nimeni nu merge spre nord fără cuvântul Mamei Forjei.
+@731c8808 Brann
+@3e775980 Sunteți de la mare? Mama zice că nimic bun nu vine de la mare. În afară de pește. Și poate de voi.
+@a3d6390a Bătrânul Vatră
+@15dafdcf Optzeci de ierni am păzit focurile satului ăstuia. Niciodată n-am văzut muntele așa de mânios.
+@22ad6cef Mama Forjei vrea să toarne Marele Clopot la Creuzet. Unii zic că muntele nu vrea să-și dea inima.
+@813ddd3f Fierăreasa Dagny
+@32164e6c Ne-am turnat primul clopot primăvara trecută. A crăpat. Mama Forjei zice că ăsta o să cânte o mie de ani.
+@fd75a0ec Fierăreasa Ulla
+@53fe057d Un clopot care să alunge întunericul cu cântec? Eu vreau doar să fie gata, ca să pot dormi. De douăsprezece zile hrănim cuptorul ăla.
+@d558a5a3 Ușa e caldă la atingere. Cineva dinăuntru bate cu ciocanul în ritm.
+@0daea41e Nu e apă: fântâna e plină de jar lent și strălucitor. Focurile satului se aprind de aici.
+@ab73eecf Sora Ullei
+@9f6e137d Unguente pentru arsuri și băuturi pentru căldură. Cumperi sau doar transpiri?
+@8f7ba624 Fierarul Torvi
+@f1adf760 Tăișuri de obsidian, țesătură ignifugă. Chiar modelele Mamei Forjei.
+@3f782193 Paznicul vetrei
+@21c966a6 Te odihnești lângă vatră? Douăzeci de mărci și țin jarul aprins toată noaptea.
+@42e8b461 Cum vrei.
+@20a1b00b Sala Forjei
+@cae07c2a Fierarul Halm
+@9b849208 Tiparul cel mare e jos, la Creuzet, sub munte. Nu putem turna fără Focul-Inimii.
+@c25a9489 O nicovală uriașă, ciupită de o mie de lovituri de ciocan. Încă e caldă.
+@ac9735b0 Kael
+@113dd3a4 Creuzetul e sub munte, dincolo de Pustiul de Cenușă și de Adâncurile Forjei. Aduceți Focul-Inimii.
+@7940db2e Și odihniți-vă aici înainte să plecați. Un braț obosit lovește strâmb cu ciocanul.
+@7672f6b6 Atunci mergeți. Muntele n-o să aștepte.
+@ebdce637 Străini. În sala mea. Purtând... aia e o haină cu șapte buzunare?
+@08628c5f Nouă. Două sunt secrete.
+@aab3156d Ha! Îmi place de ea. Sunt Kael, Mama Forjei din Cinderfall. Vorbiți repede. Sunt ocupată să salvez lumea.
+@8d53181a Clopotul. Turnați un Clopot ca să țineți departe Mareea Vidului.
+@3f317819 ...Puțini știu numele ăsta. Și mai puțini îl rostesc cu voce tare. Cine v-a trimis?
+@24df5069 Nimeni, Mamă a Forjei. Venim din erele pe care Clopotul tău le va ocroti. Unul dintre acele Clopote a căzut deja.
+@75f88634 ...Sunteți de după.
+@59faaeb4 Saltmere. Peste o mie două sute de ani. Un Clopot s-a scufundat, iar marea a înghițit tot.
+@2ec368ec Hm. Și eu care credeam că am o săptămână proastă.
+@6c60395c Ascultați. Un Clopot e bronz, cositor și sare de mare, da. Dar glasul îi vine din Focul-Inimii: flacăra vie din forja adâncă, Creuzetul.
+@378393f9 Acum trei zile a coborât din munte o femeie cenușie. De atunci Creuzetul clocotește, iar câinii Pustiului vânează pe oricine e pe drum.
+@47266f81 Haină cenușie, păr argintiu, ochi triști, felinar care sună fără niciun sunet?
+@8652ceb7 ...Deci ați cunoscut-o pe Vesper.
+@e1315455 A venit în sala mea. M-a rugat, foarte politicos, să nu termin Clopotul. A zis că Vidul e „doar odihnă”. Am dat-o afară. Apoi s-a trezit muntele.
+@d3f8cd74 Oamenii mei nu se pot lupta cu ce e acolo jos. Dacă ați venit de atât de departe ca să salvați un Clopot... salvați-l pe ăsta.
+@35f7f760 Îți aducem Focul-Inimii.
+@b69c5df4 Bine. Drumul de nord vă e deschis. Și poftim, din forja mea.
+@27215bdd Ai primit 3 Tonice+ și o Amuletă de Jar.
+@dae6045b Pustiul de Cenușă
+@1a90ac09 Ăla nu e un câine. E coșmarul unui câine.
+@de2479c3 Jar în loc de ochi... a fost hrănit cu ceva. Ceva gol.
+@54e651a5 Un clinchet slab, fără sunet, plutește în fum. Capul fiarei se întoarce spre el, apoi spre tine.
+@e3264ccd Se... preface în cenușă. De parcă n-ar fi fost niciodată viu.
+@abed9131 L-a modelat din mânia muntelui. Vesper nu doar privește. Se luptă cu noi.
+@7a76a1ba Adâncurile Forjei sunt spre est. Hai să mergem până nu face unul mai mare.
+@be6a5ef2 Adâncurile Forjei
+@3bcd8ee1 Râuri de lavă. Poduri de piatră. Zero balustrade. Foarte autentic.
+@3bc2f17f CAPITOLUL 3
+@91ab0017 Clopotul de Ger
+@94e44783 Ascultați-l cum cântă! O mie de ani, am zis. Și o să-l țin de cuvânt.
+@1efab43b Ați venit oricum. Bineînțeles. Paznicii vin întotdeauna.
+@fb09df1e Îndepărtează-te de tipar, Vesper.
+@3f459f84 Știi ce face un Clopot, Wren Halloway? Ține un val în aer. Pentru totdeauna. Nu-l lasă niciodată să cadă.
+@e4308cbd Fiecare eră pe care o salvezi e o respirație ținută. Am văzut unde se termină respirația. E frig, e lung și e foarte singuratic.
+@ae588644 Atunci de ce să nu-i lași pe oamenii acelor ere să aleagă?
+@990910f7 Pentru că aleg mereu încă o zi. Și încă una. Iar apoi îngheață în întuneric, alegând în continuare.
+@72875ce0 Îmi pare rău. Sincer îmi pare. Dar muntele își va păstra inima.
+@3834e1d9 Iese ceva din lavă! Ceva MARE!
+@e4b18849 Pyraxis, balaurul muntelui. Cântecele vechi spun că doarme sub fiecare forjă din lume.
+@4c161631 Atunci hai să-l adormim la loc!
+@c60804c3 Pyraxis se scufundă înapoi în lavă cu un oftat lung, cutremurat. Acolo unde a căzut, lacul strălucește alb-auriu.
+@54e8c176 Focul-Inimii... balaurul îl ținea.
+@01ca916b Ai adunat Focul-Inimii. Toarce ca o pisică făcută din răsărit.
+@a5ec815d Am simțit din sat cum s-a liniștit muntele. Ați reușit, străini nebuni și minunați!
+@71bf73f0 Acum. Toată lumea la tipar! Focul-Inimii înăuntru! Foalele! FOALELE!
+@9999d542 Clopotul de Jar. Primul din cinci. Îl auziți? Nu sună. RAGE.
+@c6f77565 Wren! Busola! Se învârte întruna, și acum... arată înainte. Mult înainte.
+@dd867072 Dincolo de era voastră? Dincolo de 1206?
+@ac83b82d Mult dincolo. Orice e acolo, cheamă mai tare decât orice altceva.
+@40feeee0 Atunci mergeți. Clopotele vorbesc între ele, zicea bunica. Poate al nostru îl ajută pe al vostru.
+@a66c3a83 Și dacă o mai vedeți pe femeia cenușie...
+@6e306a3b Spuneți-i că oamenii forjei din Cinderfall nu se odihnesc. Facem doar pauze.
+@cf1247da Kael i-a îndesat lui Wren 1500 de mărci în palmă. „Pentru drum. Oriunde ar duce.”
+@341972a8 Glasul Clopotului deschide Ecoul. E drumul nostru mai departe.
+@de8fdcd2 Mulțumesc, Mamă a Forjei.
+@8525f341 Eu VĂ mulțumesc, paznice. Acum plecați, până nu vă pun pe toți la muncă.
+@18e0ba0c Clopotul de Jar  -  încheiat
+
+# src/content/story/ch3.rs
+@bb324d54 F-f-frig! Bun! De la vulcan la ghețar! Nu m-a avertizat nimeni despre ghețar!
+@d480d6b5 Stăm pe mare. E înghețată bocnă, cât vezi cu ochii.
+@f08f9c6e ...Izzy. Uită-te la gheață. Sub picioarele tale.
+@cf0527fb Aia e un acoperiș. Alea sunt acoperișuri. Aia e morișca de vânt a Pescărușului și Ancorei.
+@a4e71ea5 Iar ăla e farul. Farul bunicii. Înghețat în golf.
+@fef560be Anul 1650
+@a4d59e52 Era Gerului
+@ed421645 Saltmere. La patru sute de ani după potop. Marea a venit... și apoi a înghețat.
+@6d056bb4 Asta se întâmplă dacă dăm greș. Nu-i așa? Aici duce linia timpului.
+@3427a5a6 Atunci nu dăm greș.
+@2c8447e6 Se ridică fum dincolo de golf, spre est. Încă mai trăiește cineva aici.
+@6f58add1 Și busola arată tot într-acolo. Și tremură. De parcă i-ar fi frică.
+@0c299abb Golful Înghețat
+@7f8f2a00 Anul 1650 - Era Gerului
+@ddf014fd Sfat: Creaturile de ger se tem de foc. Termita și Bomba Fulger ale lui Izzy vor topi o cale.
+@f172d7ed Farul Saltmere, prins în gheață până la galerie. Marea lampă din vârf e stinsă.
+@6ea3b22b Bunica zicea mereu că lampa e mai veche decât turnul. Mai veche decât orice.
+@336bf314 Sub gheață, o fereastră. În spatele ei, o masă de bucătărie încă pusă pentru cină, acum patru sute de ani.
+@1b19d7ee Rimehaven
+@b41a875b Ultimul oraș al Mării Înghețate
+@5bf15317 Țevi de abur! Cazane! Cineva de aici se pricepe la supape de presiune. S-ar putea să plâng.
+@9da1b9e6 Turnul din mijloc... e un Clopot acolo sus. Îl simt. Sună obosit.
+@b8198c4f Straja porții
+@a95662ba Trecătoarea Ghețarului e închisă din ordinul Profesoarei. Automatele Corului vânează în trecătoare. Fără excepții.
+@dadb705f Straja turnului
+@f630e41c Clopotnița e doar pentru clopotari. Și n-am mai avut un clopotar adevărat de douăzeci de ani.
+@0a2c6c99 Profesoara a garantat pentru voi. Trecătoarea Ghețarului e spre est. Nu vă opriți acolo; frigul intră în voi când vă opriți.
+@1587dc43 Poarta de est e închisă. Vorbiți cu Profesoara Marrow la atelier, dacă aveți treabă afară.
+@a16c4425 Auziți gemetele alea? E Clopotul de Ger. Crăpat pe mijloc. În fiecare iarnă cântă un pic mai încet.
+@d7479eed Pim
+@5703d30a N-am văzut niciodată soarele altfel decât cenușiu. Bunicul zice că era galben. Cred că inventează.
+@d0ee6afe Cărbunarul Ivo
+@a3a0a562 Clopotul ține frigul adânc departe de oraș. Când se oprește... ei bine. Uitați-vă la golf.
+@b7168723 Croitoreasa Rue
+@e0bab1f4 Corul de Chiciură. Mașinării care ies din zăpadă cântând imnuri. Fură cărbune de clopot. Cine trimite mașinării să fure cărbune?
+@816c3593 Bătrâna Gerta
+@b859d438 Bunica mea povestea despre o femeie care putea face Clopotul să cânte ca vara. O clopotăreasă. Vesper o chema.
+@273424ff Într-o iarnă a plecat în zăpadă și nu s-a mai întors. De atunci Clopotul tot moare.
+@744dd082 O ușă grea, tivită cu pâslă împotriva curentului. Înăuntru, o familie cântă ca să se încălzească.
+@b225b457 Furnizor
+@852410e2 Tonice calde, apă de maree, cozonaci. Nu mai avem festivaluri, dar rețeta a supraviețuit.
+@06997622 Armurier
+@1044fb14 Zale cu blană și puști-arc Marrow. Modelele Profesoarei. Scumpe, dar și înghețatul e scump.
+@4936febe Hanul de lângă Cazane: pat lângă țevi, 40 de mărci. Cea mai caldă cameră din oraș.
+@5f877734 Să nu înghețați acolo, auziți?
+@cfab53f4 Un motor bâzâitor din alamă și sticlă de ger. O etichetă spune: NU ATINGEȚI (ASTA ÎNSEAMNĂ ȘI TU, PIM).
+@659c3fb3 Texte de clopotari, copiate de mână. Pe un cotor scrie: „Motoarele Meșterilor Mareei și inimile lor, de I. Marrow, după V.”
+@cca098fc Ilse
+@f5a607cd Inima Clopotului e la locul ei. Sus în Clopotniță! Vreau să-l aud cântând înainte să cred.
+@3119dd6a Bolta Mecanică e dincolo de Trecătoarea Ghețarului. Inima Clopotului stă în vechiul motor din centrul ei.
+@2b1cc5fd Vă odihniți înainte să plecați? Țevile mele sunt calde, iar canapeaua mea mușcă doar puțin.
+@81b54008 Atunci mergeți! Și aveți grijă de Cor.
+@5e3963fc Închideți ușa! Căldura! Prețioasa, prețioasa căldură! ...Cine sunteți voi trei? Sunteți îmbrăcați de primăvară.
+@86f3daf3 Ăă. Salut. Sunt Izzy. El e Wren, ea e Sela. Suntem... călători.
+@e562d90f Profesoara Ilse Marrow. Inginera orașului Rimehaven, păzitoarea cazanelor și motivul pentru care orașul ăsta n-a înghețat bocnă.
+@9d1d2a33 Marrow?! Ca în Recuperări Marrow? Ca în Saltmere?
+@abd0a2b7 Ca în: familia mea a construit jumătate din țevile orașului. Fondatoarea noastră a scos ceva din vechiul golf, cel puțin așa spun poveștile familiei.
+@4e3f6418 ...Aia am fost eu. Asta a fost literalmente săptămâna trecută. Pentru mine.
+@5dbc80ef ...Hm. Explică.
+@29acebbf Izzy explică. Ilse ascultă fără s-o întrerupă, bătând darabana în masă cu degetele de alamă.
+@4d723cc5 Călătorie în timp. Mers prin Ecou. Cinci Clopote. Fie. Am văzut Corul ieșind dintr-un viscol. Cred orice de două ori.
+@cc794aa1 Uite care-i problema mea. Clopotul de Ger e crăpat. Inima Clopotului, miezul care-l ține să cânte, e arsă.
+@a41b2dca Mai e una în vechiul motor al Meșterilor Mareei de sub ghețar. Bolta Mecanică. Nimeni din cei care s-au dus după ea nu s-a întors. Corul o păzește.
+@ab109b76 Atunci o aducem noi.
+@fc553924 Așa, pur și simplu?
+@3e8b4423 Am trecut deja prin foc pentru un Clopot, Profesoară. Putem trece și prin zăpadă.
+@db5f3f20 ...Ha. Profesoara mea vorbea așa. Înainte să renunțe.
+@66d110cf Îi spun străjii de la poartă să vă lase să treceți. Trecătoarea Ghețarului e la est de oraș.
+@57ae99a4 Ai primit 2 Megatonice și un Inel de Ger.
+@568e143e A, și Izzy? Arbaleta ta e ținută laolaltă cu fir de pescuit. Ia asta înainte să leșin.
+@23bc892a Ai primit o Pușcă-arc!
+@2f3a1707 Trecătoarea Ghețarului
+@b1938a13 Bolovanul ăla tocmai s-a ridicat în picioare.
+@be6e7800 Un vechi paznic al trecătorii, cioplit din ghețarul însuși. Cineva l-a întors din nou.
+@c53d64e2 De undeva din gheață se aude un imn lent, cântat de nimeni.
+@c53e49e4 Bolta e chiar în față. Nu vă opriți. Frigul intră în voi când vă opriți.
+@0f53600c Bolta Mecanică
+@e7885702 Un motor al Meșterilor Mareei. Roți dințate cât casele, toate încă învârtindu-se după cine știe cât timp.
+@3615efe4 Și cântă. Ascultați țevile. E același imn pe care l-am auzit în trecătoare.
+@815f91c4 Jurnalul lui Vesper stă deschis unde l-ai lăsat.
+@0bf527d4 Înțepenit într-o roată dințată înghețată: un jurnal de piele. Numele dinăuntru e „Vesper, Clopotăreasa din Rimehaven”.
+@ccd4b1e8 \"Iarna lui 1628. Clopotul a șovăit o noapte. O singură noapte. Frigul a trecut prin ziduri.\"
+@5413fe08 \"Lysa dormea. Îi era mereu frig, fetiței mele. Dimineața era atât de liniștită.\"
+@f6357048 \"Iarna lui 1629. Am învățat să merg prin Ecou. Fiecare eră pe care o vizitez e la fel: construiesc Clopote, își țin respirația, așteaptă.\"
+@00eebe1a \"Nimeni nu întreabă ce se întâmplă când se termină respirația. Eu am văzut. E orașul acesta. E fiica mea.\"
+@1cacda93 \"Mai bine să se retragă mareea blând, peste tot, deodată. Nimeni lăsat în urmă, în frig. Niciodată.\"
+@c65dc571 ...Și-a pierdut copilul din cauza frigului. Și a hotărât că nimeni n-ar mai trebui să se țină cu dinții.
+@06adaf9a Nu greșește că doare. Greșește în privința a ce să facă cu durerea.
+@37e68989 I-l arătăm lui Ilse. Merită să știe ce s-a întâmplat cu profesoara ei.
+@a734a967 În inima motorului, ținută în brațe de alamă, o sferă de lumină se rotește încet: Inima Clopotului.
+@70f59277 Ai luat Inima Clopotului.
+@8efa3414 Și tot motorul s-a oprit. Oh. Oh, ăsta e un zgomot urât.
+@82d78400 Ceva se mișcă deasupra noastră. Ceva uriaș. Se îndreaptă spre oraș.
+@a9469bea Corul știe că o avem. Înapoi la Rimehaven, acum!
+@2ae2497b Ați reușit! Chiar ați... asta e cea adevărată? Dați-o încoace, dați-o ÎNCOACE!
+@577f3df0 Ilse. Înainte de asta. Ar trebui să citești ăsta.
+@c5cf4303 Ilse citește jurnalul lui Vesper. Multă vreme nu spune nimic.
+@d4ecff1d ...Lysa. Nu mi-a spus niciodată. Douăzeci de ani și nu mi-a spus niciodată de ce a plecat.
+@08ea955f M-a învățat tot. Cum să acordez un Clopot. Cum să țin un oraș la căldură. Și apoi a plecat în zăpadă.
+@4c6423bb Ei bine. M-a învățat destul de bine cât să termin treaba fără ea.
+@c9d8e237 Strajă de chiciură
+@55eef019 Profesoară! Ceva se cațără pe Clopotniță! Ceva făcut din gheață și fier!
+@d7999e7f Colosul de Chiciură. Vechiul ei proiect. A jurat că l-a dezmembrat.
+@8e330f0e Eu montez Inima Clopotului. Voi trei, țineți chestia aia departe de Clopotul meu. Turnul vă e deschis!
+@38c2ecc6 CAPITOLUL 4
+@4b707771 Mareea Vidului
+@7db3ab4a Ilse montează Inima Clopotului dedesubt. Noi doar trebuie să ținem platforma asta!
+@eee22d8d Un uriaș înghețat se trage peste parapet: o mașinărie de război din fier și chiciură, cântând imnul Corului prin cazanul ei.
+@08276130 Merge după Clopot!
+@614f46d4 Nu cât timp stăm noi aici!
+@a630e417 Colosul se prăbușește înapoi peste parapet și se sfărâmă pe gheața de jos.
+@096103df Inima Clopotului e la locul ei! Înapoi. A dormit mult timp.
+@7a405b4b Clopotul de Ger sună. Crăpătura de pe coasta lui strălucește și se închide.
+@d961a6ab Ascultați-l... Ca vara. Exact ca în povești.
+@4d00bff7 Ca vara. Da. Eu îl făceam să cânte așa.
+@7e1b6196 Maestră Vesper...
+@cb776ea3 Bună, Ilse. Ai crescut. Mi-ai reparat Clopotul. Știam că o vei face. Ai fost mereu prea încăpățânată ca să lași lucrurile să se termine.
+@a733a160 Ți-am citit jurnalul. Despre Lysa.
+@7a3b0819 Atunci înțelegi.
+@d780f506 Nu. Nu înțeleg. Ai lăsat un oraș întreg să înghețe ca să nu mai înghețe nimeni. Asta nu e milă. E durere cu un plan.
+@46a8382b Vesper. Pentru fiecare Clopot pe care l-am salvat s-au luptat niște oameni. Kael. Ilse. Bunica. Nu poți decide în locul tuturor.
+@9baa0458 Cineva trebuie. Mareea Vidului e răbdătoare, paznice. Pentru fiecare Clopot pe care-l repari, ea așteaptă în spate. Până la urmă, tot ce iubești sfârșește în frig.
+@5888b2ba Voi merge acolo unde începe mareea și o voi lăsa să se retragă. Toată deodată. Blând. Și nimeni nu va mai fi lăsat în urmă, niciodată.
+@5186cbc6 Nu mă urmați. Vă rog.
+@9e15f6e3 Busola... nu arată nicăieri. Arată ÎN aia.
+@6163d06b În Vid. În afara timpului. S-a dus la izvor.
+@236ab05d Atunci duceți-vă după ea. Clopotul de Ger singur nu poate deschide drumul. Clopotele vorbesc între ele. Vă trebuie încă un glas.
+@a1505256 ...Lampa bunicii. Farul din golf. Clopotul Felinarului.
+@04cf9fda Înghețat de patru sute de ani. Dar un Clopot ține minte. Sunați-l pe al meu și vedeți cine răspunde.
+@4982512b Dincolo de golful înghețat, în vârful unui far îngropat în gheață, pâlpâie o lumină. O dată. De două ori. Și rămâne aprinsă.
+@43671fd9 Răspunde.
+@3976b410 Atunci mergeți. Aduceți-o acasă pe profesoara mea, dacă puteți. Și dacă nu puteți... opriți-o.
+@9e0bd52d Clopotul de Ger  -  încheiat
+
+# src/content/story/ch4.rs
+@84b306c7 ...Nu e cer. Nu e mare. Doar... asta.
+@61d80d11 Busola nu se învârte. Nu arată nimic. E doar... nemișcată. Ca un ceas oprit.
+@e67a56d6 Uitați-vă acolo. E un acoperiș din Old Mere. Și o scară de far. Bucăți de peste tot.
+@a2433c28 Clipe pe care Vidul le-a înghițit. Plutesc aici când nu mai rămâne nimic care să le țină.
+@2ffb14e2 Vidul  -  în afara timpului
+@e00cfc3a Mi se pare mie, sau ăia sunt... oameni? Palizi. Merg de parcă și-ar aminti cum se face.
+@218642e2 Ecouri. Ce rămâne din cineva după ce i s-au dus clipele.
+@3e8ac6fb Atunci s-o găsim pe Vesper înainte să nu mai rămână nimic din nimeni.
+@ea52d42f Țărmul Vidului
+@8f04682d În afara timpului
+@683aadec Sfat: Creaturile Vidului sunt făcute din umbră. Lumina le rănește: Lovitura Lămpii a lui Wren, Plasa de Șoc a lui Izzy, tehnicile de Scânteie.
+@3b7d6ba4 Ecou
+@c8caf85e ...era marți? Voiam să spun ceva. Ceva important. Îmi stă pe vârful...
+@df316c50 Aveam o barcă. Albastră. Sau verde. Aș recunoaște-o dacă aș vedea-o. Ai văzut cumva o barcă?
+@85533e42 Ecoul unui negustor
+@7eb88bff Îmi amintesc că vindeam lucruri. O să continui până îmi amintesc de ce.
+@8fff9ed9 Ecoul unui fierar
+@dcde845d Armuri din toate erele. Nimeni de aici nu mai are nevoie de ele.
+@7277bf3f Hai, băiat cu lampă. Ai grijă de pescăruși. ...Nu sunt pescăruși aici, nu-i așa?
+@dacba1e7 Bunico?!
+@a03b63f6 Wren? Tu ești? Ciudat. Tocmai tăiam fitilul și apoi... totul a amuțit.
+@8a83dc3b Lampa s-a stins, Wren. Șase sute de ani fără Clopot, și mareea a luat orașul, iar apoi a luat lumina.
+@4ea80cdd Știu. Am văzut. O să repar totul, bunico.
+@fa81e8c3 Sigur că da. Mi-ai făcut o promisiune, mai ții minte? Dacă sună clopotul, vii direct acasă.
+@efe03592 ...Încerc. Durează un pic.
+@9bb4cb8f Ha! Bunicului tău i-au trebuit unsprezece ani să se întoarcă de la o singură partidă de pescuit. Te descurci bine.
+@471a8835 Ascultă. Lampa n-a fost niciodată doar o lampă. Mi-a spus mama. Cântă, în felul ei. Ca un clopot făcut din lumină.
+@79f8dc1b Când ajungi unde mergi, ascult-o. O s-o țin aprinsă cât timp pot.
+@ea9966fe Wren... se estompează.
+@2cb583cc Du-te acasă, Wren. Adu-i pe toți cu tine.
+@482db53b Ai primit 2 Rouă de Zori. Miros a ceaiul bunicii.
+@2119a1cc Sălile Ecoului
+@0a69395b Drumul în sus e închis. Nu e nicio scară, doar... tăcere.
+@63a2196f Sala cea mare din mijloc. Ceva cheamă de acolo.
+@4153c28b Patru glasuri răsună din tăcere, slabe și îndepărtate.
+@3fe96d6d ...Clopotele vorbesc între ele. Așa zicea bunica.
+@c26d2e76 ...Nebinecuvântat, glasul lui e gol. Binecuvântat, străbate toate erele.
+@019639bb ...Sunați-l pe al meu și vedeți cine răspunde.
+@23f9f44f ...un clopot făcut din lumină.
+@1ac12f2b Fiecare Clopot pe care l-am atins. Toate cheamă, toate deodată.
+@62d33ca3 Wren, busola! Strălucește. Noi trei... bâzâim?
+@6ac34bbe Jar. Maree. Felinar. Ger. Și noi, din trei ere diferite, stând în același loc.
+@d7739c39 Atunci să le răspundem. Împreună.
+@6829ba34 Wren, Izzy și Sela au învățat Tehnica triplă \"Mareea Erelor\"!
+@ebe23c06 Sfat: când indicatoarele tuturor celor trei eroi sunt pline, alege Mareea Erelor din meniul Tehnici.
+@7d8024ca Undeva spre nord, o scară de lumină se desfășoară în întuneric.
+@076c4161 Turnul Vidului
+@a97bf134 M-ați urmat. Chiar și aici.
+@3423f97f Ne-ai rugat să n-o facem. Nu prea ne pricepem să ascultăm.
+@ee11eea8 Uitați-vă la el. Clopotul Zorilor. Niciodată turnat, niciodată sunat. Atârnă aici, la începutul tuturor lucrurilor, așteptând ca toate erele să cânte deodată.
+@1d540ba7 Dacă nu sună niciodată, Mareea Vidului se retrage. Peste tot. Gata cu frigul, gata cu așteptarea, gata cu pierderile.
+@62bdece4 Gata cu orice! Asta nu e pace, Vesper, e doar... nimic!
+@c0ed1661 Nimicul nu doare.
+@47c48315 Nici piatra. Dar n-aș da inima mea pe una.
+@dc401d9c ...Așa zicea Lysa. Că mai bine îi e frig și e aici, decât să-i fie cald și să fie plecată.
+@3ab9e35e Îmi pare rău. Nu mă mai pot întoarce acum. Am mers prea departe.
+@ec588320 Dacă vreți ca Clopotul să sune... luați-l de la mine.
+@1e64c97f Hh... Vă luptați ca niște oameni care au unde să ajungă.
+@fc159e5f Avem. Și tu ai. Ilse așteaptă. Un oraș întreg așteaptă.
+@5295a409 Felinarul lui Vesper crapă. Bătaia lui tăcută se oprește, iar întunericul din jurul platformei începe să se miște.
+@b82b7d01 Nu... felinarul o ținea în loc. Eu o țineam. Mareea, ea...
+@6683bf6f ...ATÂTEA CLIPE...  ATÂTEA CLOPOTE...  TOATE... ALE MELE...
+@649bb109 Mareea Vidului. Nu e deloc o maree. E vie. E flămândă.
+@70c200e7 Nu voia odihnă mai mult decât vrea un foc odihnă. Am hrănit-o. Douăzeci de ani. Îmi pare rău. Îmi pare atât de rău.
+@486954a3 Poftim. Ultima lumină din felinarul meu. Luați-o.
+@9bc2d349 O lumină violet și blândă învăluie echipa. HP și MP complet refăcute.
+@9544d44c Atunci ajută-ne s-o înfometăm. Izzy! Sela! Tot ce avem!
+@abb76330 Toate buzunarele! Chiar și cele secrete!
+@6df37734 Mareea Vidului se sparge de platformă și se retrage, urlând, în întunericul de sub toate.
+@ccc7711f Se retrage. N-o să rămână plecată. Niciodată nu rămâne. Decât dacă...
+@e904cf6b Decât dacă rămâne cineva să sune Clopotul Zorilor. În fiecare dimineață, în fiecare eră. Pentru totdeauna.
+@ea9c7b2a Vesper...
+@f6d46ff5 Am petrecut douăzeci de ani încercând să pun capăt timpului. Lăsați-mă să-mi petrec restul păzindu-l.
+@92b75ad9 Spuneți-i lui Ilse... spuneți-i că sunt mândră de ea. Și că sună ca vara.
+@827e7c98 Acum ascultați. Toți. Ascultați Clopotele.
+@9c5274d9 Sunați-l, voi ăștia! MAI TARE!
+@57d715da Clopotul Orelor... binecuvântat în sfârșit.
+@e6e1d912 Aprinde lampa, Wren.
+@17e9d2e3 Ca vara...
+@34b5b8b7 Și pentru prima oară de dinaintea primei ere, Clopotul Zorilor sună.
+@b0f68da2 Mareea vine.
+@325874e0 Mareea pleacă.
+@6de74dbd Și de data asta îi duce pe toți acasă.
+@fd33fb3c Anul 1206 - ziua festivalului
+@53b00aa0 ...Pescăruși. Pescăruși adevărați, oribili, gălăgioși. N-am fost niciodată atât de fericită să aud pescăruși.
+@4f01ffe8 Orașul e acolo. Tot. Și portul e plin de bărci.
+@b2b05909 Wren? Aici erai! Tot orașul e la port de la răsărit. Unde Dumnezeu ai umblat?
+@0210533e Bunico!
+@a46b3f1e Uf! Ce-i asta? N-ai lipsit decât o dimineață!
+@27a130b0 ...Mi s-a părut mai mult.
+@03d4ccc0 Hm. Arăți mai mare. Mai înalt. Mai trist în jurul ochilor și mai fericit în rest.
+@9833428c Clopotul a sunat, nu-i așa? Acolo, în golf. L-am auzit până aici sus. Și lampa i-a răspuns cântând. N-a mai făcut asta niciodată.
+@53a7493a Am venit direct acasă, bunico. Cum am promis. Doar că... am luat-o pe drumul lung.
+@7518ca99 Ei bine. Ești aici. Promisiunea e ținută.
+@633ed8e3 Wren.
+@087aace8 Pe apă se deschide o lumină albastră și blândă: Ecoul, așteptând.
+@5888233f Clopotele mă cheamă înapoi. Era mea are nevoie de preoteasa ei. Ordinul, Old Mere, Thessaly... toți sunt încă acolo datorită nouă.
+@be2de8d1 Ai putea rămâne! Avem plăcintă! Avem ATÂT de multe plăcinte, Sela.
+@1f9b72c8 Atunci mâncați una pentru mine. În fiecare zi de festival.
+@1974dbc2 Te vom mai vedea vreodată?
+@ebff44e1 Șase sute de ani e mult. Dar mareea ține minte. Și eu la fel.
+@ded2e05f Mulțumesc, amândurora. Că ați căzut din cer în altarul meu. Mai mult uzi.
+@e973c2e2 ...N-a luat nicio plăcintă.
+@918fb8e0 Haide. Primarul probabil încă își repetă discursul.
+@e0397deb O, sigur că da. Duceți-vă amândoi. Eu țin lampa aprinsă.
+@48b6652f Câteva săptămâni mai târziu, în ruinele vechiului Altar al Mareei...
+@16b61ebe ...Wren găsește cuvinte cioplite în piatră, tocite de șase sute de ani:
+@ffe7e5ff \"Mareea ține minte. Și eu la fel.\"
+@e45ceefd - S.
+@331f8524 Hai, băiat cu lampă. Festivalul nu așteaptă.
+
+# src/content/story/side.rs
+@7f1fa3ec Insula oamenilor forjei
+@c8f278a8 Coasta Înghețată
+@72428c6d Tot ce am străbătut în Saltmere... îngropat sub zăpadă.
+@acc8b62c Marea Vidului
+@5b835fb8 Negustor rătăcitor
+@8da5c8aa Rătăcit în Pădurea de Alge? Și eu! De unsprezece ani. Afacerile merg excelent. Nimeni altcineva nu vinde pe-aici.
+@1897600e O gură de peșteră sclipind de sticlă neagră. Ceva dinăuntru țăcăne, ca o mie de ciocănele.
+@14d7467c N-avem de ce să ne băgăm acolo. ...Încă.
+@9b6e3fb5 Hilde
+@ccb8fba4 Deja vorbește să se întoarcă după mai multă sticlă. O s-o leg de nicovală.
+@d5b25df5 Mi-ați adus-o acasă. Chiar mi-ați adus fata acasă.
+@938a950d Sunt fierăreasă, nu poetă. Așa că poftim: tot ce am mai bun și fiecare marcă din pungă.
+@7b87f3fa Ai primit 2 Jaruri de Viață și 1200 de mărci.
+@606db185 Grota de Sticlă e spre sud-est, pe coastă, dincolo de râul de lavă. Vă rog, grăbiți-vă.
+@55d47dd3 Voi sunteți străinii care au vorbit cu Mama Forjei. Vă rog, am nevoie de ajutor, și nimeni de aici nu vrea să meargă.
+@4b773185 Fiica mea, Sigrun, s-a dus la Grota de Sticlă acum două zile să adune obsidian pentru prima ei lamă.
+@83c609e7 Nu s-a mai întors. Fierarii zic că Grota are o Matriarhă. Ceva mare. Ceva care păstrează ce prinde.
+@1d5e03da O căutați?
+@de386cf4 O găsim noi.
+@abadb16b Grota e la sud-est de sat, pe coastă. Focul să vă ocrotească.
+@d8380fd4 ...Înțeleg. Fiecare are focurile lui de îngrijit.
+@e287bd43 Sigrun
+@ec9dc0a3 Matriarha m-a înfășurat în fire de sticlă. Destul de frumos, de fapt. Dacă ignori țipetele. Ale mele.
+@a1cdae29 Am păstrat un ciob din spatele ei. Când o să fiu fierar adevărat, o să fac ceva demn de el.
+@c2099516 Grota de Sticlă
+@458fe712 Fiecare perete e o oglindă. În fiecare oglindă sunt eu. Prea multe Izzy.
+@434bac84 Alo?! E cineva acolo? Nu atingeți firele, sună când le atingi, și apoi vine EA...
+@9ce31305 Prea târziu. În spatele ei!
+@fdc4e753 Picioare de sticlă se desfac din întuneric, unul după altul după altul.
+@2c128550 Voi... voi ați spart-o. Acum e doar sticlă.
+@f9b120a8 Ne-a trimis mama ta. Hai să te ducem acasă.
+@73afd4f5 V-a trimis mama? Oh, am dat de mare belea.
+@b1fa9490 Da. Dar e belea de-aia bună. Genul în care oamenii și-au făcut griji pentru tine.
+@9c93ca62 Sigrun a fugit înainte spre Cinderfall.
+@a0219864 Foalerul Arne
+@dde2f405 Ați omorât câinele de cenușă? Atunci drumul e deschis! În sfârșit pot aduce iar cărbune din Pustiu.
+@8d6a765e De douăsprezece zile pompez foalele astea. Visez în șuierături. Fâșș. Fâșș.
+@257762d1 Edda, poeta cenușii
+@172e5c85 „Muntele visează în foc, marea visează în sare, iar noi visăm în clopote.” ...Prea mult? Încă îl șlefuiesc.
+@6030bddb Micuța Tova
+@a03fab6d S-a întors Sigrun! Zice că v-ați luptat cu un PĂIANJEN DE STICLĂ. Și eu vreau să mă lupt cu un păianjen de sticlă.
+@ae153f44 Sigrun mi-a promis că-mi aduce o piatră strălucitoare din Grotă. A plecat de o veșnicie.
+@4915c079 Străjera Ragna
+@7436224e De aici se vede tot râul de foc. Bunicul zicea că lava curgea albastră pe vremuri. Cred că era beat.
+@78a61a36 E un cufăr jos, lângă vechiul post de pază. Nu l-a deschis nimeni de ani de zile. Nimeni nu e destul de curajos să se apropie atât de lavă.
+@a3345da2 Ușa farului e sigilată cu gheață groasă de o palmă. De undeva de sus se aude o bătaie slabă și rară.
+@7d3e3026 Ușa bunicii. Am deschis-o de o mie de ori. Acum n-o pot deschide.
+@8eca301b Poate cineva din Rimehaven știe o cale de intrare.
+@6fbaf15e Am văzut-o aseară. Vechea lampă din golf, arzând! Pentru prima oară în viața mea.
+@b510be5d Stră-străbunica mea ar fi plâns. Și eu am plâns, puțin.
+@bb05fea5 Cheia se potrivește la ușa farului, dacă o găsești sub gheață. E în golf, la vest de oraș.
+@d63844fa Iar bunica ei era fata unui paznic de far. Din vechiul Saltmere, de dinainte să vină marea.
+@3c155319 Zicea că lampa era un fel de Clopot. Un Clopot făcut din lumină. Și că paznicul n-a părăsit-o niciodată, nici când a venit gheața.
+@e9207db4 ...Familia paznicului. Îți amintești numele?
+@a1302b28 Halloway. Ca în cântecul vechi. De ce te uiți așa, băiete?
+@af1d7593 Ăsta e numele meu.
+@9c9ceb96 ...Atunci asta e a ta. S-a transmis din generație în generație patru sute de ani, așteptând un Halloway.
+@0d80c04c Bătrâna Gerta i-a dat lui Wren o cheie de fier, atât de rece că arde.
+@f44b6ed0 Farul e pe golful înghețat. Du-te și vezi ce mai păzește lampa.
+@c345e11d Scara pe care urca bunica în fiecare noapte. Înghețată bocnă. Tac... tac... Ceva e încă acolo sus.
+@cac5504c ...Tu ești? Se întoarce mareea acasă? Am păzit lampa... am păzit-o cât am putut...
+@c6748f92 Wren. Wren, e o fantomă. E o fantomă care ține un felinar. O să țip, politicos.
+@545852b6 E un paznic. Uită-te la haină. E aceeași manta cerată pe care o poartă bunica.
+@80a2ba79 Nu. Nu... nu sunteți mareea. Sunteți alți hoți ai întunericului. Vreți să-mi stingeți și mie lampa.
+@6c5a5685 Stai! Nu vrem să-ți facem rău!
+@d964ba1e Ultimul Paznic
+@b26e94af NIMENI NU ATINGE LAMPA!
+@75803cac ...Ah. Te lupți ca un Halloway. Încăpățânat. Numai coate.
+@2c5e2ce2 Sunt Wren Halloway. Nepotul lui Odile.
+@6cb9b45a Al lui Odile... Deci a avut totuși un nepot. Bine. Bine.
+@563b101e Sunt atât de obosit, băiete. Patru sute de ani tăind un fitil care nu se aprindea. Îl aprinzi tu? Doar o dată?
+@c4425052 Wren aprinde o flacără. Marea lampă se aprinde, pâlpâie... și se înflăcărează.
+@f9015746 Gata. Ca pe vremuri. Un clopot făcut din lumină.
+@d27e9b45 Ia-mi felinarul. Păzește lampa, paznice. În fiecare eră.
+@5bc596e1 Ultimul Paznic se pierde în lumină. Pe pietrele brumate rămâne doar un felinar.
+@609ee153 Sunt bine. Nu mai e singur. Asta e tot ce-și dorește un paznic.
+@4f55174e Fochistul Mak
+@304893d8 Țevile cântă! Auziți? Clopotul s-a întors, iar tot orașul e destul de cald cât să se plângă că e prea cald.
+@031cb96b Fiecare țeavă din oraș duce la Clopotniță. Când Clopotul slăbește, țevile se răcesc. Simțiți? Rece.
+@730ea1ba Paznicul Oda
+@c5c26f2d Ați văzut golful aseară? Farul cel vechi, arzând! Lumea zice că e un semn.
+@64631972 De patruzeci de ani păzesc golful înghețat. Nimic nu se mișcă acolo în afară de Cor. Și de zăpadă. Și de mine, până la urmă.
+@9bc7d6fa Învățătoarea Lin
+@45badd3c Îi învăț pe copii despre lumea veche. Marea care se mișca. Pescărușii. Vara.
+@3d8d9309 Ei cred că inventez. În unele zile cred și eu.
+@7c4e1559 Nilo
+@5e90b03d Fantoma din far a dispărut! Fratele meu mai mare zice că ați EXORCIZAT-O. Nu știu ce înseamnă, dar sună tare.
+@8620a521 E o fantomă în farul cel vechi. Bate în geam noaptea. Tac. Tac. Fratele meu zice că așteaptă pe cineva.
+@0006d8b0 Pescarul Bram
+@a8d37407 Facem găuri în gheață și pescuim ce mai înoată sub vechiul Saltmere. Mai ales cizme.
+@d3898858 Odată am scos o morișcă de vânt. Un pescăruș. O țin deasupra ușii, de noroc.
+@f5f20d8f Grădina Amintirilor
+@cc5f1fd2 Flori. În Vid. ...Astea sunt clipe. Mici, fericite, pe care Vidul n-a terminat încă să le înghită.
+@ef1eb0e5 Ecourilor de pe țărm le lipseau bucăți din ele. Poate sunt aici.
+@b55bd94a ...era marți? Voiam să spun ceva. Ceva important. Un nume. Îmi stă pe vârful...
+@0802a03a Marți. MARȚI. Așa o chema pe fiica mea! Marți Marsh. Cum am putut uita... mulțumesc. Mulțumesc.
+@0c3af3e6 Albastră! Era albastră, cu o dungă albă, și-i ziceam Nebunia Pescărușului. Acum îmi amintesc. Îmi amintesc marea.
+@da7a4c36 Era un cântec pe care-l cânta mama. Trei note. Aud golul unde era.
+@5ba2cc5a ...La, la, laa. Asta e. Ea e. Oh, acum pot pleca. În sfârșit pot merge acasă.
+@e45067f5 Nu. Nu, nu, nu. Te-am omorât. Acum șase sute de ani. Luna trecută. Cândva!
+@53b9386d Un ecou. Vidul își amintește foamea mai bine decât orice.
+@94c41b5b Atunci hai s-o facem să uite.
+@2fda6e39 Ecoul lui Gorrak se destramă în lumină plutitoare. În urma lui rămâne ceva greu și vechi.
+@861a0174 Un blazon al Meșterilor Mareei. Primii făuritori de Clopote le purtau. E cald.
+@2845f084 Wren întinde clipa pierdută. Plutește din mâinile lui ca o suflare caldă.
+@48a26f8c Ecoul zâmbește și dispare. Undeva, o clipă se închide încet, ca o ușă.
+
+# src/content/data.rs
+@d7c1ee80 Fizic
+@e3f63371 Maree
+@cb9dde0a Scânteie
+@d2c95de4 Jar
+@534f5a2a Umbră
+@9a8c1bbd Lovitură de Cange
+@96277343 O lovitură cu cârlig care mușcă adânc.
+@3611fb4f Flacăra Felinarului
+@0024b22c Lumina farului arde toți dușmanii.
+@1b3b7248 Vârtej de Curent
+@f84106d5 Un vârtej larg în jurul unui dușman.
+@c8e92071 Suflu Nou
+@2a8c82d8 Reface vigoarea și crește forța.
+@ff2005ba Tir cu Nit
+@78de1264 Un nit care nu ratează niciodată.
+@4ff9d62d Trusă de Petice
+@13a833bd Reparații rapide pentru un aliat.
+@161e3e83 Bombă Fulger
+@14db62b0 Explozie orbitoare, poate ameți.
+@46542a81 Harpon cu Lanț
+@81a3eda9 Străpunge dușmanii aflați în linie.
+@f1c5efbd Oblojire
+@e8caa168 Apa liniștitoare vindecă un aliat.
+@49f80431 Curent de Fund
+@ded9ffd1 Trage un dușman în apa ce strivește.
+@67d0142d Văl de Maree
+@3940dc0f Un văl de apă apără echipa.
+@44f0cba1 Potop
+@c65b2b64 Un val prăbușit lovește toți dușmanii.
+@e7cf8e29 Trezire
+@bd7c6195 Trezește un aliat căzut.
+@d857ec6b Lovitura Lămpii
+@0292ecc0 Lovitură luminată. Umbrele o urăsc.
+@1e20dc61 Spargeval
+@fa4a897d Năpustire prin dușmanii aflați în linie.
+@5ab7f6ed Chemarea Paznicului
+@9a1e1d37 Crește forța întregii echipe.
+@96fd88c4 Raza Farului
+@77e9c65e Mătură dușmanii cu lumină orbitoare.
+@0b8c754f Termită
+@6d3b6eaa Încărcătură albă de căldură. Topește gerul.
+@243d9d0b Supraturare
+@356718e9 Umple instant indicatorul unui aliat.
+@549f12e6 Plasă de Șoc
+@75897010 O plasă trosnitoare ce poate ameți.
+@c235017f Bertha cea Mare
+@db94e42f Un obuz uriaș și foarte ilegal.
+@a9b6dd30 Vâltoare
+@88f34f99 Un curent învolburat în jurul țintei.
+@a7c56cd7 Reînnoire
+@5a67e4b0 Ape blânde vindecă toată echipa.
+@36a75d3e Grația Ondinei
+@25420691 Reface complet un aliat căzut.
+@ef18b8e9 Malstrom
+@0264fdc7 Marea însăși se ridică asupra tuturor.
+@5ed333c9 Salt cu Cange
+@4961211c Izzy harponează, Wren cade de sus.
+@053437f7 Maree-Far
+@a6b7675f Lumina lămpii pe un val strălucitor.
+@442ddd0d Jet de Abur
+@3b031e69 Bombă plus maree: abur opăritor!
+@4fa25780 Lance de Lampă
+@6e6837d5 Arcul lui Izzy pe cangea lui Wren.
+@1afb0c5f Maree Boreală
+@dc2e8095 Un val de lumină ca cerul nordic.
+@4fd96cef Tun Gheizer
+@e56c2f5c Mare sub presiune, trasă din plin.
+@f4acbe4d Mareea Erelor
+@8a97404a Trei ere, o maree. Răspund toate Clopotele.
+@388aba02 Tonic
+@409184be Reface 60 HP.
+@ec2d65f2 Tonic+
+@11bef150 Reface 220 HP.
+@9374d02f Apă de lună
+@6168aef5 Reface 15 MP.
+@f62da50a Sare de trezire
+@f3abf0f0 Readuce la viață un aliat.
+@8d11380d Apă limpede
+@1d63156b Vindecă otrăvirea.
+@ff1726ad Turtă de maree
+@ab6aa5ee Reface 100 HP întregii echipe.
+@3d36f8d6 Megatonic
+@b88a5876 Reface 600 HP.
+@1cf34dfc Apă de maree
+@2f186cb4 Reface 45 MP.
+@715cc8ac Jar de Viață
+@7ff1b40d Readuce un aliat cu HP plin.
+@a412215b Cozonac
+@d4242a1c Reface 450 HP întregii echipe.
+@d09b3a8f Rouă de Zori
+@22575b0a Reface complet HP și MP unui aliat.
+@6b5f3444 Cange
+@cdc742dd Cangea credincioasă a lui Wren.
+@b84ecd81 Cange de fier
+@3803607d Cangea de fier a unui recuperator.
+@19c21321 Suliță de coral
+@950aad79 Ușoară, ascuțită, crescută, nu făurită.
+@8a69a5c6 Lance de cristal marin
+@692f12e1 Lance străveche a Meșterilor Mareei.
+@c87b561b Arbaletă
+@ebb374d3 Arbaleta făcută de Izzy în casă.
+@2b694d32 Pușcă-harpon
+@e9d98c83 Cu arc și foarte zgomotoasă.
+@47e8cd4b Lansator Furtună
+@0b0e3cf0 Trage proiectile încărcate de furtună.
+@de534a67 Toiag de lemn plutit
+@9ff23789 Cioplit din lemn adus de mare.
+@f456e907 Baston de coral
+@0b5c743e Vibrează cu trasul mareei.
+@f81dbb05 Sceptru de perle
+@0c936760 Relicvă a Ordinului Mareei.
+@c32260cf Cange de obsidian
+@88e7bad4 Sticlă vulcanică, tăioasă ca o promisiune.
+@8c2fcae0 Repetitor de jar
+@f5d40aab Acordat la forjă, trei proiectile pe suflare.
+@6e0e2971 Baston de jar
+@f70ef834 Cald la atingere. Mereu.
+@fc08849d Cange de sticlă
+@d54cdc61 Tăiată din cristalul Matriarhei.
+@124cb535 Cange de ger
+@e7a29ecc Oțel din Rimehaven, călit în zăpadă.
+@84c9f92d Pușcă-arc
+@7db55fca Model al familiei Marrow. Bâzâie sinistru.
+@3822f94f Toiag boreal
+@2137d6a4 Ține o fărâmă din aurora boreală.
+@c82bf844 Lancea Zorilor
+@4a5068a9 Făurită din ecourile celor cinci Clopote.
+@9f05ee43 Spărgătoarea
+@2c294112 Capodopera lui Izzy. Aproape sigură.
+@1ecae012 Baston Luceafăr
+@32a992cb Prima lumină după cea mai lungă noapte.
+@c7861fb2 Vestă de pânză
+@c2d57807 Pânză tare, scorojită de sare.
+@64c98551 Haină de piele
+@f693ec26 Piele unsă, caldă și rezistentă.
+@9106d82e Zale de rechin
+@4c4fe6af Solzii aspri abat lamele.
+@8b86570a Robă de Meșter
+@de67fb88 Țesută cu fire de ocrotire.
+@31878dee Platoșă de zgură
+@d38e9d56 Plăci bătute la forjă peste piele.
+@7e5b0b64 Robă de jar
+@12537079 Ignifugă, în mare parte.
+@62df0f51 Zale cu blană
+@47b63a66 Zale căptușite cu blană de urs alb.
+@d6e1ce0d Mantă de ger
+@dc2aea8d Haină de clopotar, cusută cu rune.
+@505e0138 Platoșă-Ecou
+@cdc27e37 Armură amintită din toate erele.
+@988394c3 Pânza Zorilor
+@7f2edd72 Ușoară ca dimineața, tare ca mareea.
+@256c035d Scoica norocoasă
+@12fd74cf Viteză +1. Valurile te plac.
+@a76d0129 Brățara forței
+@636187e9 Forță +4.
+@782a5126 Pandantiv marin
+@1977350e HP max +25, Ap.M +6.
+@74ec4adf Amuletă de Jar
+@78d6b450 Magie +7.
+@c96a3b8a Inelul Forjei
+@e3443c55 Forță +8.
+@fb5040f9 Inel de Ger
+@12bff84b Apărare +7, Ap.M +7.
+@986521b3 Rotiță iute
+@cba00559 Viteză +2. Tic-tac.
+@828e1e74 Blazonul Eroului
+@2998033a Forță +10, Magie +10, HP +80.
+@c1cba94e Piatră-soare
+@7448a118 Forță +6, Magie +6, Viteză +1.
+@239b8865 Felinarul Paznicului
+@601a5cbe Un felinar Halloway. Toate statisticile cresc.
+@768835fb Blazon de Meșter
+@458ca6a0 Semnul primilor făuritori de Clopote.
+@c1dc21d1 Clipă pierdută: un nume
+@41a340d5 O clipă caldă uitată. Șoptește „Marți”.
+@4f0f5898 Clipă pierdută: o barcă
+@cf8dcf45 O bărcuță albastră, legănată într-o amintire.
+@ae27de23 Clipă pierdută: un cântec
+@ea003f04 Un cântec de leagăn, lung de trei note.
+@a946500f Focul-Inimii
+@e555f532 Flacără vie din Creuzet. Toarce.
+@22bb89d4 Inima Clopotului
+@d5dde25b Miezul rezonant al unui motor străvechi.
+@284f0e5d Jurnalul lui Vesper
+@089b1b02 Jurnal de clopotar. Ultimele file sunt înghețate.
+@0498c189 Busola Mareei
+@d797b587 Relicva lui Izzy. Acul arată spre... când?
+@e9fbcc80 Ciob de Clopot
+@1cc5fffe Un fragment din Clopotul Înecat. Bâzâie.
+@9b910a08 Pescăruș-uliu
+@9f278d47 Meduză de maree
+@bf89762e Carapace
+@d0cb87fc Mușchiatul
+@8a255656 Spinoșel
+@f10c881d Acolit Înecat
+@5988bac6 Licăr
+@128d362f Crab de recif
+@648aea02 Țipar spinos
+@4d10c23e Golem de coral
+@101a4502 Fratele Hask
+@1886656f Gorrak
+@e6bc6718 Gheara lui Gorrak
+@769abebc Tăciunel
+@b55a1a85 Câine de cenușă
+@6a649f45 Melc de magmă
+@e769eebc Golem de obsidian
+@b1347716 Drac de forjă
+@81e6836e Aripă-arsă
+@655151f3 Licăr de jar
+@1122fb7f Acolit al Vidului
+@3ed06ac6 Falcă-de-jar
+@12dd9d11 Pyraxis
+@8a99c539 Gură de magmă
+@30104287 Colț-de-ger
+@a75d0fdd Licăr de ger
+@286dec93 Gândac de gheață
+@9eca5baf Santinelă mecanică
+@0bd27fe9 Stafie de zăpadă
+@63f19dde Golem de ghețar
+@c9bd6808 Crab de ger
+@d75da678 Drac de ger
+@281f6365 Acolit al Corului
+@c5ccc669 Bătrânul Strajă-de-Ger
+@9cd1f22f Colosul de Chiciură
+@ec625c4a Braț cu piston
+@a3679d93 Umbră a Vidului
+@04001c21 Cavaler-Ecou
+@9602cdc1 Pisică-de-hău
+@7a029e69 Mănâncă-Timp
+@b3068b23 Stafia Clopotului
+@67013b04 Ecoul Recifului
+@762ef321 Ecoul Forjei
+@f83b057d Ecoul Gheții
+@c1d7ce3d Ecoul Înecaților
+@3234554e Câine-Ecou
+@df903028 Matriarha de Sticlă
+@c177961d Ecoul lui Gorrak
+@a1ae3103 Gheară-Ecou
+@019c4a3f Mâna Vidului
+
+# src/content/world.rs
+@0b644217 Hanul Pescărușul și Ancora
+@727bfa7d Altarul Chemătoarei Mareei
+@cd2fd0dd Coasta Mere
+@bd728145 Casa Bătrânei
+@0cedc2ef Capela Înecaților
+@8f2a51a7 Saltmere?
+@cbc9c998 Țărmul Emberhold
+@aaec0081 Creuzetul
+@858beee2 Atelierul Marrow
+@3623b3ad Clopotnița de Ger
+@7eb4e97f Clopotul Zorilor
+@63c5f5db Farul Saltmere (înghețat)
+
+# src/game/mod.rs
+@75a17ae6 Ai găsit {} mărci!
+@367a47d4 Găsit: {} x{}!
+@ef93d5a4 Găsit: {}!
+@bda5b52f E gol.
+@e71b69ed Flacăra albastră pâlpâie cald. Echipa e complet refăcută.
+@1ff2061c Îți înregistrezi călătoria?
+@8ef7d9c9 Flacăra vibrează cu Ecoul. Pornești spre altă eră?
+@43202680 Primit: {} x{}.
+@ce483430 Primit: {}.
+@91b94274 {} s-a alăturat echipei!
+@8943df54 Nu ai destule mărci.
+@5a7e9e94 Toată lumea e odihnită și refăcută!
+@b3a43630 Da
+@61e6be1a Nu
+
+# src/game/menus.rs
+@3a21ea8d MAREEA ERELOR
+@cbf62675 Cinci Clopote. Cinci Ere. O Maree.
+@9aad9c31 Joc nou
+@ab43d664 Continuă
+@353e0d45 Opțiuni
+@c7b3d356 Ieșire
+@d09c1b1b Z/Enter: alege   F2: 4:3 / 16:9   F11: ecran complet
+@38bbf938 {A}: alege   {B}: înapoi   Controale în Opțiuni
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Ecran
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Muzică
+@976b38a2 Efecte
+@3d2aca78 Ecran complet
+@60e47df0 Pornit
+@0dc6b4aa Oprit
+@00d2e9d7 Butoane
+@f6f22637 Controale
+@c2954bc2 Înapoi
+@27d1a714 Tastatură
+@7f2c2a34 Mișcare
+@467cdbfa Săgeți / WASD
+@8d57e66a Fugă
+@a61ee79c Ține Shift
+@cc82be94 Vorbește / OK
+@53325ef8 Z, Enter sau Space
+@8a841f9e Înapoi / Sari
+@b69df0f6 X, Esc sau Backspace
+@00c6075a Meniu
+@faaa0968 C sau Tab
+@0f44fb78 Atingere
+@c32d12d5 Glisează pe pad
+@91b16aeb Împinge padul la margine
+@54d5ad8f B sau gestul Înapoi
+@1ba8a031 Buton dreapta-sus
+@fac98c66 Pătrat
+@9a8b3048 Gamepad
+@da917b75 D-pad sau stick stâng
+@e3c791c6 Ține {}, {} sau un umăr
+@91bef62a {} sau Start
+@bbea3c38 Controale - {title}
+@ddf49c5b Butoane greșite? Opțiuni > Butoane
+@bab788e4 Merg și tastatura, și gamepadul.
+@e036382f Obiecte
+@c8b99ac6 Tehnici
+@e5847a33 Echipare
+@2edb7f18 Jurnal
+@4d2d5d68 Salvare
+@fe423d45 {} e doborât.
+@4d616a92 HP e deja plin.
+@7d5cb835 MP e deja plin.
+@9fcf6ee0 {} nu are nevoie de asta.
+@431d2aab Nimeni nu e otrăvit aici.
+@699564df Nu se poate folosi acum.
+@b864133e Folosit: {}.
+@a1b6e20c Poți salva doar la un felinar de salvare.
+@919906a5 Nv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Urm.
+@f87462d6 {} M
+@1fec9c8f Nicio tehnică încă. Luptă în continuare!
+@b7c10361 Armă
+@84b84174 Armură
+@07df43f0 Amuletă
+@c749a5e6 Forță
+@fcbb60f3 Apărare
+@b960112c Magie
+@7306d169 Ap.M
+@0a6b8020 Viteză
+@d216efbb HP max
+@8d2225c7 Revii la titlu?
+@15a8e24c Cumpărat: {}.
+@7ca686c2 Mărci insuficiente.
+@9a63c460 Vândut: {} pentru {}.
+@cada780b Cumpără
+@de897825 Vinde
+@34ce44a5 Ieșire
+@76c4853b {} mărci
+@29e04692 Călătoria ta a fost înregistrată.
+@08547d14 Salvarea n-a putut fi scrisă!
+@03cac5a0 Salvezi jocul terminat?
+@735c2d64 Salvează călătoria
+@ff7c8a40 Continuă călătoria
+@bd850b2f Slot {}
+@a0a17e72 - gol -
+@e3fce5b6 MAREEA TE IA
+@fd7c5241 Apasă {A} ca să revii la ultima salvare
+@b85e6210 Clopotul Înecat
+@1beb3be5 Capitolul 1
+@18eb372c Capitolul 2
+@19eb38bf Capitolul 3
+@16eb3406 Capitolul 4
+@43214967 DISTRIBUȚIA
+@471d2166 Wren Halloway
+@f40ba3f3 paznicul Farului Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 ingineră, recuperatoare, ostatică (pe scurt)
+@3ccd0dbd preoteasă a Ordinului Mareei
+@ceb390e9 ALĂTURI DE
+@6e1a9e69 Odile Halloway
+@9df304f5 care a ținut lampa aprinsă
+@6a23a342 Thessaly Marrow
+@b35ae384 bătrâna satului Old Mere
+@d21d9023 ultimul Meșter al Mareei din Sanctuar
+@364d29a4 Mama Forjei, Kael
+@7adb6e68 care a turnat primul Clopot
+@ea6926e1 Profesoara Ilse Marrow
+@18eb2479 care l-a reparat pe ultimul
+@d00bd375 clopotăreasa din Rimehaven, paznica Zorilor
+@91666dc6 ȘI
+@56bdc6af Înecații
+@3b485e1b Fălcile
+@a5f709c1 inima muntelui
+@1fdbbeb0 Colosul de Chiciură
+@cb6522f1 foamea de sub timp
+@83d54d75 Poveste, grafică, muzică și cod
+@7f2e48ea realizat cu Claude
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Mulțumim că ai jucat.
+@d7ba3549 SFÂRȘIT
+@dce19e8c Era Mareelor - anul 606
+@bf8c516f Era Jarului - anul 88
+@11a0efd1 Era Gerului - anul 1650
+@32a41f5d Prin Ecou
+@0e712989 (ești aici)
+@26b0c3e5 Misiuni secundare
+@1bd58dec Niciuna încă. Vorbește cu oamenii!
+@c56efe78 {} (gata)
+
+# src/game/battle.rs
+@1fd1efbd Când indicatorul unui erou se umple, alege o comandă!
+@b0ad77f7 Picaj
+@72c4167e Înțepătură
+@e8c97040 Scut de cochilie
+@f55863c3 Limbă-bici
+@d27e14be Explozie de spini
+@a6ca940c Blestem sărat
+@e82b40fc Lumină-momeală
+@51116174 Strivire
+@3753b764 Venin
+@67bc8da6 Leac de coral
+@9f79f94f Izbire
+@07e3b813 Maree neagră
+@074f7b7f Bătaie goală
+@e596d455 Înec
+@8ba9331d Atac
+@51e3eadb Fălci
+@713dc5cb Regenerare
+@a6964abe Căscat
+@35001c2d Val de maree
+@e9f55d56 Răget abisal
+@4dea6e5c Clește
+@1114dd66 Ciupitură
+@36347c9f Leac de cristal
+@2647c7a7 Cioburi
+@94e6b6db Mușcătură
+@e59cf402 Fără lumină
+@97c5eb67 Felinar rece
+@441f2636 Durerea paznicului
+@a0704100 Arsură pâlpâitoare
+@28357253 Urlet
+@c7898c27 Colț de cenușă
+@6c3b7a34 Scuipat de magmă
+@7b5c6bef Întărire
+@4f7bcffc Izbitură de obsidian
+@1b6bd184 Aruncare de foc
+@76d2b373 Ciupit de clește
+@a8f72480 Picaj arzător
+@3cd347a2 Cenușă
+@749cb68d Reaprindere
+@2534fcfe Suflu de jar
+@0f5bd243 Ciocan de jar
+@f69f41b5 Erupție
+@cf07a290 Reaprinde gura
+@52d7bda8 Adună căldură
+@353c53e8 Val de lavă
+@98eba605 Spirală topită
+@d1b88e5c Jet de foc
+@33375bf5 Mușcătură de ger
+@86cb074a Licăr rece
+@b9dc5be8 Împunsătură
+@aa5ab36f Salvă de rotițe
+@861c502a Lovitură de piston
+@f9dd05aa Viscol orb
+@b1f0a1eb Reînghețare
+@2975726f Izbitură de ghețar
+@168f2e67 Bulgăre
+@b90dc920 Blestem de ger
+@fba87e2a Avalanșă
+@c1a51162 Jet de abur
+@8678ec25 Supraîncălzire
+@f98241fa Tun de ger
+@678728cf Strivire cu piston
+@ce5b01fa Rază înghețată
+@30430168 Pumn cu piston
+@7415cc33 Estompare
+@2f8fdf28 Gheară de umbră
+@e279b156 Gardă
+@5e704178 Tăietură-Ecou
+@25ab87b4 Meteori
+@c95ec81a Devorează clipa
+@53dd3424 Bocet
+@dfd7cd97 Corul Clopotelor
+@fbd1e545 Bătaie tăcută
+@eaef8188 Destrămare
+@3735643a Felinarul Vidului
+@0e3c6075 Ștergere
+@f2b8c218 Întindere
+@0b647182 Adună întuneric
+@345a51db Mareea Nimicului
+@552b1964 Apucare
+@ea87109e Tragere
+@bb6fb86f Gorrak își cască larg fălcile...!
+@7b7d7cd9 Pyraxis trage în sine căldura vulcanului...!
+@247f4b5e Cazanul Colosului țiuie...!
+@4f8ef4a5 Mareea Vidului se retrage ca un val...!
+@5d992b41 Amețit
+@d3e4a64f Forță+
+@dd2f6010 Grabă
+@a53718f2 {} MP
+@14c88e9c Vindecat
+@7fa5ff5c Plin
+@bc3e60d1 Otravă
+@7dddc1e5 Lui Gorrak îi crește la loc o gheară!
+@9ac114a3 Înghețat
+@c12c6bda Timp pierdut
+@b8da3ab8 Arsură
+@af54d17d Destrămat
+@f8518708 Binecuvântările echipei se destramă!
+@b139a37b O mână întunecată se întinde din maree!
+@f885486c O gură de magmă se reaprinde!
+@ffd2cf7b Sângerare
+@c0d3a123 Lumina rece a felinarului înghite fiecare binecuvântare!
+@7ce7fed4 Vesper își sună felinarul... Corul răspunde!
+@cf71b0f9 Ratat
+@ccf948d8 Slab!
+@047eccb7 Rezistă
+@b9ca97a2 Victorie!  {} XP   {} mărci
+@844a7ebc Așteaptă să se umple indicatorul TIMP al unui erou...
+@a968a4a0 Atac: lovește un dușman
+@8288b2a3 Tehnică: o abilitate care costă MP
+@f6e4a312 Obiect: vindecă sau ajută
+@c9d290ce Fugi din această luptă
+@a5978cb8 Eroul următor
+@385e46de Lovește această țintă
+@ba1c5c94 Folosește
+@ae1cc414 Nicio tehnică învățată încă.
+@9b35c6bc Niciun obiect.
+@df014c78 Ai scăpat!
+@a6d53f1f  HP
+@22befb24 TIMP
+@24254d91 Tehnică
+@1f648006 Obiect
+@600e3021 Fugă
+@eb64c2d0 B:urm.
+@18923d26 X:urm.
+@76084774 Toți dușmanii
+@df7dcd9a Toți aliații
+@33d1948e {} din {}
+@793c83b5 VICTORIE
+@5ae235e7 Nv
+@204a9d0d Victorie!  420 XP   380 mărci
+@ef8dbc4d Ai găsit un Megatonic!
+@6dd5b625 Wren a ajuns la Nv 21!
+@435125df Sela a învățat Grația Ondinei!
+
+# src/game/party.rs
+@674fe636 {} a ajuns la nivelul {}!
+@d0d3a155 {} a învățat: {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Vorbește cu bunica Odile în far.
+@f5c93355 Coboară pe Drumul Falezei spre Saltmere și găsește-o pe Izzy la festival.
+@6ac99112 Spune-i primarului Pell că Izzy e gata să scoată Clopotul.
+@77d3eed4 Urmeaz-o pe Sela în satul de pescari Old Mere.
+@a9623f9d Vizitează-o pe bătrâna Thessaly în casa mare din vestul satului Old Mere.
+@efa8a887 Caută în Pădurea de Alge, la est de Old Mere, vreun semn de la Izzy.
+@34b57d74 Urmează cărarea călcată spre est, în Peșterile Recifului, și salveaz-o pe Izzy.
+@a51e5fdd Înaintează prin Peșterile Recifului până la Sanctuarul Clopotului.
+@ff459fa4 Oprește-i pe Înecați în sala mare a Sanctuarului, înainte să folosească Clopotul.
+@816c84ae Urmează glasul Clopotului.
+@b74c8ebe Capitolul 1: Clopotul Înecat
+@7a8d6ed9 Găsește satul dinspre est, de unde se ridică fumul.
+@63fa2f53 Vorbește cu Mama Forjei, Kael, în sala forjei din Cinderfall.
+@02844698 Ia drumul de nord din Cinderfall spre Pustiul de Cenușă.
+@cee78f0f Coboară prin Adâncurile Forjei, la est de Pustiu, până la Creuzet și ia Focul-Inimii.
+@cb079a59 Vorbește cu Kael în Creuzet.
+@3ee4df5b Capitolul 2: Clopotul de Jar
+@6e211e2f Urmează fumul spre est, peste golful înghețat.
+@4cb7cc0f Găsește-l pe cel care ține cazanele din Rimehaven în funcțiune. Încearcă la laborator.
+@c08480df Traversează Trecătoarea Ghețarului, spre est de-a lungul Coastei Înghețate.
+@20d88a92 Caută Inima Clopotului în Bolta Mecanică, dincolo de Trecătoarea Ghețarului.
+@d02bd77d Urcă în Clopotnița din Rimehaven și ține Colosul de Chiciură departe de Clopot.
+@00a5a373 Privește golful înghețat.
+@d1ffb97f Capitolul 3: Clopotul de Ger
+@3fec3683 Traversează Marea Vidului și găsește o cale mai departe.
+@cfce3bf4 Răspunde chemării din sala mare din inima Sălilor Ecoului.
+@56067ff4 Urcă în Turnul Vidului, la nord de Sălile Ecoului, până la Clopotul Zorilor. Găsește-o pe Vesper.
+@f337d5ea Mareea e liniștită. Povestea ta s-a încheiat.
+@80c2024e Capitolul 4: Mareea Vidului
+@0bd0c4c5 Sigrun, fiica lui Hilde, a intrat în Grota de Sticlă, la sud-est de Cinderfall. Găsește-o.
+@45dcf23a Sigrun e în siguranță. Spune-i lui Hilde, în Cinderfall.
+@ecbf8f84 Sigrun e acasă, cu mama ei.
+@94335cd3 Fiica fierăresei
+@727d4990 Du cheia de fier a bătrânei Gerta la farul de pe golful înghețat și vezi ce păzește lampa.
+@560c79cc Vechea lampă arde din nou deasupra golfului înghețat.
+@e14f41f2 Lampa Paznicului
+@c4f86e1c Toate ecourile de pe Țărmul Vidului au plecat acasă.
+@8fab1611 Ecourile de pe Țărmul Vidului și-au pierdut bucăți din ele. Grădina Amintirilor păstrează clipe pierdute. ({}/3 înapoiate)
+@72031537 Ecourile de pe Țărmul Vidului și-au pierdut bucăți din ele. Poate clipele au plutit undeva prin apropiere. ({}/3 înapoiate)
+@96625cfe Clipe pierdute
+@31fd5d61 Ceva vechi și flămând se mișcă la capătul Grădinii Amintirilor.
+@91096c34 Amintirea Vidului despre Fălci a dispărut.
+@415ef4d5 Ecoul Fălcilor
+
+# src/game/hints.rs
+@96d3996f Vorbește
+@538b10e9 Deschide
+@6ae989b7 Odihnă
+@b1d12b48 Cercetează
+@f9bd04e7 Shift
+@1ec4e792 Ține apăsat cât mergi ca să fugi
+@be5aff4a Pad
+@267e0f90 Împinge mai departe ca să fugi
+@f62956df Meniu - Jurnal: următorul obiectiv
+
+# src/game/unlock.rs
+@213e90fa Reîncearcă
+@2c3d6fce Nu acum
+@9c799975 Deblochează
+@a3235014 Restaurează achiziția
+@c6364c4f Achiziția ta încă așteaptă plata.
+@921afd3e Se verifică achizițiile...
+@fd18b61b Mulțumim!
+@99db4274 Capitolele 2, 3 și 4 sunt deblocate.
+@782592f1 Mareea te poartă mai departe...
+@e8798d2e AVENTURA CONTINUĂ
+@f32a4d46 Capitolul 1 a fost gratuit. O singură achiziție deblochează restul poveștii:
+@b912d1d6 Achiziție unică. Fără reclame, fără abonamente.
+@6a231aeb Salvările tale se păstrează.
+@9ec41963 Deblochează jocul complet  {}
+@41dabba7 Deblochează jocul complet
+@a089e184 Google Play nu e disponibil. Instalează jocul din Google Play ca să-l deblochezi.
+@f2b752ab Achiziție în așteptare: capitolele se deblochează imediat ce plata e finalizată.
+@ca358793 Conectare la Google Play...
+
+# src/engine/input.rs
+@b663d53b Cruce
+@812746a9 Cerc
+@e58886a5 Triunghi
+@3537541c săgețile (sau WASD)
+@cb59251a padul din stânga
+@c2ee967a D-pad-ul sau stick-ul stâng
+@cd57e528 Ține Shift apăsat cât mergi ca să fugi.
+@8f94bd53 Împinge padul mai departe ca să fugi.
+@990e2608 Ține {} apăsat cât mergi ca să fugi.
+@6b12ec1f C (sau Tab)
+@9b7d8c35 butonul de meniu (dreapta-sus)
+@e866661b {} (sau Start)
+@f05a5f01 Z (sau Enter)
+
+# src/app.rs
+@a41f39fd Se acordează clopotele...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Achiziție anulată.
+@5ee009fa Google Play nu e disponibil acum.
+@2cfbf7aa Magazinul nu e gata încă. Încearcă din nou peste o clipă.
+@9a73db9b Limbă

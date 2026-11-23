@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Kimileri zamanın bir nehir olduğunu söyler.
+@c0d5a4de Saltmere'de daha iyi bilirler.
+@c5e31bf1 Zaman bir gelgittir. Gelir. Gider.
+@97cf0006 Ve arada bir, derinlerden bir şeyi geri sürükler.
+@263a0589 Yıl 1206
+@a1e17479 Fenerler Çağı
+@ed9ce6aa Odile
+@dbb76984 Wren! Kalk, kalk! Bütün kasaba gün doğumundan beri limanda.
+@13e9e467 Bugün eski çanı koydan çıkaracaklar. Altı yüz yıldır orada uyuyor.
+@d8399ebe Bana sorarsan, uyanmak için hiç acelesi yoktu.
+@f1fd9d5f Wren
+@c88371eb Sen gelmiyor musun, nine?
+@0be7d43f Birinin lambaya bakması lazım. Akşama sis basacak. Dizlerimden kokusunu alıyorum.
+@2934ee73 Kancanı al. Uçurum Yolu'ndaki martılar bu mevsim vergi memurları kadar huysuz.
+@ab0dd12e Bir de Wren...
+@043a4016 O çan çalarsa, doğruca eve gel. Söz ver bana.
+@859ec4c1 ...Denizin dibindeki bir çan neden çalsın ki?
+@e25e86d5 Eski fenerci batıl inancı. Ninenin gönlünü yap. Hadi git, Izzy Marrow onu sensiz çıkarmadan.
+@3dd92165 Izzy döndü mü?
+@537aff29 Başkentten döndü; kafası çark dolu, yanında da balina boyunda bir makine. Git kendin gör.
+@8567fdca Saltmere Feneri
+@36eb58d8 Yıl 1206 - Fenerler Çağı
+@3a9477a5 İpucu: {MOVE} ile yürü. {RUN}
+@3a3c76b4 İpucu: Bir kişiye, sandığa ya da tabelaya dön ve konuşmak, açmak ya da bakmak için {OK} tuşuna bas. {B} geri döner.
+@844b18f1 İpucu: {MENU} menüyü açar: eşyalar, teknikler, teçhizat ve kayıt. Günlük her zaman sıradaki hedefi gösterir.
+@0176ee49 Martılara dikkat. Çan çalarsa da eve gel, duydun mu?
+@1cdf2580 Kapının yanındaki küçük mavi alevi görüyor musun? O bir kayıt feneri. Eski Gelgit Ustası işi.
+@4b4485ef Dokun, gelgit seni hatırlasın. Annem yemin ederdi bunlara. İnsanı da iyileştirir.
+@63748724 İpucu: Bir kayıt fenerine dön ve dinlenip yolculuğunu kaydetmek için {A} tuşuna bas. Sık sık kaydet!
+@755d20f2 Fenercinin seyir defterleri, onlarca yıllık. Biri açık bırakılmış:
+@23e84de0 “Yıl 1180. Koyun üstünde tuhaf ışıklar. Çan'ın suyun altında çaldığı duyuldu. Bu on yılda üçüncü kez.”
+@5c9cecc4 “Yaşlılar, zaman inceldiğinde çaldığını söyler.”
+@f01b780b Lamba odasına çıkan merdiven. Nine, fitili düzeltirken kimsenin yukarı çıkmasını sevmez.
+@26b29c8a Yatağın. Hâlâ sıcak. Çok cazip.
+@7cf8e96b Bir sandık lamba yağı ve yedek fitil.
+@94ccbe3d Yağmur suyu. Nine çayın bununla daha güzel olduğunda ısrarcı.
+@a0fdff90 SALTMERE FENERİ. Lambayı yanık tut, gemileri sağ tut. -- Halloway Fenercileri, 1101'den beri
+@f6a38631 Uçurum Yolu
+@6a9a58ca Canavarlar ortalıkta dolaşır. Birine dokunursan savaş tam durduğun yerde başlar.
+@e2b1aec5 İstersen kaçın, ama biraz tecrübe hiçbir fenerciye zarar vermemiştir.
+@f3cc27f6 İpucu: Yaralı mısın? Menüden ({MENU}) Tonik kullan ya da bir kayıt fenerinde veya handa dinlen.
+@4113cc22 Saltmere
+@5251b4f2 Çıkarma Şenliği
+@1bb5b73b Izzy
+@8ae820ea Git Belediye Başkanı'na hazır olduğumuzu söyle. Şafaktan beri konuşmasını prova ediyor. Martılar bile kaçtı.
+@845c8c62 İstersen pazardan alışveriş de yap. Bunun patlamayacağını garanti edemem.
+@6cccab35 Wren Halloway! Odile nine sonunda kayadan inmene izin verdi mi?
+@1531ed4c Izzy! Demek çanı çıkaran sensin?
+@65f4fe0a Çıkarıyorum, kayda geçiriyorum, Başkan gözünü kırparsa da küçük bir parçasını alıkoyuyorum. Kurtarma hakkı, Wren. Resmen şiir gibi.
+@adbc1350 Mühendislik Okulu'nda iki yıl, yine de büyük vinçlere dokundurmadılar. Ben de kendiminkini yaptım.
+@770c6ead Aa! Şuna bak. Dalgıçlarımız bunu çanın tepesine sıkışmış halde buldu.
+@cf3e8db1 Izzy dalga desenleri kazınmış pirinç bir pusula kaldırıyor. İbresi titriyor, sonra yavaşça dönüyor.
+@75b112ef Kuzeyi göstermiyor. Ölçebildiğim hiçbir yeri göstermiyor. Gelgit her döndüğünde fır dönüyor.
+@4b66be02 Ninem çanın 'zaman inceldiğinde' çaldığını söylüyor.
+@6fb545f7 Ninen martıların vergi memuru olduğunu da söylüyor. ...Aslında orada pek haksız sayılmaz.
+@4411c6fa Neyse! Başkan'a söyle, o ne zaman hazırsa biz de hazırız. En iyi manzara şuradaki korkuluğun önünde.
+@a1be38e2 Başkan Pell
+@d275bba5 Genç Halloway! Bayan Marrow hazır mı? Çıkarma'ya başlayalım mı?
+@f3b32ab5 Acele yok, acele yok. Tarih bekler. Herhalde.
+@f087b726 Ah, fenercinin torunu! Bayan Marrow aletinin hazır olduğunu söyler söylemez başlıyoruz. Gidip bir sorar mısın?
+@3705c85d Dunmore
+@bf12694b Patron mu? Izzy vincin başında. Tıslayan hiçbir şeye dokunma. Tıkırdayana da. Parlayana da.
+@695b61f5 Tüccar
+@e3caf00b Şenlik için tonikler! Güneş yanığına iyi bir tonik gibisi yoktur.
+@fdad8130 Demirci
+@c1047da6 Kılıçlar, ceketler, tılsımlar. Fenerci kancası dışarıdaki her şeyi durdurmaz.
+@68da0e9d Tobin
+@a8e5d9be Wren! Çanın perili olduğu doğru mu? Çaldığını duyarsan denizin dibine gönderiliyormuşsun!
+@c173d986 Mira
+@92f496f9 Tobin yalan söylüyor. Çanın çaldığını duyarsan denizin BAŞLANGICINA gönderiliyorsun. O çok daha kötü.
+@b1be3784 Marta
+@45970adf Tam günü! Gerçi martılar tuhaf davranıyor. Bu sabah hepsi karaya doğru uçtu.
+@f83326df Yaşlı Fen
+@5becb963 Dedem, Gelgit Ustaları'nın o çanı denizi durdurmak için yaptığını söylerdi.
+@cc2b99f8 Denizi durdurmak! Ha. Kimse denizi durduramaz, evlat. Sadece nerede duracağını öğrenirsin.
+@d18e660e Muhafız
+@b2b85fc8 Şenlik iskelede. Kablolara dikkat. O hurdacı kızın makinesi keman teli gibi gergin.
+@3081c4e9 Denizci
+@68b759b3 O çan bütün hafta rüyalarımda çaldı. Dong. Dong. Karım artık uykumda konuştuğumu söylüyor.
+@8e14d220 Balıkçı
+@751c1730 Altı yüz yıl su altında ve üstünde tek bir midye yok. Doğaya aykırı, derim. Balık da vurmuyor zaten.
+@dd157d6e Kasabalı
+@1d06fe62 Bütün hayatım boyunca bunu bekledim! Yani... salıdan beri. Duyduğum gün o.
+@fb51e124 Kasabalı Kadın
+@d6e302cd Gelgit Ustaları gelgiti bile bükebilirmiş. Ben kiramı bükebilsem yeter.
+@eba1b973 Kilitli. Herkes rıhtımda.
+@17080147 MARROW KURTARMA ŞTİ. -- “Battıysa, biz buluruz.” Kapı sürgülü.
+@7244f573 Kasabanın kuyusu. Biri şans için içine bir şenlik parası atmış.
+@717ab9fa Hancı
+@64f8f46b Martı ve Çapa'ya hoş geldin! Bir yatak 10 Mark. Biraz dinlenir misin?
+@11032977 Yine bekleriz, canım.
+@f1286b0c Lostromo Kell
+@bcc9f48d Marrow kızı o vinci buhar pistonlarıyla donatmış. Buhar! Bizim zamanımızda sırtımızla çeker, beyefendi gibi söylenirdik.
+@ae98e661 Müşteri
+@e8ffc930 Çan lanetliyse, iş bitene kadar burada kalıyorum. Sırf tedbir olsun diye. Bir elma şırası daha lütfen.
+@84c68478 ...ah. Izzy...?
+@9b6c83b9 Yankı açıldı... ve gelgit bir oğlan bıraktı.
+@b0be874b Kehanet 'derinlerden gelen bir ışık'tan söz ediyordu. Sen ise... çoğunlukla ıslaksın.
+@55e72df9 Neredeyim? Liman nerede? Izzy nerede?
+@e1897cde Sela
+@cba5e3bc Yavaş ol. Ben Sela, bu tapınağın bekçisi, Gelgit Tarikatı'nın rahibesiyim.
+@dfd5c455 Çan'ın Yankısı'ndan düştün; büyük Çan şarkı söylediğinde açılan su-ışığından.
+@b7ede430 Çan... Çaldı. Izzy içine çekildi, ben de peşinden atladım.
+@ddfa81f9 Saatler Çanı mı? Gelgit Ustaları onu bu gece Yutak Kayası'ndaki Tapınak'a asıyor.
+@6dfe8945 Sesinin Boşluk Gelgiti'ni uzak tutması bekleniyor. Bir çağ boyunca, derler.
+@abfb5796 Asıyorlar mı? Ama o çan altı yüz yıldır koyun dibinde.
+@9309ca75 ...Altı yüz yıl. Çan'dan çoktan kaybolmuş bir şey gibi söz ediyorsun.
+@77b4df06 O halde sen bir 'yer'den gelmedin. Bir 'zaman'dan geldin.
+@7d551a5c Yıl 606
+@4d47a075 Gelgitler Çağı
+@d0393aad Izzy'nin bir pusulası vardı. Çan çalmadan hemen önce parladı.
+@79539c98 Seninle birlikte Yankı'dan düştüyse, gelgit onu bu kıyıda herhangi bir yere bırakmış olabilir.
+@db171a41 Eski Mere balıkçıları kıyıya vuran her şeyi görür. Gel. Seni oraya götüreyim.
+@22540e41 İpucu: Sela Gelgit büyüsü bilir. İki kahramanın göstergesi dolunca birlikte bir İkili Teknik yapabilirler.
+@a2063f8e Kelpwood. Kimse oraya iyi bir sebep olmadan girmez. Önce Eski Mere'de soralım.
+@102dd10d Gelgit mağara ağzını örtüyor. Belki Kelpwood'dan başka bir giriş vardır.
+@061fb7b1 Eski Mere
+@8a8b0722 Bir balıkçı köyü
+@98fd6e5d Rahibe Sela! Gelgitlere şükür, geldin!
+@63765cc4 Şafakta resife tuhaf bir kız vurdu. Garip pantolon, alnında cam gözler, 'kurtarma hakkı' diye bağırıyordu.
+@cc18382a Izzy! Nerede o?
+@5affcbfb Boğulmuşlar aldı onu. Kemik maskeli cüppeliler. Doğuya, Kelpwood'dan Resif Mağaraları'na sürüklediler.
+@05389a8c Boğulmuşlar... Birader Hask'ın tarikatı. Boşluk Gelgiti'ne, zamanın altındaki açlığa taparlar.
+@18cffa8d Onu aldılarsa, taşıdığı bir şeyi istiyorlar demektir.
+@dc4e62e6 Pusula.
+@e51c4024 Yaşlı Thessaly daha fazlasını biliyor olabilir. Batıdaki büyük ev onun.
+@2cb49422 Pazardan da donanım alabiliriz. Kelpwood şenlik kıyafetiyle girilecek yer değil.
+@ca1998bf Doğuya, Kelpwood'dan geçin, sonra Resif Mağaraları. Ay kızardığından beri Boğulmuşlar orada yuvalanıyor.
+@dcdcfae3 Köylü
+@419498d5 Gelgit Ustaları bu gece Çan'ı asmak için Yutak Kayası'na yelken açıyor. Bütün ailem uçurumlardan izlemeye gidiyor.
+@41385add Dokumacı
+@796aae8c Tuhaf zamanlar. Bu sabah gelgit iki kez geldi. İki kez! Belli ki SENİ de getirdi.
+@ba477146 Pip
+@a1161e82 Gökten mi geldin? Annem öyle ayakkabıları sadece gök insanları giyer diyor.
+@2e275c03 Çömez Nev
+@43b19184 Sela Abla! Bir misafir getirmişsin. Hem de... sırılsıklam. Yankı'ya mı değmiş?
+@e44accb9 Kelpwood'da dikkatli ol. Oradaki ışıkcıklar küçük ışıklarıyla yolcuları yoldan çıkarır.
+@eb32d35f Yaşlı Corrin
+@3d4ad169 Gorrak mı? Hah. Çocukları Yutak Kayası'ndan uzak tutmak için masal. Denizin altında yaşayan tepe kadar bir canavar? Saçma.
+@49c2e7d1 Satıcı
+@9357e1a2 Yosun kekleri, merhemler, ay suyu. Gelgit havuzlarından taze!
+@77fb91f8 Mercan Demircisi
+@7ccfc2cf Ilık sığlıklarda yetiştirilmiş mercan kılıçlar. Demirden hafif, iki kat acımasız.
+@895c62a2 Örme sazdan bir kapı. İçeride biri bebeğe ninni söylüyor.
+@d0d1b656 Dalgalar oyulmuş taş bir kuyu. Yüzyıllar sonra hâlâ burada olacak. Ondan su çektin.
+@c90cd49f Gelgit haritaları, yıldız haritaları ve üstünde “Çanlar: Beş Çağ, Beş Ses” yazan bir tomar.
+@e957afda Thessaly
+@9c85898a Demek öyle. Yarından gelen bir oğlan, evimde dikiliyor, yerime damlıyor. Otur, otur.
+@ffb747de Ben Thessaly Marrow, Eski Mere'nin yaşlısı. Sela bana ne olduğunu anlattı. İnanıyorum. Daha tuhaf gelgitler gördüm.
+@55b244e9 ...Marrow mu? Arkadaşımın adı Izzy Marrow.
+@d5bcd617 Öyle mi! O zaman zeki ve inatçı olsa iyi olur, yoksa benden bir Marrow sayılmaz.
+@ed8dbae7 İyi dinle. Her şeyin altında Boşluk Gelgiti yatar; anlar arasındaki anları yiyen bir açlık.
+@a34cdcc7 Gelgit Ustaları onu geri püskürtmek için Saatler Çanı'nı döktü. Her çalış Boşluk'u bir kuşak boyunca bastırır.
+@b034dfc9 Boğulmuşlar ise onu beslemeyi yeğler. Yutak Kayası'nın altında uyuyan Gorrak adlı bir canavara, Yutak'a hizmet ederler.
+@40ccff33 Arkadaşının pusulası onlardaysa, korkarım bir Gelgit Ustası anahtarıdır. Anahtarlar bir şeyleri açar. Bazıları kapalı kalmalı.
+@7c4398b2 Şunları al. Ne zaman istersen burada dinlen. Akrabanın akrabasından para alınmaz.
+@427f6e8f Biraz dinlenir misin?
+@1b273cf8 O halde çabuk git. Gelgit kimseyi beklemez.
+@4758e7ec Kelpwood
+@20a7e65a Yosunun içine yarı gömülmüş pirinç bir İngiliz anahtarı. Sapına kazınmış: I.M.
+@93e90382 Izzy'nin. Aletlerini asla geride bırakmaz. İsteyerek bırakmaz.
+@d9cc7719 Çiğnenmiş yol doğuya devam ediyor. Bir sürü ayak, hepsi aceleyle. Yakınız.
+@8edcb665 Resif Mağaraları
+@678e3a4a Mmf! Mmmf mmf! (Çevirisi: beni buradan ÇIKARIN!)
+@4bf35238 Hask
+@ea86cc7f ...ve Yankı açılınca Boş Olan bize bir armağan yolladı. Boğulmuş gelecekten bir anahtar.
+@37c1b963 Bu bir PUSULA. Ve BENİM. Kurtarma hakkı!
+@e5f97c35 Hakların yüzyılınla birlikte boğuldu, çocuk.
+@b90f3dee Izzy!
+@03b5961d Wren?! Sen de mi düştün? ...Peki bu parlayan hanım kim?
+@af59fe10 Birader Hask. Tarikat, tapınak havuzuna bir adamı yem ettiğin için seni kovdu.
+@2aefce51 Ben Gelgit'i besledim, rahibe. Sonunda her şeyin besleneceği gibi.
+@7d224a17 Bu gece Gelgit Ustaları kıymetli Çanlarını asıyor. Sesinin Boşluk Gelgiti'ni sonsuza dek tutacağını sanıyorlar.
+@7c5432d4 Aptallar. Duvar, açlığa yalnızca sabrı öğretir.
+@99145dce Gorrak Yutak Kayası'nın altında kıpırdanıyor, bu küçük anahtar onu tamamen uyandıracak. Ama önce...
+@df532ccc Boğulmak için ne kadar uzun bir yol yürüdünüz.
+@e120e573 Hhh... Güçlüsünüz. Tarikat'ın hak ettiğinden güçlü...
+@1fab3209 Önemi yok. Anahtar benim. Ve Yutak AÇ!
+@06b9d671 Hask ve çömezleri kara suya dalıp gözden kayboluyor.
+@a68761df Doğuda bir yerde taş taşa sürtünüyor. Bir geçit açıldı.
+@ac58a81c Wren! Gerçekten peşimden geldin. ZAMANDAKİ bir delikten.
+@855593b8 Ninem çan çalarsa eve döneceğime söz verdirdi. Sensiz eve dönemezdim ya.
+@4b89ecdc Çok tatlı. Aptalca, ama tatlı.
+@8fbe3bdf Pusulamı aldı. Buraya çekilmemizin tek sebebi o. Eve dönüş biletimiz. Vincime bahse girerim.
+@57d445f5 Hask Yutak Kayası'na, Çan Tapınağı'na kaçıyor. Bu mağaralar denizin altından oraya uzanıyor.
+@e29d2341 Dur. Gorrak çanı asılmadan kırarsa...
+@aa55574e ...batar. Ve çok yetenekli bir mühendis onu çıkarana kadar altı yüz yıl koyun dibinde yatar.
+@0777ead4 Ah. Ah, bu hiç iyi değil.
+@26256c20 O halde onu durdururuz. Ben Sela, Gelgit Tarikatı'ndan.
+@af495237 Izzy Marrow. Mühendis, kurtarıcı, yakın zamanda rehine. Memnun oldum.
+@aa1a888b İpucu: Kanca Dalışı, Fener Gelgiti ve Buhar Patlaması İkili Tekniklerdir. Doğru tekli teknikleri öğrenince Teknik menüsünde belirirler.
+@ccd1f89f Çan Tapınağı
+@08e51bbd Yutak Kayası
+@072dafff Usta Orin
+@697f9faf Bir kez daha yaralarınızı sarayım. Bu yaşlı ellerin yapabildiği tek şey bu.
+@fa78ae4d Ekibin HP ve MP'si yenilendi.
+@cc81ffdb Yolcular... dikkat. Boğulmuşlar deniz tünellerinden çıktı.
+@efb22b37 Çan asılı, ama henüz kutsanmadı. Kutsanmamış Çan'ın sesi boştur. Kullanılabilir...
+@3f63aa94 Kardeşlerim su kaynamaya başlayınca kaçtı. Ben Orin, Tapınak'ın son Gelgit Ustası.
+@bdda4cb9 Çanı SEN mi yaptın? Döküm, alaşım, rezonans odaları... O kadar çok sorum var ki.
+@8e6814f3 Hayatta kalınca sorarsın. Gel, yaralarını sarayım.
+@f185d6b2 Duy beni, Boş Olan! Saatler Çanı kutsanmadan asılı. Sesi senin kadar boş!
+@a8c40de0 Hask! Dur!
+@cadbbfff Çok geç, fener çocuğu. Dinle...
+@c2cfb28c YÜKSEL, derinlerin Yutağı! Yüksel ve ZİYAFET ÇEK!
+@c3363817 Evet... EVET! Al Çan'ı! Al şu-- dur-- hayır, BENİ değil--
+@5de59318 Az önce... onu yedi mi?
+@21318b0e Gorrak her şeyi yutar. Burada durdurmazsak sıradaki Çan!
+@a19912b5 Gorrak can çekişerek çırpınıyor ve çan çerçevesine çarpıyor...
+@35ff150f Hayır... Çan!
+@6c500b0f Batıyor...
+@727d2840 Koya. Tam bulduğumuz yere.
+@bebb95fa Demek hiçbir şeyi değiştirmedik. Sadece olmasını izledik.
+@b6763a05 Dinleyin. Duyuyor musunuz? Sesi... hâlâ çalıyor, suyun altında.
+@816e7c3f Hask'ın durduğu ıslak taşlarda bir şey parlıyor.
+@139bfa65 Pusulam! Deli gibi dönüyor!
+@bbae0c0f Yankı açılıyor. Çan'ın son sesi. Sizi eve taşıyacak.
+@9b1349d9 Bizimle gel, Sela. Boğulmuşlar hâlâ dışarıda, ve sen de gördün ne--
+@69c2b291 Benim yerim burası, Tarikat'la, ...
+@b019a960 ...Beni de çekiyor!
+@658e3d6c Gelgit çekiliyor...
+@e356fd82 Yıl 1206?
+@742cbf75 Döndük. Orası liman. O iskeleyi nerede görsem tanırım.
+@f7b8f4ee Peki geri kalanı nerede? Kasaba nerede?
+@4151ebc9 Su her şeyin üstüne çıkmış...
+@5ca277cf Çan. Saltmere'in üstünde bir kez bile çalmadı. Altı yüz yıl onsuz, ve gelgit öylece... geldi.
+@c6b80243 Fener. Ninemin lambası... sönük.
+@d684a8b7 Nine...
+@7676695e Wren. Saatler Çanı tek değildi.
+@a9cc6ab4 Gelgit Ustaları beş çağ için beş Çan döktü. Biri sustuysa, diğerleri hâlâ çalıyor olabilir. Bir yerde. Bir zamanda.
+@c06a7c4a Pusulanın ibresi oynuyor. Gösterdiği yer... aşağı mı? Hayır...
+@3d068484 Geri.
+@a76d1792 O halde oraya gidiyoruz.
+@3dc2f4a5 BÖLÜM 1
+@361cb82c Batık Çan  -  tamamlandı
+@eecd6fae Gelgit seni sürüklemeden önce yolculuğunu kaydedebilirsin.
+@42f3ffe6 Bölüm 2 seni bekliyor olacak. Yolculuğunu kaydettiysen, hikâyeye tam buradan devam etmek için başlık ekranında Devam'ı seç.
+@3ac2efec BÖLÜM 2
+@73d08070 Kor Çanı
+@2cad52b7 Pusula geriyi gösteriyor. Hiçbirinin hayal edemeyeceği kadar geriyi.
+@8e65571d Harika! Herkes yerine!
+@ac8b3de0 Saltmere halkı! Altı yüzyıl önce Batık Çan tam bu suların altına gömüldü.
+@0b49bc94 Bugün, Marrow Kurtarma Şirketi sayesinde, evine dönüyor!
+@5766a2a7 Tamam, tamam, vinç ısındı! Herkes kablolardan uzak dursun!
+@77f0220c Ooooooh!
+@de4f9c7a Ha! Şuna bakın! Bir zerre pas yok. Dunmore, freni kilitle ve--
+@19e24a11 ...Hı. Pusula. Parlıyor.
+@7014dea0 Az önce... çaldı mı o? Kendi kendine?
+@65ef0ef3 Izzy! Kenardan uzaklaş!
+@71051e5f Yapamıyorum! Pusulayı çekiyor! BENİ çekiyor!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Ay. Ay. Kumun girmemesi gereken yerlerde kum var. Kara kum. Kum neden kara?
+@914f9266 Bir de sıcak. Yer sıcak, Izzy.
+@05f82346 Gökyüzüne bakın. O bulut değil. Duman.
+@6151ffe1 Pusula dönmeyi bıraktı. Gösterdiği yer... dağ. Bir de vızıldıyor. Pusula vızıldar mı?
+@1db03a34 Yıl 88
+@ff1f3ed0 Korlar Çağı
+@a522a643 Seksen sekiz. Gelgit Tarikatı'nın en eski tomarları buraya zor uzanır. İlk Çanlar bu zamanda yapıldı.
+@1801d3ca O halde bu adada bir yerde biri bir tane yapıyor.
+@b5a4e8ea Beş Çan. Beş çağ. Gelgite karşı beş duvar...
+@002c28fc Neyi dışarıda tuttuklarını hiç merak etmez misin? Ya da neyi içeride tuttuklarını?
+@a02d4e4c Kim var orada?
+@4de67434 Vesper
+@6be554f4 Yalnızca bir dinleyici. Bir Yankı taşıyorsun, küçük fenerci. İçinde çaldığını buradan duyabiliyorum.
+@51ef8d7b Evine dön. Burada neyi onarabileceğini sanıyorsan, onu onarmak hiçbir zaman sana düşmedi.
+@41e67f10 ...Tamam, yine uğursuz yabancılar faslındayız. Harika. Bayıldım.
+@71549840 Feneri çaldığında hiç ses çıkmadı. Dişlerimde hissettim.
+@099adbc1 Doğudaki bir köyden duman yükseliyor. Gözden kaybolmayan insanlar bulalım.
+@e70f55d9 Emberhold
+@e3d9e1f4 Yıl 88 - Korlar Çağı
+@01fb2015 İpucu: Kor yaratıkları ateşe aldırmaz ama gelgitten nefret eder. Sela'nın Gelgit büyüsü burada işini görür.
+@a0e74f61 Cinderfall
+@c9d02449 Demirci Halkının Köyü
+@65f1119a Şu bacalara bakın. Buradaki her ev bir demirhane. Sanırım âşık oldum.
+@a3d1696f Hepsi sokağın tepesindeki büyük salonu izliyor.
+@f251f575 Ocak Muhafızı
+@8714ea2e Kül Çölü yolu kapalı. Gri kadın geldiğinden beri oradaki tazılar kudurdu.
+@66cb1bfb Dağla bir işin varsa, önce Demirci Ana'yla konuş.
+@de1e4049 Seni Demirci Ana mı yolladı? O halde git, ateş seni korusun. Tazılara dikkat.
+@9fd480d0 Demirci Ana'nın sözü olmadan kimse kuzeye gidemez.
+@731c8808 Brann
+@3e775980 Denizden mi geldin? Annem denizden iyi bir şey gelmez diyor. Balık hariç. Belki sen de hariç.
+@a3d6390a Yaşlı Ocak
+@15dafdcf Seksen kıştır bu köyün ateşlerine bakarım. Dağı hiç böyle öfkeli görmedim.
+@22ad6cef Demirci Ana, Büyük Çan'ı Pota'da dökmek niyetinde. Kimileri dağın yüreğini vermek istemediğini söylüyor.
+@813ddd3f Demirci Dagny
+@32164e6c İlk çanımızı geçen bahar döktük. Çatladı. Demirci Ana bunun bin yıl şarkı söyleyeceğini söylüyor.
+@fd75a0ec Demirci Ulla
+@53fe057d Karanlığı geri püskürtecek bir çan mı? Ben sadece bitsin de uyuyayım istiyorum. On iki gündür o fırını besliyoruz.
+@d558a5a3 Kapı dokununca sıcak. İçeride biri ritimle çekiç vuruyor.
+@0daea41e Su değil: kuyu yavaş yavaş parlayan korlarla dolu. Köyün ateşleri buradan yakılıyor.
+@ab73eecf Ulla'nın Kardeşi
+@9f6e137d Yanıklara merhem, sıcağa şerbet. Alıyor musun, yoksa sadece terliyor musun?
+@8f7ba624 Demirci Torvi
+@f1adf760 Obsidyen ağızlar, ateşe dayanıklı dokuma. Demirci Ana'nın kendi tasarımları.
+@3f782193 Ocakçı
+@21c966a6 Ocak başında dinlenmek ister misin? Yirmi Mark, korları bütün gece canlı tutarım.
+@42e8b461 Sen bilirsin.
+@20a1b00b Ocak Salonu
+@cae07c2a Demirci Halm
+@9b849208 Büyük kalıp aşağıda, dağın altındaki Pota'da. Yürekateşi olmadan dökemeyiz.
+@c25a9489 Bin çekiç darbesiyle yaralanmış büyük bir örs. Hâlâ sıcak.
+@ac9735b0 Kael
+@113dd3a4 Pota dağın altında, Kül Çölü'nü ve Ocak Derinlikleri'ni geçince. Yürekateşini getirin.
+@7940db2e Gitmeden burada dinlenin. Yorgun kol eğri çekiç vurur.
+@7672f6b6 O halde gidin. Dağ beklemez.
+@ebdce637 Yabancılar. Salonumda. Üstlerinde... o yedi cepli bir ceket mi?
+@08628c5f Dokuz. İkisi gizli.
+@aab3156d Ha! Bu kızı sevdim. Ben Kael, Cinderfall'un Demirci Anası. Çabuk konuşun. Dünyayı kurtarmakla meşgulüm.
+@8d53181a Çan. Boşluk Gelgiti'ni durdurmak için bir Çan döküyorsun.
+@3f317819 ...O adı bilen az. Yüksek sesle söyleyen daha da az. Sizi kim gönderdi?
+@24df5069 Kimse, Demirci Ana. Çanının koruyacağı çağlardan geliyoruz. O Çanlardan biri çoktan düştü.
+@75f88634 ...Siz sonrasından geliyorsunuz.
+@59faaeb4 Saltmere. Bundan bin iki yüz yıl sonra. Bir Çan battı ve deniz her şeyi yuttu.
+@2ec368ec Hm. Ben de haftamın kötü geçtiğini sanıyordum.
+@6c60395c Dinleyin. Bir Çan tunçtur, kalaydır, deniz tuzudur, evet. Ama sesi yürekateşinden gelir: derin ocağın, Pota'nın canlı alevinden.
+@378393f9 Üç gün önce gri bir kadın dağdan indi. O günden beri Pota kaynıyor, Çöl'ün tazıları da yoldaki herkesi avlıyor.
+@47266f81 Gri palto, gümüş saç, hüzünlü gözler, sessizce çalan bir fener?
+@8652ceb7 ...Demek Vesper'la tanıştınız.
+@e1315455 Salonuma geldi. Çok kibarca Çan'ı bitirmememi istedi. Boşluk'un 'yalnızca dinlenme' olduğunu söyledi. Onu kapı dışarı ettim. Sonra dağ uyandı.
+@d3f8cd74 Halkım aşağıdakiyle savaşamaz. Bunca yolu bir Çan'ı kurtarmak için geldiyseniz... bunu kurtarın.
+@35f7f760 Yürekateşini sana getireceğiz.
+@b69c5df4 Güzel. Kuzey yolu size açık. Bir de şunlar, kendi ocağımdan.
+@27215bdd 3 Hi-Tonik ve bir Kor Tılsımı alındı.
+@dae6045b Kül Çölü
+@1a90ac09 Bu bir tazı değil. Bu bir tazının kâbusu.
+@de2479c3 Gözleri kor... bir şeyle beslenmiş. Boş bir şeyle.
+@54e651a5 Dumanda belli belirsiz, sessiz bir çınlama asılı. Canavarın başı ona, sonra size dönüyor.
+@e3264ccd Kül oluyor... Sanki hiç yaşamamış gibi.
+@abed9131 Onu dağın öfkesinden biçimlendirdi. Vesper sadece izlemiyor. Bizimle savaşıyor.
+@7a76a1ba Ocak Derinlikleri doğuda. Daha büyüğünü yapmadan gidelim.
+@be6a5ef2 Ocak Derinlikleri
+@3bcd8ee1 Lav nehirleri. Kaya köprüler. Sıfır korkuluk. Çok otantik.
+@3bc2f17f BÖLÜM 3
+@91ab0017 Ayaz Çanı
+@94e44783 Dinleyin şarkısını! Bin yıl, demiştim. Sözünü tutturacağım.
+@1efab43b Yine de geldin. Elbette geldin. Fenerciler hep gelir.
+@fb09df1e Kalıptan uzaklaş, Vesper.
+@3f459f84 Bir Çan ne yapar bilir misin, Wren Halloway? Bir dalgayı havada tutar. Sonsuza dek. Düşmesine asla izin vermez.
+@e4308cbd Kurtardığın her çağ tutulmuş bir nefestir. Nefesin bittiği yeri gördüm. Soğuk, uzun ve çok yalnız bir yer.
+@ae588644 O halde neden o çağların insanları seçmesin?
+@990910f7 Çünkü hep bir gün daha seçerler. Bir gün daha. Sonra karanlıkta donarlar, hâlâ seçerken.
+@72875ce0 Üzgünüm. Gerçekten üzgünüm. Ama dağ yüreğini koruyacak.
+@3834e1d9 Lavdan bir şey çıkıyor! BÜYÜK bir şey!
+@e4b18849 Pyraxis, dağın ejderi. Eski şarkılar dünyadaki her ocağın altında uyuduğunu söyler.
+@4c161631 O halde onu yeniden uyutalım!
+@c60804c3 Pyraxis uzun, titrek bir iç çekişle lavın içine geri gömülüyor. Düştüğü yerde göl beyaz-altın parlıyor.
+@54e8c176 Yürekateşi... ejder onu tutuyormuş.
+@01ca916b Yürekateşini topladın. Gün doğumundan yapılmış bir kedi gibi mırlıyor.
+@a5ec815d Dağın sustuğunu köyden hissettik. Başardınız, sizi deli, harika yabancılar!
+@71bf73f0 Şimdi. Herkes kalıba! Yürekateşi içeri! Körükler! KÖRÜKLER!
+@9999d542 Kor Çanı. Beşin ilki. Duyuyor musunuz? O çalmıyor. KÜKRÜYOR.
+@c6f77565 Wren! Pusula! Fır fır dönüyor, ve şimdi... ileriyi gösteriyor. Çok ileriyi.
+@dd867072 Senin çağının ötesi mi? 1206'nın ötesi mi?
+@ac83b82d Çok ötesi. Orada ne varsa, her şeyden yüksek sesle çağırıyor.
+@40feeee0 Gidin o halde. Çanlar birbiriyle konuşur, derdi ninem. Belki bizimki sizinkine yardım eder.
+@a66c3a83 Bir de o gri kadını yine görürseniz...
+@6e306a3b Ona söyleyin, Cinderfall'un demirci halkı dinlenmeye razı olmaz. Biz mola veririz.
+@cf1247da Kael, Wren'in eline 1500 Mark tutuşturdu. 'Yol için. Nereye giderse.'
+@341972a8 Çan'ın sesi Yankı'yı açıyor. Yolumuz bu.
+@de8fdcd2 Teşekkürler, Demirci Ana.
+@8525f341 Asıl SİZE teşekkürler, fenerci. Hadi gidin, yoksa hepinizi işe koşarım.
+@18e0ba0c Kor Çanı  -  tamamlandı
+
+# src/content/story/ch3.rs
+@bb324d54 S-s-soğuk! Tamam! Yanardağdan buzula! Kimse beni buzul konusunda uyarmadı!
+@d480d6b5 Denizin üstünde duruyoruz. Görebildiğim her yer kaskatı donmuş.
+@f08f9c6e ...Izzy. Buza bak. Ayaklarının altına.
+@cf0527fb Bu bir çatı. Bunlar çatı. Şu da Martı ve Çapa'nın rüzgâr gülü.
+@a4e71ea5 Şu da fener. Ninemin feneri. Koyun içinde donmuş.
+@fef560be Yıl 1650
+@a4d59e52 Ayaz Çağı
+@ed421645 Saltmere. Seldan dört yüz yıl sonra. Deniz geldi... ve sonra dondu.
+@6d056bb4 Başarısız olursak olacak olan bu. Değil mi? Zaman çizgisinin gittiği yer burası.
+@3427a5a6 O halde başarısız olmayız.
+@2c8447e6 Koyun ötesinden, doğudan duman yükseliyor. Burada hâlâ yaşayan biri var.
+@6f58add1 Pusula da o yönü gösteriyor. Bir de titriyor. Korkmuş gibi.
+@0c299abb Donmuş Koy
+@7f8f2a00 Yıl 1650 - Ayaz Çağı
+@ddf014fd İpucu: Ayaz yaratıkları ateşten korkar. Izzy'nin Termit'i ve Flaş Bombası yol açar.
+@f172d7ed Saltmere Feneri, balkonuna kadar buza gömülmüş. Tepedeki büyük lamba sönük.
+@6ea3b22b Ninem hep lambanın kuleden eski olduğunu söylerdi. Her şeyden eski.
+@336bf314 Buzun altında bir pencere. Ardında, dört yüz yıl önce akşam yemeği için kurulmuş bir mutfak masası.
+@1b19d7ee Rimehaven
+@b41a875b Donmuş Deniz'in son şehri
+@5bf15317 Buhar boruları! Kazanlar! Burada biri basınç vanalarından anlıyor. Ağlayabilirim.
+@9da1b9e6 Ortadaki kule... yukarıda bir Çan var. Hissedebiliyorum. Yorgun geliyor sesi.
+@b8198c4f Kapı Muhafızı
+@a95662ba Buzul Geçidi Profesör'ün emriyle kapalı. Koro'nun otomatları geçitte av peşinde. İstisna yok.
+@dadb705f Kule Muhafızı
+@f630e41c Çan Kulesi yalnızca Çan Ustalarına açık. Yirmi yıldır da gerçek bir Çan Ustamız olmadı.
+@0a2c6c99 Profesör size kefil oldu. Buzul Geçidi doğuda. Orada durmayın; durunca soğuk içinize işler.
+@1587dc43 Doğu kapısı kapalı. Dışarıda işiniz varsa atölyedeki Profesör Marrow'la konuşun.
+@a16c4425 O inlemeyi duyuyor musunuz? Ayaz Çanı o. Ortadan çatlak. Her kış biraz daha kısık çalıyor.
+@d7479eed Pim
+@5703d30a Güneşi hiç gri olmayan görmedim. Dedem eskiden sarıymış diyor. Bence uyduruyor.
+@d0ee6afe Kömürcü Ivo
+@a3a0a562 Çan derin soğuğun şehre ulaşmasını engelliyor. Durduğunda... işte. Koya bakın.
+@b7168723 Terzi Rue
+@e0bab1f4 Kırağı Korosu. Karın içinden ilahi söyleyerek çıkan makineler. Çan kömürü çalıyorlar. Kim kömür çalsın diye makine yollar?
+@816c3593 Yaşlı Gerta
+@b859d438 Ninem, Çan'ı yaz gibi şakıtabilen bir kadından söz ederdi. Bir Çan Ustası. Adı Vesper'dı.
+@273424ff Bir kış karlara yürüdü ve bir daha dönmedi. Çan o günden beri ölüyor.
+@744dd082 Cereyana karşı kenarları keçeyle kaplı ağır bir kapı. İçeride bir aile ısınmak için şarkı söylüyor.
+@b225b457 Erzakçı
+@852410e2 Sıcak tonikler, gelgit suyu, şenlik kekleri. Artık şenlik yapmıyoruz ama tarif hayatta kaldı.
+@06997622 Zırhçı
+@1044fb14 Kürk zırh ve Marrow ark tüfekleri. Profesör'ün tasarımları. Pahalı, ama donmak da pahalı.
+@4936febe Kazanyanı Hanı: boruların yanında yatak, 40 Mark. Şehrin en sıcak odası.
+@5f877734 Dışarıda donmayın, e mi.
+@cfab53f4 Pirinç ve ayaz camından vızıldayan bir motor. Etikette: DOKUNMAYIN (SANA DİYORUM, PIM).
+@659c3fb3 Elle kopyalanmış Çan Ustası metinleri. Bir sırtta: 'Gelgit Ustası Motorları ve Yürekleri, I. Marrow, V.'den sonra.'
+@cca098fc Ilse
+@f5a607cd Çan Yüreği yerinde. Çan Kulesi'ne! İnanmadan önce şarkısını duymak istiyorum.
+@3119dd6a Çark Mahzeni, Buzul Geçidi'nin ötesinde. Çan Yüreği, ortasındaki eski motorda duruyor.
+@2b1cc5fd Gitmeden dinlenmek ister misiniz? Borularım sıcak, kanepem de pek az ısırır.
+@81b54008 O halde gidin! Koro'ya da dikkat edin.
+@5e3963fc Kapıyı kapatın! Isı! Kıymetli, kıymetli ısı! ...Kimsiniz siz üçünüz? Bahar kıyafetleriyle geziyorsunuz.
+@86f3daf3 Ee. Selam. Ben Izzy. Bu Wren, bu Sela. Biz... yolcuyuz.
+@e562d90f Profesör Ilse Marrow. Rimehaven'ın mühendisi, kazanların bekçisi ve bu şehrin kaskatı donmamasının sebebi.
+@9d1d2a33 Marrow mu?! Marrow Kurtarma'daki gibi mi? Saltmere'deki gibi mi?
+@abd0a2b7 Ailemin bu şehrin borularının yarısını döşediği gibi. Aile hikâyelerine göre kurucumuz eski koydan bir şey çıkarmış.
+@4e3f6418 ...O bendim. Resmen geçen haftaydı. Benim için.
+@5dbc80ef ...Hm. Açıkla.
+@29acebbf Izzy anlatıyor. Ilse hiç sözünü kesmeden dinliyor, pirinç parmakları masada tıkırdıyor.
+@4d723cc5 Zaman yolculuğu. Yankı yürüyüşü. Beş Çan. Peki. Koro'nun tipiden yürüyerek çıktığını gördüm. Her şeye iki kez inanırım.
+@cc794aa1 Sorunum şu. Ayaz Çanı çatlak. Çan Yüreği, yani onu şakıtan çekirdek, yanıp bitmiş.
+@a41b2dca Buzulun altındaki eski Gelgit Ustası motorunda bir tane daha var. Çark Mahzeni. Almaya giden hiç kimse dönmedi. Koro onu koruyor.
+@ab109b76 O halde biz alırız.
+@fc553924 Öylece mi?
+@3e8b4423 Bir Çan için ateşin içinden zaten geçtik, Profesör. Karın içinden de geçeriz.
+@db5f3f20 ...Ha. Eski hocam da böyle konuşurdu. Pes etmeden önce.
+@66d110cf Kapı muhafızına sizi geçirmesini söylerim. Buzul Geçidi şehrin doğusunda.
+@57ae99a4 2 Mega Tonik ve bir Ayaz Yüzüğü alındı.
+@568e143e Ha, bir de Izzy? Arbaletin olta misinesiyle tutturulmuş. Ben bayılmadan şunu al.
+@23bc892a Bir Ark Tüfeği alındı!
+@2f3a1707 Buzul Geçidi
+@b1938a13 O kaya az önce ayağa kalktı.
+@be6e7800 Geçidin eski bir bekçisi, buzulun kendisinden oyulmuş. Biri onu yeniden kurmuş.
+@c53d64e2 Buzun içinden bir yerden, kimsenin söylemediği ağır bir ilahi geliyor.
+@c53e49e4 Mahzen hemen ileride. Durmayın. Durunca soğuk içinize işler.
+@0f53600c Çark Mahzeni
+@e7885702 Bir Gelgit Ustası motoru. Ev boyunda çarklar, kim bilir ne zamandır hepsi hâlâ dönüyor.
+@3615efe4 Bir de şarkı söylüyor. Borulara kulak verin. Geçitte duyduğumuz ilahinin aynısı.
+@815f91c4 Vesper'ın günlüğü bıraktığın yerde açık duruyor.
+@0bf527d4 Donmuş bir çarka sıkışmış deri bir günlük. İçindeki isim: 'Vesper, Rimehaven'ın Çan Ustası.'
+@ccd4b1e8 “1628 kışı. Çan bir gece tekledi. Tek bir gece. Soğuk duvarlardan içeri sızdı.”
+@5413fe08 “Lysa uyuyordu. Hep üşürdü, kızım. Sabah o kadar sessizdi ki.”
+@f6357048 “1629 kışı. Yankı'da yürümeyi öğrendim. Gittiğim her çağ aynı: Çan yaparlar, nefeslerini tutarlar, beklerler.”
+@00eebe1a “Kimse nefes bitince ne olacağını sormuyor. Ben gördüm. Bu şehir. Benim kızım.”
+@1cacda93 “Gelgit her yerde, bir anda, usulca çekilsin daha iyi. Kimse soğukta geride kalmasın. Bir daha asla.”
+@c65dc571 ...Çocuğunu soğuğa kaptırmış. Ve kimsenin tutunmaya devam etmek zorunda kalmaması gerektiğine karar vermiş.
+@06adaf9a Acıttığı konusunda haksız değil. Bu acıyla ne yapılacağı konusunda haksız.
+@37e68989 Bunu Ilse'ye gösterelim. Hocasına ne olduğunu bilmeyi hak ediyor.
+@a734a967 Motorun kalbinde, pirince yaslanmış bir ışık küresi yavaşça dönüyor: Çan Yüreği.
+@70f59277 Çan Yüreği'ni aldın.
+@8efa3414 Ve bütün motor durdu. Ah. Ah, bu kötü bir ses.
+@82d78400 Üstümüzde bir şey hareket ediyor. Kocaman bir şey. Şehre doğru gidiyor.
+@a9469bea Koro onun bizde olduğunu biliyor. Rimehaven'a, hemen!
+@2ae2497b Başardınız! Gerçekten... bu gerçeği mi? Verin onu, VERİN!
+@577f3df0 Ilse. Ondan önce. Bunu okumalısın.
+@c5cf4303 Ilse, Vesper'ın günlüğünü okuyor. Uzun süre hiçbir şey söylemiyor.
+@d4ecff1d ...Lysa. Bana hiç anlatmadı. Yirmi yıl, neden gittiğini hiç söylemedi.
+@08ea955f Bana her şeyi o öğretti. Bir Çan nasıl akort edilir. Bir şehir nasıl sıcak tutulur. Sonra karlara yürüyüp gitti.
+@4c6423bb Neyse. Bu işi onsuz bitirecek kadar iyi öğretti.
+@c9d8e237 Kırağı Muhafızı
+@55eef019 Profesör! Çan Kulesi'ne bir şey tırmanıyor! Buzdan ve demirden bir şey!
+@d7999e7f Kırağı Devi. Onun eski projesi. Hurdaya çıkardığına yemin etmişti.
+@8e330f0e Ben Çan Yüreği'ni takarım. Siz üçünüz o şeyi Çan'ımdan uzak tutun. Kule size açık!
+@38c2ecc6 BÖLÜM 4
+@4b707771 Boşluk Gelgiti
+@7db3ab4a Ilse aşağıda Çan Yüreği'ni takıyor. Bize sadece bu platformu tutmak kalıyor!
+@eee22d8d Donmuş bir dev kendini korkuluktan yukarı çekiyor: demir ve kırağıdan bir savaş makinesi, kazanından Koro'nun ilahisini söylüyor.
+@08276130 Çan'a gidiyor!
+@614f46d4 Biz burada durdukça olmaz!
+@a630e417 Dev korkuluktan geriye devriliyor ve çok aşağıdaki buzda paramparça oluyor.
+@096103df Çan Yüreği yerinde! Geri durun. Uzun zamandır uyuyordu.
+@7a405b4b Ayaz Çanı çalıyor. Yanındaki çatlak parlıyor ve kapanıyor.
+@d961a6ab Dinleyin onu... Yaz gibi. Tıpkı hikâyelerdeki gibi.
+@4d00bff7 Yaz gibi. Evet. Ben de onu böyle şakıtırdım.
+@7e1b6196 Usta Vesper...
+@cb776ea3 Merhaba, Ilse. Büyümüşsün. Çan'ımı onarmışsın. Onaracağını biliyordum. Bir şeylerin bitmesine izin vermeyecek kadar inatçıydın hep.
+@a733a160 Günlüğünü okudum. Lysa'yı.
+@7a3b0819 O halde anlıyorsun.
+@d780f506 Hayır. Anlamıyorum. Kimse donmasın diye koca bir şehri donmaya bıraktın. Bu merhamet değil. Bu planlı bir yas.
+@46a8382b Vesper. Kurtardığımız her Çan için insanlar savaştı. Kael. Ilse. Ninem. Hepsi adına karar veremezsin.
+@9baa0458 Biri vermeli. Boşluk Gelgiti sabırlıdır, fenerci. Onardığın her Çan'ın ardında bekler. Sonunda sevdiğin her şey soğukta biter.
+@5888b2ba Gelgitin başladığı yere gidip çekilmesine izin vereceğim. Bir anda. Usulca. Ve kimse bir daha asla geride kalmayacak.
+@5186cbc6 Peşimden gelme. Lütfen.
+@9e15f6e3 Pusula... hiçbir yeri göstermiyor. O şeyin İÇİNİ gösteriyor.
+@6163d06b Boşluk'un içini. Zamanın dışını. Kaynağa gitti.
+@236ab05d O halde peşinden gidin. Ayaz Çanı yolu tek başına açamaz. Çanlar birbiriyle konuşur. Başka bir sese ihtiyacınız var.
+@a1505256 ...Ninemin lambası. Koydaki fener. Fener Çanı.
+@04cf9fda Dört yüz yıldır donmuş. Ama bir Çan hatırlar. Benimkini çalın, bakalım kim cevap verecek.
+@4982512b Donmuş koyun öte yanında, buza gömülü bir fenerin tepesinde bir ışık titreşiyor. Bir kez. İki kez. Ve sabit kalıyor.
+@43671fd9 Cevap veriyor.
+@3976b410 O halde gidin. Hocamı eve getirin, elinizden gelirse. Gelmezse... durdurun onu.
+@9e0bd52d Ayaz Çanı  -  tamamlandı
+
+# src/content/story/ch4.rs
+@84b306c7 ...Gökyüzü yok. Deniz yok. Sadece... bu.
+@61d80d11 Pusula dönmüyor. Bir yer de göstermiyor. Sadece... duruyor. Durmuş bir saat gibi.
+@e67a56d6 Şuraya bakın. Eski Mere'den bir çatı. Bir de fener merdiveni. Her yerden parçalar.
+@a2433c28 Boşluk'un yediği anlar. Onları tutacak hiçbir şey kalmayınca buraya sürüklenirler.
+@2ffb14e2 Boşluk  -  zamanın dışında
+@e00cfc3a Bana mı öyle geliyor, yoksa onlar... insan mı? Solgun olanlar. Nasıl yürünür hatırlamaya çalışır gibi yürüyorlar.
+@218642e2 Yankılar. Birinin anları gidince ondan geriye kalan.
+@3e8ac6fb O halde kimseden geriye bir şey kalmamadan Vesper'ı bulalım.
+@ea52d42f Boşluk Kıyısı
+@8f04682d Zamanın dışında
+@683aadec İpucu: Boşluk yaratıkları gölgeden yapılmıştır. Işık onlara zarar verir: Wren'in Fener Darbesi, Izzy'nin Şok Ağı, Kıvılcım teknikleri.
+@3b7d6ba4 Yankı
+@c8caf85e ...salı mıydı? Bir şey söyleyecektim. Önemli bir şey. Dilimin ucunda...
+@df316c50 Bir teknem vardı. Mavi. Ya da yeşil. Görsem tanırım. Bir tekne gördünüz mü?
+@85533e42 Bir Satıcının Yankısı
+@7eb88bff Bir şeyler sattığımı hatırlıyorum. Nedenini hatırlayana kadar satmaya devam edeceğim.
+@8fff9ed9 Bir Demircinin Yankısı
+@dcde845d Her çağdan zırh. Burada artık kimsenin işine yaramıyor.
+@7277bf3f Hadi git, fener çocuğu. Martılara dikkat. ...Burada martı yok, değil mi?
+@dacba1e7 Nine?!
+@a03b63f6 Wren? Sen misin? Ne tuhaf. Fitili düzeltiyordum, sonra... her şey sessizleşti.
+@8a83dc3b Lamba söndü, Wren. Çan'sız altı yüz yıl; gelgit kasabayı aldı, sonra da ışığı.
+@4ea80cdd Biliyorum. Gördüm. Düzelteceğim, nine.
+@fa81e8c3 Elbette düzelteceksin. Bana söz vermiştin, hatırlıyor musun? Çan çalarsa doğruca eve gelecektin.
+@efe03592 ...Deniyorum. Biraz uzun sürüyor.
+@9bb4cb8f Ha! Deden tek bir balık avından eve dönmek için on bir yıl harcadı. Gayet iyi gidiyorsun.
+@471a8835 Dinle. Lamba hiçbir zaman sadece bir lamba olmadı. Annem anlatmıştı. Kendince şarkı söyler. Işıktan bir çan gibi.
+@79f8dc1b Gideceğin yere varınca, ona kulak ver. Gücüm yettikçe onu yanık tutacağım.
+@ea9966fe Wren... siliniyor.
+@2cb583cc Eve dön, Wren. Herkesi de yanında getir.
+@482db53b 2 Şafak Çiyi alındı. Ninenin çayı gibi kokuyor.
+@2119a1cc Yankı Salonları
+@0a69395b Yukarı çıkan yol kapalı. Merdiven yok, sadece... sessizlik.
+@63a2196f Ortadaki büyük salon. Oradan bir şey çağırıyor.
+@4153c28b Sessizliğin içinden, uzaktan ve belli belirsiz dört ses çınlıyor.
+@3fe96d6d ...Çanlar birbiriyle konuşur. Ninem öyle derdi.
+@c26d2e76 ...Kutsanmamış Çan'ın sesi boştur. Kutsanmış olanınki her çağa ulaşır.
+@019639bb ...Benimkini çalın, bakalım kim cevap verecek.
+@23f9f44f ...ışıktan bir çan.
+@1ac12f2b Dokunduğumuz her Çan. Hepsi çağırıyor, hep birden.
+@62d33ca3 Wren, pusula! Parlıyor. Üçümüz de... vızıldıyor muyuz?
+@6ac34bbe Kor. Gelgit. Fener. Ayaz. Ve biz, üç farklı çağdan, tek bir yerde.
+@d7739c39 O halde cevap verelim. Birlikte.
+@6829ba34 Wren, Izzy ve Sela “Çağların Gelgiti” Üçlü Tekniğini öğrendi!
+@ebe23c06 İpucu: Üç kahramanın göstergesi dolunca Teknik menüsünden Çağların Gelgiti'ni seç.
+@7d8024ca Kuzeyde bir yerde, ışıktan bir merdiven karanlığa açılıyor.
+@076c4161 Boşluk Kulesi
+@a97bf134 Peşimden geldiniz. Buraya bile.
+@3423f97f Gelmememizi istedin. Söz dinlemekte pek iyi değiliz.
+@ee11eea8 Bakın ona. Şafak Çanı. Hiç dökülmedi, hiç çalmadı. Burada, her şeyin başlangıcında asılı; her çağın aynı anda şarkı söylemesini bekliyor.
+@1d540ba7 Hiç çalmazsa Boşluk Gelgiti çekilir. Her yerde. Artık soğuk yok, bekleyiş yok, kayıp yok.
+@62bdece4 Artık hiçbir şey yok! Bu huzur değil, Vesper, bu sadece... hiçlik!
+@c0ed1661 Hiçlik acıtmaz.
+@47c48315 Taş da acıtmaz. Ama ben yüreğimi bir taşa değişmezdim.
+@dc401d9c ...Lysa da böyle derdi. Sıcak ve yok olmaktansa soğuk ve burada olmayı yeğlerdi.
+@3ab9e35e Üzgünüm. Artık geri dönemem. Çok ileri gittim.
+@ec588320 Çan'ın çalmasını istiyorsanız... onu benden alın.
+@1e64c97f Hh... Yetişecek bir yeri olan insanlar gibi dövüşüyorsunuz.
+@fc159e5f Var. Senin de var. Ilse bekliyor. Koca bir şehir bekliyor.
+@5295a409 Vesper'ın feneri çatlıyor. Sessiz çanı susuyor ve platformun çevresindeki karanlık kıpırdamaya başlıyor.
+@b82b7d01 Hayır... fener onu tutuyordu. Ben tutuyordum. Gelgit, o...
+@6683bf6f ...BUNCA AN...  BUNCA ÇAN...  HEPSİ... BENİM...
+@649bb109 Boşluk Gelgiti. Hiç de bir gelgit değil. Canlı. Aç.
+@70c200e7 Dinlenmeyi bir ateşin istediğinden fazla istemedi. Onu besledim. Yirmi yıl boyunca. Üzgünüm. Çok üzgünüm.
+@486954a3 Al. Fenerimdeki son ışık. Al onu.
+@9bc2d349 Yumuşak, mor bir ışık ekibin üstünden akıyor. HP ve MP tamamen yenilendi.
+@9544d44c O halde onu aç bırakmamıza yardım et. Izzy! Sela! Neyimiz varsa!
+@abb76330 Her cep! Gizli olanlar bile!
+@6df37734 Boşluk Gelgiti platforma çarpıp uluyarak geri çekiliyor, her şeyin altındaki karanlığa.
+@ccc7711f Çekiliyor. Uzak durmayacak. Hiç durmaz. Meğer ki...
+@e904cf6b Meğer ki biri Şafak Çanı'nı çalmak için kalsın. Her sabah, her çağda. Sonsuza dek.
+@ea9c7b2a Vesper...
+@f6d46ff5 Yirmi yılımı zamanı bitirmeye çalışarak geçirdim. Kalanını zamanı tutarak geçireyim.
+@92b75ad9 Ilse'ye söyleyin... onunla gurur duyduğumu söyleyin. Bir de sesinin yaz gibi olduğunu.
+@827e7c98 Şimdi dinleyin. Hepiniz. Çanları dinleyin.
+@9c5274d9 Çalın onu, sizi gidiler! DAHA GÜR!
+@57d715da Saatler Çanı... sonunda kutsandı.
+@e6e1d912 Lambayı yak, Wren.
+@17e9d2e3 Yaz gibi...
+@34b5b8b7 Ve ilk çağdan önceki zamandan beri ilk kez, Şafak Çanı çalıyor.
+@b0f68da2 Gelgit geliyor.
+@325874e0 Gelgit çekiliyor.
+@6de74dbd Ve bu kez, herkesi eve taşıyor.
+@fd33fb3c Yıl 1206 - şenlik günü
+@53b00aa0 ...Martılar. Gerçek, berbat, çığlık çığlığa martılar. Martı sesine hiç bu kadar sevinmemiştim.
+@4f01ffe8 Kasaba orada. Hepsi. Liman da teknelerle dolu.
+@b2b05909 Wren? İşte buradasın! Bütün kasaba gün doğumundan beri limanda. Nerelerdeydin sen?
+@0210533e Nine!
+@a46b3f1e Of! Bu da ne? Sadece bir sabah yoktun!
+@27a130b0 ...Daha uzun geldi.
+@03d4ccc0 Hm. Daha büyük görünüyorsun. Daha uzun. Gözlerinin çevresi daha hüzünlü, geri kalan her yerin daha mutlu.
+@9833428c Çan çaldı, değil mi? Oradaki koyda. Buradan duydum. Lamba da karşılık verdi. Daha önce hiç öyle bir şey yapmamıştı.
+@53a7493a Doğruca eve geldim, nine. Söz verdiğim gibi. Sadece... yolu biraz uzattım.
+@7518ca99 Neyse. Buradasın. Söz tutuldu.
+@633ed8e3 Wren.
+@087aace8 Suyun üstünde yumuşak, mavi bir ışık açılıyor: Yankı, bekliyor.
+@5888233f Çanlar beni geri çağırıyor. Çağımın rahibesine ihtiyacı var. Tarikat, Eski Mere, Thessaly... hepsi bizim sayemizde hâlâ orada.
+@be2de8d1 Kalabilirsin! Turtamız var! ÇOK turtamız var, Sela.
+@1f9b72c8 O halde benim için bir tane yiyin. Her şenlik günü.
+@1974dbc2 Seni bir daha görecek miyiz?
+@ebff44e1 Altı yüz yıl uzun bir zaman. Ama gelgit hatırlar. Ben de hatırlayacağım.
+@ded2e05f Teşekkürler, ikinize de. Gökten tapınağıma düştüğünüz için. Çoğunlukla ıslak.
+@e973c2e2 ...Hiç turta almadı.
+@918fb8e0 Hadi. Başkan muhtemelen hâlâ konuşmasını prova ediyordur.
+@e0397deb Ah, ediyor. Hadi gidin, ikiniz de. Ben lambayı yanık tutarım.
+@48b6652f Birkaç hafta sonra, eski Gelgit Tapınağı'nın yıkıntılarında...
+@16b61ebe ...Wren taşa oyulmuş, altı yüz yılda yumuşamış sözcükler buluyor:
+@ffe7e5ff “Gelgit hatırlar. Ben de hatırlayacağım.”
+@e45ceefd - S.
+@331f8524 Hadi git, fener çocuğu. Şenlik beklemez.
+
+# src/content/story/side.rs
+@7f1fa3ec Demirci Halkının Adası
+@c8f278a8 Donmuş Kıyı
+@72428c6d Saltmere'de yürüdüğümüz her yer... karın altına gömülmüş.
+@acc8b62c Boşluk Denizi
+@5b835fb8 Gezgin Satıcı
+@8da5c8aa Kelpwood'da kayboldun mu? Ben de! On bir yıldır. İşler harika. Burada başka satan yok.
+@1897600e Kara camla parıldayan bir mağara ağzı. İçeride bir şey binlerce minik çekiç gibi tıkırdıyor.
+@14d7467c Oraya burnumuzu sokmak için bir sebep yok. ...Şimdilik.
+@9b6e3fb5 Hilde
+@ccb8fba4 Şimdiden daha fazla cam için geri dönmekten bahsediyor. Onu örse bağlayacağım.
+@d5b25df5 Onu eve getirdiniz. Kızımı gerçekten eve getirdiniz.
+@938a950d Ben şair değil demirciyim. O yüzden al: elimdeki en iyi şey ve kesemdeki her Mark.
+@7b87f3fa 2 Hayat Koru ve 1200 Mark alındı.
+@606db185 Cam Mağara güneydoğuda, lav nehrini geçince kıyıda. Lütfen acele edin.
+@55d47dd3 Demirci Ana'yla konuşan yabancılar sizsiniz. Lütfen, yardıma ihtiyacım var ve buradan kimse gitmiyor.
+@4b773185 Kızım Sigrun iki gün önce ilk kılıcı için obsidyen toplamaya Cam Mağara'ya gitti.
+@83c609e7 Geri dönmedi. Demirciler Mağara'da bir Ana Örümcek olduğunu söylüyor. Büyük bir şey. Yakaladığını bırakmayan bir şey.
+@1d5e03da Onu arar mısınız?
+@de386cf4 Onu bulacağız.
+@abadb16b Mağara köyün güneydoğusunda, kıyıda. Ateş sizi korusun.
+@d8380fd4 ...Anlıyorum. Herkesin bakması gereken kendi ateşi var.
+@e287bd43 Sigrun
+@ec9dc0a3 Ana Örümcek beni cam iplikle sardı. Aslında güzeldi. Çığlıkları saymazsan. Benimkileri.
+@a1cdae29 Sırtından bir parça sakladım. Gerçek bir demirci olunca ona layık bir şey yapacağım.
+@c2099516 Cam Mağara
+@458fe712 Her duvar bir ayna. Her aynada ben varım. Fazla Izzy var.
+@434bac84 Alo?! Orada biri var mı? İpliklere dokunmayın, dokununca çınlıyorlar, sonra O geliyor...
+@9ce31305 Çok geç. Arkasında!
+@fdc4e753 Karanlıktan cam bacaklar açılıyor, birbiri ardına, ardına, ardına.
+@2c128550 Siz... onu kırdınız. Artık sadece cam.
+@f9b120a8 Annen bizi gönderdi. Hadi seni eve götürelim.
+@73afd4f5 Annem mi gönderdi? Eyvah, başım büyük dertte.
+@b1fa9490 Evet. Ama iyi türden bir dert. İnsanların senin için endişelendiği türden.
+@9c93ca62 Sigrun, Cinderfall'a doğru önden koştu.
+@a0219864 Körükçü Arne
+@dde2f405 Kül tazısını öldürdünüz mü? O zaman yol açık! Sonunda Çöl'den yine kömür getirebilirim.
+@8d6a765e On iki gündür bu körükleri basıyorum. Rüyamda tıslıyorum. Vuuş. Vuuş.
+@257762d1 Kül Şairi Edda
+@172e5c85 'Dağ ateşte düş görür, deniz tuzda, biz de çanlarda.' ...Fazla mı? Üstünde çalışıyorum.
+@6030bddb Küçük Tova
+@a03fab6d Sigrun döndü! Bir CAM ÖRÜMCEKLE dövüştüğünüzü söylüyor. Ben de cam örümcekle dövüşmek istiyorum.
+@ae153f44 Sigrun bana Mağara'dan parlak bir taş getirmeye söz verdi. Gideli çok oldu.
+@4915c079 Gözcü Ragna
+@7436224e Buradan bütün ateş nehrini görebilirsin. Dedem lavın eskiden mavi aktığını söylerdi. Bence sarhoştu.
+@78a61a36 Eski gözcü kulübesinin aşağısında bir sandık var. Yıllardır kimse açmadı. Kimse lava o kadar yaklaşacak cesarette değil.
+@a3345da2 Fenerin kapısı bir karış kalınlığında buzla mühürlü. Çok yukarılardan belli belirsiz, ağır bir tıkırtı geliyor.
+@7d3e3026 Ninemin kapısı. Bin kere açtım. Şimdi açamıyorum.
+@8eca301b Belki Rimehaven'da içeri girmenin bir yolunu bilen vardır.
+@6fbaf15e Dün gece gördüm. Koydaki eski lamba yanıyordu! Hayatımda ilk kez.
+@b510be5d Büyük büyük ninem ağlardı. Ben de ağladım, birazcık.
+@bb05fea5 Anahtar fenerin kapısına uyar, onu buzun altında bulabilirsen. Koyda, şehrin batısında.
+@d63844fa Onun ninesi de bir fenercinin kızıymış. Eski Saltmere'den, deniz gelmeden önce.
+@3c155319 Lambanın bir tür Çan olduğunu söylerdi. Işıktan bir Çan. Fenercinin de buz geldiğinde bile onu hiç bırakmadığını.
+@e9207db4 ...Fenercinin ailesi. Soyadını hatırlıyor musun?
+@a1302b28 Halloway. Eski şarkıdaki gibi. Neden öyle bakıyorsun, evlat?
+@af1d7593 Benim adım o.
+@9c9ceb96 ...O halde bu senin. Dört yüz yıldır bir Halloway'i bekleyerek elden ele geçti.
+@0d80c04c Yaşlı Gerta, Wren'e yakacak kadar soğuk demir bir anahtar verdi.
+@f44b6ed0 Fener donmuş koyun üstünde. Git bak, lambayı hâlâ ne yanık tutuyor.
+@c345e11d Ninemin her gece tırmandığı merdiven. Kaskatı donmuş. Tık... tık... Yukarıda hâlâ bir şey var.
+@cac5504c ...Sen misin? Gelgit eve mi dönüyor? Lambayı tuttum... gücüm yettiğince tuttum...
+@c6748f92 Wren. Wren, bu bir hayalet. Fener tutan bir hayalet. Çığlık atacağım, kibarca.
+@545852b6 Bir fenerci. Paltoya bak. Ninemin giydiği yağmurluğun aynısı.
+@80a2ba79 Hayır. Hayır... siz gelgit değilsiniz. Karanlığın hırsızlarından başkaları. Siz de lambamı söndürmek istiyorsunuz.
+@6c5a5685 Dur! Sana zarar vermek istemiyoruz!
+@d964ba1e Son Fenerci
+@b26e94af KİMSE LAMBAYA DOKUNAMAZ!
+@75803cac ...Ah. Bir Halloway gibi dövüşüyorsun. İnatçı. Dirsek dirsek.
+@2c5e2ce2 Ben Wren Halloway. Odile'in torunu.
+@6cb9b45a Odile'in... Demek sonunda bir torunu olmuş. Güzel. Güzel.
+@563b101e Çok yoruldum, evlat. Dört yüz yıl tutuşmayan bir fitili düzelttim. Yakar mısın onu? Bir kerecik?
+@c4425052 Wren bir ateş çakıyor. Büyük lamba tutuşuyor, cızırdıyor... ve alev alev yanıyor.
+@f9015746 İşte. Eskisi gibi. Işıktan bir çan.
+@d27e9b45 Fenerimi al. Lambayı koru, fenerci. Her çağda.
+@5bc596e1 Son Fenerci ışığın içinde siliniyor. Kırağılı taşların üstünde yalnızca bir fener kalıyor.
+@609ee153 İyiyim. Artık yalnız değil. Bir fenercinin istediği tek şey bu.
+@4f55174e Kazancı Mak
+@304893d8 Borular şarkı söylüyor! Duyuyor musunuz? Çan geri döndü, bütün şehir fazla sıcaktan şikâyet edecek kadar ısındı.
+@031cb96b Şehirdeki her boru Çan Kulesi'ne gider. Çan zayıflayınca borular soğur. Hissediyor musunuz? Soğuk.
+@730ea1ba Bekçi Oda
+@c5c26f2d Dün gece koyu gördünüz mü? Eski fener yanıyordu! Halk bunu bir işaret sayıyor.
+@64631972 Kırk yıldır donmuş koyu gözlüyorum. Orada Koro'dan başka hiçbir şey kıpırdamaz. Bir de kar. Bir gün de ben.
+@9bc7d6fa Öğretmen Lin
+@45badd3c Çocuklara eski dünyayı anlatıyorum. Hareket eden denizi. Martıları. Yazı.
+@3d8d9309 Uydurduğumu sanıyorlar. Bazı günler ben de öyle sanıyorum.
+@7c4e1559 Nilo
+@5e90b03d Fener hayaleti gitmiş! Abim onu KOVDUĞUNUZU söylüyor. Ne demek bilmiyorum ama havalı geliyor.
+@8620a521 Eski fenerde bir hayalet var. Geceleri cama tıklatıyor. Tık. Tık. Abim birini beklediğini söylüyor.
+@0006d8b0 Buz Balıkçısı Bram
+@a8d37407 Buzu delip eski Saltmere'in altında hâlâ ne yüzüyorsa onu avlıyoruz. Çoğunlukla çizme.
+@d3898858 Bir keresinde rüzgâr gülü çıkardım. Martı şeklinde. Şans getirsin diye kapımın üstünde duruyor.
+@f5f20d8f Anı Bahçesi
+@cc5f1fd2 Çiçekler. Boşluk'ta. ...Bunlar anlar. Boşluk'un daha yiyip bitirmediği küçük, mutlu anlar.
+@ef1eb0e5 Kıyıdaki yankıların kendilerinden parçalar eksikti. Belki buradadırlar.
+@b55bd94a ...salı mıydı? Bir şey söyleyecektim. Önemli bir şey. Bir isim. Dilimin ucunda...
+@0802a03a Salı. SALI. Kızımın adıydı! Salı Marsh. Nasıl unuttum... teşekkürler. Teşekkürler.
+@0c3af3e6 Maviydi! Beyaz çizgili maviydi, adını Martının Hevesi koymuştum. Şimdi hatırlıyorum. Denizi hatırlıyorum.
+@da7a4c36 Annemin söylediği bir şarkı vardı. Üç nota. Olduğu yerdeki boşluğu duyabiliyorum.
+@5ba2cc5a ...La, la, laa. İşte. Bu o. Ah, artık gidebilirim. Sonunda eve gidebilirim.
+@e45067f5 Hayır. Hayır hayır hayır. Seni öldürdük. Altı yüz yıl önce. Geçen ay. Her neyse!
+@53b9386d Bir yankı. Boşluk açlığını her şeyden iyi hatırlar.
+@94c41b5b O halde ona unutturalım.
+@2fda6e39 Gorrak'ın Yankısı süzülen ışıklara çözülüyor. İçinde ağır ve eski bir şey geride kalıyor.
+@861a0174 Bir Gelgit Ustası arması. İlk Çan yapıcılar bunlardan takarmış. Sıcak.
+@2845f084 Wren kayıp anı uzatıyor. Ellerinden sıcak bir nefes gibi süzülüyor.
+@48a26f8c Yankı gülümsüyor ve gidiyor. Bir yerde, bir an usulca kapanıyor, bir kapı gibi.
+
+# src/content/data.rs
+@d7c1ee80 Fiziksel
+@e3f63371 Gelgit
+@cb9dde0a Kıvılcım
+@d2c95de4 Kor
+@534f5a2a Gölge
+@9a8c1bbd Kanca Darbesi
+@96277343 Derine işleyen kancalı bir vuruş.
+@3611fb4f Fener Parlaması
+@0024b22c Fener ışığı tüm düşmanları yakar.
+@1b3b7248 Akıntı Savuruşu
+@f84106d5 Düşman çevresinde geniş bir savuruş.
+@c8e92071 İkinci Nefes
+@2a8c82d8 Can tazeler, gücü artırır.
+@ff2005ba Perçin Atışı
+@78de1264 Hiç ıskalamayan bir perçin.
+@4ff9d62d Tamir Kiti
+@13a833bd Bir müttefike hızlı saha tamiri.
+@161e3e83 Flaş Bombası
+@14db62b0 Kör eden, sersemletebilen patlama.
+@46542a81 Zincirli Zıpkın
+@81a3eda9 Hattaki tüm düşmanları deler.
+@f1c5efbd Şifa
+@e8caa168 Dindiren su bir müttefiki iyileştirir.
+@49f80431 Dip Akıntısı
+@ded9ffd1 Düşmanı ezici suya çeker.
+@67d0142d Gelgit Peçesi
+@3940dc0f Su peçesi ekibi korur.
+@44f0cba1 Tufan
+@c65b2b64 Çarpan dalga tüm düşmanları vurur.
+@e7cf8e29 Uyandır
+@bd7c6195 Düşmüş bir müttefiki uyandırır.
+@d857ec6b Fener Darbesi
+@0292ecc0 Fener ışıklı vuruş. Gölgeler nefret eder.
+@1e20dc61 Gelgit Kıran
+@fa4a897d Hattaki düşmanları delen hamle.
+@5ab7f6ed Fenerci Narası
+@9a1e1d37 Tüm ekibin gücünü artırır.
+@96fd88c4 Fener Huzmesi
+@77e9c65e Kör edici ışıkla tüm düşmanları tarar.
+@0b8c754f Termit
+@6d3b6eaa Akkor bir şarj. Ayazı eritir.
+@243d9d0b Hız Aşırtma
+@356718e9 Müttefikin göstergesini anında doldurur.
+@549f12e6 Şok Ağı
+@75897010 Hepsini sersemletebilen cızırtılı ağ.
+@c235017f Koca Berta
+@db94e42f Devasa, epey yasadışı bir mermi.
+@a9b6dd30 Girdap
+@88f34f99 Düşman çevresinde çalkantılı akıntı.
+@a7c56cd7 Gelgit Yenilenmesi
+@5a67e4b0 Yumuşak sular tüm ekibi iyileştirir.
+@36a75d3e Undine'in Lütfu
+@25420691 Düşmüş müttefiki tamamen iyileştirir.
+@ef18b8e9 Anafor
+@0264fdc7 Deniz tüm düşmanlara karşı kabarır.
+@5ed333c9 Kanca Dalışı
+@4961211c Izzy zıpkınlar, Wren yukarıdan iner.
+@053437f7 Fener Gelgiti
+@a6b7675f Fener ışığı parlak bir dalgaya biner.
+@442ddd0d Buhar Patlaması
+@3b031e69 Bomba gelgite: kaynar buhar!
+@4fa25780 Fener Mızrağı
+@6e6837d5 Izzy'nin arkı Wren'in kancasında.
+@1afb0c5f Kutup Gelgiti
+@dc2e8095 Kuzey göğü gibi bir ışık dalgası.
+@4fd96cef Gayzer Topu
+@e56c2f5c Basınçlı deniz, dipten ateşlenir.
+@f4acbe4d Çağların Gelgiti
+@8a97404a Üç çağ, tek gelgit. Her Çan cevap verir.
+@388aba02 Tonik
+@409184be 60 HP yeniler.
+@ec2d65f2 Hi-Tonik
+@11bef150 220 HP yeniler.
+@9374d02f Ay Suyu
+@6168aef5 15 MP yeniler.
+@f62da50a Uyandıran Tuz
+@f3abf0f0 Düşmüş bir müttefiki diriltir.
+@8d11380d Duru Su
+@1d63156b Zehri iyileştirir.
+@ff1726ad Gelgit Keki
+@ab6aa5ee Tüm ekibe 100 HP yeniler.
+@3d36f8d6 Mega Tonik
+@b88a5876 600 HP yeniler.
+@1cf34dfc Gelgit Suyu
+@2f186cb4 45 MP yeniler.
+@715cc8ac Hayat Koru
+@7ff1b40d Müttefiki tam HP ile diriltir.
+@a412215b Şenlik Keki
+@d4242a1c Tüm ekibe 450 HP yeniler.
+@d09b3a8f Şafak Çiyi
+@22575b0a Bir müttefikin HP ve MP'sini doldurur.
+@6b5f3444 Kayık Kancası
+@cdc742dd Wren'in emektar fener kancası.
+@b84ecd81 Demir Gaf
+@3803607d Bir kurtarıcının demir gafı.
+@19c21321 Mercan Kargı
+@950aad79 Hafif, keskin; dövülmemiş, yetişmiş.
+@8a69a5c6 Gelgit Camı Mızrağı
+@692f12e1 Kadim Gelgit Ustası cam mızrağı.
+@c87b561b Perçin Yayı
+@ebb374d3 Izzy'nin ev yapımı arbaleti.
+@2b694d32 Zıpkın Tüfeği
+@e9d98c83 Yaylı ve çok gürültülü.
+@47e8cd4b Fırtına Atar
+@0b0e3cf0 Fırtına yüklü oklar fırlatır.
+@de534a67 Dalga Odunu Asa
+@9ff23789 Tapınak sahilinin odunundan oyma.
+@f456e907 Mercan Asa
+@0b5c743e Gelgitin çekimiyle vızıldar.
+@f81dbb05 İnci Asa
+@0c936760 Gelgit Tarikatı'nın emaneti.
+@c32260cf Obsidyen Kanca
+@88e7bad4 Volkan camı, söz kadar keskin.
+@8c2fcae0 Kor Tekrarlı
+@f5d40aab Ocakta ayarlı, nefeste üç ok atar.
+@6e0e2971 Kor Asa
+@f70ef834 Dokununca sıcak. Her zaman.
+@fc08849d Camağız Kanca
+@d54cdc61 Ana Örümcek'in kristalinden kesildi.
+@124cb535 Ayazdağı Kanca
+@e7a29ecc Kar suyunda su verilmiş Rimehaven çeliği.
+@84c9f92d Ark Tüfeği
+@7db55fca Marrow ailesi tasarımı. Uğursuz vızıldar.
+@3822f94f Kutup Asası
+@2137d6a4 Kuzey ışıklarından bir parça taşır.
+@c82bf844 Şafak Mızrağı
+@4a5068a9 Beş Çan'ın yankısından dövüldü.
+@9f05ee43 Gelgitkıran
+@2c294112 Izzy'nin şaheseri. Çoğunlukla güvenli.
+@1ecae012 Şafakyıldızı Asa
+@32a992cb En uzun geceden sonraki ilk ışık.
+@c7861fb2 Yelken Bezi Yelek
+@c2d57807 Sağlam, tuzdan sertleşmiş kanvas.
+@64c98551 Deri Ceket
+@f693ec26 Yağlı deri, sıcak ve sağlam.
+@9106d82e Köpekbalığı Zırhı
+@4c4fe6af Pürüzlü pullar kılıcı savuşturur.
+@8b86570a Gelgit Ustası Cübbesi
+@de67fb88 Koruma iplikleriyle dokunmuş.
+@31878dee Cüruf Zırh
+@d38e9d56 Deri üstüne dövme plakalar.
+@7e5b0b64 Kor Dokuma Cübbe
+@12537079 Ateşe dayanıklı. Çoğunlukla.
+@62df0f51 Kürk Zırh
+@47b63a66 Beyaz ayı kürkü astarlı zırh.
+@d6e1ce0d Kırağı Palto
+@dc2aea8d Çan Ustası paltosu, rün dikişli.
+@505e0138 Yankı Zırhı
+@cdc27e37 Her çağdan hatırlanan zırh.
+@988394c3 Şafak Dokuma
+@7f2edd72 Sabah gibi hafif, gelgit gibi sağlam.
+@256c035d Şanslı Kabuk
+@12fd74cf Hız +1. Dalgalar seni kollar.
+@a76d0129 Güç Bandı
+@636187e9 Güç +4.
+@782a5126 Deniz Camı Kolye
+@1977350e Maks HP +25, B.Sav +6.
+@74ec4adf Kor Tılsımı
+@78d6b450 Büyü +7.
+@c96a3b8a Ocak Yüzüğü
+@e3443c55 Güç +8.
+@fb5040f9 Ayaz Yüzüğü
+@12bff84b Savunma +7, B.Sav +7.
+@986521b3 Hız Çarkı
+@cba00559 Hız +2. Tik tak.
+@828e1e74 Kahraman Arması
+@2998033a Güç +10, Büyü +10, HP +80.
+@c1cba94e Güneş Taşı
+@7448a118 Güç +6, Büyü +6, Hız +1.
+@239b8865 Fenerci Feneri
+@601a5cbe Bir Halloway feneri. Tüm değerler artar.
+@768835fb Gelgit Ustası Arması
+@458ca6a0 İlk Çan yapıcıların nişanı.
+@c1dc21d1 Kayıp An: Bir İsim
+@41a340d5 Unutulmuş sıcak bir an. 'Salı' diye fısıldar.
+@4f0f5898 Kayıp An: Bir Tekne
+@cf8dcf45 Bir anıda sallanan küçük mavi tekne.
+@ae27de23 Kayıp An: Bir Şarkı
+@ea003f04 Üç notalık bir ninni.
+@a946500f Yürekateşi
+@e555f532 Pota'dan canlı alev. Mırlar.
+@22bb89d4 Çan Yüreği
+@d5dde25b Eski bir Gelgit Ustası motorunun çekirdeği.
+@284f0e5d Vesper'ın Günlüğü
+@089b1b02 Bir Çan Ustasının günlüğü. Son sayfalar donmuş.
+@0498c189 Gelgit Pusulası
+@d797b587 Izzy'nin kalıntısı. İbresi... ne zamanı gösterir?
+@e9fbcc80 Çan Parçası
+@1cc5fffe Batık Çan'dan bir parça. Vızıldar.
+@9b910a08 Martı Şahini
+@9f278d47 Gelgitanası
+@bf89762e Kabuksırt
+@d0cb87fc Yosunsırt
+@8a255656 Dikencik
+@f10c881d Boğulmuş Çömez
+@5988bac6 Fener Işıkçığı
+@128d362f Resif Yengeci
+@648aea02 Diken Yılan
+@4d10c23e Mercan Golem
+@101a4502 Birader Hask
+@1886656f Gorrak
+@e6bc6718 Gorrak'ın Pençesi
+@769abebc Küllücük
+@b55a1a85 Kül Tazısı
+@6a649f45 Magma Sümüklüsü
+@e769eebc Obsidyen Golem
+@b1347716 Ocak İfriti
+@81e6836e Yakıcı Kanat
+@655151f3 Kor Işıkçığı
+@1122fb7f Boşluk Çömezi
+@3ed06ac6 Külçene
+@12dd9d11 Pyraxis
+@8a99c539 Magma Bacası
+@30104287 Ayazdiş
+@a75d0fdd Kırağı Işıkçığı
+@286dec93 Buz Böceği
+@9eca5baf Kurmalı Nöbetçi
+@0bd27fe9 Kar Hortlağı
+@63f19dde Buzul Golem
+@c9bd6808 Kırağı Yengeci
+@d75da678 Kırağı İfriti
+@281f6365 Koro Çömezi
+@c5ccc669 Yaşlı Ayaz Bekçisi
+@9cd1f22f Kırağı Devi
+@ec625c4a Piston Kol
+@a3679d93 Boşluk Gölgesi
+@04001c21 Yankı Şövalyesi
+@9602cdc1 Hiçlik Vatozu
+@7a029e69 Zaman Yiyen
+@b3068b23 Çan Hortlağı
+@67013b04 Resifin Yankısı
+@762ef321 Ocağın Yankısı
+@f83b057d Buzun Yankısı
+@c1d7ce3d Boğulmuşların Yankısı
+@3234554e Yankı Tazısı
+@df903028 Cam Ana Örümcek
+@c177961d Gorrak'ın Yankısı
+@a1ae3103 Yankı Pençesi
+@019c4a3f Boşluk Eli
+
+# src/content/world.rs
+@0b644217 Martı ve Çapa Hanı
+@727bfa7d Gelgit Çağıran Tapınağı
+@cd2fd0dd Mere Kıyısı
+@bd728145 Yaşlının Evi
+@0cedc2ef Boğulmuşlar Şapeli
+@8f2a51a7 Saltmere?
+@cbc9c998 Emberhold Kıyısı
+@aaec0081 Pota
+@858beee2 Marrow Atölyesi
+@3623b3ad Ayaz Çan Kulesi
+@7eb4e97f Şafak Çanı
+@63c5f5db Saltmere Feneri (donmuş)
+
+# src/game/mod.rs
+@75a17ae6 Bulundu: {} Mark!
+@367a47d4 Bulundu: {} x{}!
+@ef93d5a4 Bulundu: {}!
+@bda5b52f Boş.
+@e71b69ed Mavi alev sıcacık titreşiyor. Ekibin tamamen iyileşti.
+@1ff2061c Yolculuk kaydedilsin mi?
+@8ef7d9c9 Alev Yankı'yla vızıldıyor. Başka bir çağa geçilsin mi?
+@43202680 Alındı: {} x{}.
+@ce483430 Alındı: {}.
+@91b94274 {} ekibe katıldı!
+@8943df54 Yeterli Mark'ın yok.
+@5a7e9e94 Herkes dinlendi ve iyileşti!
+@b3a43630 Evet
+@61e6be1a Hayır
+
+# src/game/menus.rs
+@3a21ea8d ÇAĞLARIN GELGİTİ
+@cbf62675 Beş Çan. Beş Çağ. Tek Gelgit.
+@9aad9c31 Yeni Oyun
+@ab43d664 Devam
+@353e0d45 Ayarlar
+@c7b3d356 Çıkış
+@d09c1b1b Z/Enter: seç   F2: 4:3 / 16:9   F11: tam ekran
+@38bbf938 {A}: seç   {B}: geri   Kontroller Ayarlar'da
+@126befb6 Otomatik
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Ekran
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@9a73db9b Dil
+@584a1d74 Müzik
+@976b38a2 Ses Efekti
+@3d2aca78 Tam Ekran
+@60e47df0 Açık
+@0dc6b4aa Kapalı
+@00d2e9d7 Tuş adları
+@f6f22637 Kontroller
+@c2954bc2 Geri
+@27d1a714 Klavye
+@7f2c2a34 Yürü
+@467cdbfa Ok tuşları / WASD
+@8d57e66a Koş
+@a61ee79c Shift basılı tut
+@cc82be94 Konuş / Tamam
+@53325ef8 Z, Enter ya da Space
+@8a841f9e Geri / Atla
+@b69df0f6 X, Esc ya da Backspace
+@00c6075a Menü
+@faaa0968 C ya da Tab
+@0f44fb78 Dokunmatik
+@c32d12d5 Pedde kaydır
+@91b16aeb Pedi kenarına it
+@54d5ad8f B ya da Geri hareketi
+@1ba8a031 Sağ üst düğme
+@fac98c66 Kare
+@9a8b3048 Oyun kolu
+@da917b75 D-pad ya da sol çubuk
+@e3c791c6 {}, {} ya da omuz tuşu
+@91bef62a {} ya da Start
+@bbea3c38 Kontroller - {title}
+@ddf49c5b Tuş adları yanlış mı? Ayarlar > Tuş adları
+@bab788e4 Klavye de oyun kolu da çalışır.
+@e036382f Eşyalar
+@c8b99ac6 Teknikler
+@e5847a33 Kuşan
+@2edb7f18 Günlük
+@4d2d5d68 Kaydet
+@fe423d45 {} baygın.
+@4d616a92 HP zaten dolu.
+@7d5cb835 MP zaten dolu.
+@9fcf6ee0 {} buna ihtiyaç duymuyor.
+@431d2aab Burada zehirlenen kimse yok.
+@699564df Bu şimdi kullanılamaz.
+@b864133e {} kullanıldı.
+@a1b6e20c Yalnızca kayıt fenerinde kayıt yapabilirsin.
+@919906a5 Lv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Sonraki
+@f87462d6 {} M
+@1fec9c8f Henüz teknik yok. Savaşmaya devam!
+@b7c10361 Silah
+@84b84174 Zırh
+@07df43f0 Tılsım
+@c749a5e6 Güç
+@fcbb60f3 Savunma
+@b960112c Büyü
+@7306d169 B.Sav
+@0a6b8020 Hız
+@d216efbb Maks HP
+@8d2225c7 Başlığa dönülsün mü?
+@15a8e24c Alındı: {}.
+@7ca686c2 Yeterli Mark yok.
+@9a63c460 Satıldı: {1}, {2} M.
+@cada780b Al
+@de897825 Sat
+@34ce44a5 Çık
+@76c4853b {} Mark
+@29e04692 Yolculuğun kaydedildi.
+@08547d14 Kayıt dosyası yazılamadı!
+@03cac5a0 Bitirilmiş oyun kaydedilsin mi?
+@735c2d64 Yolculuğu Kaydet
+@ff7c8a40 Yolculuğa Devam
+@bd850b2f Yuva {}
+@a0a17e72 - boş -
+@e3fce5b6 GELGİT SENİ ALDI
+@fd7c5241 Son kayda dönmek için {A}
+@b85e6210 Batık Çan
+@1beb3be5 Bölüm 1
+@18eb372c Bölüm 2
+@19eb38bf Bölüm 3
+@16eb3406 Bölüm 4
+@43214967 BAŞROLLERDE
+@471d2166 Wren Halloway
+@f40ba3f3 Saltmere Feneri'nin bekçisi
+@fd620a45 Izzy Marrow
+@71e422c0 mühendis, kurtarıcı, rehine (kısa süre)
+@3ccd0dbd Gelgit Tarikatı'nın rahibesi
+@ceb390e9 VE
+@6e1a9e69 Odile Halloway
+@9df304f5 lambayı yanık tutan
+@6a23a342 Thessaly Marrow
+@b35ae384 Eski Mere'nin yaşlısı
+@d21d9023 Tapınak'ın son Gelgit Ustası
+@364d29a4 Demirci Ana Kael
+@7adb6e68 ilk Çan'ı döken
+@ea6926e1 Profesör Ilse Marrow
+@18eb2479 sonuncusunu onaran
+@d00bd375 Rimehaven'ın Çan Ustası, Şafak'ın bekçisi
+@91666dc6 KARŞILARINDA
+@56bdc6af Boğulmuşlar
+@3b485e1b Yutak
+@a5f709c1 dağın yüreği
+@1fdbbeb0 Kırağı Devi
+@cb6522f1 zamanın altındaki açlık
+@83d54d75 Hikâye, grafik, müzik ve kod
+@7f2e48ea Claude ile yapıldı
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Oynadığın için teşekkürler.
+@d7ba3549 SON
+@dce19e8c Gelgitler Çağı - yıl 606
+@bf8c516f Korlar Çağı - yıl 88
+@11a0efd1 Ayaz Çağı - yıl 1650
+@32a41f5d Yankı'ya Bin
+@0e712989 (buradasın)
+@26b0c3e5 Yan Görevler
+@1bd58dec Henüz yok. İnsanlarla konuş!
+@c56efe78 {} (bitti)
+
+# src/game/battle.rs
+@1fd1efbd Bir kahramanın göstergesi dolunca bir komut seç!
+@b0ad77f7 Dalış
+@72c4167e İğne
+@e8c97040 Kabuk Kalkan
+@f55863c3 Dil Kamçısı
+@d27e14be Diken Patlaması
+@a6ca940c Tuzlu Lanet
+@e82b40fc Cezbeden Işık
+@51116174 Ezme
+@3753b764 Zehirli Isırık
+@67bc8da6 Mercan Şifası
+@9f79f94f Mercan Çarpışı
+@07e3b813 Kara Gelgit
+@074f7b7f Boş Çalış
+@e596d455 Boğ
+@8ba9331d Saldır
+@51e3eadb Yutak Ezişi
+@713dc5cb Yeniden Uzat
+@a6964abe Ağız Aç
+@35001c2d Gelgit Kabarması
+@e9f55d56 Dipsiz Kükreme
+@4dea6e5c Kıskaç
+@1114dd66 Çimdik
+@36347c9f Kristal Şifa
+@2647c7a7 Kırık Yağmuru
+@94e6b6db Cam Isırık
+@e59cf402 Işıksız
+@97c5eb67 Soğuk Fener
+@441f2636 Fenerci Yası
+@a0704100 Titrek Yanık
+@28357253 Uluma
+@c7898c27 Kül Dişi
+@6c3b7a34 Magma Tükürüğü
+@7b5c6bef Sertleş
+@4f7bcffc Obsidyen Darbe
+@1b6bd184 Ateş Atışı
+@76d2b373 Maşa Çimdiği
+@a8f72480 Kavurucu Dalış
+@3cd347a2 Kül Laneti
+@749cb68d Yeniden Tutuş
+@2534fcfe Kor Nefesi
+@0f5bd243 Kül Tokmağı
+@f69f41b5 Patlama
+@cf07a290 Baca Tutuşması
+@52d7bda8 Isı Topla
+@353c53e8 Lav Dalgası
+@98eba605 Erimiş Sarmal
+@d1b88e5c Ateş Fıskiyesi
+@33375bf5 Ayaz Isırığı
+@86cb074a Soğuk Işıltı
+@b9dc5be8 Boynuz Darbesi
+@aa5ab36f Çark Yaylımı
+@861c502a Piston Vuruşu
+@f9dd05aa Tipi
+@b1f0a1eb Yeniden Don
+@2975726f Buzul Çarpışı
+@168f2e67 Buz Atışı
+@b90dc920 Ayaz Laneti
+@fba87e2a Çığ
+@c1a51162 Buhar Bacası
+@8678ec25 Aşırı Isınma
+@f98241fa Ayaz Topu
+@678728cf Piston Ezişi
+@ce5b01fa Dondurucu Işın
+@30430168 Piston Yumruğu
+@7415cc33 Silin
+@2f8fdf28 Gölge Pençe
+@e279b156 Savunma Duruşu
+@5e704178 Yankı Yarması
+@25ab87b4 Yıldız Yağmuru
+@c95ec81a An Yutma
+@53dd3424 Ağıt
+@dfd7cd97 Çanlar Korosu
+@fbd1e545 Sessiz Çalış
+@eaef8188 Çözül
+@3735643a Boş Fener
+@0e3c6075 Sil
+@f2b8c218 Uzan
+@0b647182 Karanlık Topla
+@345a51db Hiçlik Gelgiti
+@552b1964 Kavra
+@ea87109e Çek
+@bb6fb86f Gorrak ağzını ardına kadar açıyor...!
+@7b7d7cd9 Pyraxis yanardağın ısısını içine çekiyor...!
+@247f4b5e Dev'in kazanı çığlık atıyor...!
+@4f8ef4a5 Boşluk Gelgiti bir dalga gibi geri çekiliyor...!
+@5d992b41 Sersem
+@d3e4a64f Güç Artışı
+@dd2f6010 Hız
+@a53718f2 {} MP
+@14c88e9c İyileşti
+@7fa5ff5c Dolu
+@bc3e60d1 Zehir
+@7dddc1e5 Gorrak'ın pençesi yeniden çıkıyor!
+@9ac114a3 Donmuş
+@c12c6bda Zaman kaybı
+@b8da3ab8 Yanık
+@af54d17d Çözüldü
+@f8518708 Ekibin kutsamaları çözülüyor!
+@b139a37b Gelgitten karanlık bir el uzanıyor!
+@f885486c Bir magma bacası yeniden alevleniyor!
+@ffd2cf7b Kanama
+@c0d3a123 Fenerin soğuk ışığı tüm kutsamaları yutuyor!
+@7ce7fed4 Vesper fenerini çalıyor... Koro cevap veriyor!
+@cf71b0f9 Iska
+@ccf948d8 Zayıf!
+@047eccb7 Dirençli
+@b9ca97a2 Zafer!  {} XP   {} Mark
+@844a7ebc Bir kahramanın ZAMAN göstergesinin dolmasını bekle...
+@a968a4a0 Saldırı: bir düşmana vur
+@8288b2a3 Teknik: MP harcayan beceri
+@f6e4a312 Eşya: iyileş ya da yardım et
+@c9d290ce Bu savaştan kaç
+@a5978cb8 Sıradaki
+@385e46de Bu hedefe vur
+@ba1c5c94 Kullan
+@ae1cc414 Henüz teknik öğrenilmedi.
+@9b35c6bc Eşya yok.
+@df014c78 Kaçıldı!
+@a6d53f1f  HP
+@22befb24 ZAMAN
+@24254d91 Teknik
+@1f648006 Eşya
+@600e3021 Kaç
+@eb64c2d0 B:sonraki
+@18923d26 X:sonraki
+@76084774 Tüm düşmanlar
+@df7dcd9a Tüm dostlar
+@33d1948e {}/{}
+@793c83b5 ZAFER
+@5ae235e7 Lv
+@204a9d0d Zafer!  420 XP   380 Mark
+@ef8dbc4d Bulundu: Mega Tonik!
+@6dd5b625 Wren Lv 21 oldu!
+@435125df Sela Undine'in Lütfu'nu öğrendi!
+
+# src/game/party.rs
+@674fe636 {} seviye {} oldu!
+@d0d3a155 {} yeni teknik: {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Fenerdeki Odile nineyle konuş.
+@f5c93355 Uçurum Yolu'ndan Saltmere'e in ve şenlikte Izzy'yi bul.
+@6ac99112 Başkan Pell'e Izzy'nin Çan'ı çıkarmaya hazır olduğunu söyle.
+@77d3eed4 Sela'nın peşinden Eski Mere balıkçı köyüne git.
+@a9623f9d Eski Mere'nin batısındaki büyük evde Yaşlı Thessaly'yi ziyaret et.
+@efa8a887 Eski Mere'nin doğusundaki Kelpwood'da Izzy'den bir iz ara.
+@34b57d74 Çiğnenmiş izi doğuya, Resif Mağaraları'na kadar takip et ve Izzy'yi kurtar.
+@a51e5fdd Resif Mağaraları'ndan Çan Tapınağı'na ilerle.
+@ff459fa4 Boğulmuşları Çan'ı kullanmadan önce Tapınak'ın büyük salonunda durdur.
+@816c84ae Çan'ın sesini takip et.
+@b74c8ebe Bölüm 1: Batık Çan
+@7a8d6ed9 Doğuda, dumanın yükseldiği köyü bul.
+@63fa2f53 Cinderfall'un ocak salonunda Demirci Ana Kael'le konuş.
+@02844698 Cinderfall'dan kuzey yoluyla Kül Çölü'ne çık.
+@cee78f0f Çöl'ün doğusundaki Ocak Derinlikleri'nden Pota'ya in ve Yürekateşini al.
+@cb079a59 Pota'da Kael'le konuş.
+@3ee4df5b Bölüm 2: Kor Çanı
+@6e211e2f Dumanı takip ederek donmuş koyu doğuya geç.
+@4cb7cc0f Rimehaven'ın kazanlarını çalıştıranı bul. Laboratuvara bak.
+@c08480df Donmuş Kıyı boyunca doğuya, Buzul Geçidi'ni aş.
+@20d88a92 Çan Yüreği için Buzul Geçidi'nin ötesindeki Çark Mahzeni'ni ara.
+@d02bd77d Rimehaven'daki Çan Kulesi'ne tırman ve Kırağı Devi'ni Çan'dan uzak tut.
+@00a5a373 Donmuş koyu izle.
+@d1ffb97f Bölüm 3: Ayaz Çanı
+@3fec3683 Boşluk Denizi'ni geç ve ilerlemenin bir yolunu bul.
+@cfce3bf4 Yankı Salonları'nın kalbindeki büyük salondan gelen çağrıya cevap ver.
+@56067ff4 Yankı Salonları'nın kuzeyindeki Boşluk Kulesi'nden Şafak Çanı'na tırman. Vesper'ı bul.
+@f337d5ea Gelgit durgun. Hikâyen tamamlandı.
+@80c2024e Bölüm 4: Boşluk Gelgiti
+@0bd0c4c5 Hilde'nin kızı Sigrun, Cinderfall'un güneydoğusundaki Cam Mağara'ya gitti. Onu bul.
+@45dcf23a Sigrun güvende. Cinderfall'daki Hilde'ye haber ver.
+@ecbf8f84 Sigrun annesinin yanında, evde.
+@94335cd3 Demircinin Kızı
+@727d4990 Yaşlı Gerta'nın demir anahtarını donmuş koydaki fenere götür ve lambayı neyin yanık tuttuğunu gör.
+@560c79cc Eski lamba donmuş koyun üstünde yeniden yanıyor.
+@e14f41f2 Fenercinin Lambası
+@c4f86e1c Boşluk Kıyısı'ndaki her yankı evine döndü.
+@8fab1611 Boşluk Kıyısı'ndaki yankılar kendilerinden parçalar kaybetmiş. Anı Bahçesi kayıp anları saklıyor. ({}/3 geri verildi)
+@72031537 Boşluk Kıyısı'ndaki yankılar kendilerinden parçalar kaybetmiş. Belki anlar yakınlarda bir yere sürüklenmiştir. ({}/3 geri verildi)
+@96625cfe Kayıp Anlar
+@31fd5d61 Anı Bahçesi'nin öbür ucunda eski ve aç bir şey kıpırdanıyor.
+@91096c34 Boşluk'un Yutak anısı yok oldu.
+@415ef4d5 Yutak'ın Yankısı
+
+# src/game/hints.rs
+@96d3996f Konuş
+@538b10e9 Aç
+@6ae989b7 Dinlen
+@b1d12b48 İncele
+@f9bd04e7 Shift
+@1ec4e792 Koşmak için yürürken basılı tut
+@be5aff4a Ped
+@267e0f90 Koşmak için daha dışarı it
+@f62956df Menü - Günlük: sıradaki hedefin
+
+# src/game/unlock.rs
+@213e90fa Tekrar dene
+@2c3d6fce Şimdi değil
+@9c799975 Kilidi Aç
+@a3235014 Satın alımı geri yükle
+@c6364c4f Satın alımın hâlâ ödeme bekliyor.
+@921afd3e Satın alımların kontrol ediliyor...
+@fd18b61b Teşekkürler!
+@99db4274 Bölüm 2, 3 ve 4'ün kilidi açıldı.
+@782592f1 Gelgit seni ileri taşıyor...
+@e8798d2e MACERA DEVAM EDİYOR
+@f32a4d46 Bölüm 1 ücretsizdi. Tek bir satın alım hikâyenin geri kalanını açar:
+@b912d1d6 Tek seferlik ödeme. Reklam yok, abonelik yok.
+@6a231aeb Kayıtların korunur.
+@9ec41963 Tam oyunun kilidini aç  {}
+@41dabba7 Tam oyunun kilidini aç
+@a089e184 Google Play kullanılamıyor. Kilidi açmak için oyunu Google Play'den yükle.
+@f2b752ab Satın alım beklemede: ödeme tamamlanınca bölümlerin kilidi açılır.
+@ca358793 Google Play'e bağlanılıyor...
+
+# src/engine/input.rs
+@b663d53b Çarpı
+@812746a9 Daire
+@e58886a5 Üçgen
+@3537541c ok tuşları (ya da WASD)
+@cb59251a soldaki ped
+@c2ee967a D-pad ya da sol çubuk
+@cd57e528 Koşmak için yürürken Shift'e basılı tut.
+@8f94bd53 Koşmak için pedi daha dışarı it.
+@990e2608 Koşmak için yürürken şu tuşu basılı tut: {}.
+@6b12ec1f C (ya da Tab)
+@9b7d8c35 menü düğmesi (sağ üst)
+@e866661b {} (ya da Start)
+@f05a5f01 Z (ya da Enter)
+
+# src/app.rs
+@a41f39fd Çanlar akort ediliyor...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Satın alım iptal edildi.
+@5ee009fa Google Play şu anda kullanılamıyor.
+@2cfbf7aa Mağaza henüz hazır değil. Lütfen birazdan tekrar dene.

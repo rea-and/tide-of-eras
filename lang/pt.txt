@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Há quem diga que o tempo é um rio.
+@c0d5a4de Em Saltmere, sabem que não é bem assim.
+@c5e31bf1 O tempo é uma maré. Ele sobe. Ele desce.
+@97cf0006 E, de vez em quando, arrasta algo de volta das profundezas.
+@263a0589 Ano 1206
+@a1e17479 A Era das Lanternas
+@ed9ce6aa Odile
+@dbb76984 Wren! De pé, de pé! A cidade inteira está no porto desde o nascer do sol.
+@13e9e467 Hoje é o dia em que tiram o velho sino da baía. Seiscentos anos dormindo lá embaixo.
+@d8399ebe E, se quer saber, ele não tinha a menor pressa de acordar.
+@f1fd9d5f Wren
+@c88371eb Você não vem, vó?
+@0be7d43f Alguém tem que cuidar do farol. A neblina chega ao anoitecer. Sinto nos joelhos.
+@2934ee73 Leve seu croque. As gaivotas da estrada do penhasco andam mais bravas que cobrador de impostos nesta temporada.
+@ab0dd12e E, Wren...
+@043a4016 Se aquele sino tocar, volte direto para casa. Prometa.
+@859ec4c1 ...E por que um sino no fundo do mar tocaria?
+@e25e86d5 Superstição de faroleira velha. Faça a vontade da sua avó. Agora vá, antes que a Izzy Marrow o tire sem você.
+@3dd92165 A Izzy voltou?
+@537aff29 Voltou da capital com a cabeça cheia de engrenagens e uma máquina do tamanho de uma baleia. Vá ver com seus próprios olhos.
+@8567fdca Farol de Saltmere
+@36eb58d8 Ano 1206 - A Era das Lanternas
+@3a9477a5 Dica: ande com {MOVE}. {RUN}
+@3a3c76b4 Dica: fique de frente para uma pessoa, baú ou placa e aperte {OK} para falar, abrir ou olhar. {B} volta.
+@844b18f1 Dica: {MENU} abre o menu: itens, técnicas, equipamento e salvar. O Diário sempre mostra aonde ir.
+@0176ee49 Cuidado com as gaivotas. E volte para casa se o sino tocar, ouviu?
+@1cdf2580 Vê aquela chaminha azul perto da porta? É uma lanterna de registro. Antigo ofício dos Artífices da Maré.
+@4b4485ef Toque nela e a maré vai se lembrar de você. Minha mãe jurava por elas. E ainda revigora o corpo.
+@63748724 Dica: fique de frente para uma lanterna de registro e aperte {A} para descansar e registrar sua jornada. Salve sempre!
+@755d20f2 Diários de bordo dos faroleiros, décadas deles. Um está aberto:
+@23e84de0 “Ano 1180. Luzes estranhas sobre a baía. O Sino foi ouvido badalando sob a água. Terceira vez nesta década.”
+@5c9cecc4 “Os antigos dizem que ele toca quando o tempo fica fino.”
+@f01b780b Escada para a sala da lâmpada. A vovó não gosta de ninguém lá em cima enquanto apara o pavio.
+@26b29c8a Sua cama. Ainda quentinha. Tentadora.
+@7cf8e96b Um caixote de óleo de lâmpada e pavios de reserva.
+@94ccbe3d Água da chuva. A vovó insiste que dá um chá melhor.
+@a0fdff90 FAROL DE SALTMERE. Mantenha a lâmpada acesa, mantenha os navios inteiros. -- Faroleiros Halloway, desde 1101
+@f6a38631 Estrada do Penhasco
+@6a9a58ca Os monstros andam à vista. Toque num deles e a batalha começa ali mesmo.
+@e2b1aec5 Pode evitá-los se quiser, mas um pouco de experiência nunca fez mal a um faroleiro.
+@f3cc27f6 Dica: ferido? Use um Tônico pelo menu ({MENU}) ou descanse numa lanterna de registro ou numa estalagem.
+@4113cc22 Saltmere
+@5251b4f2 Festival do Içamento
+@1bb5b73b Izzy
+@8ae820ea Vá avisar o Prefeito que estamos prontos. Ele ensaia o discurso desde o amanhecer. Até as gaivotas foram embora.
+@845c8c62 E faça umas compras no mercado, se quiser. Não garanto que isso não vá explodir.
+@6cccab35 Wren Halloway! A vó Odile finalmente deixou você sair da rocha?
+@1531ed4c Izzy! Então é você quem vai içar o sino?
+@65f4fe0a Içar, catalogar e, se o Prefeito piscar, ficar com um pedacinho. Direito de salvamento, Wren. É praticamente poesia.
+@adbc1350 Dois anos na Escola de Engenharia e não me deixaram nem encostar nos guindastes grandes. Então construí o meu.
+@770c6ead Ah! Olha só isso. Nossos mergulhadores acharam isto preso na coroa do sino.
+@cf3e8db1 Izzy ergue uma bússola de latão gravada com ondas. A agulha treme e depois gira devagar.
+@75b112ef Ela não aponta para o norte. Não aponta para nada que eu consiga medir. Gira toda vez que a maré vira.
+@4b66be02 A vovó diz que o sino toca quando “o tempo fica fino”.
+@6fb545f7 Sua avó também diz que as gaivotas são cobradoras de impostos. ...E nisso ela não está errada, na verdade.
+@4411c6fa Enfim! Diga ao Prefeito que estamos prontos quando ele estiver. A melhor vista é aqui no parapeito.
+@a1be38e2 Prefeito Pell
+@d275bba5 Jovem Halloway! A senhorita Marrow está pronta? Começamos o Içamento?
+@f3b32ab5 Sem pressa, sem pressa. A história pode esperar. Provavelmente.
+@f087b726 Ah, o neto da faroleira! Começamos assim que a senhorita Marrow disser que a geringonça dela está pronta. Pode ir perguntar a ela?
+@3705c85d Dunmore
+@bf12694b Chefe? A Izzy está no guincho. Não toque em nada que chie. Nem que faça tique-taque. Nem que brilhe.
+@695b61f5 Mercador
+@e3caf00b Tônicos para o festival! Nada cura uma queimadura de sol como um bom tônico.
+@fdad8130 Ferreiro
+@c1047da6 Lâminas, casacos, amuletos. O croque de um faroleiro não segura tudo que tem lá fora.
+@68da0e9d Tobin
+@a8e5d9be Wren! É verdade que o sino é assombrado? Se você ouvir ele tocar, vai parar no fundo do mar!
+@c173d986 Mira
+@92f496f9 O Tobin está mentindo. Se você ouvir o sino tocar, vai parar no COMEÇO do mar. Isso é muito pior.
+@b1be3784 Marta
+@45970adf Que dia lindo para isso! Mas as gaivotas estão estranhas. Todas voaram para o interior hoje cedo.
+@f83326df Velho Fen
+@5becb963 Meu avô dizia que os Artífices da Maré fizeram aquele sino para conter o mar.
+@cc2b99f8 Conter o mar! Rá. Ninguém contém o mar, garoto. A gente só aprende onde ficar.
+@d18e660e Guarda
+@b2b85fc8 O festival é no píer. Cuidado com os cabos. A máquina da moça do salvamento está mais esticada que corda de rabeca.
+@3081c4e9 Marinheiro
+@68b759b3 Esse sino está tocando nos meus sonhos a semana toda. Blém. Blém. Minha mulher diz que agora eu falo dormindo.
+@8e14d220 Pescador
+@751c1730 Seiscentos anos debaixo d'água e nem uma craca nela. Antinatural, eu digo. E os peixes não mordem a isca.
+@dd157d6e Morador
+@1d06fe62 Esperei a vida inteira por isso! Bem. Desde terça. Foi quando fiquei sabendo.
+@fb51e124 Moradora
+@d6e302cd Dizem que os Artífices da Maré conseguiam dobrar a própria maré. Eu já ficaria feliz se dobrassem o meu senhorio.
+@eba1b973 Está trancado. Todo mundo está nas docas.
+@17080147 MARROW SALVAMENTOS LTDA. -- “Se afundou, a gente acha.” A porta está trancada.
+@7244f573 O poço da cidade. Alguém jogou uma moeda do festival para dar sorte.
+@717ab9fa Estalajadeiro
+@64f8f46b Bem-vindo à Gaivota & Âncora! Uma cama custa 10 marcos. Quer descansar um pouco?
+@11032977 Volte quando quiser, querido.
+@f1286b0c Contramestre Kell
+@bcc9f48d A moça Marrow montou aquele guincho com pistões a vapor. Vapor! No meu tempo, a gente puxava nas costas e reclamava como cavalheiros.
+@ae98e661 Freguês
+@e8ffc930 Se o sino for amaldiçoado, eu fico bem aqui até acabar. Só por precaução. Mais uma sidra, por favor.
+@84c68478 ...ai. Izzy...?
+@9b6c83b9 O Eco se abriu... e a maré entregou um garoto.
+@b0be874b A profecia falava de “uma luz das profundezas”. Você está... mais para molhado.
+@55e72df9 Onde eu estou? Cadê o porto? Cadê a Izzy?
+@e1897cde Sela
+@cba5e3bc Devagar. Eu sou Sela, guardiã deste santuário, sacerdotisa da Ordem da Maré.
+@dfd5c455 Você caiu do Eco do Sino, a luz-d'água que se abre quando o grande Sino canta.
+@b7ede430 O sino... Ele tocou. A Izzy foi puxada e eu pulei atrás dela.
+@ddfa81f9 O Sino das Horas? Os Artífices da Maré vão pendurá-lo no Santuário da Rocha da Goela esta noite.
+@6dfe8945 A voz dele deve manter a Maré Vazia afastada. Por uma era, dizem.
+@abfb5796 Pendurá-lo? Mas aquele sino está no fundo da baía há seiscentos anos.
+@9309ca75 ...Seiscentos anos. Você fala do Sino como de algo já perdido.
+@77b4df06 Então você não vem de “onde”. Você vem de “quando”.
+@7d551a5c Ano 606
+@4d47a075 A Era das Marés
+@d0393aad A Izzy tinha uma bússola. Ela brilhou logo antes de o sino tocar.
+@79539c98 Se ela caiu pelo Eco com você, a maré pode tê-la deixado em qualquer ponto desta costa.
+@db171a41 Os pescadores de Velha Mere veem tudo que dá na praia. Venha. Eu levo você até lá.
+@22540e41 Dica: Sela conhece a magia da Maré. Quando as barras de dois heróis estão cheias, eles podem soltar uma Técnica Dupla juntos.
+@a2063f8e O Bosque de Algas. Ninguém entra lá sem um bom motivo. Vamos perguntar em Velha Mere primeiro.
+@102dd10d A maré cobre a entrada da caverna. Talvez haja outro caminho pelo Bosque de Algas.
+@061fb7b1 Velha Mere
+@8a8b0722 Uma vila de pescadores
+@98fd6e5d Sacerdotisa Sela! Graças às marés que você chegou!
+@63765cc4 Uma garota estranha deu no recife ao amanhecer. Calças esquisitas, olhos de vidro na testa, gritando sobre “direito de salvamento”.
+@cc18382a Izzy! Onde ela está?
+@5affcbfb Os Afogados a levaram. Gente de manto com máscaras de osso. Arrastaram-na para o leste, pelo Bosque de Algas, rumo às Cavernas do Recife.
+@05389a8c Os Afogados... A seita do Irmão Hask. Eles adoram a Maré Vazia, a fome sob o tempo.
+@18cffa8d Se a levaram, querem algo que ela carrega.
+@dc4e62e6 A bússola.
+@e51c4024 A Anciã Thessaly pode saber mais. A casa grande a oeste é a dela.
+@2cb49422 E o mercado pode nos equipar. O Bosque de Algas não é lugar para roupa de festival.
+@ca1998bf Para o leste pelo Bosque de Algas, depois as Cavernas do Recife. Os Afogados se aninham lá desde que a lua ficou vermelha.
+@dcdcfae3 Aldeão
+@419498d5 Os Artífices da Maré vão até a Rocha da Goela esta noite para pendurar o Sino. Minha família toda vai assistir dos penhascos.
+@41385add Tecelã
+@796aae8c Tempos estranhos. A maré subiu duas vezes hoje cedo. Duas! E trouxe VOCÊ, pelo jeito.
+@ba477146 Pip
+@a1161e82 Você veio do céu? A mamãe diz que só gente do céu tem sapatos assim.
+@2e275c03 Acólito Nev
+@43b19184 Irmã Sela! Você trouxe um convidado. E ele está... encharcado. Tocado pelo Eco?
+@e44accb9 Cuidado no Bosque de Algas. Os fogos-fátuos de lá desviam os viajantes do caminho com suas luzinhas.
+@eb32d35f Velho Corrin
+@3d4ad169 Gorrak? Bah. Uma história para manter as crianças longe da Rocha da Goela. Uma fera do tamanho de um morro vivendo no fundo do mar? Bobagem.
+@49c2e7d1 Comerciante
+@9357e1a2 Bolos de alga, unguentos, água-lunar. Fresquinhos das poças da maré!
+@77fb91f8 Ferreira de coral
+@7ccfc2cf Lâminas de coral cultivadas nas águas rasas e mornas. Mais leves que ferro, duas vezes mais malvadas.
+@895c62a2 Uma porta de junco trançado. Lá dentro, alguém canta para um bebê.
+@d0d1b656 Um poço de pedra entalhado com ondas. Daqui a séculos, ele ainda estará aqui. Você já tirou água dele.
+@c90cd49f Rolos de tábuas de maré, cartas celestes e algo intitulado “Sinos: Cinco Eras, Cinco Vozes”.
+@e957afda Thessaly
+@9c85898a Ora. Um garoto do amanhã, em pé na minha casa, pingando no meu chão. Sente-se, sente-se.
+@ffb747de Sou Thessaly Marrow, anciã de Velha Mere. Sela me contou o que você é. Eu acredito nela. Já vi marés mais estranhas.
+@55b244e9 ...Marrow? Minha amiga se chama Izzy Marrow.
+@d5bcd617 É mesmo! Então é bom que ela seja esperta e teimosa, senão não é uma Marrow minha.
+@ed8dbae7 Escute bem. Sob todas as coisas há a Maré Vazia, uma fome que devora os momentos entre os momentos.
+@a34cdcc7 Os Artífices da Maré forjaram o Sino das Horas para fazê-la recuar com seu canto. Cada badalada a empurra para baixo por uma geração.
+@b034dfc9 Os Afogados preferem alimentá-la. E servem a uma fera chamada Gorrak, a Goela, que dorme sob a Rocha da Goela.
+@40ccff33 Se eles estão com a bússola da sua amiga, temo que seja uma chave dos Artífices da Maré. Chaves abrem coisas. Algumas deviam ficar fechadas.
+@7c4398b2 Leve isto. E descanse aqui sempre que precisar. Parente de parente não paga.
+@427f6e8f Quer descansar um pouco?
+@1b273cf8 Então vá depressa. A maré não espera ninguém.
+@4758e7ec Bosque de Algas
+@20a7e65a Uma chave inglesa de latão meio enterrada no musgo. No cabo está gravado: I.M.
+@93e90382 É da Izzy. Ela nunca largaria as ferramentas. Não por vontade própria.
+@d9cc7719 A trilha pisoteada segue para o leste. Muitos pés, todos com pressa. Estamos perto.
+@8edcb665 Cavernas do Recife
+@678e3a4a Mmf! Mmmf mmf! (Tradução: me tirem DAQUI!)
+@4bf35238 Hask
+@ea86cc7f ...e quando o Eco se abriu, o Vazio nos enviou um presente. Uma chave do futuro afogado.
+@37c1b963 É uma BÚSSOLA. E é MINHA. Direito de salvamento!
+@e5f97c35 Seus direitos se afogaram com o seu século, menina.
+@b90f3dee Izzy!
+@03b5961d Wren?! Você caiu também? ...E quem é a moça brilhante?
+@af59fe10 Irmão Hask. A Ordem o expulsou por dar um homem de comer ao lago do santuário.
+@2aefce51 Eu alimentei a Maré, sacerdotisa. Como todas as coisas serão alimentadas, no fim.
+@7d224a17 Esta noite os Artífices da Maré penduram seu precioso Sino. Acham que a voz dele vai conter a Maré Vazia para sempre.
+@7c5432d4 Tolos. Um muro só ensina paciência à fome.
+@99145dce Gorrak se agita sob a Rocha da Goela, e esta chavezinha vai despertá-lo por completo. Mas antes...
+@df532ccc Vocês andaram tanto só para se afogar.
+@e120e573 Hhh... Fortes. Mais fortes do que a Ordem merece...
+@1fab3209 Não importa. A chave é minha. E a Goela tem FOME!
+@06b9d671 Hask e seus acólitos mergulham na água negra e desaparecem.
+@a68761df Em algum lugar a leste, pedra range contra pedra. Uma passagem se abriu.
+@ac58a81c Wren! Você veio mesmo atrás de mim. Por um buraco no TEMPO.
+@855593b8 A vovó me fez prometer voltar para casa se o sino tocasse. Não dava para voltar sem você.
+@4b89ecdc Que fofo. Burro, mas fofo.
+@8fbe3bdf Ele pegou minha bússola. Ela é o único motivo de termos sido puxados para cá. É nossa passagem de volta. Aposto meu guincho nisso.
+@57d445f5 Hask está fugindo para a Rocha da Goela, para o Santuário do Sino. Estas cavernas passam por baixo do mar até lá.
+@e29d2341 Espera. Se Gorrak quebrar o sino antes de ser pendurado...
+@aa55574e ...então ele afunda. E fica no fundo da baía por seiscentos anos até uma engenheira muito talentosa içá-lo.
+@0777ead4 Ah. Ah, isso não é bom.
+@26256c20 Então nós o detemos. Eu sou Sela, da Ordem da Maré.
+@af495237 Izzy Marrow. Engenheira, salvadora de cargas, refém até agora há pouco. Encantada.
+@aa1a888b Dica: Gancho Aéreo, Maré-Farol e Jato de Vapor são Técnicas Duplas. Aprenda as técnicas individuais certas e elas aparecem no menu Técnicas.
+@ccd1f89f Santuário do Sino
+@08e51bbd Rocha da Goela
+@072dafff Mestre Orin
+@697f9faf Deixe-me cuidar de vocês mais uma vez. É tudo que estas mãos velhas ainda podem fazer.
+@fa78ae4d O PV e o PM do grupo foram restaurados.
+@cc81ffdb Viajantes... cuidado. Os Afogados subiram pelos túneis do mar.
+@efb22b37 O Sino está pendurado, mas ainda não foi consagrado. Sem bênção, sua voz é vazia. Ele pode ser... usado.
+@3f63aa94 Meus irmãos fugiram quando a água começou a ferver. Sou Orin, o último Artífice da Maré do Santuário.
+@bdda4cb9 Você FEZ o sino? A fundição, a liga, as câmaras de ressonância... Tenho tantas perguntas.
+@8e6814f3 Pergunte depois que sobrevivermos. Venha, deixe-me tratar seus ferimentos.
+@f185d6b2 Ouça-me, Vazio! O Sino das Horas está pendurado sem bênção. Sua voz é tão vazia quanto você!
+@a8c40de0 Hask! Pare!
+@cadbbfff Tarde demais, menino da lanterna. Escute...
+@c2cfb28c ERGUE-TE, Goela das profundezas! Ergue-te e BANQUETEIA-TE!
+@c3363817 Sim... SIM! Pegue o Sino! Pegue o-- espera-- não, EU não--
+@5de59318 Ele acabou de... comer o cara?
+@21318b0e Gorrak devora tudo. Em seguida vai pegar o Sino, a não ser que o detenhamos aqui!
+@a19912b5 Gorrak se debate em agonia e se choca contra a estrutura do sino...
+@35ff150f Não... o Sino!
+@6c500b0f Está afundando...
+@727d2840 Na baía. Bem onde a gente o encontrou.
+@bebb95fa Então não mudamos nada. Só assistimos acontecer.
+@b6763a05 Escutem. Ouvem? A voz dele... ainda tocando, debaixo d'água.
+@816e7c3f Algo reluz nas pedras molhadas onde Hask estava.
+@139bfa65 Minha bússola! Está girando feito louca!
+@bbae0c0f O Eco está se abrindo. A última voz do Sino. Ela vai levar vocês para casa.
+@9b1349d9 Venha com a gente, Sela. Os Afogados ainda estão por aí, e você viu o que--
+@69c2b291 Meu lugar é aqui, com a Ordem, com...
+@b019a960 ...Está me puxando também!
+@658e3d6c A maré desce...
+@e356fd82 Ano 1206?
+@742cbf75 Voltamos. Aquele é o porto. Eu reconheceria aquele píer em qualquer lugar.
+@f7b8f4ee Então cadê o resto? Cadê a cidade?
+@4151ebc9 A água cobriu tudo...
+@5ca277cf O sino. Ele nunca tocou sobre Saltmere, nem uma vez. Seiscentos anos sem ele, e a maré simplesmente... subiu.
+@c6b80243 O farol. A lâmpada da vovó... está apagada.
+@d684a8b7 Vó...
+@7676695e Wren. O Sino das Horas não era o único.
+@a9cc6ab4 Os Artífices da Maré forjaram cinco Sinos, para cinco eras. Se um silenciou, os outros ainda podem estar tocando. Em algum lugar. Em algum quando.
+@c06a7c4a A agulha da bússola está se mexendo. Está apontando... para baixo? Não...
+@3d068484 Para trás.
+@a76d1792 Então é para lá que vamos.
+@3dc2f4a5 CAPÍTULO 1
+@361cb82c O Sino Afogado  -  concluído
+@eecd6fae Sua jornada pode ser registrada antes que a maré leve você adiante.
+@42f3ffe6 O Capítulo 2 estará esperando. Se você registrou sua jornada, escolha Continuar na tela de título para retomar a história daqui.
+@3ac2efec CAPÍTULO 2
+@73d08070 O Sino de Brasa
+@2cad52b7 A bússola aponta para trás. Mais para trás do que qualquer um deles jamais imaginou.
+@8e65571d Esplêndido! Todos a postos!
+@ac8b3de0 Cidadãos de Saltmere! Seis séculos atrás, o Sino Afogado afundou nestas mesmas águas.
+@0b49bc94 Hoje, graças à Marrow Salvamentos, ele volta para casa!
+@5766a2a7 Tá, tá, o guincho está quente! Todo mundo longe dos cabos!
+@77f0220c Uuuuuuuh!
+@de4f9c7a Rá! Olha só pra ele! Nem um pontinho de ferrugem. Dunmore, trava o freio e--
+@19e24a11 ...Hã. A bússola. Está brilhando.
+@7014dea0 Ele... ele acabou de tocar? Sozinho?
+@65ef0ef3 Izzy! Saia da beirada!
+@71051e5f Não consigo! Está puxando a bússola! Está ME puxando!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Ai. Ai. Tenho areia em lugares onde areia não devia estar. Areia preta. Por que a areia é preta?
+@914f9266 E quente. O chão está quente, Izzy.
+@05f82346 Olhem o céu. Aquilo não é nuvem. É fumaça.
+@6151ffe1 A bússola parou de girar. Está apontando... para a montanha. E zumbindo. Bússola zumbe?
+@1db03a34 Ano 88
+@ff1f3ed0 A Era das Brasas
+@a522a643 Oitenta e oito. Os pergaminhos mais antigos da Ordem da Maré mal chegam até aqui. Foi quando os primeiros Sinos foram feitos.
+@1801d3ca Então, em algum lugar desta ilha, alguém está fazendo um.
+@b5a4e8ea Cinco Sinos. Cinco eras. Cinco muralhas contra a maré...
+@002c28fc Vocês nunca se perguntam o que eles mantêm do lado de fora? Ou o que mantêm do lado de dentro?
+@a02d4e4c Quem está aí?
+@4de67434 Vesper
+@6be554f4 Apenas uma ouvinte. Você carrega um Eco, pequeno faroleiro. Daqui consigo ouvi-lo tocando em você.
+@51ef8d7b Vá para casa. Seja lá o que você ache que pode consertar aqui, nunca foi seu para consertar.
+@41e67f10 ...Tá, então voltamos aos estranhos sinistros. Ótimo. Adoro isso pra gente.
+@71549840 A lanterna dela não fez som quando tocou. Eu senti nos dentes.
+@099adbc1 Tem fumaça de uma vila a leste. Vamos achar gente que não some no ar.
+@e70f55d9 Emberhold
+@e3d9e1f4 Ano 88 - A Era das Brasas
+@01fb2015 Dica: criaturas de brasa ignoram o fogo, mas odeiam a maré. A magia da Maré da Sela vai levar vocês longe aqui.
+@a0e74f61 Cinderfall
+@c9d02449 Vila do Povo da Forja
+@65f1119a Olha essas chaminés. Cada casa aqui é uma forja. Acho que estou apaixonada.
+@a3d1696f Estão todos olhando para o salão grande no alto da rua.
+@f251f575 Guarda da Forja
+@8714ea2e A estrada para os Ermos Cinzentos está fechada. Desde que a mulher grisalha chegou, os cães de lá enlouqueceram.
+@66cb1bfb Se tem negócios com a montanha, fale primeiro com a Mãe-Forja.
+@de1e4049 A Mãe-Forja mandou vocês? Então vão, e que o fogo os guarde. Cuidado com os cães.
+@9fd480d0 Ninguém vai para o norte sem a palavra da Mãe-Forja.
+@731c8808 Brann
+@3e775980 Vocês vieram do mar? A mamãe diz que nada de bom vem do mar. Só peixe. E vocês, talvez.
+@a3d6390a Velho Lar
+@15dafdcf Oitenta invernos cuido dos fogos desta vila. Nunca vi a montanha zangada assim.
+@22ad6cef A Mãe-Forja pretende fundir o Grande Sino no Cadinho. Dizem que a montanha não quer entregar o próprio coração.
+@813ddd3f Forjadora Dagny
+@32164e6c Fundimos nosso primeiro sino na primavera passada. Rachou. A Mãe-Forja diz que este vai cantar por mil anos.
+@fd75a0ec Forjadora Ulla
+@53fe057d Um sino para fazer o escuro recuar cantando? Eu só quero que fique pronto para eu poder dormir. Doze dias alimentando aquela fornalha.
+@d558a5a3 A porta está quente ao toque. Lá dentro, alguém martela num ritmo constante.
+@0daea41e Não é água: o poço está cheio de brasas lentas e brilhantes. Os fogos da vila são acesos com elas.
+@ab73eecf Irmã da Ulla
+@9f6e137d Unguentos para queimaduras e tônicos para o calor. Vai comprar ou só suar?
+@8f7ba624 Ferreiro Torvi
+@f1adf760 Gumes de obsidiana, trama à prova de fogo. Desenhos da própria Mãe-Forja.
+@3f782193 Guardiã do Lar
+@21c966a6 Descansar junto à lareira? Vinte marcos e eu mantenho as brasas acesas a noite toda.
+@42e8b461 Como quiser.
+@20a1b00b Salão da Forja
+@cae07c2a Forjador Halm
+@9b849208 O grande molde está lá embaixo, no Cadinho, sob a montanha. Não dá para fundir sem fogo-coração.
+@c25a9489 Uma grande bigorna, marcada por mil marteladas. Ainda quente.
+@ac9735b0 Kael
+@113dd3a4 O Cadinho fica sob a montanha, depois dos Ermos Cinzentos e das Profundezas da Forja. Tragam o Fogo-Coração.
+@7940db2e E descansem aqui antes de ir. Braço cansado bate martelo torto.
+@7672f6b6 Então vão. A montanha não vai esperar.
+@ebdce637 Estranhos. No meu salão. Usando... isso é um casaco com sete bolsos?
+@08628c5f Nove. Dois são secretos.
+@aab3156d Rá! Gostei dela. Sou Kael, Mãe-Forja de Cinderfall. Falem rápido. Estou ocupada salvando o mundo.
+@8d53181a O Sino. Você está fundindo um Sino para conter a Maré Vazia.
+@3f317819 ...Poucos conhecem esse nome. Menos ainda o dizem em voz alta. Quem mandou vocês?
+@24df5069 Ninguém, Mãe-Forja. Viemos das eras que o seu Sino vai proteger. Um desses Sinos já caiu.
+@75f88634 ...Vocês são do depois.
+@59faaeb4 Saltmere. Daqui a mil e duzentos anos. Um Sino afundou, e o mar engoliu tudo.
+@2ec368ec Hm. E eu achando que a minha semana estava ruim.
+@6c60395c Escutem. Um Sino é bronze, estanho e sal marinho, sim. Mas a voz vem do fogo-coração: chama viva da forja profunda, o Cadinho.
+@378393f9 Três dias atrás, uma mulher grisalha desceu da montanha. Desde então o Cadinho ferve, e os cães dos Ermos caçam qualquer um na estrada.
+@47266f81 Casaco cinza, cabelo prateado, olhar triste, lanterna que toca sem som?
+@8652ceb7 ...Então vocês conheceram a Vesper.
+@e1315455 Ela veio ao meu salão. Pediu, muito educadamente, que eu não terminasse o Sino. Disse que o Vazio era “só descanso”. Eu a expulsei. Aí a montanha acordou.
+@d3f8cd74 Meu povo não consegue enfrentar o que tem lá embaixo. Se vocês vieram de tão longe para salvar um Sino... salvem este.
+@35f7f760 Vamos trazer o fogo-coração.
+@b69c5df4 Ótimo. A estrada do norte está aberta para vocês. E tomem, da minha própria forja.
+@27215bdd Recebeu 3 Supertônicos e um Amuleto de Brasa.
+@dae6045b Ermos Cinzentos
+@1a90ac09 Isso não é um cão. Isso é o pesadelo de um cão.
+@de2479c3 Brasas no lugar dos olhos... alguém o alimentou com algo. Algo vazio.
+@54e651a5 Um tilintar fraco e sem som paira na fumaça. A cabeça da fera se volta para ele, depois para você.
+@e3264ccd Está... virando cinza. Como se nunca tivesse estado vivo.
+@abed9131 Ela o moldou da raiva da montanha. Vesper não está só observando. Está lutando contra nós.
+@7a76a1ba As Profundezas da Forja ficam a leste. Vamos antes que ela faça um maior.
+@be6a5ef2 Profundezas da Forja
+@3bcd8ee1 Rios de lava. Pontes de pedra. Zero corrimãos. Muito autêntico.
+@3bc2f17f CAPÍTULO 3
+@91ab0017 O Sino de Gelo
+@94e44783 Ouçam como ele canta! Mil anos, eu disse. E vou cobrar.
+@1efab43b Vocês vieram mesmo assim. Claro que vieram. Faroleiros sempre vêm.
+@fb09df1e Afaste-se do molde, Vesper.
+@3f459f84 Sabe o que um Sino faz, Wren Halloway? Ele segura uma onda no ar. Para sempre. Nunca a deixa cair.
+@e4308cbd Cada era que vocês salvam é um fôlego preso. Eu vi onde o fôlego acaba. É frio, é longo e é muito solitário.
+@ae588644 Então por que não deixar o povo dessas eras escolher?
+@990910f7 Porque eles sempre escolhem mais um dia. E mais um. E então congelam no escuro, ainda escolhendo.
+@72875ce0 Sinto muito. Sinto mesmo. Mas a montanha vai ficar com o seu coração.
+@3834e1d9 Tem algo saindo da lava! Algo GRANDE!
+@e4b18849 Pyraxis, a serpe da montanha. As velhas canções dizem que ela dorme sob todas as forjas do mundo.
+@4c161631 Então vamos fazê-la dormir de novo!
+@c60804c3 Pyraxis afunda de volta na lava com um suspiro longo e trêmulo. Onde caiu, o lago brilha em branco e ouro.
+@54e8c176 Fogo-coração... a serpe o estava guardando.
+@01ca916b Você recolheu o Fogo-Coração. Ele ronrona como um gato feito de nascer do sol.
+@a5ec815d Sentimos a montanha se acalmar lá da vila. Vocês conseguiram, seus estranhos malucos e maravilhosos!
+@71bf73f0 Agora. Todos ao molde! Fogo-coração dentro! Foles! FOLES!
+@9999d542 O Sino de Brasa. O primeiro de cinco. Estão ouvindo? Ele não toca. Ele RUGE.
+@c6f77565 Wren! A bússola! Está girando sem parar e agora... está apontando para a frente. Bem para a frente.
+@dd867072 Além da sua era? Além de 1206?
+@ac83b82d Muito além. Seja lá o que for, está chamando mais alto que tudo.
+@40feeee0 Vão, então. Sinos conversam entre si, minha avó dizia. Talvez o nosso possa ajudar o de vocês.
+@a66c3a83 E se virem aquela mulher grisalha de novo...
+@6e306a3b Digam a ela que o povo da forja de Cinderfall não descansa. A gente faz pausas.
+@cf1247da Kael pôs 1500 marcos na mão de Wren. “Para a estrada. Aonde quer que ela vá.”
+@341972a8 A voz do Sino está abrindo o Eco. É o nosso caminho.
+@de8fdcd2 Obrigado, Mãe-Forja.
+@8525f341 Obrigada VOCÊ, faroleiro. Agora vão, antes que eu ponha todos para trabalhar.
+@18e0ba0c O Sino de Brasa  -  concluído
+
+# src/content/story/ch3.rs
+@bb324d54 F-f-frio! Tá! De vulcão para geleira! Ninguém me avisou da geleira!
+@d480d6b5 Estamos em pé sobre o mar. Está congelado, até onde a vista alcança.
+@f08f9c6e ...Izzy. Olha o gelo. Debaixo dos seus pés.
+@cf0527fb Isso é um telhado. Aquilo são telhados. Aquele é o cata-vento da Gaivota & Âncora.
+@a4e71ea5 E aquele é o farol. O farol da vovó. Congelado na baía.
+@fef560be Ano 1650
+@a4d59e52 A Era do Gelo
+@ed421645 Saltmere. Quatrocentos anos depois da inundação. O mar subiu... e depois congelou.
+@6d056bb4 É isso que acontece se falharmos. Não é? É para cá que a linha do tempo vai.
+@3427a5a6 Então não vamos falhar.
+@2c8447e6 Tem fumaça subindo além da baía, a leste. Alguém ainda vive aqui.
+@6f58add1 A bússola também aponta para lá. E está tremendo. Como se estivesse com medo.
+@0c299abb Baía Congelada
+@7f8f2a00 Ano 1650 - A Era do Gelo
+@ddf014fd Dica: criaturas de gelo temem o fogo. A Termita e a Bomba de Luz da Izzy abrem caminho derretendo.
+@f172d7ed O Farol de Saltmere, selado no gelo até a galeria. A grande lâmpada no topo está apagada.
+@6ea3b22b A vovó sempre dizia que a lâmpada era mais velha que a torre. Mais velha que tudo.
+@336bf314 Sob o gelo, uma janela. Atrás dela, uma mesa de cozinha ainda posta para o jantar, quatrocentos anos atrás.
+@1b19d7ee Rimehaven
+@b41a875b Última cidade do Mar Congelado
+@5bf15317 Canos de vapor! Caldeiras! Alguém aqui entende de válvulas de pressão. Acho que vou chorar.
+@9da1b9e6 A torre no meio... tem um Sino lá em cima. Eu consigo senti-lo. Ele soa cansado.
+@b8198c4f Guarda do Portão
+@a95662ba O Passo da Geleira está selado por ordem da Professora. Os autômatos do Coro caçam no passo. Sem exceções.
+@dadb705f Guarda da Torre
+@f630e41c O Campanário é só para Sineiros. E não temos um Sineiro de verdade há vinte anos.
+@0a2c6c99 A Professora respondeu por vocês. O Passo da Geleira fica a leste. Não parem de andar lá fora; o frio entra quando a gente para.
+@1587dc43 O portão leste está selado. Falem com a Professora Marrow na oficina se tiverem negócios lá fora.
+@a16c4425 Está ouvindo esse gemido? É o Sino de Gelo. Rachado ao meio. A cada inverno ele canta um pouco mais baixo.
+@d7479eed Pim
+@5703d30a Nunca vi o sol sem ser cinza. O vovô diz que ele era amarelo. Acho que ele inventa.
+@d0ee6afe Carvoeiro Ivo
+@a3a0a562 O Sino impede que o frio profundo chegue à cidade. Quando ele parar... bem. Olhe a baía.
+@b7168723 Costureira Rue
+@e0bab1f4 O Coro da Geada. Máquinas que saem da neve cantando hinos. Roubam carvão do sino. Quem manda máquinas roubar carvão?
+@816c3593 Velha Gerta
+@b859d438 Minha avó contava de uma mulher que fazia o Sino cantar como o verão. Uma Sineira. Vesper era o nome dela.
+@273424ff Ela saiu andando pela neve num inverno e nunca voltou. O Sino está morrendo desde então.
+@744dd082 Uma porta pesada, forrada de feltro contra a corrente de ar. Lá dentro, uma família canta para se aquecer.
+@b225b457 Provedor
+@852410e2 Tônicos quentes, água-de-maré, bolos de festival. Não temos mais festivais, mas a receita sobreviveu.
+@06997622 Armeiro
+@1044fb14 Malha de pele e rifles de arco Marrow. Desenhos da Professora. Caros, mas congelar também sai caro.
+@4936febe A Estalagem da Caldeira: cama junto aos canos, 40 marcos. O quarto mais quente da cidade.
+@5f877734 Não vão congelar lá fora, hein.
+@cfab53f4 Um motor zumbidor de latão e vidro-gelo. Uma etiqueta diz: NÃO TOQUE (ISSO É COM VOCÊ, PIM).
+@659c3fb3 Textos de Sineiros, copiados à mão. Uma lombada diz: “Motores dos Artífices da Maré e Seus Corações, por I. Marrow, segundo V.”
+@cca098fc Ilse
+@f5a607cd O Coração do Sino está no lugar. Ao Campanário! Quero ouvi-lo cantar antes de acreditar.
+@3119dd6a O Cofre Mecânico fica depois do Passo da Geleira. O Coração do Sino está no velho motor, bem no centro.
+@2b1cc5fd Descansar antes de ir? Meus canos estão quentes e meu sofá só morde um pouquinho.
+@81b54008 Então vão! E cuidado com o Coro.
+@5e3963fc Fechem a porta! Calor! Precioso, precioso calor! ...Quem são vocês três? Estão vestidos para a primavera.
+@86f3daf3 Hã. Oi. Eu sou a Izzy. Esse é o Wren, essa é a Sela. Somos... viajantes.
+@e562d90f Professora Ilse Marrow. Engenheira de Rimehaven, guardiã das caldeiras e o motivo de esta cidade não ter virado um bloco de gelo.
+@9d1d2a33 Marrow?! Tipo Marrow Salvamentos? Tipo Saltmere?
+@abd0a2b7 Tipo: minha família construiu metade dos canos desta cidade. Nossa fundadora içou alguma coisa da velha baía, segundo as histórias da família.
+@4e3f6418 ...Fui eu. Isso foi literalmente semana passada. Para mim.
+@5dbc80ef ...Hm. Explique.
+@29acebbf Izzy explica. Ilse escuta sem interromper, os dedos de latão tamborilando na mesa.
+@4d723cc5 Viagem no tempo. Andar pelo Eco. Cinco Sinos. Tudo bem. Já vi o Coro sair de uma nevasca. Acredito em qualquer coisa duas vezes.
+@cc794aa1 Meu problema é este. O Sino de Gelo está rachado. O Coração do Sino, o núcleo que o faz cantar, queimou.
+@a41b2dca Há outro no velho motor dos Artífices da Maré sob a geleira. O Cofre Mecânico. Ninguém que foi buscá-lo voltou. O Coro o guarda.
+@ab109b76 Então nós vamos buscar.
+@fc553924 Assim, simples?
+@3e8b4423 Já atravessamos o fogo por um Sino, Professora. Podemos atravessar a neve.
+@db5f3f20 ...Rá. Minha antiga mestra falava assim. Antes de desistir.
+@66d110cf Vou dizer ao guarda do portão para deixá-los passar. O Passo da Geleira fica a leste da cidade.
+@57ae99a4 Recebeu 2 Megatônicos e um Anel de Gelo.
+@568e143e Ah, e Izzy? Sua besta está presa com linha de pesca. Pegue isto antes que eu desmaie.
+@23bc892a Recebeu um Rifle de Arco!
+@2f3a1707 Passo da Geleira
+@b1938a13 Aquela pedra acabou de se levantar.
+@be6e7800 Um antigo guardião do passo, esculpido na própria geleira. Alguém lhe deu corda de novo.
+@c53d64e2 De algum lugar dentro do gelo vem um hino lento, cantado por ninguém.
+@c53e49e4 O Cofre está logo à frente. Continuem andando. O frio entra quando a gente para.
+@0f53600c Cofre Mecânico
+@e7885702 Um motor dos Artífices da Maré. Engrenagens do tamanho de casas, tudo ainda girando depois de sabe-se lá quanto tempo.
+@3615efe4 E cantando. Escutem os canos. É o mesmo hino que ouvimos no passo.
+@815f91c4 O diário de Vesper está aberto onde você o deixou.
+@0bf527d4 Preso numa engrenagem congelada: um diário de couro. O nome dentro é “Vesper, Sineira de Rimehaven”.
+@ccd4b1e8 “Inverno de 1628. O Sino falhou por uma noite. Uma noite. O frio atravessou as paredes.”
+@5413fe08 “Lysa estava dormindo. Ela sempre sentia frio, minha menina. De manhã, estava tão quieta.”
+@f6357048 “Inverno de 1629. Aprendi a andar pelo Eco. Toda era que visito é igual: constroem Sinos, prendem o fôlego, esperam.”
+@00eebe1a “Ninguém pergunta o que acontece quando o fôlego acaba. Eu vi. É esta cidade. É a minha filha.”
+@1cacda93 “Melhor que a maré desça devagar, em toda parte, de uma só vez. Ninguém deixado para trás no frio. Nunca mais.”
+@c65dc571 ...Ela perdeu a filha para o frio. E decidiu que ninguém mais deveria ter de continuar resistindo.
+@06adaf9a Ela não está errada sobre a dor. Está errada sobre o que fazer com ela.
+@37e68989 Vamos mostrar isto à Ilse. Ela merece saber o que aconteceu com a mestra dela.
+@a734a967 No coração do motor, aninhada em latão, uma esfera de luz gira devagar: o Coração do Sino.
+@70f59277 Você pegou o Coração do Sino.
+@8efa3414 E o motor inteiro parou. Ah. Ah, que barulho ruim.
+@82d78400 Algo está se movendo acima de nós. Algo enorme. Indo para a cidade.
+@a9469bea O Coro sabe que está com a gente. De volta a Rimehaven, já!
+@2ae2497b Vocês conseguiram! Vocês realmente... esse é o de verdade? Me dá, me DÁ!
+@577f3df0 Ilse. Antes disso. Você devia ler isto.
+@c5cf4303 Ilse lê o diário de Vesper. Por muito tempo, não diz nada.
+@d4ecff1d ...Lysa. Ela nunca me contou. Vinte anos, e nunca me contou por que foi embora.
+@08ea955f Ela me ensinou tudo. Como afinar um Sino. Como manter uma cidade aquecida. E então saiu andando pela neve.
+@4c6423bb Bem. Ela me ensinou o bastante para terminar o trabalho sem ela.
+@c9d8e237 Guarda da Geada
+@55eef019 Professora! Tem algo escalando o Campanário! Algo feito de gelo e ferro!
+@d7999e7f O Colosso de Geada. O antigo projeto dela. Ela jurou que o tinha desmontado.
+@8e330f0e Eu instalo o Coração do Sino. Vocês três, mantenham aquela coisa longe do meu Sino. A torre está aberta para vocês!
+@38c2ecc6 CAPÍTULO 4
+@4b707771 A Maré Vazia
+@7db3ab4a A Ilse está instalando o Coração do Sino lá embaixo. Só temos que segurar esta plataforma!
+@eee22d8d Um gigante congelado se arrasta por cima do parapeito: uma máquina de guerra de ferro e geada, cantando o hino do Coro pela caldeira.
+@08276130 Ele está indo atrás do Sino!
+@614f46d4 Não enquanto estivermos aqui!
+@a630e417 O Colosso tomba de volta por cima do parapeito e se despedaça no gelo lá embaixo.
+@096103df O Coração do Sino está no lugar! Afastem-se. Ele dormiu por muito tempo.
+@7a405b4b O Sino de Gelo toca. A rachadura na lateral brilha e se fecha.
+@d961a6ab Ouçam só... Como o verão. Igualzinho às histórias.
+@4d00bff7 Como o verão. Sim. Eu o fazia cantar assim.
+@7e1b6196 Mestra Vesper...
+@cb776ea3 Olá, Ilse. Você cresceu. Consertou meu Sino. Eu sabia que conseguiria. Você sempre foi teimosa demais para deixar as coisas acabarem.
+@a733a160 Li o seu diário. Sobre a Lysa.
+@7a3b0819 Então você entende.
+@d780f506 Não. Não entendo. Você deixou uma cidade inteira congelar para que ninguém congelasse. Isso não é misericórdia. É luto com um plano.
+@46a8382b Vesper. Por cada Sino que salvamos, alguém lutou. Kael. Ilse. A vovó. Você não pode decidir por todos eles.
+@9baa0458 Alguém precisa decidir. A Maré Vazia é paciente, faroleiro. Atrás de cada Sino que você conserta, ela espera. No fim, tudo que você ama acaba no frio.
+@5888b2ba Vou até onde a maré começa e vou deixá-la descer. De uma só vez. Devagar. E ninguém será deixado para trás, nunca mais.
+@5186cbc6 Não me sigam. Por favor.
+@9e15f6e3 A bússola... não está apontando para lugar nenhum. Está apontando PARA DENTRO daquilo.
+@6163d06b Para dentro do Vazio. Fora do tempo. Ela foi até a origem.
+@236ab05d Então vão atrás dela. O Sino de Gelo sozinho não abre o caminho. Sinos conversam entre si. Vocês precisam de outra voz.
+@a1505256 ...A lâmpada da vovó. O farol na baía. O Sino-Lanterna.
+@04cf9fda Congelado há quatrocentos anos. Mas um Sino se lembra. Toquem o meu e vejam quem responde.
+@4982512b Do outro lado da baía congelada, no alto de um farol enterrado no gelo, uma luz pisca. Uma vez. Duas. E se firma.
+@43671fd9 Ela está respondendo.
+@3976b410 Então vão. Tragam minha mestra para casa, se puderem. E, se não puderem... detenham-na.
+@9e0bd52d O Sino de Gelo  -  concluído
+
+# src/content/story/ch4.rs
+@84b306c7 ...Não há céu. Nem mar. Só... isto.
+@61d80d11 A bússola não está girando. Não está apontando. Está só... parada. Como um relógio parado.
+@e67a56d6 Olhem ali. Aquilo é um telhado de Velha Mere. E uma escada de farol. Pedaços de todo lugar.
+@a2433c28 Momentos que o Vazio devorou. Eles vêm parar aqui quando não resta nada para segurá-los.
+@2ffb14e2 O Vazio  -  fora do tempo
+@e00cfc3a É impressão minha ou aquilo são... pessoas? Pálidas. Andando como se tentassem lembrar como se anda.
+@218642e2 Ecos. O que resta de alguém quando seus momentos se vão.
+@3e8ac6fb Então vamos achar a Vesper antes que não reste nada de ninguém.
+@ea52d42f Praia do Vazio
+@8f04682d Fora do tempo
+@683aadec Dica: criaturas do Vazio são feitas de sombra. A luz as fere: Golpe-Lâmpada do Wren, Rede Elétrica da Izzy, técnicas de Faísca.
+@3b7d6ba4 Eco
+@c8caf85e ...era terça? Eu ia dizer alguma coisa. Algo importante. Está na ponta da minha...
+@df316c50 Eu tinha um barco. Azul. Ou verde. Reconheceria se visse. Você viu um barco?
+@85533e42 Eco de um Comerciante
+@7eb88bff Lembro que vendia coisas. Vou continuar vendendo até lembrar por quê.
+@8fff9ed9 Eco de um Ferreiro
+@dcde845d Armaduras de todas as eras. Ninguém aqui precisa mais delas.
+@7277bf3f Vá, menino da lâmpada. Cuidado com as gaivotas. ...Não tem gaivotas aqui, não é?
+@dacba1e7 Vó?!
+@a03b63f6 Wren? É você? Engraçado. Eu estava aparando o pavio e então... tudo ficou quieto.
+@8a83dc3b A lâmpada se apagou, Wren. Seiscentos anos sem o Sino, e a maré levou a cidade, e depois levou a luz.
+@4ea80cdd Eu sei. Eu vi. Vou consertar isso, vó.
+@fa81e8c3 Claro que vai. Você me fez uma promessa, lembra? Se o sino tocasse, voltaria direto para casa.
+@efe03592 ...Estou tentando. Está levando um tempinho.
+@9bb4cb8f Rá! Seu avô levou onze anos para voltar de uma única pescaria. Você está indo bem.
+@471a8835 Escute. A lâmpada nunca foi só uma lâmpada. Minha mãe me contou. Ela canta, do jeito dela. Como um sino feito de luz.
+@79f8dc1b Quando chegar aonde está indo, escute. Vou mantê-la acesa enquanto eu puder.
+@ea9966fe Wren... ela está sumindo.
+@2cb583cc Volte para casa, Wren. Traga todo mundo com você.
+@482db53b Recebeu 2 Orvalhos d'Alva. Têm cheiro do chá da vovó.
+@2119a1cc Salões do Eco
+@0a69395b O caminho para cima está fechado. Não há escada, só... silêncio.
+@63a2196f O grande salão no meio. Algo está chamando de lá.
+@4153c28b Quatro vozes ecoam do silêncio, fracas e distantes.
+@3fe96d6d ...Sinos conversam entre si. Minha avó dizia isso.
+@c26d2e76 ...Sem bênção, sua voz é vazia. Abençoado, ele atravessa todas as eras.
+@019639bb ...Toquem o meu e vejam quem responde.
+@23f9f44f ...um sino feito de luz.
+@1ac12f2b Todos os Sinos que tocamos. Estão todos chamando, ao mesmo tempo.
+@62d33ca3 Wren, a bússola! Está brilhando. Nós três estamos... zumbindo?
+@6ac34bbe Brasa. Maré. Lanterna. Gelo. E nós, de três eras diferentes, juntos num só lugar.
+@d7739c39 Então vamos responder. Juntos.
+@6829ba34 Wren, Izzy e Sela aprenderam a Técnica Tripla “Maré das Eras”!
+@ebe23c06 Dica: quando as barras dos três heróis estiverem cheias, escolha Maré das Eras no menu Técnicas.
+@7d8024ca Em algum lugar ao norte, uma escada de luz se desdobra na escuridão.
+@076c4161 Torre do Vazio
+@a97bf134 Vocês me seguiram. Até aqui.
+@3423f97f Você pediu que não. Não somos muito bons em obedecer.
+@ee11eea8 Olhem para ele. O Sino da Aurora. Nunca fundido, nunca tocado. Ele pende aqui, no início de todas as coisas, esperando que todas as eras cantem juntas.
+@1d540ba7 Se ele nunca tocar, a Maré Vazia desce. Em toda parte. Chega de frio, chega de espera, chega de perdas.
+@62bdece4 Chega de tudo! Isso não é paz, Vesper, é só... nada!
+@c0ed1661 O nada não dói.
+@47c48315 A pedra também não. Mas eu não trocaria meu coração por uma.
+@dc401d9c ...A Lysa dizia isso. Que preferia estar com frio e aqui do que quentinha e longe.
+@3ab9e35e Sinto muito. Não posso voltar agora. Fui longe demais.
+@ec588320 Se querem que o Sino toque... tirem-no de mim.
+@1e64c97f Hh... Vocês lutam como quem tem um lugar para estar.
+@fc159e5f E temos. E você também. A Ilse está esperando. Uma cidade inteira está esperando.
+@5295a409 A lanterna de Vesper racha. A badalada silenciosa cessa, e a escuridão em volta da plataforma começa a se mover.
+@b82b7d01 Não... a lanterna a estava contendo. Eu a estava contendo. A Maré, ela está...
+@6683bf6f ...TANTOS MOMENTOS...  TANTOS SINOS...  TODOS ELES... MEUS...
+@649bb109 A Maré Vazia. Não é uma maré coisa nenhuma. Está viva. Está faminta.
+@70c200e7 Ela queria descanso tanto quanto o fogo quer descanso. Eu a alimentei. Por vinte anos. Sinto muito. Sinto tanto.
+@486954a3 Tomem. A última luz da minha lanterna. Fiquem com ela.
+@9bc2d349 Uma suave luz violeta banha o grupo. PV e PM totalmente restaurados.
+@9544d44c Então nos ajude a matá-la de fome. Izzy! Sela! Com tudo que temos!
+@abb76330 Todos os bolsos! Até os secretos!
+@6df37734 A Maré Vazia rebenta contra a plataforma e recua, uivando, para a escuridão sob todas as coisas.
+@ccc7711f Está recuando. Não vai ficar longe. Nunca fica. A não ser que...
+@e904cf6b A não ser que alguém fique para tocar o Sino da Aurora. Toda manhã, em toda era. Para sempre.
+@ea9c7b2a Vesper...
+@f6d46ff5 Passei vinte anos tentando acabar com o tempo. Deixem-me passar o resto dele marcando o tempo.
+@92b75ad9 Digam à Ilse... digam que tenho orgulho dela. E que soa como o verão.
+@827e7c98 Agora escutem. Todos vocês. Escutem os Sinos.
+@9c5274d9 Toquem, seus malucos! MAIS ALTO!
+@57d715da O Sino das Horas... abençoado, enfim.
+@e6e1d912 Acenda a lâmpada, Wren.
+@17e9d2e3 Como o verão...
+@34b5b8b7 E pela primeira vez desde antes da primeira era, o Sino da Aurora toca.
+@b0f68da2 A maré sobe.
+@325874e0 A maré desce.
+@6de74dbd E desta vez, leva todos para casa.
+@fd33fb3c Ano 1206 - dia de festival
+@53b00aa0 ...Gaivotas. Gaivotas de verdade, horríveis, berrando. Nunca fiquei tão feliz de ouvir gaivotas.
+@4f01ffe8 A cidade está ali. Inteira. E o porto cheio de barcos.
+@b2b05909 Wren? Aí está você! A cidade inteira está no porto desde o nascer do sol. Por onde você andou?
+@0210533e Vó!
+@a46b3f1e Uf! Que é isso? Você só ficou fora a manhã!
+@27a130b0 ...Pareceu mais.
+@03d4ccc0 Hm. Você parece mais velho. Mais alto. Mais triste em volta dos olhos, e mais feliz em todo o resto.
+@9833428c O sino tocou, não foi? Lá na baía. Ouvi daqui de cima. E a lâmpada cantou de volta. Ela nunca tinha feito isso.
+@53a7493a Vim direto para casa, vó. Como prometi. Só que... peguei o caminho mais longo.
+@7518ca99 Bem. Você está aqui. Promessa cumprida.
+@633ed8e3 Wren.
+@087aace8 Na água, uma suave luz azul se abre: o Eco, esperando.
+@5888233f Os Sinos estão me chamando de volta. Minha era precisa de sua sacerdotisa. A Ordem, Velha Mere, Thessaly... ainda estão lá por nossa causa.
+@be2de8d1 Você podia ficar! Temos torta! Temos TANTAS tortas, Sela.
+@1f9b72c8 Então coma uma por mim. Todo dia de festival.
+@1974dbc2 Será que vamos ver você de novo?
+@ebff44e1 Seiscentos anos é muito tempo. Mas a maré se lembra. E eu também vou me lembrar.
+@ded2e05f Obrigada, vocês dois. Por caírem do céu no meu santuário. Mais para molhados.
+@e973c2e2 ...Ela não levou nenhuma torta.
+@918fb8e0 Vamos. O Prefeito provavelmente ainda está ensaiando o discurso.
+@e0397deb Ah, está sim. Vão, vocês dois. Eu mantenho a lâmpada acesa.
+@48b6652f Algumas semanas depois, nas ruínas do antigo Santuário da Maré...
+@16b61ebe ...Wren encontra palavras entalhadas na pedra, gastas por seiscentos anos:
+@ffe7e5ff “A maré se lembra. Eu também.”
+@e45ceefd - S.
+@331f8524 Vá, menino da lâmpada. O festival não vai esperar.
+
+# src/content/story/side.rs
+@7f1fa3ec Ilha do Povo da Forja
+@c8f278a8 A Costa Congelada
+@72428c6d Tudo que percorremos em Saltmere... enterrado sob a neve.
+@acc8b62c O Mar do Vazio
+@5b835fb8 Mascate Errante
+@8da5c8aa Perdido no Bosque de Algas? Eu também! Há onze anos. Os negócios vão ótimos. Ninguém mais vende por aqui.
+@1897600e A entrada de uma caverna cintilando com vidro negro. Algo lá dentro estala, como mil martelinhos.
+@14d7467c Não há motivo para ir fuçar ali. ...Ainda.
+@9b6e3fb5 Hilde
+@ccb8fba4 Ela já está falando em voltar para buscar mais vidro. Vou amarrá-la na bigorna.
+@d5b25df5 Vocês a trouxeram para casa. Trouxeram mesmo a minha menina para casa.
+@938a950d Sou forjadora, não poeta. Então tomem: o melhor que tenho, e cada marco da minha bolsa.
+@7b87f3fa Recebeu 2 Brasas Vitais e 1200 marcos.
+@606db185 A Gruta de Vidro fica a sudeste, na costa, depois do rio de lava. Por favor, depressa.
+@55d47dd3 Vocês são os estranhos que falaram com a Mãe-Forja. Por favor, preciso de ajuda, e ninguém aqui quer ir.
+@4b773185 Minha filha Sigrun foi à Gruta de Vidro há dois dias buscar obsidiana para a primeira lâmina dela.
+@83c609e7 Ela não voltou. Os forjadores dizem que a Gruta tem uma Matriarca. Algo grande. Algo que guarda o que captura.
+@1d5e03da Vocês vão procurá-la?
+@de386cf4 Vamos encontrá-la.
+@abadb16b A Gruta fica a sudeste da vila, na costa. Que o fogo os guarde.
+@d8380fd4 ...Eu entendo. Cada um tem seus próprios fogos para cuidar.
+@e287bd43 Sigrun
+@ec9dc0a3 A Matriarca me enrolou em fios de vidro. Bonito, até. Se ignorar a gritaria. Minha.
+@a1cdae29 Guardei um caco das costas dela. Quando eu for ferreira de verdade, vou fazer algo à altura.
+@c2099516 Gruta de Vidro
+@458fe712 Cada parede é um espelho. Cada espelho tem uma de mim. Izzys demais.
+@434bac84 Olá?! Tem alguém aí? Não toquem nos fios, eles tocam quando a gente encosta, e aí ELA vem...
+@9ce31305 Tarde demais. Atrás dela!
+@fdc4e753 Pernas de vidro se desdobram da escuridão, uma após a outra após a outra.
+@2c128550 Vocês... vocês a quebraram. Agora ela é só vidro.
+@f9b120a8 Sua mãe nos mandou. Vamos levar você para casa.
+@73afd4f5 A mamãe mandou vocês? Ai, estou tão encrencada.
+@b1fa9490 É. Mas é o tipo bom de encrenca. Aquele em que as pessoas ficaram preocupadas com você.
+@9c93ca62 Sigrun correu na frente para Cinderfall.
+@a0219864 Foleiro Arne
+@dde2f405 Vocês mataram o cão de cinzas? Então a estrada está aberta! Finalmente posso buscar carvão nos Ermos de novo.
+@8d6a765e Doze dias bombeando estes foles. Sonho com chiados. Fuuu. Fuuu.
+@257762d1 Poetisa das Cinzas Edda
+@172e5c85 “A montanha sonha em fogo, o mar sonha em sal, e nós sonhamos em sinos.” ...Exagerei? Ainda estou lapidando.
+@6030bddb Pequena Tova
+@a03fab6d A Sigrun voltou! Ela diz que vocês lutaram com uma ARANHA DE VIDRO. Eu quero lutar com uma aranha de vidro.
+@ae153f44 A Sigrun prometeu me trazer uma pedra brilhante da Gruta. Faz séculos que ela foi.
+@4915c079 Vigia Ragna
+@7436224e Daqui dá para ver o rio de fogo inteiro. Meu avô dizia que a lava corria azul. Acho que ele estava bêbado.
+@78a61a36 Tem um baú lá embaixo, perto do velho posto de vigia. Ninguém o abre há anos. Ninguém tem coragem de chegar tão perto da lava.
+@a3345da2 A porta do farol está selada por um palmo de gelo. De algum lugar lá no alto vem um toque fraco e lento.
+@7d3e3026 A porta da vovó. Já a abri mil vezes. Agora não consigo.
+@8eca301b Talvez alguém em Rimehaven saiba como entrar.
+@6fbaf15e Eu vi ontem à noite. A velha lâmpada na baía, acesa! Pela primeira vez na minha vida.
+@b510be5d Minha tataravó teria chorado. Eu chorei, um pouquinho.
+@bb05fea5 A chave abre a porta do farol, se você conseguir achá-la sob o gelo. Fica na baía, a oeste da cidade.
+@d63844fa E a avó dela, antes dela, era filha de faroleiro. Da velha Saltmere, antes de o mar subir.
+@3c155319 Ela dizia que a lâmpada era um Sino, de certo modo. Um Sino feito de luz. E que o faroleiro nunca a abandonou, nem quando o gelo chegou.
+@e9207db4 ...A família do faroleiro. A senhora lembra o nome?
+@a1302b28 Halloway. Como na velha canção. Por que essa cara, garoto?
+@af1d7593 Esse é o meu nome.
+@9c9ceb96 ...Então isto é seu. Passou de geração em geração por quatrocentos anos, esperando um Halloway.
+@0d80c04c A Velha Gerta deu a Wren uma chave de ferro, tão fria que queima.
+@f44b6ed0 O farol fica lá na baía congelada. Vá ver o que ainda cuida da lâmpada.
+@c345e11d A escada que a vovó subia toda noite. Congelada. Toc... toc... Ainda tem algo lá em cima.
+@cac5504c ...É você? A maré está voltando para casa? Eu mantive a lâmpada... mantive enquanto pude...
+@c6748f92 Wren. Wren, é um fantasma. Um fantasma segurando uma lanterna. Vou gritar, educadamente.
+@545852b6 É um faroleiro. Olha o casaco. É o mesmo oleado que a vovó usa.
+@80a2ba79 Não. Não... vocês não são a maré. São mais ladrões da escuridão. Querem apagar a minha lâmpada também.
+@6c5a5685 Espere! Não queremos machucar você!
+@d964ba1e O Último Faroleiro
+@b26e94af NINGUÉM TOCA NA LÂMPADA!
+@75803cac ...Ah. Você luta como um Halloway. Teimoso. Todo cotovelos.
+@2c5e2ce2 Sou Wren Halloway. Neto da Odile.
+@6cb9b45a Da Odile... Então ela teve um neto, afinal. Bom. Bom.
+@563b101e Estou tão cansado, garoto. Quatrocentos anos aparando um pavio que não pegava. Você acende? Só uma vez?
+@c4425052 Wren risca uma chama. A grande lâmpada pega, crepita... e resplandece.
+@f9015746 Pronto. Como antigamente. Um sino feito de luz.
+@d27e9b45 Fique com a minha lanterna. Cuide da lâmpada, faroleiro. Em todas as eras.
+@5bc596e1 O Último Faroleiro se desfaz na luz. Só uma lanterna resta nas pedras geladas.
+@609ee153 Estou bem. Ele não está mais sozinho. É tudo que um faroleiro quer.
+@4f55174e Caldeireiro Mak
+@304893d8 Os canos estão cantando! Ouviu? O Sino voltou, e a cidade toda está quente o bastante para reclamar do calor.
+@031cb96b Todos os canos da cidade vão até o Campanário. Quando o Sino enfraquece, os canos esfriam. Sente? Frio.
+@730ea1ba Sentinela Oda
+@c5c26f2d Viram a baía ontem à noite? O velho farol, aceso! O povo está dizendo que é um sinal.
+@64631972 Quarenta anos vigiando a baía congelada. Nada se move lá fora além do Coro. E da neve. E de mim, um dia.
+@9bc7d6fa Professora Lin
+@45badd3c Ensino às crianças sobre o mundo antigo. O mar que se movia. Gaivotas. Verão.
+@3d8d9309 Elas acham que eu invento. Tem dias que eu também acho.
+@7c4e1559 Nilo
+@5e90b03d O fantasma do farol sumiu! Meu irmão mais velho diz que vocês o EXORCIZARAM. Não sei o que é, mas parece incrível.
+@8620a521 Tem um fantasma no velho farol. Ele bate no vidro à noite. Toc. Toc. Meu irmão diz que ele está esperando alguém.
+@0006d8b0 Pescador do Gelo Bram
+@a8d37407 A gente abre buracos no gelo e pesca o que ainda nada sob a velha Saltmere. Quase sempre botas.
+@d3898858 Uma vez puxei um cata-vento. Uma gaivota. Pendurei em cima da porta para dar sorte.
+@f5f20d8f Jardim da Memória
+@cc5f1fd2 Flores. No Vazio. ...São momentos. Pequenos e felizes, que o Vazio ainda não terminou de devorar.
+@ef1eb0e5 Os ecos da praia estavam sem pedaços de si mesmos. Talvez estejam aqui.
+@b55bd94a ...era terça? Eu ia dizer alguma coisa. Algo importante. Um nome. Está na ponta da minha...
+@0802a03a Terça. TERÇA. Era o nome da minha filha! Terça Marsh. Como pude esquecer... obrigado. Obrigado.
+@0c3af3e6 Azul! Era azul, com uma faixa branca, e eu a chamava de Loucura da Gaivota. Lembro agora. Lembro do mar.
+@da7a4c36 Havia uma canção que minha mãe cantava. Três notas. Consigo ouvir o espaço onde ela estava.
+@5ba2cc5a ...Lá, lá, láá. É isso. É ela. Ah, agora posso ir. Finalmente posso ir para casa.
+@e45067f5 Não. Não não não. A gente te matou. Seiscentos anos atrás. Mês passado. Sei lá quando!
+@53b9386d Um eco. O Vazio se lembra da sua fome melhor do que de qualquer coisa.
+@94c41b5b Então vamos fazê-lo esquecer.
+@2fda6e39 O Eco de Gorrak se desfaz em luz flutuante. Algo pesado e antigo fica para trás.
+@861a0174 Um brasão dos Artífices da Maré. Os primeiros fazedores de Sinos usavam isto. Está quente.
+@2845f084 Wren estende o momento perdido. Ele flutua de suas mãos como um sopro morno.
+@48a26f8c O eco sorri e se vai. Em algum lugar, um momento se fecha suavemente, como uma porta.
+
+# src/content/data.rs
+@d7c1ee80 Físico
+@e3f63371 Maré
+@cb9dde0a Faísca
+@d2c95de4 Brasa
+@534f5a2a Sombra
+@9a8c1bbd Golpe de Croque
+@96277343 Um golpe de gancho que morde fundo.
+@3611fb4f Clarão-Farol
+@0024b22c A luz do farol queima todos os inimigos.
+@1b3b7248 Varredura Voraz
+@f84106d5 Um amplo giro em volta de um inimigo.
+@c8e92071 Segundo Fôlego
+@2a8c82d8 Recupera vigor e aumenta a força.
+@ff2005ba Tiro de Rebite
+@78de1264 Um rebite que nunca erra.
+@4ff9d62d Kit de Reparo
+@13a833bd Reparos rápidos em um aliado.
+@161e3e83 Bomba de Luz
+@14db62b0 Explosão ofuscante; pode atordoar.
+@46542a81 Arpão de Corrente
+@81a3eda9 Perfura todos os inimigos em linha.
+@f1c5efbd Curar
+@e8caa168 Água calmante cura um aliado.
+@49f80431 Ressaca
+@ded9ffd1 Arrasta um inimigo para águas brutais.
+@67d0142d Véu da Maré
+@3940dc0f Um véu de água protege o grupo.
+@44f0cba1 Dilúvio
+@c65b2b64 Uma onda atinge todos os inimigos.
+@e7cf8e29 Despertar
+@bd7c6195 Desperta um aliado caído.
+@d857ec6b Golpe-Lâmpada
+@0292ecc0 Golpe iluminado. Sombras o odeiam.
+@1e20dc61 Quebra-Maré
+@fa4a897d Investida que cruza uma fila de inimigos.
+@5ab7f6ed Brado do Faroleiro
+@9a1e1d37 Aumenta a força de todo o grupo.
+@96fd88c4 Facho do Farol
+@77e9c65e Varre os inimigos com luz ofuscante.
+@0b8c754f Termita
+@6d3b6eaa Carga incandescente. Derrete gelo.
+@243d9d0b Sobrecarga
+@356718e9 Enche a barra de um aliado na hora.
+@549f12e6 Rede Elétrica
+@75897010 Rede crepitante; pode atordoar todos.
+@c235017f Bertona
+@db94e42f Um projétil enorme e muito ilegal.
+@a9b6dd30 Correnteza
+@88f34f99 Uma corrente revolta em volta do alvo.
+@a7c56cd7 Renovação
+@5a67e4b0 Águas suaves curam todo o grupo.
+@36a75d3e Graça de Ondina
+@25420691 Restaura por completo um aliado caído.
+@ef18b8e9 Redemoinho
+@0264fdc7 O próprio mar se ergue contra todos.
+@5ed333c9 Gancho Aéreo
+@4961211c Izzy arpoa, Wren cai do alto.
+@053437f7 Maré-Farol
+@a6b7675f A luz do farol surfa uma onda.
+@442ddd0d Jato de Vapor
+@3b031e69 Bomba encontra maré: vapor fervente!
+@4fa25780 Lança-Lâmpada
+@6e6837d5 O arco da Izzy corre no gancho do Wren.
+@1afb0c5f Maré Boreal
+@dc2e8095 Uma onda de luz como o céu do norte.
+@4fd96cef Canhão-Gêiser
+@e56c2f5c Mar pressurizado, à queima-roupa.
+@f4acbe4d Maré das Eras
+@8a97404a Três eras, uma maré. Todo Sino responde.
+@388aba02 Tônico
+@409184be Restaura 60 PV.
+@ec2d65f2 Supertônico
+@11bef150 Restaura 220 PV.
+@9374d02f Água-Lunar
+@6168aef5 Restaura 15 PM.
+@f62da50a Sal Revigorante
+@f3abf0f0 Reanima um aliado caído.
+@8d11380d Água Pura
+@1d63156b Cura veneno.
+@ff1726ad Bolo da Maré
+@ab6aa5ee Restaura 100 PV de todo o grupo.
+@3d36f8d6 Megatônico
+@b88a5876 Restaura 600 PV.
+@1cf34dfc Água-de-Maré
+@2f186cb4 Restaura 45 PM.
+@715cc8ac Brasa Vital
+@7ff1b40d Reanima um aliado com PV cheio.
+@a412215b Bolo de Festival
+@d4242a1c Restaura 450 PV de todo o grupo.
+@d09b3a8f Orvalho d'Alva
+@22575b0a Restaura todo o PV e PM de um aliado.
+@6b5f3444 Croque
+@cdc742dd O fiel gancho de farol do Wren.
+@b84ecd81 Gancho de Ferro
+@3803607d Gancho de ferro de salvador.
+@19c21321 Pique de Coral
+@950aad79 Leve, afiado, cultivado e não forjado.
+@8a69a5c6 Lança Vidro-Maré
+@692f12e1 Antiga lança de vidro dos Artífices.
+@c87b561b Arco de Rebite
+@ebb374d3 A besta caseira da Izzy.
+@2b694d32 Arma-Arpão
+@e9d98c83 De mola e muito barulhenta.
+@47e8cd4b Lança-Tormentas
+@0b0e3cf0 Dispara virotes de tempestade.
+@de534a67 Cajado de Deriva
+@9ff23789 Esculpido em madeira do santuário.
+@f456e907 Bastão de Coral
+@0b5c743e Vibra com a força da maré.
+@f81dbb05 Cetro de Pérola
+@0c936760 Relíquia da Ordem da Maré.
+@c32260cf Gancho de Obsidiana
+@88e7bad4 Vidro vulcânico, afiado como promessa.
+@8c2fcae0 Repetidora de Brasa
+@f5d40aab Afinada na forja: três virotes por fôlego.
+@6e0e2971 Bastão de Brasa
+@f70ef834 Quente ao toque. Sempre.
+@fc08849d Gancho Gume-Vidro
+@d54cdc61 Talhado do cristal da Matriarca.
+@124cb535 Gancho Marca-Gelo
+@e7a29ecc Aço de Rimehaven temperado em neve.
+@84c9f92d Rifle de Arco
+@7db55fca Projeto da família Marrow. Zumbe agourento.
+@3822f94f Cajado Boreal
+@2137d6a4 Guarda um fio da aurora boreal.
+@c82bf844 Lança da Aurora
+@4a5068a9 Forjada dos ecos dos cinco Sinos.
+@9f05ee43 Quebra-Ondas
+@2c294112 Obra-prima da Izzy. Quase segura.
+@1ecae012 Bastão d'Alva
+@32a992cb A primeira luz após a noite mais longa.
+@c7861fb2 Colete de Lona
+@c2d57807 Lona resistente, dura de sal.
+@64c98551 Casaco de Couro
+@f693ec26 Couro oleado, quente e resistente.
+@9106d82e Malha de Tubarão
+@4c4fe6af Escamas ásperas desviam lâminas.
+@8b86570a Manto de Artífice
+@de67fb88 Tecido com fios de proteção.
+@31878dee Placa de Escória
+@d38e9d56 Placas da forja sobre couro.
+@7e5b0b64 Manto Trama-Brasa
+@12537079 Antichamas, quase sempre.
+@62df0f51 Malha de Pele
+@47b63a66 Malha forrada de pele de urso branco.
+@d6e1ce0d Casaco de Geada
+@dc2aea8d Casaco de Sineiro com runas bordadas.
+@505e0138 Placas do Eco
+@cdc27e37 Armadura lembrada de todas as eras.
+@988394c3 Trama da Aurora
+@7f2edd72 Leve como a manhã, forte como a maré.
+@256c035d Concha da Sorte
+@12fd74cf Agilidade +1. As ondas te favorecem.
+@a76d0129 Faixa de Força
+@636187e9 Força +4.
+@782a5126 Pingente Vidro-Mar
+@1977350e PV Máx. +25, Def.M +6.
+@74ec4adf Amuleto de Brasa
+@78d6b450 Magia +7.
+@c96a3b8a Anel da Forja
+@e3443c55 Força +8.
+@fb5040f9 Anel de Gelo
+@12bff84b Defesa +7, Def.M +7.
+@986521b3 Engrenagem Ágil
+@cba00559 Agilidade +2. Tique-taque.
+@828e1e74 Brasão do Herói
+@2998033a Força +10, Magia +10, PV +80.
+@c1cba94e Pedra-do-Sol
+@7448a118 Força +6, Magia +6, Agilidade +1.
+@239b8865 Lanterna do Faroleiro
+@601a5cbe Uma lanterna Halloway. Tudo +.
+@768835fb Brasão dos Artífices
+@458ca6a0 A marca dos primeiros fazedores de Sinos.
+@c1dc21d1 Momento Perdido: Nome
+@41a340d5 Um momento esquecido. Sussurra “Terça”.
+@4f0f5898 Momento Perdido: Barco
+@cf8dcf45 Um barquinho azul, boiando na memória.
+@ae27de23 Momento Perdido: Canção
+@ea003f04 Uma canção de ninar de três notas.
+@a946500f Fogo-Coração
+@e555f532 Chama viva do Cadinho. Ronrona.
+@22bb89d4 Coração do Sino
+@d5dde25b O núcleo de ressonância de um velho motor.
+@284f0e5d Diário de Vesper
+@089b1b02 Diário de uma Sineira. O fim está congelado.
+@0498c189 Bússola da Maré
+@d797b587 Relíquia da Izzy. Aponta para... quando?
+@e9fbcc80 Caco do Sino
+@1cc5fffe Fragmento do Sino Afogado. Zumbe.
+@9b910a08 Gaivotão
+@9f278d47 Medusa da Maré
+@bf89762e Casco-Duro
+@d0cb87fc Lombo-Musgo
+@8a255656 Espinhento
+@f10c881d Acólito Afogado
+@5988bac6 Fogo-Fátuo
+@128d362f Siri do Recife
+@648aea02 Enguia-Espinho
+@4d10c23e Golem de Coral
+@101a4502 Irmão Hask
+@1886656f Gorrak
+@e6bc6718 Garra de Gorrak
+@769abebc Cinzento
+@b55a1a85 Cão de Cinzas
+@6a649f45 Lesma de Magma
+@e769eebc Golem de Obsidiana
+@b1347716 Duende da Forja
+@81e6836e Asa-Chamuscada
+@655151f3 Fátuo de Brasa
+@1122fb7f Acólito do Vazio
+@3ed06ac6 Mandíbula-Brasa
+@12dd9d11 Pyraxis
+@8a99c539 Fenda de Magma
+@30104287 Presa-Gélida
+@a75d0fdd Fátuo de Geada
+@286dec93 Besouro de Gelo
+@9eca5baf Sentinela Mecânica
+@0bd27fe9 Espectro da Neve
+@63f19dde Golem da Geleira
+@c9bd6808 Siri de Geada
+@d75da678 Duende Gélido
+@281f6365 Acólito do Coro
+@c5ccc669 Velho Guarda-Gelo
+@9cd1f22f Colosso de Geada
+@ec625c4a Braço-Pistão
+@a3679d93 Sombra do Vazio
+@04001c21 Cavaleiro do Eco
+@9602cdc1 Raia do Vácuo
+@7a029e69 Devora-Tempo
+@b3068b23 Espectro do Sino
+@67013b04 Eco do Recife
+@762ef321 Eco da Forja
+@f83b057d Eco do Gelo
+@c1d7ce3d Eco dos Afogados
+@3234554e Cão do Eco
+@df903028 Matriarca de Vidro
+@c177961d Eco de Gorrak
+@a1ae3103 Garra do Eco
+@019c4a3f Mão do Vazio
+
+# src/content/world.rs
+@0b644217 Estalagem Gaivota & Âncora
+@727bfa7d Santuário da Maré
+@cd2fd0dd Costa de Mere
+@bd728145 Casa da Anciã
+@0cedc2ef Capela Afogada
+@8f2a51a7 Saltmere?
+@cbc9c998 Praia de Emberhold
+@aaec0081 O Cadinho
+@858beee2 Oficina Marrow
+@3623b3ad Campanário de Gelo
+@7eb4e97f O Sino da Aurora
+@63c5f5db Farol de Saltmere (congelado)
+
+# src/game/mod.rs
+@75a17ae6 Encontrou {} Marcos!
+@367a47d4 Encontrou {} x{}!
+@ef93d5a4 Encontrou {}!
+@bda5b52f Está vazio.
+@e71b69ed A chama azul tremula acolhedora. Seu grupo está totalmente restaurado.
+@1ff2061c Registrar sua jornada?
+@8ef7d9c9 A chama zumbe com o Eco. Seguir por ele até outra era?
+@43202680 Recebeu {} x{}.
+@ce483430 Recebeu {}.
+@91b94274 {} entrou no grupo!
+@8943df54 Você não tem Marcos suficientes.
+@5a7e9e94 Todos se sentem descansados e restaurados!
+@b3a43630 Sim
+@61e6be1a Não
+
+# src/game/menus.rs
+@3a21ea8d MARÉ DAS ERAS
+@cbf62675 Cinco Sinos. Cinco Eras. Uma Maré.
+@9aad9c31 Novo Jogo
+@ab43d664 Continuar
+@353e0d45 Opções
+@c7b3d356 Sair
+@d09c1b1b Z/Enter: escolher   F2: 4:3 / 16:9   F11: tela cheia
+@38bbf938 {A}: escolher   {B}: voltar   Controles em Opções
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Tela
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Música
+@976b38a2 Efeitos
+@3d2aca78 Tela cheia
+@60e47df0 Sim
+@0dc6b4aa Não
+@00d2e9d7 Botões
+@f6f22637 Controles
+@c2954bc2 Voltar
+@27d1a714 Teclado
+@7f2c2a34 Mover
+@467cdbfa Setas / WASD
+@8d57e66a Correr
+@a61ee79c Segure Shift
+@cc82be94 Falar / OK
+@53325ef8 Z, Enter ou Space
+@8a841f9e Voltar / Pular
+@b69df0f6 X, Esc ou Backspace
+@00c6075a Menu
+@faaa0968 C ou Tab
+@0f44fb78 Toque
+@c32d12d5 Deslize no pad
+@91b16aeb Empurre o pad até a borda
+@54d5ad8f B ou gesto Voltar
+@1ba8a031 Botão superior direito
+@fac98c66 Quadrado
+@9a8b3048 Controle
+@da917b75 D-pad ou analógico esquerdo
+@e3c791c6 Segure {}, {} ou um gatilho
+@91bef62a {} ou Start
+@bbea3c38 Controles - {title}
+@ddf49c5b Botões errados? Opções > Botões
+@bab788e4 Teclado e controle funcionam.
+@e036382f Itens
+@c8b99ac6 Técnicas
+@e5847a33 Equipar
+@2edb7f18 Diário
+@4d2d5d68 Salvar
+@fe423d45 {} está caído.
+@4d616a92 O PV já está cheio.
+@7d5cb835 O PM já está cheio.
+@9fcf6ee0 {} não precisa disso.
+@431d2aab Ninguém está envenenado.
+@699564df Não dá para usar agora.
+@b864133e Usou {}.
+@a1b6e20c Só é possível salvar numa lanterna de registro.
+@919906a5 Nv {}
+@70eb52e5 PV
+@32dfb858 PM
+@dce2da08 Próx.
+@f87462d6 {} M
+@1fec9c8f Nenhuma técnica ainda. Continue lutando!
+@b7c10361 Arma
+@84b84174 Armadura
+@07df43f0 Amuleto
+@c749a5e6 Força
+@fcbb60f3 Defesa
+@b960112c Magia
+@7306d169 Def.M
+@0a6b8020 Agilidade
+@d216efbb PV Máx.
+@8d2225c7 Voltar ao título?
+@15a8e24c Comprou {}.
+@7ca686c2 Marcos insuficientes.
+@9a63c460 Vendeu {} por {}.
+@cada780b Comprar
+@de897825 Vender
+@34ce44a5 Sair
+@76c4853b {} Marcos
+@29e04692 Sua jornada foi registrada.
+@08547d14 Não foi possível gravar o save!
+@03cac5a0 Salvar o jogo concluído?
+@735c2d64 Salvar Jornada
+@ff7c8a40 Continuar Jornada
+@bd850b2f Espaço {}
+@a0a17e72 - vazio -
+@e3fce5b6 A MARÉ LEVOU VOCÊ
+@fd7c5241 Aperte {A} para voltar ao último save
+@b85e6210 O Sino Afogado
+@1beb3be5 Capítulo 1
+@18eb372c Capítulo 2
+@19eb38bf Capítulo 3
+@16eb3406 Capítulo 4
+@43214967 ESTRELANDO
+@471d2166 Wren Halloway
+@f40ba3f3 faroleiro do Farol de Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 engenheira, salvadora, refém (por pouco tempo)
+@3ccd0dbd sacerdotisa da Ordem da Maré
+@ceb390e9 COM
+@6e1a9e69 Odile Halloway
+@9df304f5 que manteve a lâmpada acesa
+@6a23a342 Thessaly Marrow
+@b35ae384 anciã de Velha Mere
+@d21d9023 último Artífice da Maré do Santuário
+@364d29a4 Mãe-Forja Kael
+@7adb6e68 que fundiu o primeiro Sino
+@ea6926e1 Professora Ilse Marrow
+@18eb2479 que consertou o último
+@d00bd375 Sineira de Rimehaven, guardiã da Aurora
+@91666dc6 E
+@56bdc6af os Afogados
+@3b485e1b a Goela
+@a5f709c1 o coração da montanha
+@1fdbbeb0 O Colosso de Geada
+@cb6522f1 a fome sob o tempo
+@83d54d75 História, arte, música e código
+@7f2e48ea feito com Claude
+@db61155b Motor
+@a5eff141 Rust + macroquad
+@196b8611 Obrigado por jogar.
+@d7ba3549 FIM
+@dce19e8c Era das Marés - ano 606
+@bf8c516f Era das Brasas - ano 88
+@11a0efd1 Era do Gelo - ano 1650
+@32a41f5d Seguir o Eco
+@0e712989 (você está aqui)
+@26b0c3e5 Missões Extras
+@1bd58dec Nenhuma ainda. Converse com as pessoas!
+@c56efe78 {} (feita)
+
+# src/game/battle.rs
+@1fd1efbd Quando a barra de um herói encher, escolha um comando!
+@b0ad77f7 Mergulho
+@72c4167e Ferroada
+@e8c97040 Casco Guarda
+@f55863c3 Linguada
+@d27e14be Explosão de Espinhos
+@a6ca940c Praga Salgada
+@e82b40fc Brilho Atraente
+@51116174 Esmagar
+@3753b764 Mordida Venenosa
+@67bc8da6 Cura de Coral
+@9f79f94f Pancada de Coral
+@07e3b813 Maré Sombria
+@074f7b7f Dobre Vazio
+@e596d455 Afogar
+@8ba9331d Atacar
+@51e3eadb Bocada da Goela
+@713dc5cb Regenerar
+@a6964abe Escancarar
+@35001c2d Maremoto
+@e9f55d56 Rugido Abissal
+@4dea6e5c Prensar
+@1114dd66 Pinça
+@36347c9f Cura de Cristal
+@2647c7a7 Chuva de Cacos
+@94e6b6db Mordida de Vidro
+@e59cf402 Sem Luz
+@97c5eb67 Lanterna Fria
+@441f2636 Luto do Faroleiro
+@a0704100 Chama Trêmula
+@28357253 Uivo
+@c7898c27 Presa de Cinza
+@6c3b7a34 Cuspe de Magma
+@7b5c6bef Endurecer
+@4f7bcffc Impacto Obsidiana
+@1b6bd184 Lança-Fogo
+@76d2b373 Tenazada
+@a8f72480 Mergulho Ardente
+@3cd347a2 Praga de Cinza
+@749cb68d Reacender
+@2534fcfe Hálito de Brasa
+@0f5bd243 Malho de Cinzas
+@f69f41b5 Erupção
+@cf07a290 Reacender Fenda
+@52d7bda8 Acumular Calor
+@353c53e8 Onda de Lava
+@98eba605 Espiral Fundida
+@d1b88e5c Jorro de Fogo
+@33375bf5 Mordida Gélida
+@86cb074a Brilho Gelado
+@b9dc5be8 Chifrada
+@aa5ab36f Rajada Dentada
+@861c502a Golpe de Pistão
+@f9dd05aa Nevasca Branca
+@b1f0a1eb Recongelar
+@2975726f Pancada Glacial
+@168f2e67 Lança-Gelo
+@b90dc920 Praga Gélida
+@fba87e2a Avalanche
+@c1a51162 Jato de Vapor
+@8678ec25 Superaquecer
+@f98241fa Canhão de Gelo
+@678728cf Esmaga-Pistão
+@ce5b01fa Raio Congelante
+@30430168 Soco de Pistão
+@7415cc33 Desvanecer
+@2f8fdf28 Garra Sombria
+@e279b156 Postura de Guarda
+@5e704178 Corte do Eco
+@25ab87b4 Chuva Estelar
+@c95ec81a Devorar Momento
+@53dd3424 Lamento
+@dfd7cd97 Coro de Sinos
+@fbd1e545 Dobre Silencioso
+@eaef8188 Desfazer
+@3735643a Lanterna Vazia
+@0e3c6075 Apagar
+@f2b8c218 Alcançar
+@0b647182 Reunir Trevas
+@345a51db Maré do Nada
+@552b1964 Agarrar
+@ea87109e Puxar
+@bb6fb86f Gorrak escancara a goela...!
+@7b7d7cd9 Pyraxis absorve o calor do vulcão...!
+@247f4b5e A caldeira do Colosso guincha...!
+@4f8ef4a5 A Maré Vazia recua como uma onda...!
+@5d992b41 Atordoado
+@d3e4a64f Força +
+@dd2f6010 Pressa
+@a53718f2 {} PM
+@14c88e9c Curado
+@7fa5ff5c Cheio
+@bc3e60d1 Veneno
+@7dddc1e5 Gorrak regenera uma garra!
+@9ac114a3 Congelado
+@c12c6bda Tempo perdido
+@b8da3ab8 Queimadura
+@af54d17d Desfeito
+@f8518708 As bênçãos do grupo se desfazem!
+@b139a37b Uma mão sombria sai da maré!
+@f885486c Uma fenda de magma volta à vida!
+@ffd2cf7b Sangramento
+@c0d3a123 A luz fria da lanterna engole todas as bênçãos!
+@7ce7fed4 Vesper toca sua lanterna... o Coro responde!
+@cf71b0f9 Errou
+@ccf948d8 Fraqueza!
+@047eccb7 Resiste
+@b9ca97a2 Vitória!  {} EXP   {} Marcos
+@844a7ebc Espere a barra de TEMPO de um herói encher...
+@a968a4a0 Atacar: golpeia um inimigo
+@8288b2a3 Técnica: habilidade que gasta PM
+@f6e4a312 Item: curar ou ajudar
+@c9d290ce Fugir desta luta
+@a5978cb8 Próximo herói
+@385e46de Atacar este alvo
+@ba1c5c94 Usar
+@ae1cc414 Nenhuma técnica aprendida.
+@9b35c6bc Sem itens.
+@df014c78 Fugiu!
+@a6d53f1f  PV
+@22befb24 TEMPO
+@24254d91 Técnica
+@1f648006 Item
+@600e3021 Fugir
+@eb64c2d0 B:próx.
+@18923d26 X:próx.
+@76084774 Todos os inimigos
+@df7dcd9a Todos os aliados
+@33d1948e {} de {}
+@793c83b5 VITÓRIA
+@5ae235e7 Nv
+@204a9d0d Vitória!  420 EXP   380 Marcos
+@ef8dbc4d Encontrou Megatônico!
+@6dd5b625 Wren chegou ao Nv 21!
+@435125df Sela aprendeu Graça de Ondina!
+
+# src/game/party.rs
+@674fe636 {} chegou ao nível {}!
+@d0d3a155 {} aprendeu {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Fale com a vó Odile no farol.
+@f5c93355 Desça pela Estrada do Penhasco até Saltmere e encontre a Izzy no festival.
+@6ac99112 Diga ao Prefeito Pell que a Izzy está pronta para içar o Sino.
+@77d3eed4 Siga Sela até a vila de pescadores de Velha Mere.
+@a9623f9d Visite a Anciã Thessaly na casa grande no lado oeste de Velha Mere.
+@efa8a887 Procure algum sinal da Izzy no Bosque de Algas, a leste de Velha Mere.
+@34b57d74 Siga a trilha pisoteada para o leste até as Cavernas do Recife e resgate a Izzy.
+@a51e5fdd Atravesse as Cavernas do Recife até o Santuário do Sino.
+@ff459fa4 Detenha os Afogados no grande salão do Santuário antes que usem o Sino.
+@816c84ae Siga a voz do Sino.
+@b74c8ebe Capítulo 1: O Sino Afogado
+@7a8d6ed9 Encontre a vila a leste, de onde sobe a fumaça.
+@63fa2f53 Fale com a Mãe-Forja Kael no salão da forja de Cinderfall.
+@02844698 Pegue a estrada norte de Cinderfall rumo aos Ermos Cinzentos.
+@cee78f0f Desça pelas Profundezas da Forja, a leste dos Ermos, até o Cadinho e obtenha o Fogo-Coração.
+@cb079a59 Fale com Kael no Cadinho.
+@3ee4df5b Capítulo 2: O Sino de Brasa
+@6e211e2f Siga a fumaça para o leste, pela baía congelada.
+@4cb7cc0f Encontre quem mantém as caldeiras de Rimehaven funcionando. Tente o laboratório.
+@c08480df Atravesse o Passo da Geleira, a leste pela Costa Congelada.
+@20d88a92 Procure o Coração do Sino no Cofre Mecânico, além do Passo da Geleira.
+@d02bd77d Suba ao Campanário de Rimehaven e mantenha o Colosso de Geada longe do Sino.
+@00a5a373 Observe a baía congelada.
+@d1ffb97f Capítulo 3: O Sino de Gelo
+@3fec3683 Atravesse o Mar do Vazio e encontre um caminho adiante.
+@cfce3bf4 Responda ao chamado do grande salão no coração dos Salões do Eco.
+@56067ff4 Suba a Torre do Vazio, ao norte dos Salões do Eco, até o Sino da Aurora. Encontre Vesper.
+@f337d5ea A maré está calma. Sua história está completa.
+@80c2024e Capítulo 4: A Maré Vazia
+@0bd0c4c5 Sigrun, filha de Hilde, entrou na Gruta de Vidro, a sudeste de Cinderfall. Encontre-a.
+@45dcf23a Sigrun está a salvo. Avise Hilde em Cinderfall.
+@ecbf8f84 Sigrun está em casa com a mãe.
+@94335cd3 A Filha da Forjadora
+@727d4990 Leve a chave de ferro da Velha Gerta ao farol na baía congelada e veja o que cuida da lâmpada.
+@560c79cc A velha lâmpada voltou a brilhar sobre a baía congelada.
+@e14f41f2 A Lâmpada do Faroleiro
+@c4f86e1c Todos os ecos da Praia do Vazio voltaram para casa.
+@8fab1611 Os ecos da Praia do Vazio perderam pedaços de si mesmos. O Jardim da Memória guarda momentos perdidos. ({}/3 devolvidos)
+@72031537 Os ecos da Praia do Vazio perderam pedaços de si mesmos. Talvez os momentos tenham ido parar ali perto. ({}/3 devolvidos)
+@96625cfe Momentos Perdidos
+@31fd5d61 Algo antigo e faminto se agita no fundo do Jardim da Memória.
+@91096c34 A memória que o Vazio tinha da Goela se foi.
+@415ef4d5 Eco da Goela
+
+# src/game/hints.rs
+@96d3996f Falar
+@538b10e9 Abrir
+@6ae989b7 Descansar
+@b1d12b48 Examinar
+@f9bd04e7 Shift
+@1ec4e792 Segure ao andar para correr
+@be5aff4a Pad
+@267e0f90 Empurre mais longe para correr
+@f62956df Menu - Diário: seu próximo objetivo
+
+# src/game/unlock.rs
+@213e90fa Tentar de novo
+@2c3d6fce Agora não
+@9c799975 Desbloquear
+@a3235014 Restaurar compra
+@c6364c4f Sua compra ainda aguarda pagamento.
+@921afd3e Verificando suas compras...
+@fd18b61b Obrigado!
+@99db4274 Os capítulos 2, 3 e 4 foram desbloqueados.
+@782592f1 A maré leva você adiante...
+@e8798d2e A AVENTURA CONTINUA
+@f32a4d46 O Capítulo 1 foi gratuito. Uma compra desbloqueia o resto da história:
+@b912d1d6 Compra única. Sem anúncios, sem assinaturas.
+@6a231aeb Seus saves continuam valendo.
+@9ec41963 Desbloquear o jogo completo  {}
+@41dabba7 Desbloquear o jogo completo
+@a089e184 O Google Play não está disponível. Instale o jogo pelo Google Play para desbloquear.
+@f2b752ab Compra pendente: os capítulos são desbloqueados assim que o pagamento for concluído.
+@ca358793 Conectando ao Google Play...
+
+# src/engine/input.rs
+@b663d53b Xis
+@812746a9 Círculo
+@e58886a5 Triângulo
+@3537541c as setas (ou WASD)
+@cb59251a o pad à esquerda
+@c2ee967a o D-pad ou o analógico esquerdo
+@cd57e528 Segure Shift ao andar para correr.
+@8f94bd53 Empurre o pad mais longe para correr.
+@990e2608 Segure {} ao andar para correr.
+@6b12ec1f C (ou Tab)
+@9b7d8c35 o botão de menu (canto superior direito)
+@e866661b {} (ou Start)
+@f05a5f01 Z (ou Enter)
+
+# src/app.rs
+@a41f39fd Afinando os sinos...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Compra cancelada.
+@5ee009fa O Google Play não está disponível agora.
+@2cfbf7aa A loja ainda não está pronta. Tente de novo daqui a pouco.
+@9a73db9b Idioma

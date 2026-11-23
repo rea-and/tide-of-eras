@@ -1,0 +1,46 @@
+[package]
+name = "tide_of_eras"
+version = "1.1.1"
+edition = "2024"
+description = "Tide of Eras: an original 16-bit-style time-travel JRPG"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "tide_of_eras"
+path = "src/main.rs"
+
+[dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
+
+# Physical gamepads on desktop (Xbox / PlayStation / Switch Pro / 8BitDo...). Android gets
+# touch controls instead. macOS uses Apple's GameController framework (raw HID readers get no
+# input from Bluetooth pads on current macOS); Windows uses gilrs.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-game-controller = "0.3"
+objc2-foundation = "0.3"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+gilrs = "0.11"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[workspace]
+members = [".", "platforms/android"]
+exclude = ["vendor/quad-snd"]
+
+[patch.crates-io]
+# Patched audio backend: compact sample storage, no big copies on the audio thread, and an
+# Android OpenSL watchdog that rebuilds the player if the system stops calling back.
+quad-snd = { path = "vendor/quad-snd" }

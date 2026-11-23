@@ -1,0 +1,1371 @@
+# src/content/story/ch1.rs
+@222891c6 Manche sagen, die Zeit sei ein Fluss.
+@c0d5a4de In Saltmere weiß man es besser.
+@c5e31bf1 Die Zeit ist eine Flut. Sie kommt. Sie geht.
+@97cf0006 Und hin und wieder zerrt sie etwas aus der Tiefe zurück.
+@263a0589 Jahr 1206
+@a1e17479 Das Zeitalter der Laternen
+@ed9ce6aa Odile
+@dbb76984 Wren! Hoch mit dir! Die ganze Stadt ist seit Sonnenaufgang unten am Hafen.
+@13e9e467 Heute ziehen sie die alte Glocke aus der Bucht. Sechshundert Jahre hat sie da unten geschlafen.
+@d8399ebe Und wenn du mich fragst: Sie hatte es mit dem Aufwachen nicht eilig.
+@f1fd9d5f Wren
+@c88371eb Kommst du nicht mit, Oma?
+@0be7d43f Einer muss auf die Lampe aufpassen. Zur Dämmerung zieht Nebel auf. Ich spür's in den Knien.
+@2934ee73 Nimm deinen Bootshaken mit. Die Möwen am Klippenweg sind dieses Jahr gemein wie Steuereintreiber.
+@ab0dd12e Und Wren ...
+@043a4016 Wenn diese Glocke läutet, kommst du sofort nach Hause. Versprich es mir.
+@859ec4c1 ... Warum sollte eine Glocke am Meeresgrund läuten?
+@e25e86d5 Alter Wärteraberglaube. Tu deiner Oma den Gefallen. Und jetzt los, bevor Izzy Marrow sie ohne dich hebt.
+@3dd92165 Izzy ist zurück?
+@537aff29 Zurück aus der Hauptstadt, mit einem Kopf voller Zahnräder und einer Maschine so groß wie ein Wal. Sieh selbst nach.
+@8567fdca Leuchtturm Saltmere
+@36eb58d8 Jahr 1206 - Das Zeitalter der Laternen
+@3a9477a5 Tipp: Bewege dich mit {MOVE}. {RUN}
+@3a3c76b4 Tipp: Stell dich vor eine Person, Truhe oder ein Schild und drücke {OK}, um zu reden, zu öffnen oder zu schauen. {B} geht zurück.
+@844b18f1 Tipp: {MENU} öffnet das Menü: Items, Techs, Ausrüstung und Speichern. Das Tagebuch zeigt dir immer, wohin es weitergeht.
+@0176ee49 Pass auf die Möwen auf. Und komm heim, wenn die Glocke läutet, hörst du?
+@1cdf2580 Siehst du die kleine blaue Flamme an der Tür? Das ist eine Speicherlaterne. Alte Gezeitenschmied-Kunst.
+@4b4485ef Berühr sie, und die Flut wird sich an dich erinnern. Meine Mutter schwor darauf. Sie stärkt auch die Knochen.
+@63748724 Tipp: Stell dich vor eine Speicherlaterne und drücke {A}, um zu rasten und deine Reise festzuhalten. Speichere oft!
+@755d20f2 Logbücher der Wärter, jahrzehntealt. Eines liegt aufgeschlagen:
+@23e84de0 „Jahr 1180. Seltsame Lichter über der Bucht. Die Glocke unter Wasser läuten gehört. Zum dritten Mal in diesem Jahrzehnt.“
+@5c9cecc4 „Die Alten sagen, sie läutet, wenn die Zeit dünn wird.“
+@f01b780b Die Treppe zum Lampenraum. Oma mag niemanden da oben, wenn sie den Docht schneidet.
+@26b29c8a Dein Bett. Noch warm. Verlockend.
+@7cf8e96b Eine Kiste mit Lampenöl und Ersatzdochten.
+@94ccbe3d Regenwasser. Oma schwört, dass es besseren Tee macht.
+@a0fdff90 LEUCHTTURM SALTMERE. Halte die Lampe am Brennen, halte die Schiffe heil. -- Wärterfamilie Halloway, seit 1101
+@f6a38631 Klippenweg
+@6a9a58ca Monster streifen offen umher. Berühre eins, und der Kampf beginnt genau da, wo du stehst.
+@e2b1aec5 Du kannst ihnen ausweichen, aber ein wenig Erfahrung hat noch keinem Leuchtturmwärter geschadet.
+@f3cc27f6 Tipp: Verletzt? Nimm ein Tonikum im Menü ({MENU}) oder raste an einer Speicherlaterne oder in einem Gasthaus.
+@4113cc22 Saltmere
+@5251b4f2 Fest der Hebung
+@1bb5b73b Izzy
+@8ae820ea Sag dem Bürgermeister, dass wir so weit sind. Er probt seine Rede seit dem Morgengrauen. Sogar die Möwen sind geflohen.
+@845c8c62 Und deck dich ruhig auf dem Markt ein. Ich kann nicht garantieren, dass das hier nicht explodiert.
+@6cccab35 Wren Halloway! Hat Oma Odile dich endlich vom Felsen gelassen?
+@1531ed4c Izzy! Du bist also diejenige, die die Glocke hebt?
+@65f4fe0a Heben, katalogisieren und, wenn der Bürgermeister blinzelt, ein Stückchen behalten. Bergungsrecht, Wren. Das ist praktisch Poesie.
+@adbc1350 Zwei Jahre an der Ingenieursakademie, und sie ließen mich immer noch nicht an die großen Kräne. Also hab ich meinen eigenen gebaut.
+@770c6ead Oh! Schau mal. Unsere Taucher haben das in der Krone der Glocke gefunden.
+@cf3e8db1 Izzy hält einen Messingkompass mit eingravierten Wellen hoch. Die Nadel zittert und dreht sich dann langsam.
+@75b112ef Er zeigt nicht nach Norden. Er zeigt nirgendwohin, wo ich messen könnte. Er dreht sich jedes Mal, wenn die Flut kippt.
+@4b66be02 Oma sagt, die Glocke läutet, wenn „die Zeit dünn wird“.
+@6fb545f7 Deine Oma sagt auch, Möwen seien Steuereintreiber. ... Damit hat sie eigentlich recht.
+@4411c6fa Wie auch immer! Sag dem Bürgermeister, wir sind bereit, wann immer er es ist. Die beste Sicht hat man hier an der Reling.
+@a1be38e2 Bürgermeister Pell
+@d275bba5 Der junge Halloway! Ist Fräulein Marrow bereit? Wollen wir mit der Hebung beginnen?
+@f3b32ab5 Nur keine Eile, nur keine Eile. Die Geschichte wartet. Vermutlich.
+@f087b726 Ah, der Enkel der Wärterin! Wir beginnen, sobald Fräulein Marrow sagt, dass ihr Apparat bereit ist. Fragst du sie mal?
+@3705c85d Dunmore
+@bf12694b Chefin? Izzy ist an der Winde. Fass nichts an, was zischt. Oder tickt. Oder leuchtet.
+@695b61f5 Händlerin
+@e3caf00b Tonika fürs Fest! Nichts hilft gegen Sonnenbrand wie ein gutes Tonikum.
+@fdad8130 Schmied
+@c1047da6 Klingen, Mäntel, Talismane. Ein Wärterhaken hält da draußen nicht alles auf.
+@68da0e9d Tobin
+@a8e5d9be Wren! Stimmt es, dass es in der Glocke spukt? Wer sie läuten hört, wird auf den Meeresgrund geschickt!
+@c173d986 Mira
+@92f496f9 Tobin lügt. Wer die Glocke läuten hört, wird an den ANFANG des Meeres geschickt. Das ist viel schlimmer.
+@b1be3784 Marta
+@45970adf Herrlicher Tag dafür! Obwohl die Möwen sich seltsam benehmen. Heute Morgen sind alle ins Landesinnere geflogen.
+@f83326df Der alte Fen
+@5becb963 Mein Großvater sagte immer, die Gezeitenschmiede hätten die Glocke gemacht, um das Meer zurückzuhalten.
+@cc2b99f8 Das Meer zurückhalten! Ha. Niemand hält das Meer zurück, Junge. Man lernt nur, wo man stehen muss.
+@d18e660e Wache
+@b2b85fc8 Das Fest ist am Pier. Achte auf die Kabel. Die Maschine von dem Bergungsmädchen ist straffer gespannt als eine Geigensaite.
+@3081c4e9 Seemann
+@68b759b3 Die Glocke läutet schon die ganze Woche in meinen Träumen. Bong. Bong. Meine Frau sagt, ich rede jetzt im Schlaf.
+@8e14d220 Fischer
+@751c1730 Sechshundert Jahre unter Wasser und keine einzige Seepocke. Unnatürlich, sag ich. Die Fische beißen auch nicht.
+@dd157d6e Bürger
+@1d06fe62 Mein ganzes Leben hab ich darauf gewartet! Na ja. Seit Dienstag. Da hab ich davon gehört.
+@fb51e124 Bürgerin
+@d6e302cd Man sagt, die Gezeitenschmiede konnten die Flut selbst beugen. Mir würde reichen, meine Miete zu beugen.
+@eba1b973 Verschlossen. Alle sind unten an den Docks.
+@17080147 MARROW BERGUNGEN -- „Was gesunken ist, finden wir.“ Die Tür ist verriegelt.
+@7244f573 Der Stadtbrunnen. Jemand hat eine Festmünze als Glücksbringer hineingeworfen.
+@717ab9fa Wirtin
+@64f8f46b Willkommen in der Möwe & Anker! Ein Bett kostet 10 Mark. Ein wenig ausruhen?
+@11032977 Komm jederzeit wieder, Schätzchen.
+@f1286b0c Bootsmann Kell
+@bcc9f48d Das Marrow-Mädchen hat die Winde mit Dampfkolben aufgerüstet. Dampf! Zu meiner Zeit zogen wir mit dem Rücken und jammerten wie Gentlemen.
+@ae98e661 Gast
+@e8ffc930 Wenn die Glocke verflucht ist, bleib ich hier sitzen, bis es vorbei ist. Rein vorsorglich. Noch einen Cidre, bitte.
+@84c68478 ... uff. Izzy ...?
+@9b6c83b9 Das Echo öffnete sich ... und die Flut gab einen Jungen frei.
+@b0be874b Die Weissagung sprach von „einem Licht aus der Tiefe“. Du bist ... hauptsächlich nass.
+@55e72df9 Wo bin ich? Wo ist der Hafen? Wo ist Izzy?
+@e1897cde Sela
+@cba5e3bc Ganz ruhig. Ich bin Sela, Hüterin dieses Schreins, Priesterin des Gezeitenordens.
+@dfd5c455 Du bist aus dem Echo der Glocke gefallen, dem Wasserlicht, das sich öffnet, wenn die große Glocke singt.
+@b7ede430 Die Glocke ... Sie hat geläutet. Izzy wurde hineingezogen, und ich bin hinterhergesprungen.
+@ddfa81f9 Die Stundenglocke? Die Gezeitenschmiede hängen sie heute Nacht im Heiligtum auf dem Schlundfels auf.
+@6dfe8945 Ihre Stimme soll die Hohle Flut zurückhalten. Für ein Zeitalter, heißt es.
+@abfb5796 Aufhängen? Aber die Glocke liegt seit sechshundert Jahren auf dem Grund der Bucht.
+@9309ca75 ... Sechshundert Jahre. Du sprichst von der Glocke wie von etwas längst Verlorenem.
+@77b4df06 Dann kommst du nicht von einem „Wo“. Du kommst von einem „Wann“.
+@7d551a5c Jahr 606
+@4d47a075 Das Zeitalter der Gezeiten
+@d0393aad Izzy hatte einen Kompass. Er hat geleuchtet, kurz bevor die Glocke läutete.
+@79539c98 Wenn sie mit dir durch das Echo gefallen ist, kann die Flut sie überall an dieser Küste abgesetzt haben.
+@db171a41 Die Fischer von Alt-Mere sehen alles, was angespült wird. Komm. Ich bringe dich hin.
+@22540e41 Tipp: Sela beherrscht Gezeitenmagie. Sind die Leisten zweier Helden voll, können sie zusammen eine Duo-Tech entfesseln.
+@a2063f8e Der Tangwald. Niemand geht ohne guten Grund dort hinein. Fragen wir erst in Alt-Mere nach.
+@102dd10d Die Flut bedeckt den Höhleneingang. Vielleicht gibt es einen anderen Weg durch den Tangwald.
+@061fb7b1 Alt-Mere
+@8a8b0722 Ein Fischerdorf
+@98fd6e5d Priesterin Sela! Den Gezeiten sei Dank, dass du da bist!
+@63765cc4 Im Morgengrauen wurde ein seltsames Mädchen am Riff angespült. Komische Hosen, Glasaugen auf der Stirn, und sie schrie was von „Bergungsrecht“.
+@cc18382a Izzy! Wo ist sie?
+@5affcbfb Die Ertrunkenen haben sie geholt. Leute in Roben mit Knochenmasken. Sie haben sie nach Osten geschleift, durch den Tangwald zu den Riffhöhlen.
+@05389a8c Die Ertrunkenen ... Bruder Hasks Kult. Sie beten die Hohle Flut an, den Hunger unter der Zeit.
+@18cffa8d Wenn sie sie mitgenommen haben, wollen sie etwas, das sie bei sich trägt.
+@dc4e62e6 Den Kompass.
+@e51c4024 Älteste Thessaly weiß vielleicht mehr. Ihr gehört das große Haus im Westen.
+@2cb49422 Und auf dem Markt können wir uns ausrüsten. Der Tangwald ist kein Ort für Festkleidung.
+@ca1998bf Nach Osten durch den Tangwald, dann die Riffhöhlen. Die Ertrunkenen nisten dort, seit der Mond rot wurde.
+@dcdcfae3 Dorfbewohner
+@419498d5 Die Gezeitenschmiede segeln heute Nacht zum Schlundfels, um die Glocke aufzuhängen. Meine ganze Familie schaut von den Klippen aus zu.
+@41385add Weberin
+@796aae8c Seltsame Zeiten. Die Flut kam heute Morgen zweimal. Zweimal! Und sie hat anscheinend DICH mitgebracht.
+@ba477146 Pip
+@a1161e82 Kommst du vom Himmel? Mama sagt, nur Himmelsleute haben solche Schuhe.
+@2e275c03 Akolyth Nev
+@43b19184 Schwester Sela! Du hast einen Gast mitgebracht. Und er ist ... klatschnass. Vom Echo berührt?
+@e44accb9 Sei vorsichtig im Tangwald. Die Irrlichter dort locken Reisende mit ihren kleinen Lichtern vom Weg.
+@eb32d35f Der alte Corrin
+@3d4ad169 Gorrak? Pah. Ein Märchen, um Kinder vom Schlundfels fernzuhalten. Ein Biest so groß wie ein Hügel, unter dem Meer? Unsinn.
+@49c2e7d1 Händler
+@9357e1a2 Tangkuchen, Salben, Mondwasser. Frisch aus den Gezeitentümpeln!
+@77fb91f8 Korallenschmied
+@7ccfc2cf Korallenklingen, gewachsen im warmen Flachwasser. Leichter als Eisen, doppelt so fies.
+@895c62a2 Eine geflochtene Schilftür. Drinnen singt jemand einem Baby etwas vor.
+@d0d1b656 Ein steinerner Brunnen mit Wellenmustern. In Jahrhunderten wird er noch hier stehen. Du hast schon Wasser aus ihm geschöpft.
+@c90cd49f Schriftrollen mit Gezeitenkarten, Sternkarten und etwas mit der Aufschrift „Glocken: Fünf Zeitalter, fünf Stimmen“.
+@e957afda Thessaly
+@9c85898a So. Ein Junge aus dem Morgen, der in meinem Haus steht und auf meinen Boden tropft. Setz dich, setz dich.
+@ffb747de Ich bin Thessaly Marrow, Älteste von Alt-Mere. Sela hat mir erzählt, was du bist. Ich glaube ihr. Ich habe schon seltsamere Fluten gesehen.
+@55b244e9 ... Marrow? Meine Freundin heißt Izzy Marrow.
+@d5bcd617 Ach was! Dann sollte sie besser klug und stur sein, sonst ist sie keine Marrow von meinem Blut.
+@ed8dbae7 Hör gut zu. Unter allen Dingen liegt die Hohle Flut, ein Hunger, der die Momente zwischen den Momenten frisst.
+@a34cdcc7 Die Gezeitenschmiede schufen die Stundenglocke, um sie zurückzusingen. Jeder Schlag drückt die Leere für eine Generation nieder.
+@b034dfc9 Die Ertrunkenen würden sie lieber füttern. Und sie dienen einem Biest namens Gorrak, dem Schlund, der unter dem Schlundfels schläft.
+@40ccff33 Wenn sie den Kompass deiner Freundin haben, fürchte ich, er ist ein Schlüssel der Gezeitenschmiede. Schlüssel öffnen Dinge. Manche sollten verschlossen bleiben.
+@7c4398b2 Nimm das hier. Und ruh dich hier aus, wann immer du willst. Kostenlos für die Verwandtschaft der Verwandtschaft.
+@427f6e8f Willst du dich ein wenig ausruhen?
+@1b273cf8 Dann geh schnell. Die Gezeiten warten auf niemanden.
+@4758e7ec Tangwald
+@20a7e65a Ein Messingschlüssel liegt halb im Moos vergraben. Auf dem Griff ist eingraviert: I.M.
+@93e90382 Der gehört Izzy. Sie würde ihr Werkzeug nie zurücklassen. Nicht freiwillig.
+@d9cc7719 Der zertrampelte Pfad führt weiter nach Osten. Viele Füße, alle in Eile. Wir sind nah dran.
+@8edcb665 Riffhöhlen
+@678e3a4a Mmpf! Mmmpf mmpf! (Übersetzung: Holt mich hier RAUS!)
+@4bf35238 Hask
+@ea86cc7f ... und als sich das Echo öffnete, sandte uns der Hohle ein Geschenk. Einen Schlüssel aus der ertrunkenen Zukunft.
+@37c1b963 Das ist ein KOMPASS. Und er gehört MIR. Bergungsrecht!
+@e5f97c35 Deine Rechte sind mit deinem Jahrhundert ertrunken, Kind.
+@b90f3dee Izzy!
+@03b5961d Wren?! Du bist auch durchgefallen? ... Und wer ist die leuchtende Dame?
+@af59fe10 Bruder Hask. Der Orden hat dich verstoßen, weil du einen Mann dem Schreinbecken geopfert hast.
+@2aefce51 Ich habe die Flut gefüttert, Priesterin. Wie am Ende alles gefüttert wird.
+@7d224a17 Heute Nacht hängen die Gezeitenschmiede ihre kostbare Glocke auf. Sie glauben, ihre Stimme hält die Hohle Flut für immer zurück.
+@7c5432d4 Narren. Eine Mauer lehrt den Hunger nur Geduld.
+@99145dce Gorrak regt sich unter dem Schlundfels, und dieser kleine Schlüssel wird ihn ganz erwecken. Aber zuerst ...
+@df532ccc Ihr habt einen so weiten Weg gemacht, um zu ertrinken.
+@e120e573 Hhh ... Stark. Stärker, als der Orden es verdient ...
+@1fab3209 Gleichgültig. Der Schlüssel gehört mir. Und der Schlund ist HUNGRIG!
+@06b9d671 Hask und seine Akolythen stürzen sich ins schwarze Wasser und sind verschwunden.
+@a68761df Irgendwo im Osten mahlt Stein auf Stein. Ein Durchgang hat sich geöffnet.
+@ac58a81c Wren! Du bist mir tatsächlich gefolgt. Durch ein Loch in der ZEIT.
+@855593b8 Oma hat mir versprechen lassen, heimzukommen, wenn die Glocke läutet. Ohne dich konnte ich schlecht heimkommen.
+@4b89ecdc Das ist süß. Dumm, aber süß.
+@8fbe3bdf Er hat meinen Kompass. Das Ding ist der einzige Grund, warum wir hier gelandet sind. Er ist unsere Fahrkarte nach Hause. Darauf wette ich meine Winde.
+@57d445f5 Hask flieht zum Schlundfels, zum Glockenheiligtum. Diese Höhlen führen unter dem Meer dorthin.
+@e29d2341 Moment. Wenn Gorrak die Glocke zerstört, bevor sie hängt ...
+@aa55574e ... dann versinkt sie. Und liegt sechshundert Jahre auf dem Grund der Bucht, bis eine sehr begabte Ingenieurin sie heraufholt.
+@0777ead4 Oh. Oh, das ist nicht gut.
+@26256c20 Dann halten wir ihn auf. Ich bin Sela vom Gezeitenorden.
+@af495237 Izzy Marrow. Ingenieurin, Bergungsexpertin, kürzlich Geisel. Sehr erfreut.
+@aa1a888b Tipp: Hakensturz, Leuchtflut und Dampfstoß sind Duo-Techs. Lerne die passenden Einzel-Techs, dann erscheinen sie im Tech-Menü.
+@ccd1f89f Glockenheiligtum
+@08e51bbd Schlundfels
+@072dafff Meister Orin
+@697f9faf Lasst mich euch noch einmal versorgen. Mehr können diese alten Hände nicht mehr tun.
+@fa78ae4d HP und MP der Gruppe wurden wiederhergestellt.
+@cc81ffdb Reisende ... Vorsicht. Die Ertrunkenen kamen durch die Meerestunnel herauf.
+@efb22b37 Die Glocke hängt, aber sie ist noch nicht geweiht. Ungesegnet ist ihre Stimme hohl. Man kann sie ... missbrauchen.
+@3f63aa94 Meine Brüder flohen, als das Wasser zu kochen begann. Ich bin Orin, der letzte Gezeitenschmied des Heiligtums.
+@bdda4cb9 Du hast die Glocke GEMACHT? Der Guss, die Legierung, die Resonanzkammern ... Ich hab so viele Fragen.
+@8e6814f3 Stell sie, wenn wir überleben. Komm, lass mich eure Wunden versorgen.
+@f185d6b2 Höre mich, Hohler! Die Stundenglocke hängt ungesegnet. Ihre Stimme ist so leer wie du!
+@a8c40de0 Hask! Hör auf!
+@cadbbfff Zu spät, Laternenjunge. Hör zu ...
+@c2cfb28c ERHEBE DICH, Schlund der Tiefe! Erhebe dich und FRISS!
+@c3363817 Ja ... JA! Nimm die Glocke! Nimm die-- warte-- nein, nicht MICH--
+@5de59318 Hat es ihn gerade ... gefressen?
+@21318b0e Gorrak verschlingt alles. Als Nächstes holt er sich die Glocke, wenn wir ihn nicht hier aufhalten!
+@a19912b5 Gorrak schlägt im Todeskampf um sich und kracht gegen das Glockengerüst ...
+@35ff150f Nein ... die Glocke!
+@6c500b0f Sie versinkt ...
+@727d2840 In die Bucht. Genau da, wo wir sie gefunden haben.
+@bebb95fa Wir haben also nichts verändert. Wir haben nur zugesehen.
+@b6763a05 Hört doch. Hört ihr das? Ihre Stimme ... sie läutet noch, unter dem Wasser.
+@816e7c3f Auf den nassen Steinen, wo Hask stand, glitzert etwas.
+@139bfa65 Mein Kompass! Er dreht sich wie verrückt!
+@bbae0c0f Das Echo öffnet sich. Die letzte Stimme der Glocke. Sie wird euch nach Hause tragen.
+@9b1349d9 Komm mit uns, Sela. Die Ertrunkenen sind noch da draußen, und du hast gesehen, was--
+@69c2b291 Mein Platz ist hier, beim Orden, bei ...
+@b019a960 ... Es zieht mich auch hinein!
+@658e3d6c Die Flut geht zurück ...
+@e356fd82 Jahr 1206?
+@742cbf75 Wir sind zurück. Das ist der Hafen. Diesen Pier erkenne ich überall.
+@f7b8f4ee Und wo ist der Rest? Wo ist die Stadt?
+@4151ebc9 Das Wasser ist über alles gestiegen ...
+@5ca277cf Die Glocke. Sie hat nie über Saltmere geläutet, kein einziges Mal. Sechshundert Jahre ohne sie, und die Flut kam einfach ... herein.
+@c6b80243 Der Leuchtturm. Omas Lampe ... sie ist dunkel.
+@d684a8b7 Oma ...
+@7676695e Wren. Die Stundenglocke war nicht die einzige.
+@a9cc6ab4 Die Gezeitenschmiede schufen fünf Glocken für fünf Zeitalter. Wenn eine verstummt ist, läuten die anderen vielleicht noch. Irgendwo. Irgendwann.
+@c06a7c4a Die Kompassnadel bewegt sich. Sie zeigt ... nach unten? Nein ...
+@3d068484 Zurück.
+@a76d1792 Dann gehen wir dorthin.
+@3dc2f4a5 KAPITEL 1
+@361cb82c Die versunkene Glocke  -  abgeschlossen
+@eecd6fae Du kannst deine Reise festhalten, bevor die Flut dich weiterträgt.
+@42f3ffe6 Kapitel 2 wartet auf dich. Wenn du deine Reise gespeichert hast, wähle im Titelbildschirm „Fortsetzen“, um genau hier weiterzuspielen.
+@3ac2efec KAPITEL 2
+@73d08070 Die Glutglocke
+@2cad52b7 Der Kompass zeigt zurück. Weiter zurück, als sie es sich je vorgestellt haben.
+@8e65571d Prächtig! Alle auf ihre Plätze!
+@ac8b3de0 Bürger von Saltmere! Vor sechs Jahrhunderten versank die Glocke in genau diesen Gewässern.
+@0b49bc94 Heute kehrt sie dank Marrow Bergungen endlich heim!
+@5766a2a7 Okay, okay, die Winde ist heiß! Alle weg von den Kabeln!
+@77f0220c Ooooooh!
+@de4f9c7a Ha! Seht sie euch an! Kein Fleckchen Rost. Dunmore, Bremse feststellen und--
+@19e24a11 ... Huch. Der Kompass. Er leuchtet.
+@7014dea0 Hat ... hat sie gerade geläutet? Von selbst?
+@65ef0ef3 Izzy! Weg von der Kante!
+@71051e5f Ich kann nicht! Sie zieht am Kompass! Sie zieht MICH!
+@1b1ea10e IZZY!
+
+# src/content/story/ch2.rs
+@cc370902 Au. Au. Ich hab Sand an Stellen, wo kein Sand hingehört. Schwarzer Sand. Warum ist der Sand schwarz?
+@914f9266 Und warm. Der Boden ist warm, Izzy.
+@05f82346 Seht euch den Himmel an. Das sind keine Wolken. Das ist Rauch.
+@6151ffe1 Der Kompass dreht sich nicht mehr. Er zeigt ... auf den Berg. Und summt. Kann ein Kompass summen?
+@1db03a34 Jahr 88
+@ff1f3ed0 Das Zeitalter der Glut
+@a522a643 Achtundachtzig. Die ältesten Schriftrollen des Gezeitenordens reichen kaum so weit zurück. Damals wurden die ersten Glocken gemacht.
+@1801d3ca Dann gießt irgendwo auf dieser Insel jemand gerade eine.
+@b5a4e8ea Fünf Glocken. Fünf Zeitalter. Fünf Mauern gegen die Flut ...
+@002c28fc Fragt ihr euch nie, was sie draußen halten? Oder was sie drinnen halten?
+@a02d4e4c Wer ist da?
+@4de67434 Vesper
+@6be554f4 Nur eine Lauscherin. Du trägst ein Echo in dir, kleiner Wärter. Ich höre es bis hierher in dir läuten.
+@51ef8d7b Geh nach Hause. Was immer du hier zu flicken glaubst, es war nie deins zu flicken.
+@41e67f10 ... Okay, wir machen also wieder unheimliche Fremde. Toll. Genau unser Ding.
+@71549840 Ihre Laterne machte keinen Laut, als sie läutete. Ich habe es in den Zähnen gespürt.
+@099adbc1 Im Osten steigt Rauch aus einem Dorf auf. Suchen wir Leute, die sich nicht in Luft auflösen.
+@e70f55d9 Emberhold
+@e3d9e1f4 Jahr 88 - Das Zeitalter der Glut
+@01fb2015 Tipp: Glutwesen lässt Feuer kalt, aber sie hassen die Flut. Selas Gezeitenmagie bringt dich hier weiter.
+@a0e74f61 Cinderfall
+@c9d02449 Dorf des Schmiedevolks
+@65f1119a Seht euch die Schornsteine an. Jedes Haus hier ist eine Schmiede. Ich glaube, ich bin verliebt.
+@a3d1696f Alle starren auf die große Halle oben an der Straße.
+@f251f575 Schmiedewache
+@8714ea2e Der Weg in die Aschenöde ist gesperrt. Seit die graue Frau kam, sind die Hunde dort draußen tollwütig.
+@66cb1bfb Wenn ihr etwas mit dem Berg zu schaffen habt, sprecht zuerst mit der Schmiedemutter.
+@de1e4049 Die Schmiedemutter schickt euch? Dann geht, und das Feuer behüte euch. Achtet auf die Hunde.
+@9fd480d0 Niemand geht ohne das Wort der Schmiedemutter nach Norden.
+@731c8808 Brann
+@3e775980 Kommt ihr vom Meer? Mama sagt, vom Meer kommt nichts Gutes. Außer Fisch. Und vielleicht ihr.
+@a3d6390a Alte Herdhüterin
+@15dafdcf Achtzig Winter hüte ich die Feuer dieses Dorfes. Nie habe ich den Berg so zornig gesehen.
+@22ad6cef Die Schmiedemutter will die Große Glocke im Tiegel gießen. Manche sagen, der Berg will sein Herz nicht hergeben.
+@813ddd3f Schmiedin Dagny
+@32164e6c Unsere erste Glocke haben wir letzten Frühling gegossen. Sie ist gesprungen. Die Schmiedemutter sagt, diese hier singt tausend Jahre.
+@fd75a0ec Schmiedin Ulla
+@53fe057d Eine Glocke, die die Dunkelheit zurücksingt? Ich will nur, dass sie fertig wird, damit ich schlafen kann. Zwölf Tage füttern wir schon den Ofen.
+@d558a5a3 Die Tür ist warm. Drinnen hämmert jemand im Takt.
+@0daea41e Kein Wasser: Der Brunnen ist voll langsamer, glühender Glut. An ihm werden die Feuer des Dorfes entzündet.
+@ab73eecf Ullas Schwester
+@9f6e137d Salben gegen Verbrennungen und Tränke gegen die Hitze. Kaufen oder nur schwitzen?
+@8f7ba624 Schmied Torvi
+@f1adf760 Obsidianschneiden, feuerfestes Gewebe. Entwürfe der Schmiedemutter persönlich.
+@3f782193 Herdwirtin
+@21c966a6 Am Herd ausruhen? Zwanzig Mark, und ich halte die Glut die ganze Nacht am Glimmen.
+@42e8b461 Wie du willst.
+@20a1b00b Schmiedehalle
+@cae07c2a Schmied Halm
+@9b849208 Die große Gussform steht unten im Tiegel, unter dem Berg. Ohne Herzfeuer können wir nicht gießen.
+@c25a9489 Ein großer Amboss, gezeichnet von tausend Hammerschlägen. Noch warm.
+@ac9735b0 Kael
+@113dd3a4 Der Tiegel liegt unter dem Berg, hinter der Aschenöde und den Schmiedetiefen. Bringt das Herzfeuer zurück.
+@7940db2e Und ruht euch hier aus, bevor ihr geht. Ein müder Arm schwingt einen krummen Hammer.
+@7672f6b6 Dann geht. Der Berg wartet nicht.
+@ebdce637 Fremde. In meiner Halle. Mit ... ist das ein Mantel mit sieben Taschen?
+@08628c5f Neun. Zwei sind geheim.
+@aab3156d Ha! Die gefällt mir. Ich bin Kael, Schmiedemutter von Cinderfall. Fasst euch kurz. Ich bin beschäftigt, die Welt zu retten.
+@8d53181a Die Glocke. Du gießt eine Glocke, um die Hohle Flut zurückzuhalten.
+@3f317819 ... Wenige kennen diesen Namen. Noch weniger sprechen ihn aus. Wer schickt euch?
+@24df5069 Niemand, Schmiedemutter. Wir kommen aus den Zeitaltern, die deine Glocke schützen wird. Eine dieser Glocken ist bereits gefallen.
+@75f88634 ... Ihr kommt von danach.
+@59faaeb4 Saltmere. Zwölfhundert Jahre von jetzt an. Eine Glocke ist versunken, und das Meer hat alles verschluckt.
+@2ec368ec Hm. Und ich dachte, meine Woche läuft schlecht.
+@6c60395c Hört zu. Eine Glocke ist Bronze und Zinn und Meersalz, ja. Aber ihre Stimme kommt vom Herzfeuer: lebende Flamme aus der tiefen Schmiede, dem Tiegel.
+@378393f9 Vor drei Tagen kam eine graue Frau vom Berg herab. Seitdem kocht der Tiegel, und die Hunde der Öde jagen jeden auf der Straße.
+@47266f81 Grauer Mantel, silbernes Haar, traurige Augen, eine Laterne, die ohne Laut läutet?
+@8652ceb7 ... Ihr habt also Vesper getroffen.
+@e1315455 Sie kam in meine Halle. Bat mich sehr höflich, die Glocke nicht fertigzustellen. Sagte, die Leere sei „nur Ruhe“. Ich habe sie rausgeworfen. Dann erwachte der Berg.
+@d3f8cd74 Mein Volk kann nicht bekämpfen, was da unten ist. Wenn ihr den weiten Weg gekommen seid, um eine Glocke zu retten ... rettet diese.
+@35f7f760 Wir bringen dir das Herzfeuer.
+@b69c5df4 Gut. Die Nordstraße steht euch offen. Und hier, aus meiner eigenen Schmiede.
+@27215bdd 3 Hi-Tonika und einen Glutanhänger erhalten.
+@dae6045b Aschenöde
+@1a90ac09 Das ist kein Hund. Das ist der Albtraum eines Hundes.
+@de2479c3 Glut als Augen ... Man hat ihn mit etwas gefüttert. Mit etwas Hohlem.
+@54e651a5 Ein leises, lautloses Läuten hängt im Rauch. Der Kopf der Bestie wendet sich dorthin, dann zu dir.
+@e3264ccd Er ... zerfällt zu Asche. Als hätte er nie gelebt.
+@abed9131 Sie hat ihn aus dem Zorn des Berges geformt. Vesper sieht nicht nur zu. Sie kämpft gegen uns.
+@7a76a1ba Die Schmiedetiefen liegen im Osten. Gehen wir, bevor sie einen größeren macht.
+@be6a5ef2 Schmiedetiefen
+@3bcd8ee1 Lavaflüsse. Felsbrücken. Null Geländer. Sehr authentisch.
+@3bc2f17f KAPITEL 3
+@91ab0017 Die Frostglocke
+@94e44783 Hört sie singen! Tausend Jahre, hab ich gesagt. Ich nehme sie beim Wort.
+@1efab43b Ihr seid trotzdem gekommen. Natürlich. Wärter kommen immer.
+@fb09df1e Weg von der Gussform, Vesper.
+@3f459f84 Weißt du, was eine Glocke tut, Wren Halloway? Sie hält eine Welle in der Luft. Für immer. Sie lässt sie nie fallen.
+@e4308cbd Jedes Zeitalter, das ihr rettet, ist ein angehaltener Atem. Ich habe gesehen, wo der Atem ausgeht. Es ist kalt dort, und lang, und sehr einsam.
+@ae588644 Warum lässt du dann nicht die Menschen jener Zeitalter entscheiden?
+@990910f7 Weil sie immer noch einen Tag wählen. Und noch einen. Und dann erfrieren sie im Dunkeln, immer noch wählend.
+@72875ce0 Es tut mir leid. Wirklich. Aber der Berg behält sein Herz.
+@3834e1d9 Da kommt was aus der Lava! Was GROSSES!
+@e4b18849 Pyraxis, der Lindwurm des Berges. Die alten Lieder sagen, er schläft unter jeder Schmiede der Welt.
+@4c161631 Dann schicken wir ihn wieder schlafen!
+@c60804c3 Pyraxis sinkt mit einem langen, bebenden Seufzer zurück in die Lava. Wo er fiel, glüht der See weißgolden.
+@54e8c176 Herzfeuer ... der Lindwurm hat es festgehalten.
+@01ca916b Du hast das Herzfeuer gesammelt. Es schnurrt wie eine Katze aus Sonnenaufgang.
+@a5ec815d Wir haben im Dorf gespürt, wie der Berg still wurde. Ihr habt es geschafft, ihr verrückten, wunderbaren Fremden!
+@71bf73f0 Jetzt. Alle zur Gussform! Herzfeuer rein! Blasebälge! BLASEBÄLGE!
+@9999d542 Die Glutglocke. Die erste von fünf. Hört ihr sie? Sie läutet nicht. Sie BRÜLLT.
+@c6f77565 Wren! Der Kompass! Er schwingt im Kreis, und jetzt ... zeigt er nach vorn. Weit nach vorn.
+@dd867072 Über deine Zeit hinaus? Über 1206 hinaus?
+@ac83b82d Weit darüber. Was auch immer dort ist, es ruft lauter als alles andere.
+@40feeee0 Dann geht. Glocken sprechen miteinander, sagte meine Großmutter immer. Vielleicht kann unsere eurer helfen.
+@a66c3a83 Und wenn ihr diese graue Frau wiederseht ...
+@6e306a3b Sagt ihr, das Schmiedevolk von Cinderfall ruht nicht. Wir machen Pause.
+@cf1247da Kael drückte Wren 1500 Mark in die Hand. „Für den Weg. Wohin er auch führt.“
+@341972a8 Die Stimme der Glocke öffnet das Echo. Das ist unser Weg.
+@de8fdcd2 Danke, Schmiedemutter.
+@8525f341 DIR danke ich, Wärter. Und jetzt geht, bevor ich euch alle zum Arbeiten einspanne.
+@18e0ba0c Die Glutglocke  -  abgeschlossen
+
+# src/content/story/ch3.rs
+@bb324d54 K-k-kalt! Okay! Vom Vulkan zum Gletscher! Vom Gletscher hat mir keiner was gesagt!
+@d480d6b5 Wir stehen auf dem Meer. Es ist zugefroren, so weit ich sehen kann.
+@f08f9c6e ... Izzy. Sieh dir das Eis an. Unter deinen Füßen.
+@cf0527fb Das ist ein Dach. Das sind Dächer. Das ist die Wetterfahne der Möwe & Anker.
+@a4e71ea5 Und das ist der Leuchtturm. Omas Leuchtturm. Eingefroren in der Bucht.
+@fef560be Jahr 1650
+@a4d59e52 Das Zeitalter des Frosts
+@ed421645 Saltmere. Vierhundert Jahre nach der Flut. Das Meer kam herein ... und dann gefror es.
+@6d056bb4 Das passiert, wenn wir scheitern. Oder? Dahin führt die Zeitlinie.
+@3427a5a6 Dann scheitern wir nicht.
+@2c8447e6 Hinter der Bucht, im Osten, steigt Rauch auf. Hier lebt noch jemand.
+@6f58add1 Der Kompass zeigt auch dorthin. Und er zittert. Als hätte er Angst.
+@0c299abb Gefrorene Bucht
+@7f8f2a00 Jahr 1650 - Das Zeitalter des Frosts
+@ddf014fd Tipp: Frostwesen fürchten Feuer. Izzys Thermit und Blendbombe schmelzen dir einen Weg.
+@f172d7ed Der Leuchtturm Saltmere, bis zur Galerie in Eis gehüllt. Die große Lampe an der Spitze ist dunkel.
+@6ea3b22b Oma sagte immer, die Lampe sei älter als der Turm. Älter als alles.
+@336bf314 Unter dem Eis ein Fenster. Dahinter ein Küchentisch, noch fürs Abendessen gedeckt, vor vierhundert Jahren.
+@1b19d7ee Rimehaven
+@b41a875b Letzte Stadt am Gefrorenen Meer
+@5bf15317 Dampfrohre! Kessel! Hier versteht jemand was von Überdruckventilen. Ich könnte heulen.
+@9da1b9e6 Der Turm in der Mitte ... da oben ist eine Glocke. Ich spüre sie. Sie klingt müde.
+@b8198c4f Torwache
+@a95662ba Der Gletscherpass ist auf Befehl der Professorin gesperrt. Die Automaten des Chors jagen auf dem Pass. Keine Ausnahmen.
+@dadb705f Turmwache
+@f630e41c Der Glockenturm ist nur für Glockengießer. Und wir hatten seit zwanzig Jahren keinen richtigen mehr.
+@0a2c6c99 Die Professorin bürgt für euch. Der Gletscherpass liegt im Osten. Bleibt da draußen nicht stehen; die Kälte kriecht rein, wenn man stehen bleibt.
+@1587dc43 Das Osttor ist gesperrt. Sprecht mit Professorin Marrow in der Werkstatt, wenn ihr draußen zu tun habt.
+@a16c4425 Hört ihr das Ächzen? Das ist die Frostglocke. Mitten durchgesprungen. Jeden Winter singt sie ein bisschen leiser.
+@d7479eed Pim
+@5703d30a Ich hab die Sonne noch nie anders als grau gesehen. Opa sagt, sie war mal gelb. Ich glaub, er erfindet das.
+@d0ee6afe Kohlenmann Ivo
+@a3a0a562 Die Glocke hält die tiefe Kälte von der Stadt fern. Wenn sie aufhört ... na ja. Seht euch die Bucht an.
+@b7168723 Näherin Rue
+@e0bab1f4 Der Raureifchor. Maschinen, die Hymnen singend aus dem Schnee kommen. Sie stehlen Glockenkohle. Wer schickt Maschinen zum Kohleklauen?
+@816c3593 Die alte Gerta
+@b859d438 Meine Großmutter erzählte von einer Frau, die die Glocke wie den Sommer singen lassen konnte. Eine Glockengießerin. Vesper hieß sie.
+@273424ff Eines Winters ging sie hinaus in den Schnee und kam nie zurück. Seitdem stirbt die Glocke.
+@744dd082 Eine schwere Tür, gegen die Zugluft mit Filz abgedichtet. Drinnen singt eine Familie, um sich warm zu halten.
+@b225b457 Krämer
+@852410e2 Heiße Tonika, Flutwasser, Festkuchen. Feste haben wir keine mehr, aber das Rezept hat überlebt.
+@06997622 Waffenschmiedin
+@1044fb14 Pelzpanzer und Marrow-Bogengewehre. Entwürfe der Professorin. Teuer, aber Erfrieren ist es auch.
+@4936febe Gasthaus am Kessel: Bett an den Rohren, 40 Mark. Das wärmste Zimmer der Stadt.
+@5f877734 Erfriert mir da draußen nicht.
+@cfab53f4 Eine summende Maschine aus Messing und Frostglas. Ein Schild sagt: NICHT ANFASSEN (DAS HEISST DICH, PIM).
+@659c3fb3 Schriften der Glockengießer, von Hand kopiert. Auf einem Rücken steht: „Gezeitenmaschinen und ihre Herzen, von I. Marrow, nach V.“
+@cca098fc Ilse
+@f5a607cd Das Glockenherz ist drin. Hoch in den Glockenturm! Ich will sie singen hören, bevor ich es glaube.
+@3119dd6a Das Uhrwerkgewölbe liegt hinter dem Gletscherpass. Das Glockenherz sitzt in der alten Maschine in seiner Mitte.
+@2b1cc5fd Wollt ihr euch vorher ausruhen? Meine Rohre sind warm, und mein Sofa beißt nur ein bisschen.
+@81b54008 Dann los! Und hütet euch vor dem Chor.
+@5e3963fc Tür zu! Wärme! Kostbare, kostbare Wärme! ... Wer seid ihr drei? Ihr seid ja für den Frühling angezogen.
+@86f3daf3 Äh. Hi. Ich bin Izzy. Das ist Wren, das ist Sela. Wir sind ... Reisende.
+@e562d90f Professorin Ilse Marrow. Ingenieurin von Rimehaven, Hüterin der Kessel und der Grund, warum diese Stadt nicht steinhart gefroren ist.
+@9d1d2a33 Marrow?! Wie in Marrow Bergungen? Wie in Saltmere?
+@abd0a2b7 Wie in: Meine Familie hat die halben Rohre dieser Stadt gebaut. Unsere Gründerin hat etwas aus der alten Bucht gehoben, so erzählt man es sich jedenfalls.
+@4e3f6418 ... Das war ich. Das war buchstäblich letzte Woche. Für mich.
+@5dbc80ef ... Hm. Erklär das.
+@29acebbf Izzy erklärt. Ilse hört zu, ohne zu unterbrechen, ihre Messingfinger trommeln auf den Tisch.
+@4d723cc5 Zeitreise. Echo-Wandern. Fünf Glocken. Na gut. Ich hab den Chor aus einem Schneesturm marschieren sehen. Ich glaube alles zweimal.
+@cc794aa1 Mein Problem ist folgendes: Die Frostglocke ist gesprungen. Ihr Glockenherz, der Kern, der sie singen lässt, ist ausgebrannt.
+@a41b2dca Es gibt noch eins in der alten Gezeitenmaschine unter dem Gletscher. Im Uhrwerkgewölbe. Keiner, der danach gesucht hat, kam zurück. Der Chor bewacht es.
+@ab109b76 Dann holen wir es.
+@fc553924 Einfach so?
+@3e8b4423 Wir sind schon für eine Glocke durchs Feuer gegangen, Professorin. Wir können auch durch Schnee gehen.
+@db5f3f20 ... Ha. Meine alte Lehrerin hat auch so geredet. Bevor sie aufgab.
+@66d110cf Ich sage der Torwache, dass sie euch durchlassen soll. Der Gletscherpass liegt östlich der Stadt.
+@57ae99a4 2 Mega-Tonika und einen Frostring erhalten.
+@568e143e Ach, und Izzy? Deine Armbrust wird von Angelschnur zusammengehalten. Nimm das hier, bevor ich in Ohnmacht falle.
+@23bc892a Ein Bogengewehr erhalten!
+@2f3a1707 Gletscherpass
+@b1938a13 Der Felsbrocken ist gerade aufgestanden.
+@be6e7800 Ein alter Wächter des Passes, aus dem Gletscher selbst gehauen. Irgendwer hat ihn wieder aufgezogen.
+@c53d64e2 Von irgendwo im Eis klingt eine langsame Hymne, von niemandem gesungen.
+@c53e49e4 Das Gewölbe liegt direkt vor uns. Bleibt in Bewegung. Die Kälte kriecht rein, wenn man stehen bleibt.
+@0f53600c Uhrwerkgewölbe
+@e7885702 Eine Gezeitenmaschine. Zahnräder so groß wie Häuser, und alles dreht sich noch, nach wer weiß wie langer Zeit.
+@3615efe4 Und sie singt. Hört auf die Rohre. Es ist dieselbe Hymne wie auf dem Pass.
+@815f91c4 Vespers Tagebuch liegt aufgeschlagen da, wo du es gelassen hast.
+@0bf527d4 In ein gefrorenes Zahnrad geklemmt: ein Ledertagebuch. Innen steht der Name „Vesper, Glockengießerin von Rimehaven“.
+@ccd4b1e8 „Winter 1628. Die Glocke setzte eine Nacht lang aus. Eine Nacht. Die Kälte kam durch die Wände.“
+@5413fe08 „Lysa schlief. Ihr war immer kalt, meinem Mädchen. Am Morgen war sie so still.“
+@f6357048 „Winter 1629. Ich habe gelernt, das Echo zu durchwandern. Jedes Zeitalter ist gleich: Sie bauen Glocken, sie halten den Atem an, sie warten.“
+@00eebe1a „Niemand fragt je, was geschieht, wenn der Atem ausgeht. Ich habe es gesehen. Es ist diese Stadt. Es ist meine Tochter.“
+@1cacda93 „Besser, die Flut geht sanft zurück, überall, auf einmal. Niemand bleibt in der Kälte zurück. Nie wieder.“
+@c65dc571 ... Sie hat ihr Kind an die Kälte verloren. Und beschlossen, dass niemand mehr festhalten muss.
+@06adaf9a Sie hat recht, dass es wehtut. Sie hat unrecht damit, was man daraus macht.
+@37e68989 Wir zeigen das Ilse. Sie verdient zu erfahren, was mit ihrer Lehrerin geschehen ist.
+@a734a967 Im Herzen der Maschine, in Messing gebettet, dreht sich langsam eine Kugel aus Licht: das Glockenherz.
+@70f59277 Du hast das Glockenherz genommen.
+@8efa3414 Und die ganze Maschine ist stehen geblieben. Oh. Oh, das ist ein schlechtes Geräusch.
+@82d78400 Über uns bewegt sich etwas. Etwas Riesiges. Es hält auf die Stadt zu.
+@a9469bea Der Chor weiß, dass wir es haben. Zurück nach Rimehaven, sofort!
+@2ae2497b Ihr habt es geschafft! Ihr habt wirklich ... ist das das echte? Her damit, HER DAMIT!
+@577f3df0 Ilse. Vorher. Das solltest du lesen.
+@c5cf4303 Ilse liest Vespers Tagebuch. Lange sagt sie nichts.
+@d4ecff1d ... Lysa. Sie hat es mir nie erzählt. Zwanzig Jahre, und sie hat mir nie gesagt, warum sie ging.
+@08ea955f Sie hat mir alles beigebracht. Wie man eine Glocke stimmt. Wie man eine Stadt warm hält. Und dann ging sie hinaus in den Schnee.
+@4c6423bb Na ja. Sie hat es mir gut genug beigebracht, um die Arbeit ohne sie zu beenden.
+@c9d8e237 Raureifwache
+@55eef019 Professorin! Etwas klettert den Glockenturm hoch! Etwas aus Eis und Eisen!
+@d7999e7f Der Raureif-Koloss. Ihr altes Projekt. Sie schwor, sie hätte ihn verschrottet.
+@8e330f0e Ich setze das Glockenherz ein. Ihr drei haltet mir das Ding von meiner Glocke fern. Der Turm steht euch offen!
+@38c2ecc6 KAPITEL 4
+@4b707771 Die Hohle Flut
+@7db3ab4a Ilse setzt unten das Glockenherz ein. Wir müssen nur diese Plattform halten!
+@eee22d8d Ein gefrorener Riese zieht sich über die Brüstung: eine Kriegsmaschine aus Eisen und Raureif, die die Hymne des Chors durch ihren Kessel singt.
+@08276130 Er will an die Glocke!
+@614f46d4 Nicht, solange wir hier stehen!
+@a630e417 Der Koloss kippt über die Brüstung zurück und zerschellt tief unten auf dem Eis.
+@096103df Glockenherz ist drin! Zurücktreten. Sie hat lange geschlafen.
+@7a405b4b Die Frostglocke läutet. Der Riss an ihrer Seite glüht auf und schließt sich.
+@d961a6ab Hört sie euch an ... Wie Sommer. Genau wie in den Geschichten.
+@4d00bff7 Wie Sommer. Ja. So habe ich sie früher singen lassen.
+@7e1b6196 Meisterin Vesper ...
+@cb776ea3 Hallo, Ilse. Du bist erwachsen geworden. Du hast meine Glocke repariert. Ich wusste es. Du warst immer zu stur, um Dinge enden zu lassen.
+@a733a160 Ich habe dein Tagebuch gelesen. Über Lysa.
+@7a3b0819 Dann verstehst du es.
+@d780f506 Nein. Tue ich nicht. Du hast eine ganze Stadt erfrieren lassen, damit niemand erfriert. Das ist keine Gnade. Das ist Trauer mit einem Plan.
+@46a8382b Vesper. Für jede Glocke, die wir gerettet haben, haben Menschen gekämpft. Kael. Ilse. Oma. Du kannst nicht für sie alle entscheiden.
+@9baa0458 Einer muss es tun. Die Hohle Flut ist geduldig, Wärter. Hinter jeder Glocke, die du flickst, wartet sie. Am Ende endet alles, was du liebst, in der Kälte.
+@5888b2ba Ich werde dorthin gehen, wo die Flut beginnt, und sie zurückweichen lassen. Alles auf einmal. Sanft. Und niemand wird je wieder zurückgelassen.
+@5186cbc6 Folgt mir nicht. Bitte.
+@9e15f6e3 Der Kompass ... er zeigt nirgendwohin. Er zeigt DA HINEIN.
+@6163d06b In die Leere. Außerhalb der Zeit. Sie ist zur Quelle gegangen.
+@236ab05d Dann folgt ihr. Die Frostglocke allein kann den Weg nicht öffnen. Glocken sprechen miteinander. Ihr braucht eine zweite Stimme.
+@a1505256 ... Omas Lampe. Der Leuchtturm in der Bucht. Die Laternenglocke.
+@04cf9fda Seit vierhundert Jahren gefroren. Aber eine Glocke erinnert sich. Läutet meine und seht, wer antwortet.
+@4982512b Jenseits der gefrorenen Bucht, an der Spitze eines im Eis begrabenen Leuchtturms, flackert ein Licht. Einmal. Zweimal. Und bleibt.
+@43671fd9 Sie antwortet.
+@3976b410 Dann geht. Bringt meine Lehrerin heim, wenn ihr könnt. Und wenn nicht ... haltet sie auf.
+@9e0bd52d Die Frostglocke  -  abgeschlossen
+
+# src/content/story/ch4.rs
+@84b306c7 ... Hier gibt es keinen Himmel. Kein Meer. Nur ... das hier.
+@61d80d11 Der Kompass dreht sich nicht. Er zeigt nirgendwohin. Er ist einfach ... still. Wie eine stehen gebliebene Uhr.
+@e67a56d6 Seht mal da drüben. Das ist ein Dach aus Alt-Mere. Und eine Leuchtturmtreppe. Stücke von überall.
+@a2433c28 Momente, die die Leere gefressen hat. Sie treiben hierher, wenn nichts mehr da ist, das sie hält.
+@2ffb14e2 Die Leere  -  außerhalb der Zeit
+@e00cfc3a Liegt's an mir, oder sind das ... Menschen? Blasse. Sie gehen, als müssten sie sich erst daran erinnern, wie.
+@218642e2 Echos. Was von jemandem übrig bleibt, wenn seine Momente fort sind.
+@3e8ac6fb Dann finden wir Vesper, bevor von niemandem mehr etwas übrig ist.
+@ea52d42f Ufer der Leere
+@8f04682d Außerhalb der Zeit
+@683aadec Tipp: Wesen der Leere bestehen aus Schatten. Licht schadet ihnen: Wrens Lampenhieb, Izzys Schocknetz, Funken-Techs.
+@3b7d6ba4 Echo
+@c8caf85e ... war es Dienstag? Ich wollte etwas sagen. Etwas Wichtiges. Es liegt mir auf der ...
+@df316c50 Ich hatte ein Boot. Blau. Oder grün. Ich würde es erkennen. Hast du ein Boot gesehen?
+@85533e42 Echo einer Händlerin
+@7eb88bff Ich erinnere mich, dass ich Dinge verkauft habe. Ich mache weiter, bis mir einfällt, warum.
+@8fff9ed9 Echo eines Schmieds
+@dcde845d Rüstungen aus jedem Zeitalter. Niemand hier braucht sie mehr.
+@7277bf3f Na los, Lampenjunge. Pass auf die Möwen auf. ... Hier gibt es keine Möwen, oder?
+@dacba1e7 Oma?!
+@a03b63f6 Wren? Bist du das? Komisch. Ich habe gerade den Docht geschnitten, und dann ... wurde alles still.
+@8a83dc3b Die Lampe ist ausgegangen, Wren. Sechshundert Jahre ohne die Glocke, und die Flut nahm die Stadt, und dann nahm sie das Licht.
+@4ea80cdd Ich weiß. Ich hab's gesehen. Ich bringe das in Ordnung, Oma.
+@fa81e8c3 Natürlich tust du das. Du hast mir etwas versprochen, weißt du noch? Wenn die Glocke läutet, kommst du sofort nach Hause.
+@efe03592 ... Ich versuch's. Es dauert nur etwas.
+@9bb4cb8f Ha! Dein Großvater hat elf Jahre gebraucht, um von einer einzigen Angeltour heimzukommen. Du machst das gut.
+@471a8835 Hör zu. Die Lampe war nie nur eine Lampe. Meine Mutter hat es mir erzählt. Sie singt, auf ihre Weise. Wie eine Glocke aus Licht.
+@79f8dc1b Wenn du ankommst, wo du hinwillst, lausche danach. Ich halte sie am Brennen, solange ich kann.
+@ea9966fe Wren ... sie verblasst.
+@2cb583cc Geh nach Hause, Wren. Bring alle mit.
+@482db53b 2 Morgentau erhalten. Sie riechen nach Omas Tee.
+@2119a1cc Echohallen
+@0a69395b Der Weg nach oben ist versperrt. Da ist keine Treppe, nur ... Stille.
+@63a2196f Die große Halle in der Mitte. Von dort ruft etwas.
+@4153c28b Vier Stimmen klingen aus der Stille, leise und weit entfernt.
+@3fe96d6d ... Glocken sprechen miteinander. Das sagte meine Großmutter immer.
+@c26d2e76 ... Ungesegnet ist ihre Stimme hohl. Gesegnet trägt sie durch alle Zeitalter.
+@019639bb ... Läutet meine und seht, wer antwortet.
+@23f9f44f ... eine Glocke aus Licht.
+@1ac12f2b Jede Glocke, die wir berührt haben. Sie rufen alle, alle zugleich.
+@62d33ca3 Wren, der Kompass! Er leuchtet. Wir drei ... summen?
+@6ac34bbe Glut. Gezeiten. Laterne. Frost. Und wir, aus drei verschiedenen Zeitaltern, an einem Ort.
+@d7739c39 Dann antworten wir ihnen. Gemeinsam.
+@6829ba34 Wren, Izzy und Sela haben die Trio-Tech „Flut der Zeiten“ gelernt!
+@ebe23c06 Tipp: Wenn die Leisten aller drei Helden voll sind, wähle „Flut der Zeiten“ im Tech-Menü.
+@7d8024ca Irgendwo im Norden entfaltet sich eine Treppe aus Licht ins Dunkel.
+@076c4161 Turm der Leere
+@a97bf134 Ihr seid mir gefolgt. Sogar hierher.
+@3423f97f Du hast uns gebeten, es nicht zu tun. Wir sind nicht gut darin, auf andere zu hören.
+@ee11eea8 Seht sie euch an. Die Morgenglocke. Nie gegossen, nie geläutet. Sie hängt hier am Anfang aller Dinge und wartet darauf, dass alle Zeitalter zugleich singen.
+@1d540ba7 Läutet sie nie, weicht die Hohle Flut zurück. Überall. Keine Kälte mehr, kein Warten mehr, kein Verlieren mehr.
+@62bdece4 Kein GAR NICHTS mehr! Das ist kein Frieden, Vesper, das ist einfach ... nichts!
+@c0ed1661 Nichts tut nicht weh.
+@47c48315 Stein auch nicht. Aber ich würde mein Herz nicht gegen einen tauschen.
+@dc401d9c ... Das hat Lysa immer gesagt. Lieber kalt und hier als warm und fort.
+@3ab9e35e Es tut mir leid. Ich kann jetzt nicht mehr zurück. Ich bin zu weit gegangen.
+@ec588320 Wenn ihr wollt, dass die Glocke läutet ... nehmt sie mir weg.
+@1e64c97f Hh ... Ihr kämpft wie Leute, die noch irgendwohin müssen.
+@fc159e5f Müssen wir. Und du auch. Ilse wartet. Eine ganze Stadt wartet.
+@5295a409 Vespers Laterne bekommt einen Sprung. Ihr stummes Läuten verstummt, und die Dunkelheit um die Plattform beginnt sich zu regen.
+@b82b7d01 Nein ... die Laterne hat sie zurückgehalten. Ich habe sie zurückgehalten. Die Flut, sie ...
+@6683bf6f ... SO VIELE MOMENTE ...  SO VIELE GLOCKEN ...  ALLE ... MEIN ...
+@649bb109 Die Hohle Flut. Gar keine Flut. Sie lebt. Sie ist hungrig.
+@70c200e7 Sie wollte Ruhe so wenig, wie ein Feuer Ruhe will. Ich habe sie gefüttert. Zwanzig Jahre lang. Es tut mir leid. Es tut mir so leid.
+@486954a3 Hier. Das letzte Licht meiner Laterne. Nimm es.
+@9bc2d349 Ein sanftes violettes Licht umspült die Gruppe. HP und MP vollständig wiederhergestellt.
+@9544d44c Dann hilf uns, sie auszuhungern. Izzy! Sela! Alles, was wir haben!
+@abb76330 Jede Tasche! Sogar die geheimen!
+@6df37734 Die Hohle Flut bricht sich an der Plattform und weicht heulend zurück, ins Dunkel unter allem.
+@ccc7711f Sie weicht zurück. Sie wird nicht fortbleiben. Das tut sie nie. Es sei denn ...
+@e904cf6b Es sei denn, jemand bleibt, um die Morgenglocke zu läuten. Jeden Morgen, in jedem Zeitalter. Für immer.
+@ea9c7b2a Vesper ...
+@f6d46ff5 Ich habe zwanzig Jahre versucht, die Zeit zu beenden. Lasst mich den Rest damit verbringen, sie zu bewahren.
+@92b75ad9 Sagt Ilse ... sagt ihr, dass ich stolz auf sie bin. Und dass es wie Sommer klingt.
+@827e7c98 Und jetzt hört zu. Ihr alle. Hört auf die Glocken.
+@9c5274d9 Läutet sie, ihr Bande! LAUTER!
+@57d715da Die Stundenglocke ... endlich gesegnet.
+@e6e1d912 Zünde die Lampe an, Wren.
+@17e9d2e3 Wie Sommer ...
+@34b5b8b7 Und zum ersten Mal seit der Zeit vor dem ersten Zeitalter läutet die Morgenglocke.
+@b0f68da2 Die Flut kommt.
+@325874e0 Die Flut geht.
+@6de74dbd Und diesmal trägt sie alle nach Hause.
+@fd33fb3c Jahr 1206 - Festtag
+@53b00aa0 ... Möwen. Echte, grässliche, kreischende Möwen. Ich war noch nie so froh, Möwen zu hören.
+@4f01ffe8 Die Stadt ist da. Die ganze Stadt. Und der Hafen voller Boote.
+@b2b05909 Wren? Da bist du ja! Die ganze Stadt ist seit Sonnenaufgang am Hafen. Wo um alles in der Welt warst du?
+@0210533e Oma!
+@a46b3f1e Uff! Was soll denn das? Du warst doch nur den Vormittag weg!
+@27a130b0 ... Es kam mir länger vor.
+@03d4ccc0 Hm. Du siehst älter aus. Größer. Trauriger um die Augen und glücklicher überall sonst.
+@9833428c Die Glocke hat geläutet, nicht wahr? Da draußen in der Bucht. Ich hab sie bis hier oben gehört. Und die Lampe hat zurückgesungen. Das hat sie noch nie getan.
+@53a7493a Ich bin sofort nach Hause gekommen, Oma. Wie versprochen. Nur ... auf dem langen Weg.
+@7518ca99 Na also. Du bist hier. Damit ist das Versprechen gehalten.
+@633ed8e3 Wren.
+@087aace8 Draußen auf dem Wasser öffnet sich ein sanftes blaues Licht: das Echo, das wartet.
+@5888233f Die Glocken rufen mich zurück. Mein Zeitalter braucht seine Priesterin. Der Orden, Alt-Mere, Thessaly ... sie sind alle noch da, unseretwegen.
+@be2de8d1 Du könntest bleiben! Wir haben Kuchen! Wir haben SO viele Kuchen, Sela.
+@1f9b72c8 Dann iss einen für mich. An jedem Festtag.
+@1974dbc2 Werden wir dich je wiedersehen?
+@ebff44e1 Sechshundert Jahre sind eine lange Zeit. Aber die Flut erinnert sich. Und ich auch.
+@ded2e05f Danke, euch beiden. Dafür, dass ihr vom Himmel in meinen Schrein gefallen seid. Hauptsächlich nass.
+@e973c2e2 ... Sie hat gar keinen Kuchen mitgenommen.
+@918fb8e0 Komm. Der Bürgermeister probt bestimmt immer noch seine Rede.
+@e0397deb Oh, das tut er. Nun geht schon, ihr zwei. Ich halte die Lampe am Brennen.
+@48b6652f Einige Wochen später, in den Ruinen des alten Gezeitenschreins ...
+@16b61ebe ... findet Wren Worte im Stein, weich geschliffen von sechshundert Jahren:
+@ffe7e5ff „Die Flut erinnert sich. Und ich auch.“
+@e45ceefd - S.
+@331f8524 Na los, Lampenjunge. Das Fest wartet nicht.
+
+# src/content/story/side.rs
+@7f1fa3ec Insel des Schmiedevolks
+@c8f278a8 Die Gefrorene Küste
+@72428c6d Alles, worüber wir in Saltmere gelaufen sind ... unter Schnee begraben.
+@acc8b62c Das Meer der Leere
+@5b835fb8 Wanderhändler
+@8da5c8aa Im Tangwald verirrt? Ich auch! Seit elf Jahren. Das Geschäft läuft hervorragend. Sonst verkauft hier keiner was.
+@1897600e Ein Höhleneingang, glitzernd vor schwarzem Glas. Drinnen klickt etwas, wie tausend winzige Hämmer.
+@14d7467c Kein Grund, da drin herumzustochern. ... Noch nicht.
+@9b6e3fb5 Hilde
+@ccb8fba4 Sie redet schon davon, noch mehr Glas zu holen. Ich binde sie am Amboss fest.
+@d5b25df5 Ihr habt sie heimgebracht. Ihr habt mein Mädchen wirklich heimgebracht.
+@938a950d Ich bin Schmiedin, keine Dichterin. Also hier: das Beste, was ich habe, und jede Mark in meinem Beutel.
+@7b87f3fa 2 Lebensgluten und 1200 Mark erhalten.
+@606db185 Die Glasgrotte liegt im Südosten, an der Küste hinter dem Lavafluss. Bitte beeilt euch.
+@55d47dd3 Ihr seid die Fremden, die mit der Schmiedemutter gesprochen haben. Bitte, ich brauche Hilfe, und hier traut sich keiner.
+@4b773185 Meine Tochter Sigrun ist vor zwei Tagen in die Glasgrotte gegangen, um Obsidian für ihre erste Klinge zu sammeln.
+@83c609e7 Sie ist nicht zurückgekommen. Die Schmiede sagen, in der Grotte haust eine Matriarchin. Etwas Großes. Etwas, das behält, was es fängt.
+@1d5e03da Sucht ihr nach ihr?
+@de386cf4 Wir finden sie.
+@abadb16b Die Grotte liegt südöstlich des Dorfes, an der Küste. Das Feuer behüte euch.
+@d8380fd4 ... Ich verstehe. Jeder hat seine eigenen Feuer zu hüten.
+@e287bd43 Sigrun
+@ec9dc0a3 Die Matriarchin hat mich in Glasfäden eingesponnen. Eigentlich hübsch. Wenn man das Schreien ignoriert. Meins.
+@a1cdae29 Ich hab eine Scherbe von ihrem Rücken behalten. Wenn ich eine echte Schmiedin bin, mache ich etwas daraus, das ihrer würdig ist.
+@c2099516 Glasgrotte
+@458fe712 Jede Wand ist ein Spiegel. In jedem Spiegel bin ich. Zu viele Izzys.
+@434bac84 Hallo?! Ist da jemand? Fasst die Fäden nicht an, sie klingen, wenn man sie berührt, und dann kommt SIE ...
+@9ce31305 Zu spät. Hinter ihr!
+@fdc4e753 Gläserne Beine entfalten sich aus dem Dunkel, eins nach dem anderen nach dem anderen.
+@2c128550 Ihr ... ihr habt sie zerbrochen. Sie ist jetzt nur noch Glas.
+@f9b120a8 Deine Mutter schickt uns. Bringen wir dich nach Hause.
+@73afd4f5 Mama schickt euch? Oh, ich krieg solchen Ärger.
+@b1fa9490 Jep. Aber es ist die gute Sorte Ärger. Die, bei der sich Leute Sorgen um dich gemacht haben.
+@9c93ca62 Sigrun ist nach Cinderfall vorausgelaufen.
+@a0219864 Blasebalgmann Arne
+@dde2f405 Ihr habt den Aschehund erledigt? Dann ist die Straße frei! Endlich kann ich wieder Kohle aus der Öde holen.
+@8d6a765e Zwölf Tage pumpe ich diese Blasebälge. Ich träume in Zischlauten. Wusch. Wusch.
+@257762d1 Aschedichterin Edda
+@172e5c85 „Der Berg träumt in Feuer, das Meer träumt in Salz, und wir träumen in Glocken.“ ... Zu viel? Ich feile noch daran.
+@6030bddb Klein-Tova
+@a03fab6d Sigrun ist zurück! Sie sagt, ihr habt gegen eine GLASSPINNE gekämpft. Ich will auch gegen eine Glasspinne kämpfen.
+@ae153f44 Sigrun hat versprochen, mir einen glänzenden Stein aus der Grotte mitzubringen. Sie ist schon ewig weg.
+@4915c079 Späherin Ragna
+@7436224e Von hier aus sieht man den ganzen Feuerfluss. Mein Großvater sagte, die Lava war früher blau. Ich glaube, er war betrunken.
+@78a61a36 Unten beim alten Wachposten steht eine Truhe. Seit Jahren hat sie keiner geöffnet. Keiner traut sich so nah an die Lava.
+@a3345da2 Die Leuchtturmtür ist von fußdickem Eis versiegelt. Von irgendwo hoch oben kommt ein leises, langsames Klopfen.
+@7d3e3026 Omas Tür. Ich habe sie tausendmal geöffnet. Jetzt kann ich es nicht.
+@8eca301b Vielleicht kennt jemand in Rimehaven einen Weg hinein.
+@6fbaf15e Ich hab es letzte Nacht gesehen. Die alte Lampe in der Bucht, sie brennt! Zum ersten Mal in meinem Leben.
+@b510be5d Meine Ururgroßmutter hätte geweint. Ich auch, ein bisschen.
+@bb05fea5 Der Schlüssel passt zur Leuchtturmtür, wenn ihr sie unter dem Eis findet. Der Turm steht in der Bucht, westlich der Stadt.
+@d63844fa Und deren Großmutter wiederum war die Tochter einer Leuchtturmwärterin. Aus dem alten Saltmere, bevor das Meer kam.
+@3c155319 Sie sagte, die Lampe sei eine Art Glocke. Eine Glocke aus Licht. Und dass die Wärter sie nie verließen, selbst als das Eis kam.
+@e9207db4 ... Die Familie der Wärter. Weißt du noch den Namen?
+@a1302b28 Halloway. Wie in dem alten Lied. Warum schaust du so, Junge?
+@af1d7593 So heiße ich.
+@9c9ceb96 ... Dann gehört das hier dir. Es wurde vierhundert Jahre weitergegeben und hat auf einen Halloway gewartet.
+@0d80c04c Die alte Gerta gab Wren einen eisernen Schlüssel, so kalt, dass er brennt.
+@f44b6ed0 Der Leuchtturm steht draußen in der gefrorenen Bucht. Geh und sieh nach, was die Lampe noch hütet.
+@c345e11d Die Treppe, die Oma jede Nacht hochgestiegen ist. Steinhart gefroren. Tap ... tap ... Da oben ist noch etwas.
+@cac5504c ... Bist du es? Kommt die Flut heim? Ich habe die Lampe gehütet ... so lange ich konnte ...
+@c6748f92 Wren. Wren, das ist ein Geist. Ein Geist mit einer Laterne. Ich werde jetzt schreien, höflich.
+@545852b6 Das ist ein Wärter. Sieh dir den Mantel an. Dasselbe Ölzeug, das Oma trägt.
+@80a2ba79 Nein. Nein ... ihr seid nicht die Flut. Ihr seid noch mehr Diebe der Dunkelheit. Ihr wollt meine Lampe auch auslöschen.
+@6c5a5685 Warte! Wir wollen dir nichts tun!
+@d964ba1e Der Letzte Wärter
+@b26e94af NIEMAND RÜHRT DIE LAMPE AN!
+@75803cac ... Ah. Du kämpfst wie ein Halloway. Stur. Nur Ellbogen.
+@2c5e2ce2 Ich bin Wren Halloway. Odiles Enkel.
+@6cb9b45a Odiles ... Dann hatte sie doch noch einen Enkel. Gut. Gut.
+@563b101e Ich bin so müde, Junge. Vierhundert Jahre einen Docht schneiden, der nicht brennen will. Zündest du ihn an? Nur einmal?
+@c4425052 Wren schlägt Feuer. Die große Lampe fängt an, stottert ... und lodert auf.
+@f9015746 So. Wie früher. Eine Glocke aus Licht.
+@d27e9b45 Nimm meine Laterne. Hüte die Lampe, Wärter. In jedem Zeitalter.
+@5bc596e1 Der Letzte Wärter verblasst im Licht. Nur eine Laterne bleibt auf den bereiften Steinen zurück.
+@609ee153 Mir geht's gut. Er ist nicht mehr allein. Mehr will ein Wärter nie.
+@4f55174e Kesselwärter Mak
+@304893d8 Die Rohre singen! Hört ihr das? Die Glocke ist zurück, und die ganze Stadt ist warm genug, um sich über die Wärme zu beschweren.
+@031cb96b Jedes Rohr der Stadt führt zum Glockenturm. Wird die Glocke schwach, werden die Rohre kalt. Spürt ihr das? Kalt.
+@730ea1ba Wächterin Oda
+@c5c26f2d Habt ihr letzte Nacht die Bucht gesehen? Der alte Leuchtturm brennt! Die Leute nennen es ein Zeichen.
+@64631972 Vierzig Jahre bewache ich die gefrorene Bucht. Da draußen bewegt sich nichts außer dem Chor. Und dem Schnee. Und irgendwann mir.
+@9bc7d6fa Lehrerin Lin
+@45badd3c Ich erzähle den Kindern von der alten Welt. Vom Meer, das sich bewegte. Von Möwen. Vom Sommer.
+@3d8d9309 Sie glauben, ich erfinde das. Manchmal glaube ich das auch.
+@7c4e1559 Nilo
+@5e90b03d Der Leuchtturmgeist ist weg! Mein großer Bruder sagt, ihr habt ihn EXORZIERT. Ich weiß nicht, was das heißt, aber es klingt cool.
+@8620a521 Im alten Leuchtturm spukt ein Geist. Nachts klopft er an die Scheibe. Tap. Tap. Mein Bruder sagt, er wartet auf jemanden.
+@0006d8b0 Eisfischer Bram
+@a8d37407 Wir schneiden Löcher ins Eis und angeln, was unter dem alten Saltmere noch schwimmt. Meistens Stiefel.
+@d3898858 Einmal hab ich eine Wetterfahne rausgezogen. Eine Möwe. Hängt jetzt als Glücksbringer über meiner Tür.
+@f5f20d8f Erinnerungsgarten
+@cc5f1fd2 Blumen. In der Leere. ... Das sind Momente. Kleine, glückliche, die die Leere noch nicht ganz gefressen hat.
+@ef1eb0e5 Den Echos am Ufer fehlten Stücke von sich selbst. Vielleicht sind sie hier.
+@b55bd94a ... war es Dienstag? Ich wollte etwas sagen. Etwas Wichtiges. Einen Namen. Er liegt mir auf der ...
+@0802a03a Dienstag. DIENSTAG. So hieß meine Tochter! Dienstag Marsh. Wie konnte ich das vergessen ... danke. Danke.
+@0c3af3e6 Blau! Es war blau, mit einem weißen Streifen, und ich nannte es „Möwentorheit“. Jetzt erinnere ich mich. Ich erinnere mich an das Meer.
+@da7a4c36 Meine Mutter sang immer ein Lied. Drei Töne. Ich höre die Lücke, wo es war.
+@5ba2cc5a ... La, la, laa. Das ist es. Das ist sie. Oh, jetzt kann ich gehen. Endlich kann ich nach Hause.
+@e45067f5 Nein. Nein nein nein. Wir haben dich getötet. Vor sechshundert Jahren. Letzten Monat. Wann auch immer!
+@53b9386d Ein Echo. Die Leere erinnert sich an ihren Hunger besser als an alles andere.
+@94c41b5b Dann bringen wir sie dazu, ihn zu vergessen.
+@2fda6e39 Das Echo von Gorrak zerfasert zu treibendem Licht. Etwas Schweres, Altes bleibt darin zurück.
+@861a0174 Ein Wappen der Gezeitenschmiede. Die ersten Glockenmacher trugen sie. Es ist warm.
+@2845f084 Wren hält den verlorenen Moment hin. Er treibt aus seinen Händen wie ein warmer Atemzug.
+@48a26f8c Das Echo lächelt und ist fort. Irgendwo schließt sich sanft ein Moment, wie eine Tür.
+
+# src/content/data.rs
+@d7c1ee80 Physisch
+@e3f63371 Flut
+@cb9dde0a Funken
+@d2c95de4 Glut
+@534f5a2a Schatten
+@9a8c1bbd Hakenhieb
+@96277343 Ein Hakenschlag, der tief beißt.
+@3611fb4f Laternenblitz
+@0024b22c Leuchtturmlicht versengt alle Feinde.
+@1b3b7248 Kehrstromhieb
+@f84106d5 Ein weiter Wirbelhieb um einen Feind.
+@c8e92071 Zweiter Atem
+@2a8c82d8 Stellt Kraft her und stärkt den Angriff.
+@ff2005ba Bolzenschuss
+@78de1264 Ein Nietbolzen, der nie danebengeht.
+@4ff9d62d Flickzeug
+@13a833bd Schnelle Feldreparatur für einen.
+@161e3e83 Blendbombe
+@14db62b0 Grelle Explosion, kann betäuben.
+@46542a81 Kettenharpune
+@81a3eda9 Durchbohrt alle Feinde in einer Reihe.
+@f1c5efbd Heilung
+@e8caa168 Linderndes Wasser heilt einen.
+@49f80431 Sog
+@ded9ffd1 Zieht einen Feind in tiefes Wasser.
+@67d0142d Flutschleier
+@3940dc0f Ein Wasserschleier schützt die Gruppe.
+@44f0cba1 Sintflut
+@c65b2b64 Eine Brandungswelle trifft alle Feinde.
+@e7cf8e29 Erwecken
+@bd7c6195 Weckt einen Gefallenen.
+@d857ec6b Lampenhieb
+@0292ecc0 Laternenlicht-Hieb. Schatten hassen ihn.
+@1e20dc61 Flutbrecher
+@fa4a897d Ein Sturmstoß durch eine Feindesreihe.
+@5ab7f6ed Wärterruf
+@9a1e1d37 Stärkt den Angriff der ganzen Gruppe.
+@96fd88c4 Leuchtfeuer
+@77e9c65e Blendendes Licht trifft alle Feinde.
+@0b8c754f Thermit
+@6d3b6eaa Weißglühende Ladung. Schmilzt Frost.
+@243d9d0b Übertakten
+@356718e9 Füllt sofort die Leiste eines Gefährten.
+@549f12e6 Schocknetz
+@75897010 Knisterndes Netz, kann alle betäuben.
+@c235017f Dicke Bertha
+@db94e42f Eine riesige, sehr illegale Granate.
+@a9b6dd30 Kehrstrom
+@88f34f99 Eine wirbelnde Strömung um einen Feind.
+@a7c56cd7 Flutsegen
+@5a67e4b0 Sanftes Wasser heilt die ganze Gruppe.
+@36a75d3e Undines Gnade
+@25420691 Belebt einen Gefährten voll wieder.
+@ef18b8e9 Mahlstrom
+@0264fdc7 Das Meer erhebt sich gegen alle Feinde.
+@5ed333c9 Hakensturz
+@4961211c Izzy harpuniert, Wren stürzt herab.
+@053437f7 Leuchtflut
+@a6b7675f Lampenlicht reitet auf einer Welle.
+@442ddd0d Dampfstoß
+@3b031e69 Bombe trifft Flut: kochender Dampf!
+@4fa25780 Lampenlanze
+@6e6837d5 Izzys Bogenstrahl auf Wrens Haken.
+@1afb0c5f Nordlichtflut
+@dc2e8095 Eine Lichtwelle wie der Polarhimmel.
+@4fd96cef Geysirkanone
+@e56c2f5c Meer unter Druck, aus nächster Nähe.
+@f4acbe4d Flut der Zeiten
+@8a97404a Drei Zeitalter, eine Flut. Alle Glocken.
+@388aba02 Tonikum
+@409184be Stellt 60 HP wieder her.
+@ec2d65f2 Hi-Tonikum
+@11bef150 Stellt 220 HP wieder her.
+@9374d02f Mondwasser
+@6168aef5 Stellt 15 MP wieder her.
+@f62da50a Riechsalz
+@f3abf0f0 Belebt einen Gefährten wieder.
+@8d11380d Klarwasser
+@1d63156b Heilt Vergiftung.
+@ff1726ad Flutkuchen
+@ab6aa5ee 100 HP für die ganze Gruppe.
+@3d36f8d6 Mega-Tonikum
+@b88a5876 Stellt 600 HP wieder her.
+@1cf34dfc Flutwasser
+@2f186cb4 Stellt 45 MP wieder her.
+@715cc8ac Lebensglut
+@7ff1b40d Belebt mit vollen HP wieder.
+@a412215b Festkuchen
+@d4242a1c 450 HP für die ganze Gruppe.
+@d09b3a8f Morgentau
+@22575b0a Füllt HP und MP eines Gefährten.
+@6b5f3444 Bootshaken
+@cdc742dd Wrens treuer Leuchtturmhaken.
+@b84ecd81 Eisenhaken
+@3803607d Eiserner Haken für die Bergung.
+@19c21321 Korallenpike
+@950aad79 Leicht, scharf, gewachsen statt geschmiedet.
+@8a69a5c6 Flutglasspeer
+@692f12e1 Uralter Glasspeer der Gezeitenschmiede.
+@c87b561b Nietbogen
+@ebb374d3 Izzys selbst gebaute Armbrust.
+@2b694d32 Harpunenkanone
+@e9d98c83 Mit Federkraft und sehr laut.
+@47e8cd4b Sturmwerfer
+@0b0e3cf0 Verschießt sturmgeladene Bolzen.
+@de534a67 Treibholzstab
+@9ff23789 Aus Treibholz vom Schrein geschnitzt.
+@f456e907 Korallenrute
+@0b5c743e Summt mit dem Sog der Gezeiten.
+@f81dbb05 Perlenzepter
+@0c936760 Reliquie des Gezeitenordens.
+@c32260cf Obsidianhaken
+@88e7bad4 Vulkanglas, scharf wie ein Versprechen.
+@8c2fcae0 Glutrepetierer
+@f5d40aab In der Schmiede gestimmt, drei Bolzen pro Atemzug.
+@6e0e2971 Glutrute
+@f70ef834 Warm in der Hand. Immer.
+@fc08849d Glashaken
+@d54cdc61 Aus dem Kristall der Matriarchin.
+@124cb535 Frostbrandhaken
+@e7a29ecc Stahl aus Rimehaven, in Schmelzwasser gehärtet.
+@84c9f92d Bogengewehr
+@7db55fca Ein Marrow-Entwurf. Summt bedrohlich.
+@3822f94f Nordlichtstab
+@2137d6a4 Birgt einen Splitter Nordlicht.
+@c82bf844 Morgenlanze
+@4a5068a9 Aus den Echos aller fünf Glocken.
+@9f05ee43 Wellenbrecher
+@2c294112 Izzys Meisterwerk. Meistens sicher.
+@1ecae012 Morgensternrute
+@32a992cb Das erste Licht nach der längsten Nacht.
+@c7861fb2 Segeltuchweste
+@c2d57807 Robustes, salzsteifes Segeltuch.
+@64c98551 Ledermantel
+@f693ec26 Geöltes Leder, warm und zäh.
+@9106d82e Haihautpanzer
+@4c4fe6af Raue Schuppen lenken Klingen ab.
+@8b86570a Gezeitenrobe
+@de67fb88 Mit Schutzfäden gewebt.
+@31878dee Schlackenplatte
+@d38e9d56 Geschmiedete Platten über Leder.
+@7e5b0b64 Glutgewand
+@12537079 Feuerfest, meistens.
+@62df0f51 Pelzpanzer
+@47b63a66 Kettenhemd mit Eisbärfell gefüttert.
+@d6e1ce0d Reifmantel
+@dc2aea8d Glockengießermantel mit Runennähten.
+@505e0138 Echoplatte
+@cdc27e37 Rüstung, erinnert aus jedem Zeitalter.
+@988394c3 Morgengewebe
+@7f2edd72 Leicht wie der Morgen, zäh wie die Flut.
+@256c035d Glücksmuschel
+@12fd74cf Tempo +1. Die Wellen mögen dich.
+@a76d0129 Kraftband
+@636187e9 Kraft +4.
+@782a5126 Meerglasanhänger
+@1977350e Max. HP +25, M.Abw +6.
+@74ec4adf Glutanhänger
+@78d6b450 Magie +7.
+@c96a3b8a Schmiedering
+@e3443c55 Kraft +8.
+@fb5040f9 Frostring
+@12bff84b Abwehr +7, M.Abw +7.
+@986521b3 Flinkrad
+@cba00559 Tempo +2. Tick, tack.
+@828e1e74 Heldenwappen
+@2998033a Kraft +10, Magie +10, HP +80.
+@c1cba94e Sonnenstein
+@7448a118 Kraft +6, Magie +6, Tempo +1.
+@239b8865 Wärterlaterne
+@601a5cbe Eine Halloway-Laterne. Alle Werte +.
+@768835fb Gezeitenwappen
+@458ca6a0 Das Zeichen der ersten Glockenmacher.
+@c1dc21d1 Verlorener Moment: Name
+@41a340d5 Ein vergessener Moment. Er flüstert „Dienstag“.
+@4f0f5898 Verlorener Moment: Boot
+@cf8dcf45 Ein kleines blaues Boot in einer Erinnerung.
+@ae27de23 Verlorener Moment: Lied
+@ea003f04 Ein Wiegenlied, drei Töne lang.
+@a946500f Herzfeuer
+@e555f532 Lebende Flamme aus dem Tiegel. Sie schnurrt.
+@22bb89d4 Glockenherz
+@d5dde25b Resonanzkern einer alten Gezeitenmaschine.
+@284f0e5d Vespers Tagebuch
+@089b1b02 Tagebuch einer Glockengießerin. Die letzten Seiten sind zugefroren.
+@0498c189 Gezeitenkompass
+@d797b587 Izzys geborgene Reliquie. Die Nadel zeigt ... wann?
+@e9fbcc80 Glockenscherbe
+@1cc5fffe Ein Stück der versunkenen Glocke. Es summt.
+@9b910a08 Möwenfalke
+@9f278d47 Flutqualle
+@bf89762e Panzerrücken
+@d0cb87fc Moosrücken
+@8a255656 Dornling
+@f10c881d Ertrunkener Akolyth
+@5988bac6 Laternenirrlicht
+@128d362f Riffkrabbe
+@648aea02 Stachelaal
+@4d10c23e Korallengolem
+@101a4502 Bruder Hask
+@1886656f Gorrak
+@e6bc6718 Gorraks Klaue
+@769abebc Schlackling
+@b55a1a85 Aschehund
+@6a649f45 Magmaschnecke
+@e769eebc Obsidiangolem
+@b1347716 Schmiedekobold
+@81e6836e Sengflügel
+@655151f3 Glutirrlicht
+@1122fb7f Hohler Akolyth
+@3ed06ac6 Schlackenmaul
+@12dd9d11 Pyraxis
+@8a99c539 Magmaschlot
+@30104287 Frostzahn
+@a75d0fdd Reifirrlicht
+@286dec93 Eiskäfer
+@9eca5baf Uhrwerkwache
+@0bd27fe9 Schneegespenst
+@63f19dde Gletschergolem
+@c9bd6808 Reifkrabbe
+@d75da678 Reifkobold
+@281f6365 Chorakolyth
+@c5ccc669 Alter Frostwächter
+@9cd1f22f Raureif-Koloss
+@ec625c4a Kolbenarm
+@a3679d93 Hohlschatten
+@04001c21 Echoritter
+@9602cdc1 Leerrochen
+@7a029e69 Zeitfresser
+@b3068b23 Glockengeist
+@67013b04 Echo des Riffs
+@762ef321 Echo der Schmiede
+@f83b057d Echo des Eises
+@c1d7ce3d Echo der Ertrunkenen
+@3234554e Echohund
+@df903028 Glasmatriarchin
+@c177961d Echo von Gorrak
+@a1ae3103 Echoklaue
+@019c4a3f Hohle Hand
+
+# src/content/world.rs
+@0b644217 Gasthaus Möwe & Anker
+@727bfa7d Schrein der Flutruferin
+@cd2fd0dd Küste von Mere
+@bd728145 Haus der Ältesten
+@0cedc2ef Ertrunkenenkapelle
+@8f2a51a7 Saltmere?
+@cbc9c998 Küste von Emberhold
+@aaec0081 Der Tiegel
+@858beee2 Marrow-Werkstatt
+@3623b3ad Frost-Glockenturm
+@7eb4e97f Die Morgenglocke
+@63c5f5db Leuchtturm Saltmere (gefroren)
+
+# src/game/mod.rs
+@75a17ae6 {} Mark gefunden!
+@367a47d4 {} x{} gefunden!
+@ef93d5a4 {} gefunden!
+@bda5b52f Leer.
+@e71b69ed Die blaue Flamme flackert warm. Deine Gruppe ist vollständig erholt.
+@1ff2061c Reise festhalten?
+@8ef7d9c9 Die Flamme summt mit dem Echo. In ein anderes Zeitalter reisen?
+@43202680 {} x{} erhalten.
+@ce483430 {} erhalten.
+@91b94274 {} schließt sich der Gruppe an!
+@8943df54 Du hast nicht genug Mark.
+@5a7e9e94 Alle fühlen sich ausgeruht und erholt!
+@b3a43630 Ja
+@61e6be1a Nein
+
+# src/game/menus.rs
+@3a21ea8d TIDE OF ERAS
+@cbf62675 Fünf Glocken. Fünf Zeitalter. Eine Flut.
+@9aad9c31 Neues Spiel
+@ab43d664 Fortsetzen
+@353e0d45 Optionen
+@c7b3d356 Beenden
+@d09c1b1b Z/Enter: wählen   F2: 4:3 / 16:9   F11: Vollbild
+@38bbf938 {A}: wählen   {B}: zurück   Steuerung in Optionen
+@126befb6 Auto
+@f1429e45 A B X Y
+@7c0f33f9 PlayStation
+@51e1b130 Nintendo
+@9bd8c631 Bild
+@e5609329 16:9  320x180
+@ab1fa849 4:3  256x224
+@584a1d74 Musik
+@976b38a2 Soundeffekte
+@3d2aca78 Vollbild
+@60e47df0 An
+@0dc6b4aa Aus
+@00d2e9d7 Pad-Tasten
+@f6f22637 Steuerung
+@c2954bc2 Zurück
+@27d1a714 Tastatur
+@7f2c2a34 Bewegen
+@467cdbfa Pfeiltasten / WASD
+@8d57e66a Rennen
+@a61ee79c Shift halten
+@cc82be94 Reden / OK
+@53325ef8 Z, Enter oder Space
+@8a841f9e Zurück / Skip
+@b69df0f6 X, Esc oder Backspace
+@00c6075a Menü
+@faaa0968 C oder Tab
+@0f44fb78 Touch
+@c32d12d5 Über das Pad wischen
+@91b16aeb Pad bis zum Rand schieben
+@54d5ad8f B oder Zurück-Geste
+@1ba8a031 Taste oben rechts
+@fac98c66 Quadrat
+@9a8b3048 Gamepad
+@da917b75 D-Pad oder linker Stick
+@e3c791c6 {}, {} oder Schultertaste halten
+@91bef62a {} oder Start
+@bbea3c38 Steuerung - {title}
+@ddf49c5b Falsche Tastennamen? Optionen > Pad-Tasten
+@bab788e4 Tastatur und Gamepad funktionieren beide.
+@e036382f Items
+@c8b99ac6 Techs
+@e5847a33 Ausrüsten
+@2edb7f18 Tagebuch
+@4d2d5d68 Speichern
+@fe423d45 {} ist K.O.
+@4d616a92 HP sind schon voll.
+@7d5cb835 MP sind schon voll.
+@9fcf6ee0 {} braucht das nicht.
+@431d2aab Hier ist niemand vergiftet.
+@699564df Das geht gerade nicht.
+@b864133e {} benutzt.
+@a1b6e20c Speichern geht nur an einer Speicherlaterne.
+@919906a5 Lv {}
+@70eb52e5 HP
+@32dfb858 MP
+@dce2da08 Nächste
+@f87462d6 {} M
+@1fec9c8f Noch keine Techs. Kämpf weiter!
+@b7c10361 Waffe
+@84b84174 Rüstung
+@07df43f0 Talisman
+@c749a5e6 Kraft
+@fcbb60f3 Abwehr
+@b960112c Magie
+@7306d169 M.Abw
+@0a6b8020 Tempo
+@d216efbb Max. HP
+@8d2225c7 Zum Titelbildschirm?
+@15a8e24c {} gekauft.
+@7ca686c2 Nicht genug Mark.
+@9a63c460 {1} für {2} verkauft.
+@cada780b Kaufen
+@de897825 Verkaufen
+@34ce44a5 Gehen
+@76c4853b {} Mark
+@29e04692 Deine Reise wurde festgehalten.
+@08547d14 Spielstand konnte nicht gespeichert werden!
+@03cac5a0 Abgeschlossenes Spiel speichern?
+@735c2d64 Reise speichern
+@ff7c8a40 Reise fortsetzen
+@bd850b2f Platz {}
+@a0a17e72 - leer -
+@e3fce5b6 DIE FLUT HOLT DICH
+@fd7c5241 {A} drücken, um zum letzten Speicherpunkt zurückzukehren
+@b85e6210 Die versunkene Glocke
+@1beb3be5 Kapitel 1
+@18eb372c Kapitel 2
+@19eb38bf Kapitel 3
+@16eb3406 Kapitel 4
+@43214967 MIT
+@471d2166 Wren Halloway
+@f40ba3f3 Wärter des Leuchtturms Saltmere
+@fd620a45 Izzy Marrow
+@71e422c0 Ingenieurin, Bergungsexpertin, Geisel (kurz)
+@3ccd0dbd Priesterin des Gezeitenordens
+@ceb390e9 SOWIE
+@6e1a9e69 Odile Halloway
+@9df304f5 die die Lampe am Brennen hielt
+@6a23a342 Thessaly Marrow
+@b35ae384 Älteste von Alt-Mere
+@d21d9023 letzter Gezeitenschmied des Heiligtums
+@364d29a4 Schmiedemutter Kael
+@7adb6e68 die die erste Glocke goss
+@ea6926e1 Professorin Ilse Marrow
+@18eb2479 die die letzte reparierte
+@d00bd375 Glockengießerin von Rimehaven, Hüterin der Morgenglocke
+@91666dc6 UND
+@56bdc6af die Ertrunkenen
+@3b485e1b der Schlund
+@a5f709c1 das Herz des Berges
+@1fdbbeb0 Der Raureif-Koloss
+@cb6522f1 der Hunger unter der Zeit
+@83d54d75 Geschichte, Grafik, Musik & Code
+@7f2e48ea gemacht mit Claude
+@db61155b Engine
+@a5eff141 Rust + macroquad
+@196b8611 Danke fürs Spielen.
+@d7ba3549 ENDE
+@dce19e8c Zeitalter der Gezeiten - Jahr 606
+@bf8c516f Zeitalter der Glut - Jahr 88
+@11a0efd1 Zeitalter des Frosts - Jahr 1650
+@32a41f5d Durchs Echo reisen
+@0e712989 (du bist hier)
+@26b0c3e5 Nebenquests
+@1bd58dec Noch keine. Sprich mit den Leuten!
+@c56efe78 {} (erledigt)
+
+# src/game/battle.rs
+@1fd1efbd Ist die Leiste eines Helden voll, wähle einen Befehl!
+@b0ad77f7 Sturzflug
+@72c4167e Stich
+@e8c97040 Panzerschutz
+@f55863c3 Zungenpeitsche
+@d27e14be Dornenstoß
+@a6ca940c Salzfluch
+@e82b40fc Lockglanz
+@51116174 Zermalmen
+@3753b764 Giftbiss
+@67bc8da6 Korallenheilung
+@9f79f94f Korallenschlag
+@07e3b813 Dunkle Flut
+@074f7b7f Hohles Läuten
+@e596d455 Ertränken
+@8ba9331d Angriff
+@51e3eadb Schlundbiss
+@713dc5cb Nachwachsen
+@a6964abe Aufreißen
+@35001c2d Flutwoge
+@e9f55d56 Abgrundbrüllen
+@4dea6e5c Klammern
+@1114dd66 Zwicken
+@36347c9f Kristallheilung
+@2647c7a7 Splitterregen
+@94e6b6db Glasbiss
+@e59cf402 Lichtlos
+@97c5eb67 Kalte Laterne
+@441f2636 Wärtertrauer
+@a0704100 Flackerbrand
+@28357253 Heulen
+@c7898c27 Aschefang
+@6c3b7a34 Magmaspucke
+@7b5c6bef Verhärten
+@4f7bcffc Obsidianschlag
+@1b6bd184 Feuerwurf
+@76d2b373 Zangengriff
+@a8f72480 Glutsturz
+@3cd347a2 Aschefluch
+@749cb68d Neu entfachen
+@2534fcfe Glutatem
+@0f5bd243 Schlackenhieb
+@f69f41b5 Ausbruch
+@cf07a290 Schlot entfachen
+@52d7bda8 Hitze sammeln
+@353c53e8 Lavawelle
+@98eba605 Glutwindung
+@d1b88e5c Feuerfontäne
+@33375bf5 Frostbiss
+@86cb074a Kälteschein
+@b9dc5be8 Hornramme
+@aa5ab36f Zahnradsalve
+@861c502a Kolbenstoß
+@f9dd05aa Whiteout
+@b1f0a1eb Neu gefrieren
+@2975726f Gletscherschlag
+@168f2e67 Eiswurf
+@b90dc920 Frostfluch
+@fba87e2a Lawine
+@c1a51162 Dampfventil
+@8678ec25 Überhitzen
+@f98241fa Frostkanone
+@678728cf Kolbenpresse
+@ce5b01fa Frierstrahl
+@30430168 Kolbenfaust
+@7415cc33 Verblassen
+@2f8fdf28 Schattenklaue
+@e279b156 Abwehrhaltung
+@5e704178 Echospalter
+@25ab87b4 Sternenfall
+@c95ec81a Moment fressen
+@53dd3424 Totenklage
+@dfd7cd97 Glockenchor
+@fbd1e545 Stummes Läuten
+@eaef8188 Abspulen
+@3735643a Hohle Laterne
+@0e3c6075 Auslöschen
+@f2b8c218 Greifen
+@0b647182 Dunkel sammeln
+@345a51db Flut des Nichts
+@552b1964 Packen
+@ea87109e Ziehen
+@bb6fb86f Gorrak reißt sein Maul weit auf ...!
+@7b7d7cd9 Pyraxis saugt die Hitze des Vulkans in sich auf ...!
+@247f4b5e Der Kessel des Kolosses kreischt ...!
+@4f8ef4a5 Die Hohle Flut zieht sich zurück wie eine Welle ...!
+@5d992b41 Betäubt
+@d3e4a64f Kraft+
+@dd2f6010 Eile
+@a53718f2 {} MP
+@14c88e9c Geheilt
+@7fa5ff5c Voll
+@bc3e60d1 Gift
+@7dddc1e5 Gorrak lässt eine Klaue nachwachsen!
+@9ac114a3 Gefroren
+@c12c6bda Zeit verloren
+@b8da3ab8 Brand
+@af54d17d Abgespult
+@f8518708 Die Segen der Gruppe lösen sich auf!
+@b139a37b Eine dunkle Hand greift aus der Flut!
+@f885486c Ein Magmaschlot flammt wieder auf!
+@ffd2cf7b Blutung
+@c0d3a123 Das kalte Licht der Laterne verschlingt jeden Segen!
+@7ce7fed4 Vesper läutet ihre Laterne ... der Chor antwortet!
+@cf71b0f9 Daneben
+@ccf948d8 Schwach!
+@047eccb7 Resistent
+@b9ca97a2 Sieg!  {} EP   {} Mark
+@844a7ebc Warte, bis sich die ZEIT-Leiste eines Helden füllt ...
+@a968a4a0 Angriff: einen Feind treffen
+@8288b2a3 Tech: Fähigkeit, kostet MP
+@f6e4a312 Item: heilen oder helfen
+@c9d290ce Aus diesem Kampf fliehen
+@a5978cb8 Nächster Held
+@385e46de Dieses Ziel angreifen
+@ba1c5c94 Nutzen
+@ae1cc414 Noch keine Techs gelernt.
+@9b35c6bc Keine Items.
+@df014c78 Entkommen!
+@a6d53f1f  HP
+@22befb24 ZEIT
+@24254d91 Tech
+@1f648006 Item
+@600e3021 Flucht
+@eb64c2d0 B:weiter
+@18923d26 X:weiter
+@76084774 Alle Feinde
+@df7dcd9a Alle Gefährten
+@33d1948e {} von {}
+@793c83b5 SIEG
+@5ae235e7 Lv
+@204a9d0d Sieg!  420 EP   380 Mark
+@ef8dbc4d Mega-Tonikum gefunden!
+@6dd5b625 Wren erreicht Lv 21!
+@435125df Sela lernt Undines Gnade!
+
+# src/game/party.rs
+@674fe636 {} erreicht Stufe {}!
+@d0d3a155 {} lernt {}!
+@3ac86140 TIDE_OF_ERAS_SAVE 1\n
+
+# src/game/journal.rs
+@8fe93fff Sprich mit Oma Odile im Leuchtturm.
+@f5c93355 Nimm den Klippenweg hinunter nach Saltmere und finde Izzy auf dem Fest.
+@6ac99112 Sag Bürgermeister Pell, dass Izzy bereit ist, die Glocke zu heben.
+@77d3eed4 Folge Sela ins Fischerdorf Alt-Mere.
+@a9623f9d Besuche Älteste Thessaly im großen Haus im Westen von Alt-Mere.
+@efa8a887 Durchsuche den Tangwald östlich von Alt-Mere nach einer Spur von Izzy.
+@34b57d74 Folge dem zertrampelten Pfad nach Osten in die Riffhöhlen und rette Izzy.
+@a51e5fdd Dringe durch die Riffhöhlen zum Glockenheiligtum vor.
+@ff459fa4 Halte die Ertrunkenen in der großen Halle des Heiligtums auf, bevor sie die Glocke benutzen.
+@816c84ae Folge der Stimme der Glocke.
+@b74c8ebe Kapitel 1: Die versunkene Glocke
+@7a8d6ed9 Finde das Dorf im Osten, wo der Rauch aufsteigt.
+@63fa2f53 Sprich mit Schmiedemutter Kael in der Schmiedehalle von Cinderfall.
+@02844698 Nimm die Nordstraße aus Cinderfall hinaus in die Aschenöde.
+@cee78f0f Steig durch die Schmiedetiefen östlich der Öde hinab zum Tiegel und hol das Herzfeuer.
+@cb079a59 Sprich mit Kael im Tiegel.
+@3ee4df5b Kapitel 2: Die Glutglocke
+@6e211e2f Folge dem Rauch nach Osten über die gefrorene Bucht.
+@4cb7cc0f Finde heraus, wer Rimehavens Kessel am Laufen hält. Versuch es in der Werkstatt.
+@c08480df Überquere den Gletscherpass, östlich entlang der Gefrorenen Küste.
+@20d88a92 Durchsuche das Uhrwerkgewölbe hinter dem Gletscherpass nach dem Glockenherz.
+@d02bd77d Steig auf den Glockenturm von Rimehaven und halte den Raureif-Koloss von der Glocke fern.
+@00a5a373 Beobachte die gefrorene Bucht.
+@d1ffb97f Kapitel 3: Die Frostglocke
+@3fec3683 Durchquere das Meer der Leere und finde einen Weg weiter.
+@cfce3bf4 Antworte auf den Ruf aus der großen Halle im Herzen der Echohallen.
+@56067ff4 Erklimm den Turm der Leere nördlich der Echohallen bis zur Morgenglocke. Finde Vesper.
+@f337d5ea Die Flut ist ruhig. Deine Geschichte ist vollendet.
+@80c2024e Kapitel 4: Die Hohle Flut
+@0bd0c4c5 Hildes Tochter Sigrun ist in die Glasgrotte südöstlich von Cinderfall gegangen. Finde sie.
+@45dcf23a Sigrun ist in Sicherheit. Sag es Hilde in Cinderfall.
+@ecbf8f84 Sigrun ist wieder bei ihrer Mutter.
+@94335cd3 Die Tochter der Schmiedin
+@727d4990 Bring den eisernen Schlüssel der alten Gerta zum Leuchtturm in der gefrorenen Bucht und sieh nach, was die Lampe hütet.
+@560c79cc Die alte Lampe brennt wieder über der gefrorenen Bucht.
+@e14f41f2 Die Lampe des Wärters
+@c4f86e1c Jedes Echo am Ufer der Leere ist heimgekehrt.
+@8fab1611 Den Echos am Ufer der Leere fehlen Stücke von sich selbst. Der Erinnerungsgarten birgt verlorene Momente. ({}/3 zurückgegeben)
+@72031537 Den Echos am Ufer der Leere fehlen Stücke von sich selbst. Vielleicht sind die Momente irgendwo in der Nähe. ({}/3 zurückgegeben)
+@96625cfe Verlorene Momente
+@31fd5d61 Am anderen Ende des Erinnerungsgartens regt sich etwas Altes, Hungriges.
+@91096c34 Die Erinnerung der Leere an den Schlund ist fort.
+@415ef4d5 Echo des Schlunds
+
+# src/game/hints.rs
+@96d3996f Reden
+@538b10e9 Öffnen
+@6ae989b7 Rasten
+@b1d12b48 Ansehen
+@f9bd04e7 Shift
+@1ec4e792 Beim Gehen halten zum Rennen
+@be5aff4a Pad
+@267e0f90 Weiter schieben zum Rennen
+@f62956df Menü - Tagebuch: dein nächstes Ziel
+
+# src/game/unlock.rs
+@213e90fa Nochmal
+@2c3d6fce Nicht jetzt
+@9c799975 Freischalten
+@a3235014 Kauf wiederherstellen
+@c6364c4f Dein Kauf wartet noch auf die Zahlung.
+@921afd3e Käufe werden geprüft ...
+@fd18b61b Danke!
+@99db4274 Kapitel 2, 3 und 4 sind freigeschaltet.
+@782592f1 Die Flut trägt dich weiter ...
+@e8798d2e DAS ABENTEUER GEHT WEITER
+@f32a4d46 Kapitel 1 war kostenlos. Ein einziger Kauf schaltet den Rest der Geschichte frei:
+@b912d1d6 Einmaliger Kauf. Keine Werbung, keine Abos.
+@6a231aeb Deine Spielstände bleiben erhalten.
+@9ec41963 Vollversion freischalten  {}
+@41dabba7 Vollversion freischalten
+@a089e184 Google Play ist nicht verfügbar. Installiere das Spiel über Google Play, um es freizuschalten.
+@f2b752ab Kauf ausstehend: Die Kapitel werden freigeschaltet, sobald die Zahlung abgeschlossen ist.
+@ca358793 Verbinde mit Google Play ...
+
+# src/engine/input.rs
+@b663d53b Kreuz
+@812746a9 Kreis
+@e58886a5 Dreieck
+@3537541c den Pfeiltasten (oder WASD)
+@cb59251a dem Pad links
+@c2ee967a dem D-Pad oder linken Stick
+@cd57e528 Halte beim Gehen Shift gedrückt, um zu rennen.
+@8f94bd53 Schieb das Pad weiter nach außen, um zu rennen.
+@990e2608 Halte beim Gehen {} gedrückt, um zu rennen.
+@6b12ec1f C (oder Tab)
+@9b7d8c35 die Menütaste (oben rechts)
+@e866661b {} (oder Start)
+@f05a5f01 Z (oder Enter)
+
+# src/app.rs
+@a41f39fd Glocken werden gestimmt ...
+@3ecb87a4 TideOfEras fps {}
+
+# platforms/android/java/Billing.java
+@d7ef418d Kauf abgebrochen.
+@5ee009fa Google Play ist gerade nicht verfügbar.
+@2cfbf7aa Der Store ist noch nicht bereit. Bitte versuch es gleich noch einmal.
+@9a73db9b Sprache

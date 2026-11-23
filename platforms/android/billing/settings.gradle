@@ -1,0 +1,3 @@
+// Dependency fetcher only: resolves Google Play Billing and everything it needs, then copies the
+// .aar/.jar files to build/deps. No Android Gradle plugin; build.sh does the actual packaging.
+rootProject.name = 'billing-deps'
