@@ -100,10 +100,7 @@ impl Game {
                 }
             }
         }
-        if ignore != "player" && (self.player.x - x).abs() < 11.0 && (self.player.y - y).abs() < 8.0 {
-            return true;
-        }
-        false
+        ignore != "player" && (self.player.x - x).abs() < 11.0 && (self.player.y - y).abs() < 8.0
     }
 
     pub(super) fn triggers_at(&self, t: (i32, i32)) -> Vec<usize> {
