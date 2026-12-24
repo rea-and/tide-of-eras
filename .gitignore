@@ -8,3 +8,13 @@
 .env
 .env.*
 local.properties
+
+# generated: builds (published as GitHub Releases), renders and test-bot output
+/dist
+/wav
+/wide
+/autoplay
+/screenshots
+platforms/android/billing/.gradle
+platforms/android/billing/build
+__pycache__
