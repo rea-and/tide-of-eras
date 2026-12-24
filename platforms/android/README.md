@@ -49,7 +49,7 @@ fed to `bundletool` when that's needed.
 - Music pauses when the app goes to the background (macroquad handles this).
 - MSAA is disabled on mobile (`sample_count: 0`); many devices report no EGL config otherwise.
 - Audio uses a patched quad-snd (`vendor/quad-snd`, wired in via `[patch.crates-io]`): sounds are stored as
-  16-bit PCM (about 130 MB for all music instead of about 510 MB), two OpenSL buffers stay queued, and a watchdog rebuilds the
+  16-bit PCM and songs are rendered on demand (at most 8 kept in memory), two OpenSL buffers stay queued, and a watchdog rebuilds the
   OpenSL player if Android stops requesting audio (otherwise music and sound effects can go silent for good).
 - **Chapters 2–4 are a paid unlock** (`src/store.rs`, `src/game/unlock.rs`, `java/Billing.java`): at the end of
   Chapter 1 (and when a later save is loaded) the game shows the unlock screen unless Google Play reports the

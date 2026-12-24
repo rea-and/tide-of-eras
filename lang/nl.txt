@@ -113,6 +113,7 @@
 @79539c98 Als zij met jou door de Echo viel, kan het getij haar overal langs deze kust hebben neergezet.
 @db171a41 De vissers van Oud-Mere zien alles wat aanspoelt. Kom. Ik breng je erheen.
 @22540e41 Tip: Sela beheerst Getijmagie. Als de meters van twee helden vol zijn, kunnen ze samen een Duotech ontketenen.
+@14ef51ca Tip: kies Wacht om de beurt van een held te bewaren tot een andere held ook klaar is.
 @a2063f8e Kelpwoud. Daar gaat niemand zonder goede reden heen. Laten we eerst in Oud-Mere rondvragen.
 @102dd10d Het getij bedekt de grotingang. Misschien is er een andere weg naar binnen via het Kelpwoud.
 @061fb7b1 Oud-Mere
@@ -993,6 +994,12 @@
 @61e6be1a Nee
 
 # src/game/menus.rs
+@10bc5e48 - beschadigd -
+@0d6c0b52 Dit spel kan niet worden gelezen.
+@ef32b9f3 Automatisch
+@0bd501c0 Wacht
+@6a560f34 Wacht op een andere held
+@d4c43b33 Er is niemand om op te wachten.
 @3a21ea8d TIDE OF ERAS
 @cbf62675 Vijf Klokken. Vijf Tijdperken. Eén Getij.
 @9aad9c31 Nieuw spel
@@ -1268,7 +1275,6 @@
 # src/game/party.rs
 @674fe636 {} bereikt niveau {}!
 @d0d3a155 {} leert {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Praat met oma Odile in de vuurtoren.
@@ -1322,8 +1328,6 @@
 @b1d12b48 Bekijken
 @f9bd04e7 Shift
 @1ec4e792 Houd in tijdens lopen om te rennen
-@be5aff4a Pad
-@267e0f90 Duw verder om te rennen
 @f62956df Menu - Dagboek: je volgende doel
 
 # src/game/unlock.rs
@@ -1354,7 +1358,6 @@
 @cb59251a het pad links
 @c2ee967a de D-pad of linkerstick
 @cd57e528 Houd Shift ingedrukt tijdens het lopen om te rennen.
-@8f94bd53 Duw het pad verder naar buiten om te rennen.
 @990e2608 Houd {} ingedrukt tijdens het lopen om te rennen.
 @6b12ec1f C (of Tab)
 @9b7d8c35 de menuknop (rechtsboven)

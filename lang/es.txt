@@ -113,6 +113,7 @@
 @79539c98 Si cayó contigo por el Eco, la marea pudo dejarla en cualquier punto de esta costa.
 @db171a41 Los pescadores de Mere Antigua ven todo lo que llega a la orilla. Ven. Te llevaré allí.
 @22540e41 Consejo: Sela domina la magia de Marea. Cuando dos héroes tienen la barra llena, pueden desatar juntos una Técnica Dual.
+@14ef51ca Consejo: elige Esperar para reservar el turno de un héroe hasta que otro también esté listo.
 @a2063f8e El Bosque de Algas. Nadie entra ahí sin un buen motivo. Preguntemos antes en Mere Antigua.
 @102dd10d La marea cubre la boca de la cueva. Quizá haya otra entrada por el Bosque de Algas.
 @061fb7b1 Mere Antigua
@@ -992,6 +993,12 @@
 @61e6be1a No
 
 # src/game/menus.rs
+@10bc5e48 - dañada -
+@0d6c0b52 No se puede leer esta partida.
+@ef32b9f3 Autoguardado
+@0bd501c0 Esperar
+@6a560f34 Espera a otro héroe
+@d4c43b33 No hay nadie a quien esperar.
 @3a21ea8d TIDE OF ERAS
 @cbf62675 Cinco Campanas. Cinco eras. Una marea.
 @9aad9c31 Nueva partida
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 ¡{} alcanza el nivel {}!
 @d0d3a155 ¡{} aprende {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Habla con la abuela Odile en el faro.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Examinar
 @f9bd04e7 Shift
 @1ec4e792 Mantén al andar para correr
-@be5aff4a Pad
-@267e0f90 Llévalo más lejos para correr
 @f62956df Menú - Diario: tu próximo objetivo
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a el pad de la izquierda
 @c2ee967a el D-pad o el stick izquierdo
 @cd57e528 Mantén Shift al andar para correr.
-@8f94bd53 Lleva el pad más lejos para correr.
 @990e2608 Mantén {} al andar para correr.
 @6b12ec1f C (o Tab)
 @9b7d8c35 el botón de menú (arriba a la derecha)

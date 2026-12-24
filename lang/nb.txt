@@ -113,6 +113,7 @@
 @79539c98 Falt hun gjennom Ekkoet sammen med deg, kan tidevannet ha satt henne av hvor som helst langs denne kysten.
 @db171a41 Fiskerne i Gamle Mere ser alt som skyller i land. Kom. Jeg tar deg dit.
 @22540e41 Tips: Sela kan tidevannsmagi. Når to helters målere er fulle, kan de slippe løs en dobbelteknikk sammen.
+@14ef51ca Tips: velg Vent for å holde på en helts tur til en annen også er klar.
 @a2063f8e Tareskogen. Ingen går inn dit uten god grunn. La oss spørre i Gamle Mere først.
 @102dd10d Tidevannet dekker grotteåpningen. Kanskje det finnes en annen vei inn gjennom Tareskogen.
 @061fb7b1 Gamle Mere
@@ -988,6 +989,12 @@
 @61e6be1a Nei
 
 # src/game/menus.rs
+@10bc5e48 - skadet -
+@0d6c0b52 Denne lagringen kan ikke leses.
+@ef32b9f3 Autolagring
+@0bd501c0 Vent
+@6a560f34 Vent på en annen helt
+@d4c43b33 Det er ingen å vente på.
 @3a21ea8d EPOKENES FLO
 @cbf62675 Fem Klokker. Fem tidsaldre. Ett tidevann.
 @9aad9c31 Nytt spill
@@ -1262,7 +1269,6 @@
 # src/game/party.rs
 @674fe636 {} nådde nivå {}!
 @d0d3a155 {} lærte {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Snakk med bestemor Odile i fyret.
@@ -1316,8 +1322,6 @@
 @b1d12b48 Undersøk
 @f9bd04e7 Shift
 @1ec4e792 Hold inne mens du går for å løpe
-@be5aff4a Styreflate
-@267e0f90 Skyv lenger ut for å løpe
 @f62956df Meny - Dagbok: neste mål
 
 # src/game/unlock.rs
@@ -1348,7 +1352,6 @@
 @cb59251a styreflaten til venstre
 @c2ee967a D-pad eller venstre spak
 @cd57e528 Hold Shift mens du går for å løpe.
-@8f94bd53 Skyv styreflaten lenger ut for å løpe.
 @990e2608 Hold {} mens du går for å løpe.
 @6b12ec1f C (eller Tab)
 @9b7d8c35 menyknappen (øverst til høyre)

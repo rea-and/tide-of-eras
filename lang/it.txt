@@ -113,6 +113,7 @@
 @79539c98 Se è caduta nell'Eco con te, la marea può averla deposta ovunque lungo questa costa.
 @db171a41 I pescatori di Old Mere vedono tutto ciò che arriva a riva. Vieni. Ti ci porto io.
 @22540e41 Consiglio: Sela conosce la magia della Marea. Quando le barre di due eroi sono piene, possono scatenare insieme una Tecnica Doppia.
+@14ef51ca Consiglio: scegli Attendi per conservare il turno di un eroe finché anche un altro è pronto.
 @a2063f8e Il Bosco d'Alghe. Nessuno ci entra senza un buon motivo. Chiediamo prima a Old Mere.
 @102dd10d La marea copre l'ingresso della grotta. Forse c'è un'altra via attraverso il Bosco d'Alghe.
 @061fb7b1 Old Mere
@@ -993,6 +994,12 @@
 @61e6be1a No
 
 # src/game/menus.rs
+@10bc5e48 - danneggiato -
+@0d6c0b52 Questo salvataggio non è leggibile.
+@ef32b9f3 Salvataggio auto
+@0bd501c0 Attendi
+@6a560f34 Attendi un altro eroe
+@d4c43b33 Non c'è nessuno da attendere.
 @3a21ea8d LA MAREA DELLE ERE
 @cbf62675 Cinque Campane. Cinque Ere. Una Marea.
 @9aad9c31 Nuova partita
@@ -1268,7 +1275,6 @@
 # src/game/party.rs
 @674fe636 {} sale al livello {}!
 @d0d3a155 {} impara {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Parla con nonna Odile nel faro.
@@ -1322,8 +1328,6 @@
 @b1d12b48 Esamina
 @f9bd04e7 Shift
 @1ec4e792 Tieni premuto camminando per correre
-@be5aff4a Pad
-@267e0f90 Spingi più in là per correre
 @f62956df Menu - Diario: il prossimo obiettivo
 
 # src/game/unlock.rs
@@ -1354,7 +1358,6 @@
 @cb59251a il pad a sinistra
 @c2ee967a il D-pad o la levetta sinistra
 @cd57e528 Tieni premuto Shift mentre cammini per correre.
-@8f94bd53 Spingi il pad più in là per correre.
 @990e2608 Tieni premuto {} mentre cammini per correre.
 @6b12ec1f C (o Tab)
 @9b7d8c35 il tasto menu (in alto a destra)

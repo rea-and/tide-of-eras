@@ -113,6 +113,7 @@
 @79539c98 Seninle birlikte Yankı'dan düştüyse, gelgit onu bu kıyıda herhangi bir yere bırakmış olabilir.
 @db171a41 Eski Mere balıkçıları kıyıya vuran her şeyi görür. Gel. Seni oraya götüreyim.
 @22540e41 İpucu: Sela Gelgit büyüsü bilir. İki kahramanın göstergesi dolunca birlikte bir İkili Teknik yapabilirler.
+@14ef51ca İpucu: Bekle'yi seçersen kahraman, bir başkası da hazır olana dek sırasını saklar.
 @a2063f8e Kelpwood. Kimse oraya iyi bir sebep olmadan girmez. Önce Eski Mere'de soralım.
 @102dd10d Gelgit mağara ağzını örtüyor. Belki Kelpwood'dan başka bir giriş vardır.
 @061fb7b1 Eski Mere
@@ -992,6 +993,12 @@
 @61e6be1a Hayır
 
 # src/game/menus.rs
+@10bc5e48 - bozuk -
+@0d6c0b52 Bu kayıt okunamıyor.
+@ef32b9f3 Otomatik kayıt
+@0bd501c0 Bekle
+@6a560f34 Başka bir kahramanı bekle
+@d4c43b33 Beklenecek kimse yok.
 @3a21ea8d ÇAĞLARIN GELGİTİ
 @cbf62675 Beş Çan. Beş Çağ. Tek Gelgit.
 @9aad9c31 Yeni Oyun
@@ -1268,7 +1275,6 @@
 # src/game/party.rs
 @674fe636 {} seviye {} oldu!
 @d0d3a155 {} yeni teknik: {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Fenerdeki Odile nineyle konuş.
@@ -1322,8 +1328,6 @@
 @b1d12b48 İncele
 @f9bd04e7 Shift
 @1ec4e792 Koşmak için yürürken basılı tut
-@be5aff4a Ped
-@267e0f90 Koşmak için daha dışarı it
 @f62956df Menü - Günlük: sıradaki hedefin
 
 # src/game/unlock.rs
@@ -1354,7 +1358,6 @@
 @cb59251a soldaki ped
 @c2ee967a D-pad ya da sol çubuk
 @cd57e528 Koşmak için yürürken Shift'e basılı tut.
-@8f94bd53 Koşmak için pedi daha dışarı it.
 @990e2608 Koşmak için yürürken şu tuşu basılı tut: {}.
 @6b12ec1f C (ya da Tab)
 @9b7d8c35 menü düğmesi (sağ üst)

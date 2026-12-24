@@ -113,6 +113,7 @@
 @79539c98 Si elle est tombée dans l'Écho avec vous, la marée a pu la déposer n'importe où sur cette côte.
 @db171a41 Les pêcheurs d'Old Mere voient tout ce qui s'échoue. Venez. Je vous y conduis.
 @22540e41 Astuce : Sela maîtrise la magie des Marées. Quand les jauges de deux héros sont pleines, ils peuvent lancer une Tech double.
+@14ef51ca Astuce : choisissez Attendre pour garder le tour d'un héros jusqu'à ce qu'un autre soit prêt aussi.
 @a2063f8e Bois-Varech. Personne n'y entre sans bonne raison. Demandons d'abord à Old Mere.
 @102dd10d La marée recouvre l'entrée de la grotte. Il y a peut-être un autre passage par Bois-Varech.
 @061fb7b1 Old Mere
@@ -992,6 +993,12 @@
 @61e6be1a Non
 
 # src/game/menus.rs
+@10bc5e48 - endommagée -
+@0d6c0b52 Cette sauvegarde est illisible.
+@ef32b9f3 Sauvegarde auto
+@0bd501c0 Attendre
+@6a560f34 Attendre un autre héros
+@d4c43b33 Il n'y a personne à attendre.
 @3a21ea8d LA MARÉE DES ÈRES
 @cbf62675 Cinq Cloches. Cinq ères. Une marée.
 @9aad9c31 Nouvelle partie
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 {} passe au niveau {} !
 @d0d3a155 {} apprend {} !
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Parler à Mamie Odile dans le phare.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Examiner
 @f9bd04e7 Shift
 @1ec4e792 Maintenir en marchant pour courir
-@be5aff4a Pad
-@267e0f90 Poussez plus loin pour courir
 @f62956df Menu - Journal : prochain objectif
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a le pad à gauche
 @c2ee967a le D-pad ou le stick gauche
 @cd57e528 Maintenez Shift en marchant pour courir.
-@8f94bd53 Poussez le pad plus loin pour courir.
 @990e2608 Maintenez {} en marchant pour courir.
 @6b12ec1f C (ou Tab)
 @9b7d8c35 le bouton menu (en haut à droite)

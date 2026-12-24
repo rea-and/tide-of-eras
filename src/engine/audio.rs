@@ -437,7 +437,7 @@ pub fn render_song(song: &SongDef) -> Vec<f32> {
 }
 
 /// Schroeder/Freeverb-style mono reverb (4 damped combs + 2 allpasses).
-fn reverb_circular(buf: &mut Vec<f32>, wet: f32) {
+fn reverb_circular(buf: &mut [f32], wet: f32) {
     let len = buf.len();
     if len < 4000 {
         return;
@@ -608,58 +608,92 @@ pub fn make_sfx() -> Vec<(&'static str, Vec<f32>)> {
     ]
 }
 
+/// Songs kept in memory at once (about 5 MB each).
+const MAX_SONGS: usize = 8;
+/// Songs that can be needed at any moment, so they are never dropped once rendered.
+const KEEP: [&str; 3] = ["battle", "boss", "victory"];
+
+/// The background thread that renders songs on request.
+struct Renderer {
+    want: std::sync::mpsc::Sender<String>,
+    /// (name, WAV bytes)
+    done: std::sync::mpsc::Receiver<(String, Vec<u8>)>,
+}
+
+struct Track {
+    sound: Sound,
+    last_used: u64,
+}
+
 pub struct Audio {
-    songs: HashMap<String, Sound>,
+    songs: HashMap<String, Track>,
     sfx: HashMap<String, Sound>,
     pub current: Option<String>,
     pub music_vol: f32,
     pub sfx_vol: f32,
     pub enabled: bool,
-    /// songs still being rendered on a background thread (name, WAV bytes)
-    pending: Option<std::sync::mpsc::Receiver<(String, Vec<u8>)>>,
+    renderer: Option<Renderer>,
+    /// asked for, not rendered yet
+    requested: std::collections::HashSet<String>,
+    clock: u64,
 }
 
 impl Audio {
     pub fn empty() -> Self {
-        Audio { songs: HashMap::new(), sfx: HashMap::new(), current: None, music_vol: 0.7, sfx_vol: 0.8, enabled: true, pending: None }
+        Audio { songs: HashMap::new(), sfx: HashMap::new(), current: None, music_vol: 0.7, sfx_vol: 0.8, enabled: true, renderer: None, requested: Default::default(), clock: 0 }
     }
 
-    /// Render `songs` on a worker thread; call `poll_pending` every frame to pick them up.
-    /// Keeps startup short (important on phones): only the first track is rendered up front.
-    pub fn start_background(&mut self, songs: Vec<SongDef>) {
-        let (tx, rx) = std::sync::mpsc::channel();
+    /// Start the thread that renders `songs` when they are first needed. Rendering everything up
+    /// front would hold the whole soundtrack (over 120 MB) in memory; call `poll_pending` every frame
+    /// to pick up finished songs.
+    pub fn start_renderer(&mut self, songs: Vec<SongDef>) {
+        let (want, wanted) = std::sync::mpsc::channel::<String>();
+        let (tx, done) = std::sync::mpsc::channel();
         std::thread::spawn(move || {
-            for s in songs {
-                let samples = render_song(&s);
-                if tx.send((s.name.to_string(), to_wav(&samples))).is_err() {
+            for name in wanted {
+                let wav = songs.iter().find(|s| s.name == name).map(|s| to_wav(&render_song(s))).unwrap_or_default();
+                if tx.send((name, wav)).is_err() {
                     break;
                 }
             }
         });
-        self.pending = Some(rx);
+        self.renderer = Some(Renderer { want, done });
+        self.prefetch(KEEP);
     }
 
-    /// Install at most one finished background song per frame; starts it if it was requested meanwhile.
-    pub async fn poll_pending(&mut self) {
-        let got = self.pending.as_ref().and_then(|rx| rx.try_recv().ok());
-        if let Some((name, wav)) = got {
-            if let Ok(s) = load_sound_from_bytes(&wav).await {
-                if self.enabled && self.current.as_deref() == Some(name.as_str()) {
-                    play_sound(&s, PlaySoundParams { looped: true, volume: self.music_vol });
-                }
-                self.songs.insert(name, s);
+    /// Render songs that will probably be needed soon.
+    pub fn prefetch<'a>(&mut self, names: impl IntoIterator<Item = &'a str>) {
+        let Some(r) = &self.renderer else { return };
+        for name in names {
+            self.clock += 1;
+            if let Some(t) = self.songs.get_mut(name) {
+                t.last_used = self.clock;
+            } else if self.requested.insert(name.to_string()) {
+                let _ = r.want.send(name.to_string());
             }
         }
     }
 
-    /// True once every song has been rendered.
-    pub fn all_loaded(&self) -> bool {
-        self.pending.is_none() || self.songs.len() >= 26
+    /// Install at most one finished song per frame; starts it if it is the current music.
+    pub async fn poll_pending(&mut self) {
+        let Some((name, wav)) = self.renderer.as_ref().and_then(|r| r.done.try_recv().ok()) else { return };
+        self.requested.remove(&name);
+        self.add_song(&name, &wav).await;
+        if self.current.as_deref() == Some(name.as_str()) {
+            if let Some(t) = self.songs.get(&name) {
+                play_sound(&t.sound, PlaySoundParams { looped: true, volume: self.music_vol });
+            }
+        }
+        let names: Vec<(&str, u64)> = self.songs.iter().map(|(n, t)| (n.as_str(), t.last_used)).collect();
+        for old in songs_to_drop(&names, self.current.as_deref()) {
+            self.songs.remove(&old);
+        }
     }
 
-    pub async fn add_song(&mut self, name: &str, samples: &[f32]) {
-        if let Ok(s) = load_sound_from_bytes(&to_wav(samples)).await {
-            self.songs.insert(name.to_string(), s);
+    pub async fn add_song(&mut self, name: &str, wav: &[u8]) {
+        if let Ok(sound) = load_sound_from_bytes(wav).await {
+            self.clock += 1;
+            self.songs.insert(name.to_string(), Track { sound, last_used: self.clock });
         }
     }
 
@@ -674,21 +708,20 @@ impl Audio {
             return;
         }
         self.stop_music();
+        self.current = Some(name.to_string());
         if !self.enabled {
-            self.current = Some(name.to_string());
             return;
         }
-        if let Some(s) = self.songs.get(name) {
-            play_sound(s, PlaySoundParams { looped: true, volume: self.music_vol });
+        // not rendered yet: `poll_pending` starts it when it arrives
+        self.prefetch([name]);
+        if let Some(t) = self.songs.get(name) {
+            play_sound(&t.sound, PlaySoundParams { looped: true, volume: self.music_vol });
         }
-        self.current = Some(name.to_string());
     }
 
     pub fn stop_music(&mut self) {
-        if let Some(c) = self.current.take() {
-            if let Some(s) = self.songs.get(&c) {
-                stop_sound(s);
-            }
+        if let Some(t) = self.current.take().and_then(|c| self.songs.get(&c)) {
+            stop_sound(&t.sound);
         }
     }
 
@@ -696,7 +729,7 @@ impl Audio {
         self.music_vol = v;
         if let Some(c) = &self.current {
             if let Some(s) = self.songs.get(c) {
-                set_sound_volume(s, v);
+                set_sound_volume(&s.sound, v);
             }
         }
     }
@@ -708,5 +741,24 @@ impl Audio {
         if let Some(s) = self.sfx.get(name) {
             play_sound(s, PlaySoundParams { looped: false, volume: self.sfx_vol });
         }
+    }
+}
+
+/// Least recently used songs beyond `MAX_SONGS`, never the current one or those in `KEEP`.
+fn songs_to_drop(songs: &[(&str, u64)], current: Option<&str>) -> Vec<String> {
+    let mut old: Vec<_> = songs.iter().filter(|(n, _)| Some(*n) != current && !KEEP.contains(n)).collect();
+    old.sort_by_key(|(_, used)| *used);
+    old.iter().take(songs.len().saturating_sub(MAX_SONGS)).map(|(n, _)| n.to_string()).collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn drops_the_least_recently_used_songs() {
+        let songs = [("battle", 1), ("boss", 2), ("victory", 3), ("title", 4), ("field", 5), ("caves", 6), ("past", 7), ("sela", 8), ("rift", 9), ("shrine", 10)];
+        assert_eq!(songs_to_drop(&songs, Some("title")), ["field", "caves"]);
+        assert!(songs_to_drop(&songs[..8], None).is_empty());
     }
 }

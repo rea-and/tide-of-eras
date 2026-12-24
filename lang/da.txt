@@ -113,6 +113,7 @@
 @79539c98 Hvis hun faldt gennem Ekkoet med dig, kan tidevandet have sat hende af hvor som helst på denne kyst.
 @db171a41 Fiskerne i Gamle Mere ser alt, der skyller i land. Kom. Jeg følger dig derhen.
 @22540e41 Tip: Sela kan tidevandsmagi. Når to helte har fuld måler, kan de udløse en Dobbeltteknik sammen.
+@14ef51ca Tip: vælg Vent for at gemme en helts tur, til en anden helt også er klar.
 @a2063f8e Tangskoven. Ingen går derind uden god grund. Lad os spørge i Gamle Mere først.
 @102dd10d Tidevandet dækker hulens munding. Måske er der en anden vej ind gennem Tangskoven.
 @061fb7b1 Gamle Mere
@@ -993,6 +994,12 @@
 @61e6be1a Nej
 
 # src/game/menus.rs
+@10bc5e48 - beskadiget -
+@0d6c0b52 Dette gemte spil kan ikke læses.
+@ef32b9f3 Autogem
+@0bd501c0 Vent
+@6a560f34 Vent på en anden helt
+@d4c43b33 Der er ingen at vente på.
 @3a21ea8d TIDE OF ERAS
 @cbf62675 Fem Klokker. Fem tidsaldre. Ét tidevand.
 @9aad9c31 Nyt spil
@@ -1268,7 +1275,6 @@
 # src/game/party.rs
 @674fe636 {} nåede niveau {}!
 @d0d3a155 {} lærte {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Tal med mormor Odile i fyrtårnet.
@@ -1322,8 +1328,6 @@
 @b1d12b48 Undersøg
 @f9bd04e7 Shift
 @1ec4e792 Hold nede, mens du går, for at løbe
-@be5aff4a Plade
-@267e0f90 Skub længere ud for at løbe
 @f62956df Menu - Dagbog: dit næste mål
 
 # src/game/unlock.rs
@@ -1354,7 +1358,6 @@
 @cb59251a pladen til venstre
 @c2ee967a D-pad eller venstre stik
 @cd57e528 Hold Shift, mens du går, for at løbe.
-@8f94bd53 Skub pladen længere ud for at løbe.
 @990e2608 Hold {}, mens du går, for at løbe.
 @6b12ec1f C (eller Tab)
 @9b7d8c35 menuknappen (øverst til højre)

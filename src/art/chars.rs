@@ -4838,7 +4838,7 @@ fn p_head_extras(d: &mut Doll, sp: &PSpec) {
             for x in 0..PS {
                 if d.is(x, y, Mt::Hat) && d.get(x, y).unwrap().t != 3 {
                     let near = [(1, 0), (-1, 0), (0, 1), (0, -1)].iter().any(|&(dx, dy)| d.get(x + dx, y + dy).map(|p| p.m == Mt::Hat && p.t == 3).unwrap_or(false));
-                    if near && (x + y) % 1 == 0 {
+                    if near {
                         d.set(x, y, Mt::Metal, if x < 20 { 0 } else { 1 });
                     }
                 }

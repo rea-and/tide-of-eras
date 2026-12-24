@@ -113,6 +113,7 @@
 @79539c98 Jestli propadla Ozvěnou s tebou, mohl ji příliv vyvrhnout kdekoli na tomhle pobřeží.
 @db171a41 Rybáři ze Starého Mere vidí všechno, co moře vyplaví. Pojď. Zavedu tě tam.
 @22540e41 Tip: Sela ovládá magii přílivu. Když mají dva hrdinové plný ukazatel, mohou spolu použít Dvojitou techniku.
+@14ef51ca Tip: zvol Čekat a hrdina si podrží tah, dokud nebude připraven i někdo další.
 @a2063f8e Chaluhový les. Nikdo tam nechodí bez dobrého důvodu. Nejdřív se zeptejme ve Starém Mere.
 @102dd10d Příliv zakrývá vchod do jeskyně. Možná vede jiná cesta přes Chaluhový les.
 @061fb7b1 Staré Mere
@@ -992,6 +993,12 @@
 @61e6be1a Ne
 
 # src/game/menus.rs
+@10bc5e48 - poškozené -
+@0d6c0b52 Tuto pozici nelze načíst.
+@ef32b9f3 Automatické uložení
+@0bd501c0 Čekat
+@6a560f34 Počkat na dalšího hrdinu
+@d4c43b33 Není na koho čekat.
 @3a21ea8d PŘÍLIV VĚKŮ
 @cbf62675 Pět Zvonů. Pět věků. Jeden příliv.
 @9aad9c31 Nová hra
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 {} dosahuje úrovně {}!
 @d0d3a155 {} umí: {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Promluv si s babičkou Odile v majáku.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Prohlédnout
 @f9bd04e7 Shift
 @1ec4e792 Drž při chůzi pro běh
-@be5aff4a Pad
-@267e0f90 Táhni dál pro běh
 @f62956df Nabídka - Deník: tvůj další cíl
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a padu vlevo
 @c2ee967a D-padu nebo levé páčky
 @cd57e528 Při chůzi drž Shift a poběžíš.
-@8f94bd53 Táhni pad dál a poběžíš.
 @990e2608 Při chůzi drž {} a poběžíš.
 @6b12ec1f C (nebo Tab)
 @9b7d8c35 tlačítko nabídky (vpravo nahoře)

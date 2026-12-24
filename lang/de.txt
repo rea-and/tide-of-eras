@@ -113,6 +113,7 @@
 @79539c98 Wenn sie mit dir durch das Echo gefallen ist, kann die Flut sie überall an dieser Küste abgesetzt haben.
 @db171a41 Die Fischer von Alt-Mere sehen alles, was angespült wird. Komm. Ich bringe dich hin.
 @22540e41 Tipp: Sela beherrscht Gezeitenmagie. Sind die Leisten zweier Helden voll, können sie zusammen eine Duo-Tech entfesseln.
+@14ef51ca Tipp: Wähle Warten, um den Zug eines Helden aufzuheben, bis ein weiterer Held bereit ist.
 @a2063f8e Der Tangwald. Niemand geht ohne guten Grund dort hinein. Fragen wir erst in Alt-Mere nach.
 @102dd10d Die Flut bedeckt den Höhleneingang. Vielleicht gibt es einen anderen Weg durch den Tangwald.
 @061fb7b1 Alt-Mere
@@ -992,6 +993,12 @@
 @61e6be1a Nein
 
 # src/game/menus.rs
+@10bc5e48 - beschädigt -
+@0d6c0b52 Dieser Spielstand ist nicht lesbar.
+@ef32b9f3 Autom. Speicherung
+@0bd501c0 Warten
+@6a560f34 Auf einen anderen Helden warten
+@d4c43b33 Es gibt niemanden, auf den man warten kann.
 @3a21ea8d TIDE OF ERAS
 @cbf62675 Fünf Glocken. Fünf Zeitalter. Eine Flut.
 @9aad9c31 Neues Spiel
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 {} erreicht Stufe {}!
 @d0d3a155 {} lernt {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Sprich mit Oma Odile im Leuchtturm.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Ansehen
 @f9bd04e7 Shift
 @1ec4e792 Beim Gehen halten zum Rennen
-@be5aff4a Pad
-@267e0f90 Weiter schieben zum Rennen
 @f62956df Menü - Tagebuch: dein nächstes Ziel
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a dem Pad links
 @c2ee967a dem D-Pad oder linken Stick
 @cd57e528 Halte beim Gehen Shift gedrückt, um zu rennen.
-@8f94bd53 Schieb das Pad weiter nach außen, um zu rennen.
 @990e2608 Halte beim Gehen {} gedrückt, um zu rennen.
 @6b12ec1f C (oder Tab)
 @9b7d8c35 die Menütaste (oben rechts)

@@ -113,6 +113,7 @@
 @79539c98 Om hon föll genom Ekot med dig kan tidvattnet ha satt ner henne var som helst längs kusten.
 @db171a41 Fiskarna i Gamla Mere ser allt som flyter i land. Kom. Jag tar dig dit.
 @22540e41 Tips: Sela kan flodmagi. När två hjältars mätare är fulla kan de släppa lös en Dubbelteknik tillsammans.
+@14ef51ca Tips: välj Vänta för att spara en hjältes tur tills en annan också är redo.
 @a2063f8e Tångskogen. Ingen går in där utan goda skäl. Låt oss fråga i Gamla Mere först.
 @102dd10d Tidvattnet täcker grottmynningen. Kanske finns det en annan väg in genom Tångskogen.
 @061fb7b1 Gamla Mere
@@ -992,6 +993,12 @@
 @61e6be1a Nej
 
 # src/game/menus.rs
+@10bc5e48 - skadad -
+@0d6c0b52 Den här sparningen går inte att läsa.
+@ef32b9f3 Autosparning
+@0bd501c0 Vänta
+@6a560f34 Vänta på en annan hjälte
+@d4c43b33 Det finns ingen att vänta på.
 @3a21ea8d TIDE OF ERAS
 @cbf62675 Fem Klockor. Fem tidsåldrar. En flod.
 @9aad9c31 Nytt spel
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 {} nådde nivå {}!
 @d0d3a155 {} lärde sig {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Prata med farmor Odile i fyren.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Undersök
 @f9bd04e7 Shift
 @1ec4e792 Håll in när du går för att springa
-@be5aff4a Platta
-@267e0f90 Tryck längre ut för att springa
 @f62956df Meny - Dagbok: ditt nästa mål
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a plattan till vänster
 @c2ee967a D-pad eller vänster spak
 @cd57e528 Håll Shift medan du går för att springa.
-@8f94bd53 Tryck plattan längre ut för att springa.
 @990e2608 Håll {} medan du går för att springa.
 @6b12ec1f C (eller Tab)
 @9b7d8c35 menyknappen (uppe till höger)

@@ -113,6 +113,7 @@
 @79539c98 Ha veled együtt zuhant át a Visszhangon, az ár bárhol letehette ezen a parton.
 @db171a41 Ó-Mere halászai mindent látnak, amit kivet a tenger. Gyere. Elviszlek oda.
 @22540e41 Tipp: Sela Ár-mágiát ismer. Ha két hős csíkja megtelt, együtt bevethetnek egy Kettős Technikát.
+@14ef51ca Tipp: a Várás megtartja egy hős körét, amíg egy másik hős is készen nem áll.
 @a2063f8e Hínárerdő. Jó ok nélkül oda senki sem megy be. Előbb kérdezzünk Ó-Mere-ben.
 @102dd10d Az ár elborítja a barlang száját. Talán a Hínárerdőn át van másik bejárat.
 @061fb7b1 Ó-Mere
@@ -992,6 +993,12 @@
 @61e6be1a Nem
 
 # src/game/menus.rs
+@10bc5e48 - sérült -
+@0d6c0b52 Ez a mentés nem olvasható.
+@ef32b9f3 Automatikus mentés
+@0bd501c0 Várás
+@6a560f34 Várás egy másik hősre
+@d4c43b33 Nincs kire várni.
 @3a21ea8d KOROK ÁRJA
 @cbf62675 Öt Harang. Öt Kor. Egy Ár.
 @9aad9c31 Új játék
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 Szintlépés: {}, {}. szint!
 @d0d3a155 {} új technikája: {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Beszélj Odile nagyival a világítótoronyban.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Vizsgálat
 @f9bd04e7 Shift
 @1ec4e792 Tartsd lenyomva séta közben a futáshoz
-@be5aff4a Pad
-@267e0f90 Told tovább kifelé a futáshoz
 @f62956df Menü - Napló: a következő cél
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a a bal oldali pad
 @c2ee967a a D-pad vagy a bal kar
 @cd57e528 Futáshoz tartsd lenyomva a Shiftet séta közben.
-@8f94bd53 Futáshoz told kijjebb a padot.
 @990e2608 Futáshoz tartsd lenyomva séta közben: {}.
 @6b12ec1f C (vagy Tab)
 @9b7d8c35 a menügomb (jobb felül)

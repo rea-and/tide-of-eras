@@ -70,7 +70,13 @@ pub async fn run(args: Vec<String>) {
     let mut p = Pt { rep: vec![], caps: vec![], rt: make_rt(), chapter: 1, stats: Default::default(), battle_log: vec![], talked: HashSet::new(), seen_dialog: false };
     p.note("# Tide of Eras — playtest report\n");
     p.note("## 1. Static content checks\n");
-    static_checks(&g, &mut p);
+    let issues = static_issues(Some(&g.assets));
+    if issues.is_empty() {
+        p.note("No static issues found.");
+    }
+    for i in issues {
+        p.note(format!("- [static] {}", i));
+    }
     p.note("\n## 2. Play-through log (natural levels, real walking)\n");
     play(&mut g, &mut p).await;
     summary(&g, &mut p);
@@ -94,7 +100,10 @@ fn walk_cmds(cmds: &[Cmd], f: &mut dyn FnMut(&Cmd)) {
     }
 }
 
-fn static_checks(g: &Game, p: &mut Pt) {
+/// Everything the content refers to by name must exist: scripts, items, enemies, maps, music, flags...
+/// The font and prop checks need the loaded `assets` (a window); without them they are skipped.
+fn static_issues(assets: Option<&crate::art::assets::Assets>) -> Vec<String> {
+    let glyph = |ch: char| assets.is_none_or(|a| a.font.has_glyph(ch));
     let mut issues: Vec<String> = vec![];
     let mut ids: Vec<(String, String)> = vec![]; // (script id, where)
     let mut flags_checked: HashMap<String, String> = HashMap::new();
@@ -148,7 +157,7 @@ fn static_checks(g: &Game, p: &mut Pt) {
             check_formation(e.formation, &format!("{} encounter", m), &monsters, &mut issues);
         }
         for pr in &d.props {
-            let ok = if let Some(mid) = pr.kind.strip_prefix("mon:") { monsters.contains(mid) } else { g.assets.props.contains_key(pr.kind) };
+            let ok = if let Some(mid) = pr.kind.strip_prefix("mon:") { monsters.contains(mid) } else { assets.is_none_or(|a| a.props.contains_key(pr.kind)) };
             if !ok {
                 issues.push(format!("map `{}` prop `{}` has no art for kind `{}`", m, pr.id, pr.kind));
             }
@@ -177,7 +186,7 @@ fn static_checks(g: &Game, p: &mut Pt) {
             Cmd::Say(who, text) => {
                 *speakers.entry(who.to_string()).or_default() += 1;
                 for ch in text.chars().chain(who.chars()) {
-                    if !g.assets.font.has_glyph(ch) {
+                    if !glyph(ch) {
                         bad_chars.insert(ch);
                     }
                 }
@@ -188,19 +197,19 @@ fn static_checks(g: &Game, p: &mut Pt) {
             Cmd::Ask(who, text, _, _) => {
                 *speakers.entry(who.to_string()).or_default() += 1;
                 for ch in text.chars() {
-                    if !g.assets.font.has_glyph(ch) {
+                    if !glyph(ch) {
                         bad_chars.insert(ch);
                     }
                 }
             }
             Cmd::Card(a, b, _) => {
                 for ch in a.chars().chain(b.chars()) {
-                    if !g.assets.font.has_glyph(ch) {
+                    if !glyph(ch) {
                         bad_chars.insert(ch);
                     }
                 }
                 // the body wraps; only the title line must fit
-                if g.assets.font.width(a) > vw() - 16.0 {
+                if assets.is_some_and(|s| s.font.width(a) > vw() - 16.0) {
                     issues.push(format!("card title too wide for the screen in `{}`: \"{}\"", id, a));
                 }
             }
@@ -253,7 +262,7 @@ fn static_checks(g: &Game, p: &mut Pt) {
         issues.push(format!("{} dialogue lines are very long (>230 chars, 4+ pages)", long_lines));
     }
     let mut talky: Vec<(String, usize)> = speakers.into_iter().filter(|(s, n)| *n >= 5 && !s.is_empty() && !portraits.contains(s.as_str()) && !s.starts_with("???")).collect();
-    talky.sort_by(|a, b| b.1.cmp(&a.1));
+    talky.sort_by_key(|t| std::cmp::Reverse(t.1));
     for (s, n) in talky {
         issues.push(format!("speaker `{}` has {} lines but no portrait", s, n));
     }
@@ -264,12 +273,7 @@ fn static_checks(g: &Game, p: &mut Pt) {
             issues.push(format!("{}'s weapon tiers don't strictly improve: {:?} {:?}", who, list, sc));
         }
     }
-    if issues.is_empty() {
-        p.note("No static issues found.");
-    }
-    for i in issues {
-        p.note(format!("- [static] {}", i));
-    }
+    issues
 }
 
 fn check_formation(f: &str, at: &str, monsters: &HashSet<&str>, issues: &mut Vec<String>) {
@@ -1106,4 +1110,13 @@ fn summary(g: &Game, p: &mut Pt) {
         p.note(line);
     }
     p.note(format!("- **Whole game ≈ {:.1} hours** (final levels {}, gold {})", total / 3600.0, levels(g), g.party.gold));
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn content_refers_only_to_things_that_exist() {
+        let issues = super::static_issues(None);
+        assert!(issues.is_empty(), "\n{}", issues.join("\n"));
+    }
 }

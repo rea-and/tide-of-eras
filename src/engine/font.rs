@@ -559,7 +559,11 @@ impl Font {
 
     /// Text with a dark drop shadow, the classic JRPG look.
     pub fn draw_sh(&self, s: &str, x: f32, y: f32, col: Color) {
-        let s = crate::i18n::tr(s);
+        self.draw_sh_untranslated(crate::i18n::tr(s), x, y, col);
+    }
+
+    /// Drop-shadow text exactly as given (already translated).
+    pub fn draw_sh_untranslated(&self, s: &str, x: f32, y: f32, col: Color) {
         self.draw_raw(s, x + 1.0, y + 1.0, Color::new(0.0, 0.0, 0.05, 0.85 * col.a), 1.0);
         self.draw_raw(s, x, y, col, 1.0);
     }

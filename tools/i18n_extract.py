@@ -19,7 +19,9 @@ FILES = [
     "src/content/story/ch1.rs", "src/content/story/ch2.rs", "src/content/story/ch3.rs",
     "src/content/story/ch4.rs", "src/content/story/side.rs", "src/content/story/mod.rs",
     "src/content/data.rs", "src/content/world.rs", "src/content/maps.rs",
-    "src/game/mod.rs", "src/game/menus.rs", "src/game/battle.rs", "src/game/party.rs",
+    "src/game/mod.rs", "src/game/field.rs", "src/game/events.rs", "src/game/menus.rs",
+    "src/game/battle/mod.rs", "src/game/battle/menu.rs", "src/game/battle/action.rs", "src/game/battle/draw.rs",
+    "src/game/party.rs",
     "src/game/journal.rs", "src/game/hints.rs", "src/game/unlock.rs",
     "src/engine/input.rs", "src/engine/touch.rs", "src/app.rs",
 ]
@@ -39,7 +41,7 @@ def fnv(s: str) -> str:
     return f"{h:08x}"
 
 
-JUNK = re.compile(r"^English$|\\n.*\{\}|\{\}.*\\n|on solid|out of bounds|missing rows|warp target|^move \{\}|^\{\} -> ")
+JUNK = re.compile(r"^English$|\{MAGIC\}|\\n.*\{\}|\{\}.*\\n|on solid|out of bounds|missing rows|warp target|^move \{\}|^\{\} -> ")
 
 
 def player_facing(s: str) -> bool:
@@ -68,7 +70,8 @@ def main():
         if not os.path.exists(path):
             continue
         src = open(path, encoding="utf-8").read()
-        # drop comments and test modules
+        # drop test modules (always last in a file) and comments
+        src = src.split("#[cfg(test)]\nmod tests")[0]
         src = re.sub(r"//[^\n]*", "", src)
         speakers = {m.start(2): m.group(1) for m in SAY.finditer(src)}
         block = []

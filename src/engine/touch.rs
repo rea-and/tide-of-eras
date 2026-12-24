@@ -3,6 +3,7 @@
 //!
 //! - D-pad: hold and slide; pushing well past the pad (or holding B) runs.
 //! - A: confirm / talk.   B: cancel (and run while held).   Menu button: field menu.
+//!
 //! The pad fades out as soon as a hardware key is used and comes back on the next touch.
 use crate::engine::gfx::*;
 use macroquad::prelude::*;

@@ -1,7 +1,8 @@
 [package]
 name = "tide_of_eras"
-version = "1.1.1"
+version = "1.2.0"
 edition = "2024"
+license = "MIT"
 description = "Tide of Eras: an original 16-bit-style time-travel JRPG"
 
 [lib]
@@ -44,3 +45,17 @@ exclude = ["vendor/quad-snd"]
 # Patched audio backend: compact sample storage, no big copies on the audio thread, and an
 # Android OpenSL watchdog that rebuilds the player if the system stops calling back.
 quad-snd = { path = "vendor/quad-snd" }
+
+[lints.clippy]
+# style preferences this codebase doesn't follow; everything else must stay clean (CI denies warnings)
+collapsible_if = "allow"
+collapsible_match = "allow"
+if_same_then_else = "allow"
+int_plus_one = "allow"
+manual_is_multiple_of = "allow"
+manual_range_contains = "allow"
+new_without_default = "allow"
+single_match = "allow"
+too_many_arguments = "allow"
+type_complexity = "allow"
+unnecessary_cast = "allow"

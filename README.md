@@ -1,102 +1,170 @@
-<p align="center"><img src="docs/images/icon.png" width="128" alt="Tide of Eras icon"></p>
-
-# Tide of Eras
-
-![Tide of Eras: Five Bells. Five Ages. One Tide.](docs/images/banner.jpg)
-
-An original 16-bit-style time-travel JRPG, written in Rust on the [macroquad](https://macroquad.rs) engine.
-All art, music, sound, maps and story are generated or authored in this repository — there are no external asset files.
-
-| Platform | Build | Output |
-|---|---|---|
-| macOS (Apple Silicon) | `platforms/macos/build.sh` | `dist/Tide of Eras.app` |
-| Android (arm64 / armv7, Android 8+) | `platforms/android/build.sh [--install]` | `dist/TideOfEras.apk` |
-| Development (any desktop) | `cargo run --release` | |
-
-Android setup and details: [`platforms/android/README.md`](platforms/android/README.md). Publishing on Google Play: [`platforms/android/PUBLISHING.md`](platforms/android/PUBLISHING.md).
-
 <p align="center">
-  <img src="docs/images/battle.jpg" width="49%" alt="Active-time battle in the kelp forest">
-  <img src="docs/images/frozen-city.jpg" width="49%" alt="The frozen city of Rimehaven">
+  <img src="docs/images/banner.jpg" alt="Tide of Eras: Five Bells. Five Ages. One Tide.">
 </p>
 
-## The story (four chapters)
-| Chapter | Era | Environment | Optional content |
-|---|---|---|---|
-| 1. The Drowned Bell | 1206 / 606 | coast, fishing village, kelp forest, reef caves | Coast of Mere world map |
-| 2. The Ember Bell | year 88 | volcanic island, forge village, ash wastes, lava caves | Emberhold world map; Glass Grotto rescue quest |
-| 3. The Frost Bell | year 1650 | frozen bay over drowned Saltmere, ice city, glacier, clockwork vault | Frozen Coast world map; the frozen lighthouse quest |
-| 4. The Hollow Tide | outside time | void islands, echo halls, the spire, the Dawn Bell | Hollow Sea world map; lost moments + the Memory Garden superboss |
+<p align="center">
+  <strong>A complete 16-bit-style time-travel RPG, written in Rust, with every sprite, song and map made in code.</strong>
+</p>
 
-The story ends with Chapter 4. From Chapter 2 on, any save lantern can send the party back to earlier ages ("Ride the Echo") to finish missed side content. Design notes: [`docs/chapters-2-4-design.md`](docs/chapters-2-4-design.md).
+<p align="center">
+  <a href="https://github.com/rea-and/tide-of-eras/actions/workflows/ci.yml"><img src="https://github.com/rea-and/tide-of-eras/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://github.com/rea-and/tide-of-eras/releases/latest"><img src="https://img.shields.io/github/v/release/rea-and/tide-of-eras?color=e0a030" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Android-555" alt="Platforms: macOS and Android">
+  <img src="https://img.shields.io/badge/languages-22-555" alt="22 languages">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rea-and/tide-of-eras/releases/latest"><strong>Download</strong></a> ·
+  <a href="#build-from-source">Build</a> ·
+  <a href="#controls">Controls</a> ·
+  <a href="#development">Development</a>
+</p>
+
+The bell at the bottom of Saltmere Bay has slept for six hundred years. Today they raise it. Today it rings.
+
+Follow Wren, a lighthouse keeper's grandson, Izzy, an engineer, and Sela, a priestess from six centuries in the past, as
+they chase the voice of a sunken bell through the ages of one coastline.
+
+<table>
+  <tr>
+    <td><img src="docs/images/saltmere.jpg" alt="The village of Saltmere on festival day"></td>
+    <td><img src="docs/images/battle.jpg" alt="Choosing a Dual Tech in a kelp forest battle"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/frozen-city.jpg" alt="The bay frozen solid, centuries later"></td>
+    <td><img src="docs/images/hollow-tide.jpg" alt="A Triple Tech in the Hollow Tide"></td>
+  </tr>
+</table>
+
+## Features
+
+- **A finished story in four chapters**, with side quests, world maps and an optional superboss.
+- **Battles on the field map** with active-time gauges. Heroes can *Wait* for each other to unleash Dual and Triple Techs.
+- **Everything is made in code**: pixel art, a synthesised 26-song soundtrack, sound effects, maps and cutscenes. The only bundled assets are the pixel fonts for Chinese, Japanese and Korean.
+- **Two screen formats**: a 4:3 frame (256×224) and 16:9 widescreen (320×180), switchable at any time.
+- **Keyboard, gamepad and touch** controls, with on-screen prompts that match the device in use.
+- **Autosave and three save slots**, with a backup that takes over if a save file is damaged.
+- **22 languages**, following the system language by default.
+
+| Chapter | Era | Where it takes you |
+|---|---|---|
+| 1. The Drowned Bell | 1206 and 606 | A fishing village on festival day, a kelp forest, reef caves |
+| 2. The Ember Bell | 88 | A volcanic island where forge-folk cast the first Bell |
+| 3. The Frost Bell | 1650 | The same bay frozen solid, and the last city on the ice |
+| 4. The Hollow Tide | Outside time | Void islands, halls of echoes, the Dawn Bell |
+
+## Download
+
+Get the latest build from [**Releases**](https://github.com/rea-and/tide-of-eras/releases/latest).
+
+- **macOS** (Apple Silicon, macOS 11 or later): unzip and open the app. It isn't notarised by Apple, so the first time you may need to allow it in *System Settings → Privacy & Security → Open Anyway*.
+- **Android** (8.0 or later): install the APK. This version plays Chapter 1; the later chapters are a Google Play purchase, which a sideloaded copy can't make. The desktop game is complete.
+
+## Build from source
+
+You need a current stable [Rust](https://rustup.rs) toolchain. On Linux, also install the ALSA headers (`libasound2-dev` on Debian and Ubuntu).
+
+```sh
+git clone https://github.com/rea-and/tide-of-eras.git
+cd tide-of-eras
+cargo run --release
+```
+
+| Package | Command | Output |
+|---|---|---|
+| macOS app | `platforms/macos/build.sh` | `dist/Tide of Eras.app` |
+| Android APK | `platforms/android/build.sh` | `dist/TideOfEras.apk` |
+
+Android needs the SDK and NDK: see the [Android guide](platforms/android/README.md). CI builds and tests Windows and Linux
+too, but nobody has play-tested the game there yet.
 
 ## Controls
 
-| Keyboard | Touch (phones/tablets) | Action |
-|---|---|---|
-| Arrows / WASD | D-pad (left) | Move, navigate menus |
-| Shift | Push the D-pad further, or hold B | Run |
-| Z / Enter / Space | A | Talk, confirm |
-| X / Esc / Backspace | B / system Back | Cancel (in battle: next ready hero) |
-| C / Tab | Menu button (top right) | Field menu (items, techs, equipment, options, save) |
-| F2 | Options → Screen | 4:3 SNES frame (256×224) / 16:9 (320×180) |
-| F11 or Cmd+F | (always fullscreen) | Fullscreen |
+| Action | Keyboard | Gamepad | Touch |
+|---|---|---|---|
+| Move, choose | Arrows or WASD | D-pad or left stick | D-pad |
+| Talk, confirm | Z, Enter or Space | A / Cross | A |
+| Cancel; next hero in battle | X, Esc or Backspace | B / Circle | B |
+| Run | Hold Shift | Hold B / Circle | Hold B, or push the D-pad further |
+| Field menu | C or Tab | Start | Menu button |
+| 4:3 / 16:9 | F2 | Options → Screen | Options → Screen |
+| Fullscreen | F11 or Cmd+F | Options | Always fullscreen |
 
-The on-screen pad fades out when a keyboard/gamepad key is used and returns on the next touch.
-On desktop, `--touch` (or `TOE_TOUCH=1`) shows the touch pad with the mouse acting as a finger.
+Save at the blue lanterns, which also heal the party, or anywhere on a world map. The game also saves by itself when you
+enter a new area, win a battle or leave the app; pick *Autosave* under Continue to resume.
 
-Saves and settings: macOS `~/Library/Application Support/TideOfEras/`, Android app-private storage,
-Windows `%APPDATA%\TideOfEras`, Linux `~/.local/share/tide-of-eras`. Save at the blue lanterns, which also restore the party.
+<details>
+<summary>Where saves are stored</summary>
 
-## Systems
-- In-place battles on the field map, ATB gauges (wait mode), Attack / Tech / Item / Flee
-- Single techs learned by level, plus Dual Techs between pairs of heroes (Grapple Drop, Beacon Tide, Steam Burst)
-- Area / line / all-target techs, elemental weaknesses, poison, stun, guard, multi-part boss with regrowing claws
-- Shops, inns, equipment, levelling, three save slots, options (screen format, volumes, fullscreen)
-- Event-script engine for cutscenes
+| System | Folder |
+|---|---|
+| macOS | `~/Library/Application Support/TideOfEras/` |
+| Windows | `%APPDATA%\TideOfEras` |
+| Linux | `~/.local/share/tide-of-eras` |
+| Android | The app's private storage |
 
-## Project layout
+</details>
+
+## Development
+
+The game is a single Rust crate on [macroquad](https://macroquad.rs), plus a thin wrapper crate for Android.
+
 ```
-Cargo.toml                 workspace: the game crate + the Android wrapper crate
 src/
-  main.rs                  desktop entry point (thin)
-  lib.rs                   module tree + shared entry `run()`
-  app.rs                   window config, frame rendering, main loop
-  platform.rs              per-OS: save location, touch-first flag, quitting
-  devtools.rs              desktop-only: --shot, --autoplay, --wav, --icon, --sheets
-  engine/                  gfx helpers, font, synth/audio, input, touch pad, ui, fx, script commands
-  art/                     procedural pixel art: chars, tiles, monsters, texture cache (assets)
-  content/                 story/ (one file per chapter + side quests), world, data, music, maps_gen (generated)
-  game/                    Game state + field/script interpreter (mod.rs), battle, menus, party
-platforms/
-  macos/build.sh           .app bundle (arm64, icns, ad-hoc signed)
-  android/                 cdylib wrapper crate, manifest, launcher icons, APK build script
-tools/
-  mapgen.py, maps_ch234.py map layouts → src/content/maps_gen.rs (with reachability checks)
-  screenshots.py           screenshot every area
+  app.rs          window, main loop, frame rendering
+  engine/         graphics helpers, font, synth and audio, input, UI, effects
+  art/            procedural pixel art: characters, monsters, tiles
+  content/        story scripts, world, items, enemies, music
+  game/           field, events, menus, party, saves
+    battle/       turn flow, actions, enemy AI, menus, drawing
+  devtools.rs     screenshots, test bots, exporters
+lang/             translations (see lang/README.md)
+platforms/        macOS and Android packaging
+tools/            map generator, translation and screenshot scripts
 ```
 
-## Developer tools
+### Checks
+
+CI runs these on every push:
+
 ```sh
-cargo test                                         # map/warp/entity validation
-python3 tools/mapgen.py saltmere                   # regenerate maps, print one
-python3 tools/screenshots.py [out_dir] [--format 43|wide|both] [--maps saltmere,kelpwood]  # screenshot every area
-target/release/tide_of_eras --autoplay out/ [wide] # bot plays all 4 chapters + side quests start→credits (TOE_BATTLE_LOG=1 logs fights)
-target/release/tide_of_eras --shot out.png <map> <x> <y> [wide] [touch] [battle=<formation>] [bmenu=root|techs|target|victory|triple] [members=sela,izzy]
-target/release/tide_of_eras --playtest out/ [wide]    # QA bot: natural play-through (real walking, all NPCs/chests/fights) → out/report.md + screenshot contact sheets
-target/release/tide_of_eras --sheets out.png wren hask_npc  # export character sprite sheets (3x) for review
-target/release/tide_of_eras --wav out/             # render the soundtrack to WAV files
-target/release/tide_of_eras --mute                 # skip audio
-target/release/tide_of_eras --touch                # desktop test of the touch controls
+cargo test                                               # battle rules, saves, maps, content references
+cargo clippy --workspace --all-targets -- -D warnings
+python3 tools/i18n_check.py                              # translations complete and valid
 ```
-`--shot ... touch` uses a phone-shaped window and also writes `<out>.window.png` including the on-screen controls.
 
-## Adding content
-Maps: `tools/mapgen.py` (chapter 1) / `tools/maps_ch234.py` (chapters 2-4) + `src/content/world.rs`.
-Scripts: `src/content/story/{ch1,ch2,ch3,ch4,side}.rs`. Enemies, formations, items, techs: `src/content/data.rs`;
-enemy AI and boss mechanics: `src/game/battle.rs`; monster art: `src/art/monsters.rs`; tile themes: `src/art/tiles.rs`.
+### Tools
 
-## Adding platforms
-Platform-specific code belongs in `src/platform.rs` (and, if it needs its own entry point or packaging,
-a folder under `platforms/`). Windows and Linux should build with plain `cargo build --release` (untested so far);
-iOS would follow the Android pattern (a wrapper crate + Xcode project), with `platform::MOBILE` already covering touch.
+Build with `cargo build --release`, then run `target/release/tide_of_eras` with:
+
+| Option | What it does |
+|---|---|
+| `--autoplay out/ [wide]` | A bot plays the whole story, start to credits |
+| `--playtest out/ [wide]` | A bot explores on foot, talks to everyone and writes `out/report.md` |
+| `--shot out.png <map> <x> <y> [wide] [battle=<formation>] [lang=de]` | Takes one screenshot |
+| `--sheets out.png wren izzy` | Exports character sprite sheets |
+| `--wav out/` | Renders the soundtrack to WAV files |
+| `--touch` | Shows the touch controls on desktop, with the mouse as a finger |
+| `--mute` | Runs without audio |
+
+`python3 tools/screenshots.py` captures every area of the game.
+
+### Changing the game
+
+| To change | Edit |
+|---|---|
+| Maps | `tools/mapgen.py` (Chapter 1) or `tools/maps_ch234.py`, then run `python3 tools/mapgen.py` |
+| Story and cutscenes | `src/content/story/` |
+| Enemies, items, techs | `src/content/data.rs` |
+| Boss and enemy behaviour | `src/game/battle/ai.rs` |
+| Text in any language | `lang/`, following [its guide](lang/README.md) |
+
+More: [design notes for Chapters 2–4](docs/chapters-2-4-design.md) · [publishing on Google Play](platforms/android/PUBLISHING.md)
+
+## License
+
+[MIT](LICENSE) © 2026 Andrea Carlevato
+
+Third-party parts keep their own licenses: the CJK pixel fonts ([SIL Open Font License](assets/fonts/OFL-FusionPixel.txt)),
+the patched audio backend in `vendor/quad-snd/` (MIT or Apache-2.0), and the Google Play Billing libraries used by the Android build.

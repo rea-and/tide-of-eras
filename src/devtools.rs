@@ -132,6 +132,10 @@ async fn screenshot_mode(args: Vec<String>) {
         g.can_save_here = true;
         g.mode = Mode::Menu(menus::MenuState::new());
     }
+    // `save` / `load`: the save slots
+    if let Some(a) = args.iter().find(|a| matches!(a.as_str(), "save" | "load")) {
+        g.mode = Mode::SaveLoad(menus::SaveState::new(a == "save"));
+    }
     // `hint=talk|run|menu`: show a field button prompt
     if let Some(h) = args.iter().find_map(|a| a.strip_prefix("hint=")) {
         use crate::game::hints::Prompt;

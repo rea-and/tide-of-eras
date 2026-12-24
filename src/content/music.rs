@@ -329,9 +329,7 @@ fn saltmere() -> SongDef {
     let groove = "v11 k8 v5 h8 h8 v9 s8 v5 h8 h8";
     let fill = "v9 s16 s16 s8 s8 s16 s16 s8 s8";
     let drums = leak(format!("[v11 k4. v9 s4.]3 {fill} [[{groove}]7 {fill}]5"));
-    let flute = leak(format!(
-        "@10 v8 q8 [r2.]20 [o5 g2. | e2. | d2. | f+2. | g2. | e2. | e4. f+4. | g2. |]2 [r2.]8"
-    ));
+    let flute = leak("@10 v8 q8 [r2.]20 [o5 g2. | e2. | d2. | f+2. | g2. | e2. | e4. f+4. | g2. |]2 [r2.]8".to_string());
     SongDef {
         name: "saltmere",
         bpm: 168.0,

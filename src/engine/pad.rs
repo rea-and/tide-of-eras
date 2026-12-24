@@ -133,9 +133,7 @@ mod imp {
                     kind = Some(k);
                 }
             }
-            for i in 0..4 {
-                s.dir[i] = held[i];
-            }
+            s.dir.copy_from_slice(&held[..4]);
             s.confirm = held[4] && !self.prev[4];
             s.cancel = held[5] && !self.prev[5];
             s.menu = held[6] && !self.prev[6];
@@ -229,9 +227,7 @@ mod imp {
                 println!("  controllers now: {names:?}");
             }
             self.last_names = names;
-            for i in 0..4 {
-                s.dir[i] = held[i];
-            }
+            s.dir.copy_from_slice(&held[..4]);
             s.confirm = held[4] && !self.prev[4];
             s.cancel = held[5] && !self.prev[5];
             s.menu = held[6] && !self.prev[6];

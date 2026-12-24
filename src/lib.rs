@@ -8,7 +8,6 @@
 //! - `platform` per-OS differences (save location, touch-first, quitting)
 //! - `i18n`     translations (English text is the key; lang/*.txt)
 //! - `store`    the paid unlock for Chapters 2-4 (Google Play Billing on Android)
-//! - `store`    the paid unlock for Chapters 2-4 (Google Play Billing on Android)
 //! - `app`      window config, frame rendering and the main loop
 //! - `devtools` desktop-only tools (screenshots, autoplay bot, WAV/icon/sprite export)
 pub mod app;

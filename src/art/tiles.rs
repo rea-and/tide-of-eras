@@ -33,6 +33,13 @@ pub enum Theme {
     HollowWorld,
 }
 
+impl Theme {
+    /// The small-scale maps that connect a chapter's places.
+    pub fn is_world_map(self) -> bool {
+        matches!(self, Theme::Overworld | Theme::EmberWorld | Theme::FrostWorld | Theme::HollowWorld)
+    }
+}
+
 // ============================================================== palettes
 
 #[derive(Clone)]
@@ -1365,13 +1372,13 @@ fn build_terrain(r: &mut R) {
     r.dw = chamfer(&r.wet, pw, ph);
     let nd: Vec<bool> = r.terr.iter().map(|&t| t != TD).collect();
     r.dd = chamfer(&nd, pw, ph);
-    if r.terr.iter().any(|&t| t == TL) {
+    if r.terr.contains(&TL) {
         let m: Vec<bool> = r.terr.iter().map(|&t| t == TL).collect();
         let inv: Vec<bool> = m.iter().map(|b| !b).collect();
         r.lv_in = chamfer(&inv, pw, ph);
         r.lv_out = chamfer(&m, pw, ph);
     }
-    if r.terr.iter().any(|&t| t == TV) {
+    if r.terr.contains(&TV) {
         let m: Vec<bool> = r.terr.iter().map(|&t| t == TV).collect();
         let inv: Vec<bool> = m.iter().map(|b| !b).collect();
         r.vd_in = chamfer(&inv, pw, ph);
@@ -4277,7 +4284,7 @@ fn draw_waterfall(r: &R, c: &mut Canvas, x: i32, y: i32, f: i32) {
 // ============================================================== tall object sprites
 
 /// Painterly canopy made of overlapping leaf clumps lit from the upper-left.
-fn canopy(c: &mut Canvas, clumps: &mut Vec<(f32, f32, f32)>, leaf: &[Color; 5], seed: u32) {
+fn canopy(c: &mut Canvas, clumps: &mut [(f32, f32, f32)], leaf: &[Color; 5], seed: u32) {
     clumps.sort_by(|a, b| a.1.partial_cmp(&b.1).unwrap());
     for (i, &(cx, cy, r)) in clumps.iter().enumerate() {
         let s = seed + i as u32 * 17;

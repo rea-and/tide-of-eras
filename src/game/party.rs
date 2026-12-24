@@ -1,6 +1,9 @@
-//! Runtime party state, inventory, levelling and save files.
+//! Runtime party state, inventory, levelling and the save-file format.
 use crate::content::data::*;
 use std::collections::{BTreeMap, HashSet};
+
+const MAGIC: &str = "TIDE_OF_ERAS_SAVE";
+const VERSION: u32 = 2;
 
 #[derive(Clone, Debug)]
 pub struct Member {
@@ -100,10 +103,10 @@ impl Member {
             let after = self.stats();
             self.hp += after.max_hp - before.max_hp;
             self.mp += after.max_mp - before.max_mp;
-            msgs.push(crate::i18n::trf("{} reached level {}!", &[&(self.name()).to_string(), &(self.level).to_string()]));
+            msgs.push(crate::i18n::trf("{} reached level {}!", &[self.name(), &(self.level).to_string()]));
             for t in techs() {
                 if t.user == self.id && t.partner.is_none() && t.level == self.level {
-                    msgs.push(crate::i18n::trf("{} learned {}!", &[&(self.name()).to_string(), &(t.name).to_string()]));
+                    msgs.push(crate::i18n::trf("{} learned {}!", &[self.name(), t.name]));
                 }
             }
         }
@@ -118,6 +121,8 @@ pub struct Party {
     pub gold: i32,
     pub flags: HashSet<String>,
     pub playtime: f64,
+    /// field monsters already beaten (map, index); they stay down until the party rests at an inn
+    pub cleared: HashSet<(String, usize)>,
 }
 
 impl Party {
@@ -174,7 +179,7 @@ impl Party {
 
     pub fn serialize(&self, map: &str, x: f32, y: f32) -> String {
         let mut s = String::new();
-        s.push_str("TIDE_OF_ERAS_SAVE 1\n");
+        s.push_str(&format!("{MAGIC} {VERSION}\n"));
         s.push_str(&format!("map {}\npos {} {}\ngold {}\ntime {}\n", map, x, y, self.gold, self.playtime));
         for m in &self.members {
             s.push_str(&format!(
@@ -197,6 +202,12 @@ impl Party {
         for f in flags {
             s.push_str(&format!("flag {}\n", f));
         }
+        let mut cleared: Vec<_> = self.cleared.iter().collect();
+        cleared.sort();
+        for (m, i) in cleared {
+            s.push_str(&format!("cleared {} {}\n", m, i));
+        }
+        s.push_str("end\n");
         s
     }
 
@@ -205,7 +216,9 @@ impl Party {
         let mut map = String::new();
         let (mut x, mut y) = (0.0, 0.0);
         let mut lines = text.lines();
-        if !lines.next()?.starts_with("TIDE_OF_ERAS_SAVE") {
+        let version: u32 = lines.next()?.strip_prefix(MAGIC)?.trim().parse().ok()?;
+        // since version 2 a save ends with "end": anything else was cut off
+        if version >= 2 && text.lines().last() != Some("end") {
             return None;
         }
         for line in lines {
@@ -234,6 +247,9 @@ impl Party {
                 ["flag", f] => {
                     p.flags.insert(f.to_string());
                 }
+                ["cleared", m, i] => {
+                    p.cleared.insert((m.to_string(), i.parse().ok()?));
+                }
                 _ => {}
             }
         }
@@ -244,27 +260,46 @@ impl Party {
     }
 }
 
-pub fn save_dir() -> std::path::PathBuf {
-    crate::platform::data_dir()
-}
+#[cfg(test)]
+mod tests {
+    use super::*;
 
-pub fn save_path(slot: usize) -> std::path::PathBuf {
-    save_dir().join(format!("save{}.txt", slot))
-}
+    #[test]
+    fn save_round_trip() {
+        let mut p = Party::new_game();
+        p.join("sela");
+        p.members[1].acc = "shell".into();
+        p.members[0].hp = 7;
+        p.gold = 1234;
+        p.playtime = 5025.5;
+        p.flags.insert("met_sela".into());
+        p.cleared.insert(("kelpwood".into(), 3));
+        let text = p.serialize("kelpwood", 88.0, 94.0);
+        let (q, map, x, y) = Party::deserialize(&text).unwrap();
+        assert_eq!((map.as_str(), x, y), ("kelpwood", 88.0, 94.0));
+        assert_eq!(q.serialize(&map, x, y), text);
+        assert_eq!((q.members[0].hp, q.members[1].acc.as_str()), (7, "shell"));
+        assert!(q.cleared.contains(&("kelpwood".to_string(), 3)));
+    }
 
-pub fn write_save(slot: usize, data: &str) -> bool {
-    std::fs::write(save_path(slot), data).is_ok()
-}
+    #[test]
+    fn cut_off_saves_are_rejected() {
+        let text = Party::new_game().serialize("saltmere", 1.0, 2.0);
+        for n in 0..text.len() - 1 {
+            assert!(Party::deserialize(&text[..n]).is_none(), "accepted a save cut off at byte {n}");
+        }
+    }
 
-pub fn read_save(slot: usize) -> Option<String> {
-    std::fs::read_to_string(save_path(slot)).ok()
-}
+    #[test]
+    fn version_1_saves_still_load() {
+        let old = "TIDE_OF_ERAS_SAVE 1\nmap saltmere\npos 100 120\ngold 40\ntime 12.5\nmember wren 3 90 40 8 gaff coat -\nitem tonic 3\nflag intro_done\n";
+        let (p, map, _, _) = Party::deserialize(old).unwrap();
+        assert_eq!((map.as_str(), p.members[0].level, p.count("tonic")), ("saltmere", 3, 3));
+        assert!(p.flag("intro_done"));
+    }
 
-/// Short summary for the save/load menu.
-pub fn save_summary(slot: usize) -> Option<String> {
-    let txt = read_save(slot)?;
-    let (p, map, _, _) = Party::deserialize(&txt)?;
-    let lead = &p.members[0];
-    let t = p.playtime as u64;
-    Some(format!("{} Lv{}  {}  {:02}:{:02}", lead.name(), lead.level, crate::content::world::map_title(&map), t / 3600, (t / 60) % 60))
+    #[test]
+    fn new_game_has_all_monsters_back() {
+        assert!(Party::new_game().cleared.is_empty());
+    }
 }

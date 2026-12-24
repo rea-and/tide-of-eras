@@ -113,6 +113,7 @@
 @79539c98 Dacă a căzut prin Ecou cu tine, mareea ar fi putut s-o lase oriunde pe coasta asta.
 @db171a41 Pescarii din Old Mere văd tot ce aduce marea la mal. Vino. Te duc acolo.
 @22540e41 Sfat: Sela știe magia Mareei. Când indicatoarele a doi eroi sunt pline, pot dezlănțui împreună o Tehnică duală.
+@14ef51ca Sfat: alege Așteaptă ca să păstrezi rândul unui erou până când este gata și altul.
 @a2063f8e Pădurea de Alge. Nimeni nu intră acolo fără un motiv bun. Să întrebăm întâi în Old Mere.
 @102dd10d Mareea acoperă gura peșterii. Poate există altă intrare prin Pădurea de Alge.
 @061fb7b1 Old Mere
@@ -992,6 +993,12 @@
 @61e6be1a Nu
 
 # src/game/menus.rs
+@10bc5e48 - deteriorat -
+@0d6c0b52 Această salvare nu poate fi citită.
+@ef32b9f3 Salvare automată
+@0bd501c0 Așteaptă
+@6a560f34 Așteaptă alt erou
+@d4c43b33 Nu ai pe cine aștepta.
 @3a21ea8d MAREEA ERELOR
 @cbf62675 Cinci Clopote. Cinci Ere. O Maree.
 @9aad9c31 Joc nou
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 {} a ajuns la nivelul {}!
 @d0d3a155 {} a învățat: {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Vorbește cu bunica Odile în far.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Cercetează
 @f9bd04e7 Shift
 @1ec4e792 Ține apăsat cât mergi ca să fugi
-@be5aff4a Pad
-@267e0f90 Împinge mai departe ca să fugi
 @f62956df Meniu - Jurnal: următorul obiectiv
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a padul din stânga
 @c2ee967a D-pad-ul sau stick-ul stâng
 @cd57e528 Ține Shift apăsat cât mergi ca să fugi.
-@8f94bd53 Împinge padul mai departe ca să fugi.
 @990e2608 Ține {} apăsat cât mergi ca să fugi.
 @6b12ec1f C (sau Tab)
 @9b7d8c35 butonul de meniu (dreapta-sus)

@@ -113,6 +113,7 @@
 @79539c98 Se ela caiu pelo Eco com você, a maré pode tê-la deixado em qualquer ponto desta costa.
 @db171a41 Os pescadores de Velha Mere veem tudo que dá na praia. Venha. Eu levo você até lá.
 @22540e41 Dica: Sela conhece a magia da Maré. Quando as barras de dois heróis estão cheias, eles podem soltar uma Técnica Dupla juntos.
+@14ef51ca Dica: escolha Esperar para segurar a vez de um herói até que outro também esteja pronto.
 @a2063f8e O Bosque de Algas. Ninguém entra lá sem um bom motivo. Vamos perguntar em Velha Mere primeiro.
 @102dd10d A maré cobre a entrada da caverna. Talvez haja outro caminho pelo Bosque de Algas.
 @061fb7b1 Velha Mere
@@ -992,6 +993,12 @@
 @61e6be1a Não
 
 # src/game/menus.rs
+@10bc5e48 - danificado -
+@0d6c0b52 Não foi possível ler este jogo salvo.
+@ef32b9f3 Salvamento automático
+@0bd501c0 Esperar
+@6a560f34 Esperar por outro herói
+@d4c43b33 Não há ninguém para esperar.
 @3a21ea8d MARÉ DAS ERAS
 @cbf62675 Cinco Sinos. Cinco Eras. Uma Maré.
 @9aad9c31 Novo Jogo
@@ -1267,7 +1274,6 @@
 # src/game/party.rs
 @674fe636 {} chegou ao nível {}!
 @d0d3a155 {} aprendeu {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Fale com a vó Odile no farol.
@@ -1321,8 +1327,6 @@
 @b1d12b48 Examinar
 @f9bd04e7 Shift
 @1ec4e792 Segure ao andar para correr
-@be5aff4a Pad
-@267e0f90 Empurre mais longe para correr
 @f62956df Menu - Diário: seu próximo objetivo
 
 # src/game/unlock.rs
@@ -1353,7 +1357,6 @@
 @cb59251a o pad à esquerda
 @c2ee967a o D-pad ou o analógico esquerdo
 @cd57e528 Segure Shift ao andar para correr.
-@8f94bd53 Empurre o pad mais longe para correr.
 @990e2608 Segure {} ao andar para correr.
 @6b12ec1f C (ou Tab)
 @9b7d8c35 o botão de menu (canto superior direito)

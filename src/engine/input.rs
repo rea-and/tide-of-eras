@@ -129,7 +129,7 @@ impl Input {
         let run = match self.device {
             Device::Keyboard => crate::i18n::tr("Hold Shift while walking to run.").to_string(),
             // touch: holding B while moving runs (pushing the pad far out works as well)
-            Device::Touch | Device::Pad(_) => crate::i18n::trf("Hold {} while walking to run.", &[&(self.button("B")).to_string()]),
+            Device::Touch | Device::Pad(_) => crate::i18n::trf("Hold {} while walking to run.", &[self.button("B")]),
         };
         let menu = match self.device {
             Device::Keyboard => crate::i18n::tr("C (or Tab)").to_string(),

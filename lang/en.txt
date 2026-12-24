@@ -113,6 +113,7 @@
 @79539c98 [Sela] If she fell through the Echo with you, the tide may have set her down anywhere along this coast.
 @db171a41 [Sela] The fishers of Old Mere see everything that washes ashore. Come. I'll take you there.
 @22540e41 Tip: Sela knows Tide magic. When two heroes' gauges are full, they can unleash a Dual Tech together.
+@14ef51ca Tip: choose Wait to hold a hero's turn until another hero is ready too.
 @a2063f8e [Sela] Kelpwood. Nobody goes in there without good reason. Let's ask in Old Mere first.
 @102dd10d The tide covers the cave mouth. Perhaps there's another way in through Kelpwood.
 @061fb7b1 Old Mere
@@ -975,7 +976,7 @@
 @7eb4e97f The Dawn Bell
 @63c5f5db Saltmere Light (frozen)
 
-# src/game/mod.rs
+# src/game/field.rs
 @75a17ae6 Found {} Marks!
 @367a47d4 Found {} x{}!
 @ef93d5a4 Found {}!
@@ -983,13 +984,13 @@
 @e71b69ed The blue flame flickers warmly. Your party is fully restored.
 @1ff2061c Record your journey?
 @8ef7d9c9 The flame hums with the Echo. Ride it to another age?
+
+# src/game/events.rs
 @43202680 Received {} x{}.
 @ce483430 Received {}.
 @91b94274 {} joined the party!
 @8943df54 You don't have enough Marks.
 @5a7e9e94 Everyone feels rested and restored!
-@b3a43630 Yes
-@61e6be1a No
 
 # src/game/menus.rs
 @3a21ea8d TIDE OF ERAS
@@ -1069,6 +1070,8 @@
 @0a6b8020 Speed
 @d216efbb Max HP
 @8d2225c7 Return to title?
+@b3a43630 Yes
+@61e6be1a No
 @15a8e24c Bought {}.
 @7ca686c2 Not enough Marks.
 @9a63c460 Sold {} for {}.
@@ -1076,13 +1079,16 @@
 @de897825 Sell
 @34ce44a5 Exit
 @76c4853b {} Marks
+@a0a17e72 - empty -
+@10bc5e48 - damaged -
 @29e04692 Your journey has been recorded.
 @08547d14 Could not write save file!
+@0d6c0b52 This save can't be read.
 @03cac5a0 Save your cleared game?
 @735c2d64 Save Journey
 @ff7c8a40 Continue Journey
+@ef32b9f3 Autosave
 @bd850b2f Slot {}
-@a0a17e72 - empty -
 @e3fce5b6 THE TIDE CLAIMS YOU
 @fd7c5241 Press {A} to return to the last save
 @b85e6210 The Drowned Bell
@@ -1128,89 +1134,115 @@
 @1bd58dec None yet. Talk to people!
 @c56efe78 {} (done)
 
-# src/game/battle.rs
+# src/game/battle/mod.rs
+@8ba9331d Attack
+@24254d91 Tech
+@1f648006 Item
+@0bd501c0 Wait
+@600e3021 Flee
 @1fd1efbd When a hero's gauge fills, choose a command!
+@b9ca97a2 Victory!  {} XP   {} Marks
+@204a9d0d Victory!  420 XP   380 Marks
+@ef8dbc4d Found Mega Tonic!
+@6dd5b625 Wren reached Lv 21!
+@435125df Sela learned Undine's Grace!
+
+# src/game/battle/menu.rs
+@844a7ebc Wait for a hero's TIME gauge to fill...
+@a968a4a0 Attack: hit one enemy
+@8288b2a3 Tech: a skill that costs MP
+@f6e4a312 Item: heal or help
+@6a560f34 Wait for another hero
+@c9d290ce Run away from this fight
+@a5978cb8 Next hero
+@385e46de Strike this target
+@ba1c5c94 Use
+@ae1cc414 No techs learned yet.
+@9b35c6bc No items.
+@d4c43b33 There's no one to wait for.
+@df014c78 Got away!
+
+# src/game/battle/action.rs
+@713dc5cb Regrow
+@cf07a290 Rekindle Vent
+@f2b8c218 Reach
 @b0ad77f7 Dive
 @72c4167e Sting
-@e8c97040 Shell Guard
 @f55863c3 Tongue Lash
-@d27e14be Bramble Burst
-@a6ca940c Brine Hex
-@e82b40fc Lure Glow
 @51116174 Crush
 @3753b764 Venom Bite
-@67bc8da6 Coral Mend
 @9f79f94f Coral Slam
-@07e3b813 Dark Tide
-@074f7b7f Hollow Toll
-@e596d455 Drown
-@8ba9331d Attack
-@51e3eadb Maw Crush
-@713dc5cb Regrow
-@a6964abe Gape
-@35001c2d Tidal Surge
-@e9f55d56 Abyssal Roar
-@4dea6e5c Clamp
 @1114dd66 Pincer
-@36347c9f Crystal Mend
-@2647c7a7 Shard Rain
+@4dea6e5c Clamp
+@c7898c27 Ash Fang
+@a8f72480 Searing Dive
+@2f8fdf28 Shadow Claw
+@76d2b373 Tong Pinch
+@30430168 Piston Punch
+@552b1964 Grasp
+@4f7bcffc Obsidian Smash
+@2975726f Glacier Slam
+@0f5bd243 Cinder Maul
+@98eba605 Molten Coil
+@678728cf Piston Crush
+@b9dc5be8 Horn Ram
+@861c502a Piston Strike
+@33375bf5 Frost Bite
+@5e704178 Echo Cleave
+@c95ec81a Devour Moment
 @94e6b6db Glass Bite
-@e59cf402 Lightless
+@2647c7a7 Shard Rain
 @97c5eb67 Cold Lantern
 @441f2636 Keeper's Grief
-@a0704100 Flicker Burn
-@28357253 Howl
-@c7898c27 Ash Fang
-@6c3b7a34 Magma Spit
-@7b5c6bef Harden
-@4f7bcffc Obsidian Smash
-@1b6bd184 Fire Toss
-@76d2b373 Tong Pinch
-@a8f72480 Searing Dive
-@3cd347a2 Ash Hex
-@749cb68d Rekindle
-@2534fcfe Ember Breath
-@0f5bd243 Cinder Maul
-@f69f41b5 Eruption
-@cf07a290 Rekindle Vent
-@52d7bda8 Gather Heat
-@353c53e8 Lava Wave
-@98eba605 Molten Coil
-@d1b88e5c Fire Spout
-@33375bf5 Frost Bite
+@e59cf402 Lightless
+@36347c9f Crystal Mend
+@a6ca940c Brine Hex
+@e596d455 Drown
+@35001c2d Tidal Surge
 @86cb074a Chill Glow
-@b9dc5be8 Horn Ram
-@aa5ab36f Gear Volley
-@861c502a Piston Strike
-@f9dd05aa Whiteout
-@b1f0a1eb Refreeze
-@2975726f Glacier Slam
 @168f2e67 Ice Toss
-@b90dc920 Frost Hex
-@fba87e2a Avalanche
-@c1a51162 Steam Vent
-@8678ec25 Overheat
+@f9dd05aa Whiteout
 @f98241fa Frost Cannon
-@678728cf Piston Crush
 @ce5b01fa Freeze Ray
-@30430168 Piston Punch
-@7415cc33 Fade
-@2f8fdf28 Shadow Claw
-@e279b156 Guard Stance
-@5e704178 Echo Cleave
-@25ab87b4 Starfall
-@c95ec81a Devour Moment
+@b90dc920 Frost Hex
+@e82b40fc Lure Glow
+@074f7b7f Hollow Toll
+@e9f55d56 Abyssal Roar
+@3cd347a2 Ash Hex
 @53dd3424 Dirge
-@dfd7cd97 Choir of Bells
+@25ab87b4 Starfall
 @fbd1e545 Silent Toll
-@eaef8188 Unwind
-@3735643a Hollow Lantern
-@0e3c6075 Erase
-@f2b8c218 Reach
-@0b647182 Gather Dark
 @345a51db Tide of Nothing
-@552b1964 Grasp
+@3735643a Hollow Lantern
 @ea87109e Pull
+@eaef8188 Unwind
+@0e3c6075 Erase
+@a0704100 Flicker Burn
+@d1b88e5c Fire Spout
+@1b6bd184 Fire Toss
+@2534fcfe Ember Breath
+@6c3b7a34 Magma Spit
+@353c53e8 Lava Wave
+@f69f41b5 Eruption
+@c1a51162 Steam Vent
+@d27e14be Bramble Burst
+@aa5ab36f Gear Volley
+@fba87e2a Avalanche
+@51e3eadb Maw Crush
+@e8c97040 Shell Guard
+@a6964abe Gape
+@28357253 Howl
+@7b5c6bef Harden
+@7415cc33 Fade
+@e279b156 Guard Stance
+@52d7bda8 Gather Heat
+@8678ec25 Overheat
+@0b647182 Gather Dark
+@dfd7cd97 Choir of Bells
+@67bc8da6 Coral Mend
+@07e3b813 Dark Tide
+@749cb68d Rekindle
+@b1f0a1eb Refreeze
 @bb6fb86f Gorrak opens its maw wide...!
 @7b7d7cd9 Pyraxis draws the volcano's heat into itself...!
 @247f4b5e The Colossus's boiler shrieks...!
@@ -1236,23 +1268,10 @@
 @cf71b0f9 Miss
 @ccf948d8 Weak!
 @047eccb7 Resist
-@b9ca97a2 Victory!  {} XP   {} Marks
-@844a7ebc Wait for a hero's TIME gauge to fill...
-@a968a4a0 Attack: hit one enemy
-@8288b2a3 Tech: a skill that costs MP
-@f6e4a312 Item: heal or help
-@c9d290ce Run away from this fight
-@a5978cb8 Next hero
-@385e46de Strike this target
-@ba1c5c94 Use
-@ae1cc414 No techs learned yet.
-@9b35c6bc No items.
-@df014c78 Got away!
+
+# src/game/battle/draw.rs
 @a6d53f1f  HP
 @22befb24 TIME
-@24254d91 Tech
-@1f648006 Item
-@600e3021 Flee
 @eb64c2d0 B:next
 @18923d26 X:next
 @76084774 All enemies
@@ -1260,15 +1279,10 @@
 @33d1948e {} of {}
 @793c83b5 VICTORY
 @5ae235e7 Lv
-@204a9d0d Victory!  420 XP   380 Marks
-@ef8dbc4d Found Mega Tonic!
-@6dd5b625 Wren reached Lv 21!
-@435125df Sela learned Undine's Grace!
 
 # src/game/party.rs
 @674fe636 {} reached level {}!
 @d0d3a155 {} learned {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Talk to Gran Odile in the lighthouse.
@@ -1322,8 +1336,6 @@
 @b1d12b48 Examine
 @f9bd04e7 Shift
 @1ec4e792 Hold while walking to run
-@be5aff4a Pad
-@267e0f90 Push it further out to run
 @f62956df Menu - Journal: your next goal
 
 # src/game/unlock.rs
@@ -1354,7 +1366,6 @@
 @cb59251a the pad on the left
 @c2ee967a the D-pad or left stick
 @cd57e528 Hold Shift while walking to run.
-@8f94bd53 Push the pad further out to run.
 @990e2608 Hold {} while walking to run.
 @6b12ec1f C (or Tab)
 @9b7d8c35 the menu button (top right)

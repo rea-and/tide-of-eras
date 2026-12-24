@@ -113,6 +113,7 @@
 @79539c98 Jos hän putosi Kaiun läpi kanssasi, vuorovesi on voinut laskea hänet mihin tahansa tällä rannikolla.
 @db171a41 Vanhan Meren kalastajat näkevät kaiken, mitä rantaan ajautuu. Tule. Vien sinut sinne.
 @22540e41 Vinkki: Sela osaa vuorovesitaikaa. Kun kahden sankarin mittarit ovat täynnä, he voivat käyttää yhdessä paritaidon.
+@14ef51ca Vinkki: valitse Odota, niin sankari säästää vuoronsa, kunnes toinenkin on valmis.
 @a2063f8e Levämetsä. Sinne ei mennä ilman hyvää syytä. Kysytään ensin Vanhassa Meressä.
 @102dd10d Vuorovesi peittää luolan suun. Ehkä Levämetsän kautta pääsee sisään.
 @061fb7b1 Vanha Mere
@@ -989,6 +990,12 @@
 @61e6be1a Ei
 
 # src/game/menus.rs
+@10bc5e48 - vioittunut -
+@0d6c0b52 Tätä tallennusta ei voi lukea.
+@ef32b9f3 Autom. tallennus
+@0bd501c0 Odota
+@6a560f34 Odota toista sankaria
+@d4c43b33 Ei ole ketään, jota odottaa.
 @3a21ea8d AIKOJEN VUOROVESI
 @cbf62675 Viisi kelloa. Viisi aikakautta. Yksi vuorovesi.
 @9aad9c31 Uusi peli
@@ -1264,7 +1271,6 @@
 # src/game/party.rs
 @674fe636 {} nousi tasolle {}!
 @d0d3a155 {} oppi: {}!
-@3ac86140 TIDE_OF_ERAS_SAVE 1\n
 
 # src/game/journal.rs
 @8fe93fff Puhu Odile-mummolle majakassa.
@@ -1318,8 +1324,6 @@
 @b1d12b48 Tutki
 @f9bd04e7 Shift
 @1ec4e792 Pidä pohjassa kävellessä juostaksesi
-@be5aff4a Alusta
-@267e0f90 Työnnä kauemmas juostaksesi
 @f62956df Valikko - Päiväkirja: seuraava tavoite
 
 # src/game/unlock.rs
@@ -1350,7 +1354,6 @@
 @cb59251a vasen alusta
 @c2ee967a D-pad tai vasen tikku
 @cd57e528 Juokse pitämällä Shiftiä pohjassa kävellessä.
-@8f94bd53 Juokse työntämällä alustaa kauemmas.
 @990e2608 Juokse pitämällä pohjassa: {}.
 @6b12ec1f C (tai Tab)
 @9b7d8c35 valikkonappi (oikea yläkulma)

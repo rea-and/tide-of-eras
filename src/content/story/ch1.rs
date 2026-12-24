@@ -173,6 +173,7 @@ pub fn script(id: &str) -> Vec<Cmd> {
                 Flag("met_sela"),
                 Music("past"),
                 say("", "Tip: Sela knows Tide magic. When two heroes' gauges are full, they can unleash a Dual Tech together."),
+                say("", "Tip: choose Wait to hold a hero's turn until another hero is ready too."),
             ],
         )],
         "sela_shrine" => vec![say("Sela", "...")],

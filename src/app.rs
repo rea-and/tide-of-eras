@@ -4,10 +4,10 @@ use crate::art::assets;
 use crate::art::chars as art_chars;
 use crate::content::music;
 use crate::engine::gfx::*;
-use crate::engine::{audio, ui};
+use crate::engine::audio;
 use crate::game::*;
 #[allow(unused_imports)]
-use crate::game::{battle, menus, party};
+use crate::game::{battle, menus, party, save};
 use macroquad::prelude::*;
 
 pub fn window_conf() -> Conf {
@@ -115,33 +115,43 @@ pub async fn load_audio(rt: &RenderTarget, assets: &assets::Assets, enabled: boo
     if !enabled {
         return a;
     }
-    let mut songs = music::songs();
-    // the title theme is rendered now; everything else streams in on a worker thread
-    let rest = songs.split_off(1);
+    let songs = music::songs();
     let sfx = audio::make_sfx();
-    let total = songs.len() + 1;
-    for (i, s) in songs.iter().enumerate() {
-        // progress screen
+    // the title theme is rendered now; everything else when it is first needed
+    if let Some(s) = songs.first() {
         set_camera(&screen_cam(rt));
         clear_background(hex("#05060f"));
         let f = &assets.font;
         f.draw_center("TIDE OF ERAS", vw() / 2.0, vh() / 2.0 - 20.0, hex("#ffe8a0"));
         f.draw_center("Tuning the bells...", vw() / 2.0, vh() / 2.0 - 4.0, WHITE);
-        ui::bar(vw() / 2.0 - 60.0, vh() / 2.0 + 10.0, 120.0, 6.0, i as f32 / total as f32, hex("#60c0ff"));
         blit_to_window(rt);
         next_frame().await;
-        let samples = audio::render_song(s);
-        a.add_song(s.name, &samples).await;
+        let wav = audio::to_wav(&audio::render_song(s));
+        a.add_song(s.name, &wav).await;
     }
     for (name, samples) in sfx {
         a.add_sfx(name, &samples).await;
     }
-    a.start_background(rest);
+    a.start_renderer(songs);
     a
 }
 
+/// Notices the app going to the background (Android may end it there without another word).
+#[derive(Default)]
+struct Lifecycle {
+    leaving: bool,
+}
+
+impl miniquad::EventHandler for Lifecycle {
+    fn update(&mut self) {}
+    fn draw(&mut self) {}
+    fn window_minimized_event(&mut self) {
+        self.leaving = true;
+    }
+}
+
 pub async fn run(args: &[String]) {
-    let settings = load_settings();
+    let settings = save::load_settings();
     set_wide(settings.wide);
     if settings.fullscreen && !crate::platform::MOBILE {
         set_fullscreen(true);
@@ -153,6 +163,9 @@ pub async fn run(args: &[String]) {
     audio.music_vol = settings.music;
     audio.sfx_vol = settings.sfx;
     let mut g = Game::new(assets, audio, settings);
+    g.autosave = true;
+    let mut lifecycle = Lifecycle::default();
+    let events = macroquad::input::utils::register_input_subscriber();
     if args.iter().any(|a| a == "--touch") || std::env::var_os("TOE_TOUCH").is_some() {
         // desktop testing of the mobile controls: the mouse acts as a finger
         g.touch.enabled = true;
@@ -161,6 +174,10 @@ pub async fn run(args: &[String]) {
     loop {
         let dt = get_frame_time().min(1.0 / 20.0);
         g.update(dt);
+        macroquad::input::utils::repeat_all_miniquad_input(&mut lifecycle, events);
+        if std::mem::take(&mut lifecycle.leaving) {
+            g.autosave_now();
+        }
         if g.quit {
             if crate::platform::MOBILE {
                 crate::platform::exit();

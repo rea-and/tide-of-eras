@@ -3,6 +3,7 @@ use crate::content::data::*;
 use crate::game::*;
 use crate::engine::gfx::*;
 use crate::game::party::*;
+use crate::game::save::*;
 use crate::engine::ui;
 use macroquad::prelude::*;
 
@@ -19,10 +20,6 @@ impl TitleState {
     pub fn new() -> Self {
         TitleState { cur: 0, t: 0.0, opts: false, ocur: 0 }
     }
-}
-
-fn any_save() -> bool {
-    (1..=3).any(|s| save_summary(s).is_some())
 }
 
 pub fn title_update(g: &mut Game, mut s: TitleState, dt: f32) -> Mode {
@@ -354,10 +351,10 @@ fn controls_draw(g: &Game, t: f32) {
                 "Gamepad",
                 vec![
                     ("Move", "D-pad or left stick".into()),
-                    ("Run", crate::i18n::trf("Hold {}, {} or a shoulder", &[&(i.button("B")).to_string(), &(other).to_string()])),
+                    ("Run", crate::i18n::trf("Hold {}, {} or a shoulder", &[i.button("B"), other])),
                     ("Talk / OK", i.button("A").into()),
                     ("Back / Skip", i.button("B").into()),
-                    ("Menu", crate::i18n::trf("{} or Start", &[&(i.button("M")).to_string()])),
+                    ("Menu", crate::i18n::trf("{} or Start", &[i.button("M")])),
                 ],
             )
         }
@@ -462,7 +459,7 @@ fn use_item_field(g: &mut Game, id: &str, m: usize) -> Result<String, String> {
     match item(id).use_fx {
         Use::Heal(n) => {
             if mem.hp <= 0 {
-                return Err(crate::i18n::trf("{} is down.", &[&(name).to_string()]));
+                return Err(crate::i18n::trf("{} is down.", &[name]));
             }
             if mem.hp >= s.max_hp {
                 return Err("HP is already full.".into());
@@ -477,13 +474,13 @@ fn use_item_field(g: &mut Game, id: &str, m: usize) -> Result<String, String> {
         }
         Use::Revive(f) => {
             if mem.hp > 0 {
-                return Err(crate::i18n::trf("{} doesn't need that.", &[&(name).to_string()]));
+                return Err(crate::i18n::trf("{} doesn't need that.", &[name]));
             }
             mem.hp = ((s.max_hp as f32 * f) as i32).max(1);
         }
         Use::Full => {
             if mem.hp <= 0 {
-                return Err(crate::i18n::trf("{} is down.", &[&(name).to_string()]));
+                return Err(crate::i18n::trf("{} is down.", &[name]));
             }
             mem.hp = s.max_hp;
             mem.mp = s.max_mp;
@@ -501,7 +498,7 @@ fn use_item_field(g: &mut Game, id: &str, m: usize) -> Result<String, String> {
     }
     g.party.add_item(id, -1);
     g.audio.sfx("heal");
-    Ok(crate::i18n::trf("Used {}.", &[&(item(id).name).to_string()]))
+    Ok(crate::i18n::trf("Used {}.", &[item(id).name]))
 }
 
 pub fn menu_update(g: &mut Game, mut s: MenuState, dt: f32) -> Mode {
@@ -798,7 +795,7 @@ pub fn menu_draw(g: &Game, s: &MenuState) {
             let rows = ((h - 8.0) / 10.0) as usize;
             for (i, t) in list.iter().enumerate().take(rows) {
                 let yy = y + 5.0 + i as f32 * 10.0;
-                let name = if t.partner.is_some() { format!("{}*", t.name) } else { t.name.to_string() };
+                let name = if t.partner.is_some() { format!("{}*", crate::i18n::tr(t.name)) } else { t.name.to_string() };
                 f.draw_sh(&name, px + 8.0, yy, if t.partner.is_some() { ui::gold() } else { WHITE });
                 f.draw_sh(&shorten(f, t.desc, pw - 100.0), px + 86.0, yy, ui::grey());
             }
@@ -961,7 +958,7 @@ pub fn shop_update(g: &mut Game, mut s: ShopState, dt: f32) -> Mode {
                 g.party.gold -= it.price;
                 g.party.add_item(id, 1);
                 g.audio.sfx("item");
-                s.msg = Some((crate::i18n::trf("Bought {}.", &[&(it.name).to_string()]), 1.2));
+                s.msg = Some((crate::i18n::trf("Bought {}.", &[it.name]), 1.2));
             } else {
                 g.audio.sfx("buzz");
                 s.msg = Some(("Not enough Marks.".into(), 1.2));
@@ -970,7 +967,7 @@ pub fn shop_update(g: &mut Game, mut s: ShopState, dt: f32) -> Mode {
             g.party.add_item(id, -1);
             g.party.gold += it.price / 2;
             g.audio.sfx("item");
-            s.msg = Some((crate::i18n::trf("Sold {} for {}.", &[&(it.name).to_string(), &(it.price / 2).to_string()]), 1.2));
+            s.msg = Some((crate::i18n::trf("Sold {} for {}.", &[it.name, &(it.price / 2).to_string()]), 1.2));
         }
     }
     Mode::Shop(s)
@@ -987,7 +984,7 @@ pub fn shop_draw(g: &Game, s: &ShopState) {
             ui::cursor(f, x - 10.0, 13.0, s.t);
         }
     }
-    f.draw_right(&format!("{} Marks", g.party.gold), w + 2.0, 13.0, ui::gold());
+    f.draw_right(&crate::i18n::trf("{} Marks", &[&g.party.gold.to_string()]), w + 2.0, 13.0, ui::gold());
     let list: Vec<String> = if s.tab == 0 { shop(s.id).iter().map(|x| x.to_string()).collect() } else { sellable(&g.party) };
     let lh = vh() - 90.0;
     ui::window(10.0, 32.0, w, lh);
@@ -1033,7 +1030,7 @@ pub fn shop_draw(g: &Game, s: &ShopState) {
                     }
                 };
                 let d = (it.atk - cur.atk) + (it.def - cur.def) + (it.mag - cur.mag) + (it.mdef - cur.mdef) + (it.spd - cur.spd);
-                let txt = format!("{} {}{}", m.name(), if d >= 0 { "+" } else { "" }, d);
+                let txt = format!("{} {}{}", crate::i18n::tr(m.name()), if d >= 0 { "+" } else { "" }, d);
                 f.draw_sh(&txt, x, vh() - 37.0, if d > 0 { ui::green() } else if d < 0 { ui::red() } else { ui::grey() });
                 x += f.width(&txt) + 12.0;
             }
@@ -1058,6 +1055,24 @@ impl SaveState {
     pub fn new(saving: bool) -> Self {
         SaveState { saving, cur: 0, t: 0.0, msg: None, after_credits: false }
     }
+
+    /// The slots listed: the player's three, plus the autosave when loading (if there is one).
+    fn slots(&self) -> Vec<usize> {
+        let auto = !self.saving && slot_info(AUTOSAVE) != SlotInfo::Empty;
+        (if auto { AUTOSAVE } else { 1 }..SLOTS).collect()
+    }
+}
+
+fn slot_text(info: &SlotInfo) -> String {
+    use crate::i18n::{tr, trf};
+    match info {
+        SlotInfo::Empty => tr("- empty -").to_string(),
+        SlotInfo::Damaged => tr("- damaged -").to_string(),
+        SlotInfo::Saved { lead, level, map, playtime } => {
+            let t = *playtime as u64;
+            format!("{} {}  {}  {:02}:{:02}", tr(lead), trf("Lv {}", &[&level.to_string()]), tr(crate::content::world::map_title(map)), t / 3600, (t / 60) % 60)
+        }
+    }
 }
 
 pub fn saveload_update(g: &mut Game, mut s: SaveState, dt: f32) -> Mode {
@@ -1075,7 +1090,8 @@ pub fn saveload_update(g: &mut Game, mut s: SaveState, dt: f32) -> Mode {
         }
         return Mode::SaveLoad(s);
     }
-    nav(g, &mut s.cur, 3);
+    let slots = s.slots();
+    nav(g, &mut s.cur, slots.len());
     if g.inp.cancel {
         g.audio.sfx("cancel");
         if s.after_credits || !s.saving {
@@ -1084,7 +1100,7 @@ pub fn saveload_update(g: &mut Game, mut s: SaveState, dt: f32) -> Mode {
         return Mode::Field;
     }
     if g.inp.confirm {
-        let slot = s.cur + 1;
+        let slot = slots[s.cur.min(slots.len() - 1)];
         if s.saving {
             if g.save_to(slot) {
                 g.audio.sfx("save");
@@ -1098,6 +1114,9 @@ pub fn saveload_update(g: &mut Game, mut s: SaveState, dt: f32) -> Mode {
             return Mode::Field;
         } else {
             g.audio.sfx("buzz");
+            if slot_info(slot) == SlotInfo::Damaged {
+                s.msg = Some(("This save can't be read.".into(), 1.5));
+            }
         }
     }
     Mode::SaveLoad(s)
@@ -1111,12 +1130,15 @@ pub fn saveload_draw(g: &Game, s: &SaveState) {
     ui::window(x, 14.0, w, 18.0);
     let head = if s.after_credits { "Save your cleared game?" } else if s.saving { "Save Journey" } else { "Continue Journey" };
     f.draw_center(head, vw() / 2.0, 18.0, ui::gold());
-    for i in 0..3 {
-        let y = 40.0 + i as f32 * 34.0;
+    let slots = s.slots();
+    // four rows (with the autosave) sit a little higher so they still fit the 16:9 frame
+    let top = if slots.len() > 3 { 36.0 } else { 40.0 };
+    for (i, &slot) in slots.iter().enumerate() {
+        let y = top + i as f32 * 34.0;
         ui::window(x, y, w, 30.0);
-        f.draw_sh(&crate::i18n::trf("Slot {}", &[&(i + 1).to_string()]), x + 18.0, y + 5.0, ui::cyan());
-        let sum = save_summary(i + 1).unwrap_or_else(|| "- empty -".into());
-        f.draw_sh(&sum, x + 18.0, y + 16.0, WHITE);
+        let head = if slot == AUTOSAVE { "Autosave".to_string() } else { crate::i18n::trf("Slot {}", &[&slot.to_string()]) };
+        f.draw_sh(&head, x + 18.0, y + 5.0, ui::cyan());
+        f.draw_sh(&slot_text(&slot_info(slot)), x + 18.0, y + 16.0, WHITE);
         if i == s.cur {
             ui::cursor(f, x + 7.0, y + 10.0, s.t);
         }
@@ -1323,7 +1345,7 @@ fn journal_lines(g: &Game) -> (Vec<(String, Color, f32)>, usize) {
         }
     }
     for q in quests.iter().filter(|q| q.done) {
-        v.push((crate::i18n::trf("{} (done)", &[&(q.title).to_string()]), ui::grey(), 12.0));
+        v.push((crate::i18n::trf("{} (done)", &[q.title]), ui::grey(), 12.0));
     }
     let (_, h) = journal_box();
     let rows = ((h - 12.0) / 10.0).floor() as usize;
