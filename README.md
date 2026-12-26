@@ -58,8 +58,8 @@ they chase the voice of a sunken bell through the ages of one coastline.
 
 Get the latest build from [**Releases**](https://github.com/rea-and/tide-of-eras/releases/latest).
 
-- **macOS** (Apple Silicon, macOS 11 or later): unzip and open the app. It isn't notarised by Apple, so the first time you may need to allow it in *System Settings → Privacy & Security → Open Anyway*.
-- **Android** (8.0 or later): install the APK. This version plays Chapter 1; the later chapters are a Google Play purchase, which a sideloaded copy can't make. The desktop game is complete.
+- **macOS** (Apple Silicon, macOS 11 or later): open the DMG and drag the app to *Applications*. It isn't notarised by Apple, so the first time you may need to allow it in *System Settings → Privacy & Security → Open Anyway*.
+- **Android** (8.0 or later): install the APK from [1.2.0](https://github.com/rea-and/tide-of-eras/releases/tag/v1.2.0); 1.2.1 only changes the macOS download. This version plays Chapter 1; the later chapters are a Google Play purchase, which a sideloaded copy can't make. The desktop game is complete.
 
 ## Build from source
 
@@ -74,6 +74,7 @@ cargo run --release
 | Package | Command | Output |
 |---|---|---|
 | macOS app | `platforms/macos/build.sh` | `dist/Tide of Eras.app` |
+| macOS disk image | `platforms/macos/build.sh --dmg` | `dist/TideOfEras-<version>-macOS-arm64.dmg` |
 | Android APK | `platforms/android/build.sh` | `dist/TideOfEras.apk` |
 
 Android needs the SDK and NDK: see the [Android guide](platforms/android/README.md). CI builds and tests Windows and Linux

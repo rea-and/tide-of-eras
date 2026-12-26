@@ -1,10 +1,15 @@
 #!/usr/bin/env bash
 # Build Tide of Eras as a native Apple Silicon (arm64) macOS app bundle.
+#
+#   platforms/macos/build.sh          # dist/Tide of Eras.app
+#   platforms/macos/build.sh --dmg    # also a disk image, dist/TideOfEras-<version>-macOS-arm64.dmg
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 
 APP="dist/Tide of Eras.app"
 BIN=tide_of_eras
+DMG=0
+[[ "${1:-}" == "--dmg" ]] && DMG=1
 TARGET=aarch64-apple-darwin
 
 echo "==> Regenerating maps"
@@ -59,3 +64,15 @@ codesign --force --deep -s - "$APP"
 
 echo "==> Done: $APP"
 file "$APP/Contents/MacOS/$BIN"
+
+if [[ $DMG == 1 ]]; then
+  echo "==> Disk image"
+  OUT="dist/TideOfEras-$VERSION-macOS-arm64.dmg"
+  STAGE="$(mktemp -d)"
+  chmod 755 "$STAGE"  # becomes the root folder of the image
+  ditto "$APP" "$STAGE/Tide of Eras.app"
+  ln -s /Applications "$STAGE/Applications"
+  hdiutil create -volname "Tide of Eras" -srcfolder "$STAGE" -fs HFS+ -format UDZO -ov "$OUT"
+  rm -rf "$STAGE"
+  echo "==> Done: $OUT"
+fi

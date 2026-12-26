@@ -1,6 +1,6 @@
 [package]
 name = "tide_of_eras"
-version = "1.2.0"
+version = "1.2.1"
 edition = "2024"
 license = "MIT"
 description = "Tide of Eras: an original 16-bit-style time-travel JRPG"
